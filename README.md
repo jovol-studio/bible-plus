@@ -1,5 +1,9 @@
 # Bible Plus（Bible+）
 
+![Bible+ sharing preview](static/social/bible-plus-preview.jpg)
+
+Social sharing banner: `static/social/bible-plus-preview.jpg` (1200 × 630 JPEG). Open Graph and Twitter card tags in `index.html` use `https://jovol-studio.github.io/bible-plus/`; update these absolute URLs when hosting elsewhere.
+
 一個靜態閱讀應用程式，整合 66 卷聖經（和合本、和修本、新譯本）及 49 部可閱讀的擴充書卷（49 部均有對應中文：6 部採 1933 年舊譯，43 部為待審校中文 AI 初稿），另有歷史參考書《猶太古史》（20 卷、256 章及序言；英文與待審校中文 AI 初稿均已完整收錄）。
 
 另列 13 個埃塞俄比亞正教會正典待補書卷／部件，選單標示「尚未備妥」，未下載正文。完整清單及同名異書、版本待核對事項見 [內容盤點](CONTENT_STATUS.md#埃塞俄比亞正典待補清單2026-11-12)。
