@@ -432,7 +432,48 @@ $('version').addEventListener('change', () => loadBook(chapters[current]?.id, ch
 $('language').addEventListener('change', render);
 $('size').addEventListener('change', () => { document.body.dataset.size = $('size').value; persist(); if (ready) selectPassage(selected); });
 $('previous').addEventListener('click', () => move(-1)); $('next').addEventListener('click', () => move(1));
-$('info').addEventListener('click', () => showDialog($('about')));
+let shareResetTimer;
+function resetShareLabel() {
+  clearTimeout(shareResetTimer);
+  $('share-label').textContent = '分享此應用程式';
+}
+$('info').addEventListener('click', () => {
+  resetShareLabel();
+  $('share-status').textContent = '';
+  $('share-url').hidden = true;
+  showDialog($('about'));
+});
+$('share-link').addEventListener('click', async () => {
+  const url = location.href;
+  resetShareLabel();
+  $('share-link').disabled = true;
+  $('share-status').textContent = '';
+  $('share-url').hidden = true;
+  try {
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+      || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (isMobile && navigator.share) {
+      try {
+        await navigator.share({ title: 'Bible+', url });
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+        // Fall back to copying when native sharing is unavailable or fails.
+      }
+    }
+    await navigator.clipboard.writeText(url);
+    $('share-label').textContent = '已複製連結';
+    shareResetTimer = setTimeout(resetShareLabel, 1000);
+  } catch {
+    $('share-status').textContent = '請複製下方連結。';
+    $('share-url').value = url;
+    $('share-url').hidden = false;
+    $('share-url').focus();
+    $('share-url').select();
+  } finally {
+    $('share-link').disabled = false;
+  }
+});
 $('close-info').addEventListener('click', () => closeDialog($('about')));
 $('about').addEventListener('click', event => {
   if (event.target !== $('about')) return;
