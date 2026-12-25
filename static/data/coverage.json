@@ -302,14 +302,20 @@
     },
     {
       "book": "ethiopic-didascalia",
-      "englishSections": 3,
-      "chineseSections": 3,
+      "englishSections": 4,
+      "chineseSections": 4,
       "complete": false,
       "importComplete": false,
       "expectedSections": 23,
       "importedChineseComplete": true
+    },
+    {
+      "book": "apocryphon-of-john",
+      "englishSections": 21,
+      "chineseSections": 0,
+      "complete": false
     }
   ],
-  "allChineseComplete": true,
+  "allChineseComplete": false,
   "allImportsComplete": false
 }

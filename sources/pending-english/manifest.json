@@ -1,0 +1,49 @@
+{
+  "downloaded": "2026-12-25",
+  "stage": "John Codex II column imported into English reader; other sources pending; Chinese deferred",
+  "sources": [
+    {
+      "book": "apocryphon-of-john",
+      "file": "apocryphon-of-john-zinner.json",
+      "url": "https://othergospels.com/john/zinner.json",
+      "credit": "Samuel Zinner; edited by Mark M. Mattison; Other Gospels",
+      "bytes": 195353,
+      "sha256": "792cedacf98abff3a3c5c07a895554766139111aca8447db6fc3ae22b800bed0",
+      "rightsNote": "公版翻譯計畫；依來源 about 說明及 Zinner notice。Davies 譯本另有保留權利，未下載其正文。",
+      "editionNote": "21 個來源編輯單元，並列 Codex II、IV、Berlin、III；不同抄本不得混合計算節數。",
+      "rightsUrl": "https://othergospels.com/about/#mission",
+      "readerFile": "static/data/apocryphon-of-john.en.json"
+    },
+    {
+      "book": "ethiopic-didascalia",
+      "file": "ethiopic-didascalia-harden-1920.txt",
+      "url": "https://archive.org/download/cu31924096083336/cu31924096083336_djvu.txt",
+      "credit": "J. M. Harden, The Ethiopic Didascalia, 1920",
+      "bytes": 451998,
+      "sha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
+      "rightsNote": "1920 年歷史英譯；Harden 1931 年逝世。Commons 掃描標示公版。",
+      "editionNote": "43 章版本；含序言、附註與索引的未校對 OCR，不可直接替換現有 Platt 1834 年版。",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf"
+    },
+    {
+      "book": "4-baruch",
+      "file": "4-baruch-kraft-1987.html",
+      "url": "https://ccat.sas.upenn.edu/rak/publics/pseudepig/ParJer-Eng.html",
+      "credit": "Robert A. Kraft / Ann Elizabeth Purintun; short version William Newby; CATSS 1987",
+      "bytes": 54051,
+      "sha256": "d45b5a439f02c425aa56888f2700748d9e4729d737d4de15992feccc7d2eea92",
+      "rightsNote": "頁面標示 Public Domain，同時要求非商業使用並保留完整頁首；原檔完整保留。再散布條件須沿用，不套用程式碼授權。",
+      "editionNote": "長、短版本參考資料；不是已核定的埃塞俄比亞正文，不計為該項完成。"
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "file": "apocryphon-of-john-zinner.html",
+      "sha256": "d1e68e3b0965a790c42232c795eee9ea9a5b3e335fa5f0a7bb96319a5c33a887"
+    },
+    {
+      "file": "othergospels-about.html",
+      "sha256": "137c8e47df33092a9cac1ffdbf09a8d9e8e61cf7b22080cea7650a95293d3254"
+    }
+  ]
+}

@@ -738,8 +738,8 @@ const books = [
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
     "partial": true,
-    "availabilityNote": "部分收錄：1834 年版正文導言及第 I–II 節已有中英對照；第 III–XXII 節尚待匯入及翻譯。中文為待審校 AI 初稿。 Partial text: introduction and Sections I–II only.",
-    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯，首批收錄印刷頁 1–15；該版原抄本末尾缺損，並非完整傳本。"
+    "availabilityNote": "部分收錄：1834 年版正文導言及第 I–III 節已有中英對照；第 IV–XXII 節尚待匯入及翻譯。中文為待審校 AI 初稿。 Partial text: introduction and Sections I–III only.",
+    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯，已收錄印刷頁 1–34；該版原抄本末尾缺損，並非完整傳本。"
   },
   {
     "id": "2-esdras",
@@ -888,6 +888,14 @@ const books = [
     "name": "戰卷",
     "english": "War Scroll",
     "category": "典外書卷 / 偽經"
+  },
+  {
+    "id": "apocryphon-of-john",
+    "name": "約翰密傳",
+    "english": "Apocryphon of John / Secret Book of John",
+    "category": "典外書卷 / 偽經",
+    "available": true,
+    "catalogNote": "已收錄 Zinner／Mattison 公版英譯的 Codex II 欄（含來源共用 II & IV 段落），21 個編輯單元；中文後補。"
   },
   {
     "id": "gospel-of-thomas",

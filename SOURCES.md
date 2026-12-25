@@ -281,7 +281,7 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 2026-11-12：新增 13 個僅列書目的待補項目，當時依使用者要求未下載正文。2026-12-25 已開始匯入《教誨書》首批，其餘 12 項仍未選定正文及授權。詳見 [內容盤點](CONTENT_STATUS.md#埃塞俄比亞正典待補清單2026-11-12)。書目辨識依據存於 `source-audit.json` 各項的 `canonReferences`；這些連結不是正文來源。尚未匯入的項目維持 `available: false`，不請求正文檔案。
 
-### 埃塞俄比亞教誨書：首批（2026-12-25）
+### 埃塞俄比亞教誨書：分批匯入（2026-12-25）
 
 底本為 Thomas Pell Platt 編譯，*The Ethiopic Didascalia*（London: Richard Bentley, 1834），[Internet Archive 加州大學藏本掃描](https://archive.org/details/ethiopicdidascal00platrich)。[Wikimedia Commons 公版標示](https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf)列明出版日期與譯者生卒年。這是埃塞俄比亞文本的歷史英譯，不是《十二使徒遺訓》。
 
@@ -289,4 +289,14 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 第 6 頁原印「hair o thy head」照錄，中文依上下文譯出；第 II 節引經中的「知識」「嘴唇」「丈夫」等異於常見箴言譯文的詞語同樣保留。中文是 Bible+ 根據此英文製作的正體中文 AI 初稿，不是吉茲文直譯，未經獨立學術審校。
 
-本書標示「部分收錄」。第 III–XXII 節（頁 16–131）尚待匯入及翻譯；Platt 序言第 ix 頁說明其抄本末尾缺損，故完成此版也不等於完整收錄埃塞俄比亞《教誨書》。`import-manifest.json` 另外列出導言及 22 節的預期定位；`--require-complete` 目前會因其餘章節尚未匯入而失敗。
+續批補入第 III 節（印刷頁 16–34），新增 51 段中英對照，累計 4 個閱讀單元、91 段；首批 40 段及定位保持不變。新增英文依同一掃描核對；Ozias 的名稱與年齡、「imagination of the House of Israel」等措辭照底本保留。印刷頁 23 末尾「Remove from yourselves all evil」沒有句末標點，英文照錄；不自行補字。
+
+本書標示「部分收錄」。第 IV–XXII 節（頁 34–131）尚待匯入及翻譯；Platt 序言第 ix 頁說明其抄本末尾缺損，故完成此版也不等於完整收錄埃塞俄比亞《教誨書》。`import-manifest.json` 另外列出導言及 22 節的預期定位；`--require-complete` 目前會因其餘章節尚未匯入而失敗。
+
+### 約翰密傳：英文先行（2026-12-25）
+
+採 [Other Gospels 的 Zinner／Mattison 英譯](https://othergospels.com/john/)下載快照，依[公版計畫說明](https://othergospels.com/about/#mission)收錄。選取 Codex II 欄（部分為來源共用的 II & IV 欄），21 個編輯單元、279 段；未採用 Davies 保留權利譯本。原始 JSON 與權利頁快照存於 `sources/pending-english`；匯入程式以 SHA-256 鎖定來源。
+
+來源第 10 單元第一欄有七個空白對照位置（2、3、16–20），閱讀檔略過空白並保留原跳號；同單元第三欄重複標為 codex-ii，記錄為來源標籤疑點，不與第一欄混合。保留方括號、圓括號、缺文及 «頁碼»，移除呈現用標記，註腳留於來源；不自行修補正文。來源章節為網站編輯編排，仍在修訂；本專案只重建已鎖定快照。中文依使用者指示後補，不建立虛構中文內容。
+
+重建：`python3 scripts/import_apocryphon_of_john.py`；核對：加上 `--check`。英文完整度僅指所選來源欄已匯入，並非古抄本無缺文或四份抄本均已收錄。
