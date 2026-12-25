@@ -35,13 +35,14 @@ const categoryEnglish = {
   '舊約次經': 'Old Testament Apocrypha',
   '新約次經': 'New Testament Apocrypha',
   '典外書卷 / 偽經': 'Extra-canonical Books / Pseudepigrapha',
-  '歷史參考書': 'Historical References'
+  '歷史參考書': 'Historical References',
+  '埃塞俄比亞正教會增收書卷': 'Additional Ethiopian Orthodox Books'
 };
 let group;
 for (const book of books) {
   const groupLabel = `${book.category} · ${categoryEnglish[book.category]}`;
   if (group?.label !== groupLabel) { group = document.createElement('optgroup'); group.label = groupLabel; $('book').append(group); }
-  group.append(option(book.id, `${book.name} · ${book.english}${book.available === false ? '（尚未備妥）' : ''}`));
+  group.append(option(book.id, `${book.name} · ${book.english}${book.available === false ? '（尚未備妥）' : book.partial ? '（部分收錄）' : ''}`));
 }
 async function fetchData(key, optional = false) {
   if (!cache.has(key)) {
@@ -208,6 +209,7 @@ function render() {
   syncVersionOptions(activeBook());
   const book = activeBook(), base = chapters[current], en = english?.chapters.find(c => c.id === base.id), zh = chinese?.chapters.find(c => c.id === base.id), mode = $('language').value;
   $('status').textContent = !en && mode !== 'zh-Hant' ? '英文尚未備妥；目前顯示中文。 English is unavailable; showing Chinese.' : !zh && mode !== 'en' ? '此章中文尚未備妥；目前顯示英文。 Chinese is unavailable for this chapter; showing English.' : '';
+  if (book.partial) $('status').textContent = [book.availabilityNote, $('status').textContent].filter(Boolean).join(' ');
   $('heading').textContent = `${book.name} · ${zh?.label || base.label}`;
   $('section').textContent = book.index !== undefined
     ? mode === 'both' && en ? `${$('version').selectedOptions[0].textContent} · WEB（英式英文）`

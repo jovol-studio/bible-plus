@@ -1,0 +1,145 @@
+"""Import the verified first batch of Platt (1834), pp. 1–15.
+
+Supply the Internet Archive ethiopicdidascal00platrich_djvu.txt file.
+This imports the work's introduction and Sections I–II, not the whole book.
+The remaining sections must be transcribed and checked against this same scan.
+"""
+import argparse
+import hashlib
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SLUG = 'ethiopic-didascalia'
+BASE = 'https://archive.org/download/ethiopicdidascal00platrich/'
+OCR_SHA256 = '8a03aefd556e34108aed2dadc676a30252bba0880b921d23df0f4fa59a6aaf13'
+# Inclusive line ranges in the pinned OCR; English only, excluding page furniture.
+RANGES = [
+    [(1016,1026),(1051,1068),(1094,1112),(1135,1153),(1177,1195),(1218,1235),(1254,1268)],
+    [(1295,1309),(1333,1351),(1374,1394),(1414,1433),(1456,1463)],
+    [(1469,1476),(1498,1515),(1538,1555),(1580,1597)],
+]
+# OCR corrections checked against the original IA PDF, printed pp. 1–15.
+# Printed 'hair o thy head' on p. 6 is retained, rather than silently emended.
+CORRECTIONS = {
+    'eveiy': 'every', 'hkeness': 'likeness', 'vpritten': 'written', 'I^ord': 'Lord',
+    'vmderstand': 'understand', 'accomphsh': 'accomplish', 'hfe': 'life',
+    'fiom': 'from', 'likevdse': 'likewise', 'hve': 'live', 'l-he': 'the',
+    'peace-ofFering': 'peace-offering', 'hnen': 'linen', 'foUoweth': 'followeth',
+    'vn-itten': 'written', 'finiit': 'fruit', 'Hnens': 'linens', 'vnse': 'wise',
+    'vdcked': 'wicked', 'vdth': 'with', 'coUyrium': 'collyrium',
+}
+# Editorial paragraph boundaries, not traditional verse numbers.
+BREAKS = [
+    ['The Bishop is', 'For thus have we', 'And those who keep', 'And those who obey',
+     'Hear this sacred', 'And now I say unto', 'For He teaches', 'And, behold,',
+     'And in the Law He', 'But they who hear', 'And if any man have',
+     'O beloved !', 'And let a man, too,', 'Moreover, if thou thinkest',
+     'But thou oughtest', 'Thou then, O man', 'But, if thou desirest'],
+    ['What then is there', 'And if thou desirest a song', 'Keep far, then,',
+     'And thou, when thou hast', 'Thou moreover,', 'My children,',
+     "* I have a peace-offering", 'And again he saith,', 'And now I say to you,'],
+    ['For thus saith the wisdom', 'Spinning wool', 'Strongly girding',
+     'Her husband is not troubled', 'She openeth her mouth according',
+     'Many women have done', 'Take heed and understand,', 'And now I say to you too,',
+     'And you also,'],
+]
+
+
+def build(raw):
+    if hashlib.sha256(raw).hexdigest() != OCR_SHA256:
+        raise ValueError('Source hash differs; recheck page ranges against the scan before importing.')
+    lines = raw.decode('utf-8').splitlines()
+    chapters = []
+    for idx, ranges in enumerate(RANGES):
+        text = '\n'.join('\n'.join(lines[a-1:b]) for a,b in ranges)
+        # Join typographic line-end hyphens; preserve the lexical two-edged compound.
+        text = re.sub(r'two-\s*\nedged', 'two-edged', text)
+        text = re.sub(r'([A-Za-z])-\s*\n([a-z])', r'\1\2', text)
+        text = ' '.join(text.split())
+        for old,new in CORRECTIONS.items():
+            text = text.replace(old,new)
+        # OCR mistook commas after introductory verbs for periods.
+        text = re.sub(r'\b(saith|saying|say|said|written)\. ', r'\1, ', text)
+        text = text.replace('as it is written, But', 'as it is written. But')
+        for boundary in BREAKS[idx]:
+            if boundary not in text:
+                raise ValueError(f'Missing paragraph boundary: {boundary}')
+            text = text.replace(boundary, '\n'+boundary)
+        text = text.replace('* I have a peace-offering', "'I have a peace-offering")
+        paragraphs = [p.strip() for p in text.splitlines() if p.strip()]
+        if idx == 0:
+            paragraphs.insert(0, 'THE HOLY APOSTLES IN THE NAME OF GOD THE FATHER ALMIGHTY, AND HIS ONLY-BEGOTTEN SON JESUS CHRIST, AND THE PARACLETE THE HOLY GHOST.')
+        chapters.append({
+            'id': ['introduction','1','2'][idx],
+            'label': ['Introduction','Section I','Section II'][idx],
+            'section': [
+                'The doctrine of the Didascalia of the Fathers.',
+                'That it is the duty of the Rich to search into the profit of the Scriptures at all times, (in the strength of) the Holy Spirit.',
+                'That it is the duty of Women to obey their Husbands, and to walk in wisdom and virtue.',
+            ][idx],
+            'sourcePages': [[1,7],[8,12],[12,15]][idx],
+            'verses': [{'number':str(n),'text':p} for n,p in enumerate(paragraphs,1)],
+        })
+    return {
+        'id': SLUG,
+        'title': {'en':'Ethiopic Didascalia','zh-Hant':'教誨書（埃塞俄比亞傳統）'},
+        'language': 'en',
+        'source': {
+            'url': 'https://archive.org/details/ethiopicdidascal00platrich',
+            'credit': 'Thomas Pell Platt, The Ethiopic Didascalia (London: Richard Bentley, 1834), pp. 1–15; English translation of the Ethiopic text.',
+            'retrieved': '2026-12-25',
+            'ocrUrl': BASE+'ethiopicdidascal00platrich_djvu.txt',
+            'sha256': OCR_SHA256,
+            'scanUrl': BASE+'ethiopicdidascal00platrich.pdf',
+            'scanSha256': '8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf',
+            'rightsUrl': 'https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf',
+            'rightsNotice': '1834 年 Thomas Pell Platt 歷史英譯；譯者於 1852 年逝世。Wikimedia Commons 將此掃描標示為公版。僅收錄歷史英譯正文，不含網站現代編輯內容。',
+            'rightsReviewed': '2026-12-25',
+            'editionNote': '部分收錄：本批為 1834 年版正文導言及第 I–II 節（印刷頁 1–15），第 III–XXII 節尚未匯入。本版原抄本末尾缺損，不能代表完整埃塞俄比亞《教誨書》。依 Internet Archive 同一掃描逐頁核對英文 OCR；不混用其他網站措辭不同的轉錄或掃描。原書引經與現代聖經譯文有差異，照底本保留。第 6 頁原印「hair o thy head」照錄，不默補字母。',
+            'navigationNote': '章欄 1–3 依次為正文導言、第 I 節、第 II 節；各段數字是 Bible+ 編輯閱讀編號，不是原書節號。英文保留底本措辭，合併跨頁句與斷行，正規化空白及引號，修正經掃描核對的 OCR 誤字；不含出版者序言、目錄及校勘附註。',
+            'importComplete': False,
+            'expectedSourceSections': 22,
+            'importedSourceSections': ['I','II'],
+            'includesIntroduction': True,
+        },
+        'chapters': chapters,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source', type=Path, required=True)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    data = build(args.source.read_bytes())
+    translations = json.loads((ROOT/'scripts'/f'{SLUG}.zh-Hant.json').read_text())
+    assert set(translations) == {c['id'] for c in data['chapters']}
+    chinese = json.loads(json.dumps(data))
+    chinese['language'] = 'zh-Hant'
+    chinese['source'].update({
+        'credit': 'Bible+ 正體中文 AI 翻譯初稿，依 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯製作。',
+        'translationNote': '逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。',
+        'rightsNotice': '中文為 Bible+ 根據 1834 年公版英譯製作的 AI 翻譯初稿；不是現代出版中文譯本。本專案未為此譯稿另訂內容授權，程式碼 AGPL 授權不自動適用於經文。',
+        'translationUpdated': '2026-12-25',
+    })
+    for idx,c in enumerate(chinese['chapters']):
+        c['label'] = ['正文導言','第 I 節','第 II 節'][idx]
+        c['section'] = ['教父《教誨書》的教導。','富足的人當時常（靠聖靈的力量）查考聖經的益處。','婦人當順服丈夫，以智慧和德行生活。'][idx]
+        c['shortSection'] = ['正文導言','查考經書與生活規範','婚姻與婦人的生活規範'][idx]
+        assert len(translations[c['id']]) == len(c['verses']), (c['id'],'translation alignment')
+        for verse,text in zip(c['verses'],translations[c['id']]):
+            assert text.strip()
+            verse['text'] = text
+    for item in (data,chinese):
+        target = ROOT/'static/data'/f'{SLUG}.{item["language"]}.json'
+        if args.check:
+            assert json.loads(target.read_text()) == item, f'{target.name} differs from the verified import'
+        else:
+            target.write_text(json.dumps(item,ensure_ascii=False,indent=2)+'\n')
+    print(f'{SLUG}: introduction and Sections I–II; {sum(len(c["verses"]) for c in data["chapters"])} reading paragraphs; whole-book import incomplete.')
+
+
+if __name__ == '__main__':
+    main()

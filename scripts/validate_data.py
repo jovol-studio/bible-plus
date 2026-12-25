@@ -10,7 +10,7 @@ manifest=json.loads((R/'static/data/import-manifest.json').read_text())
 expected.update({slug:len(m['chapterIds']) for slug,m in manifest.items()})
 sirach_empty=set('1:5 1:7 1:21 3:19 10:21 11:15 13:14 16:15 17:5 17:9 17:16 17:18 17:21 18:3 19:18 19:21 20:3 20:32 22:9 23:28 24:18 24:24 25:12 26:19'.split())
 sirach_omitted=set('11:16 16:16 19:19 22:10 26:20 26:21 26:22 26:23 26:24 26:25 26:26 26:27'.split())
-rows=[]; incomplete=[]
+rows=[]; incomplete=[]; partial_imports=[]
 for slug,n in expected.items():
  en=json.loads((R/'static/data'/f'{slug}.en.json').read_text());assert en['language']=='en'
  assert en.get('source',{}).get('rightsNotice'),(slug,'missing English rights notice')
@@ -19,6 +19,12 @@ for slug,n in expected.items():
  if slug in manifest:
   assert ids==manifest[slug]['chapterIds'],(slug,'source chapter sequence')
   assert [len(c['verses']) for c in en['chapters']]==manifest[slug]['entryCounts'],(slug,'source entry counts')
+ source_ids=manifest.get(slug,{}).get('expectedChapterIds',ids)
+ assert len(source_ids)==len(set(source_ids)),(slug,'duplicate expected source chapter')
+ assert ids==[i for i in source_ids if i in ids],(slug,'source import order')
+ import_complete=ids==source_ids
+ assert en['source'].get('importComplete',True)==import_complete,(slug,'incorrect import completeness')
+ if not import_complete: partial_imports.append(slug)
  allowed_empty=sirach_empty if slug=='sirach' else set()
  actual_empty={c['id']+':'+v['number'] for c in en['chapters'] for v in c['verses'] if v['text']==''}
  assert actual_empty==allowed_empty,(slug,'unexpected source blanks')
@@ -44,10 +50,14 @@ for slug,n in expected.items():
   assert zh['language']=='zh-Hant'
   assert zh['source'].get('translationNote') or zh['source'].get('editionNote'),(slug,'missing Chinese edition provenance')
   assert zh['source'].get('rightsNotice'),(slug,'missing Chinese rights notice')
- complete=len(zi)==n
- if not complete:incomplete.append(slug)
- row={'book':slug,'englishSections':n,'chineseSections':len(zi),'complete':complete};rows.append(row)
+  assert zh['source'].get('importComplete',True)==import_complete,(slug,'inconsistent Chinese import completeness')
+ translated=len(zi)==n
+ if not translated:incomplete.append(slug)
+ row={'book':slug,'englishSections':n,'chineseSections':len(zi),'complete':translated and import_complete}
+ if not import_complete: row.update({'importComplete':False,'expectedSections':len(source_ids),'importedChineseComplete':translated})
+ rows.append(row)
  print(f'{slug}: Chinese {len(zi)}/{n} sections')
+ if not import_complete: print(f'  Partial source import: {n}/{len(source_ids)} reading sections; whole book not complete.')
 for slug,verse_counts in [('letter-of-jeremiah',[73]),('1-maccabees', [64, 70, 60, 61, 68, 63, 50, 32, 73, 89, 74, 53, 53, 49, 41, 24]), ('2-maccabees', [36, 32, 40, 50, 27, 31, 42, 36, 29, 38, 38, 45, 26, 46, 39]), ('wisdom-of-solomon', [16, 24, 19, 20, 23, 25, 30, 21, 18, 21, 26, 27, 19, 31, 19, 29, 21, 25, 22]), ('sirach', [30, 18, 31, 31, 15, 37, 36, 19, 18, 31, 33, 18, 26, 27, 20, 29, 32, 33, 29, 32, 28, 26, 28, 34, 26, 21, 30, 26, 28, 25, 31, 24, 33, 26, 20, 26, 31, 34, 35, 30, 24, 25, 33, 23, 26, 20, 25, 25, 16, 29, 30])]+[('tobit',[22,14,17,21,22,17,18,21,6,12,19,22,18,15]),('judith',[16,28,10,15,24,21,32,36,14,23,23,20,20,19,13,25]),('additions-to-esther',[21,6,30,18,15,11]),('1-esdras',[58,30,24,63,73,34,15,96,55]),('2-esdras',[40,48,36,52,56,59,140,63,47,59,46,51,58,48,63,78])]:
  data=json.loads((R/'static/data'/f'{slug}.en.json').read_text())
  assert [c['id'] for c in data['chapters']]==list(map(str,range(1,len(verse_counts)+1)))
@@ -69,6 +79,7 @@ for lang in ['en','zh-Hant']:
   assert list(dict.fromkeys(v['sourceReference'] for v in c['verses']))==rs
 pat=json.loads((R/'static/data/testaments-of-the-twelve-patriarchs.en.json').read_text());assert len(set(c['section'] for c in pat['chapters']))==12
 assert next(v for v in pat['chapters'][134]['verses'] if v['number']=='5')['text'].endswith('as was Joseph my brother.')
-(R/'static/data/coverage.json').write_text(json.dumps({'books':rows,'allChineseComplete':not incomplete},ensure_ascii=False,indent=2)+'\n')
-print('Structural validation passed. Full bilingual release ready:',not incomplete)
-if '--require-complete' in sys.argv and incomplete:sys.exit(1)
+(R/'static/data/coverage.json').write_text(json.dumps({'books':rows,'allChineseComplete':not incomplete,'allImportsComplete':not partial_imports},ensure_ascii=False,indent=2)+'\n')
+print('Structural validation passed. Imported bilingual texts complete:',not incomplete)
+print('Full bilingual release ready (imported editions only; catalog-only books excluded):',not incomplete and not partial_imports)
+if '--require-complete' in sys.argv and (incomplete or partial_imports):sys.exit(1)

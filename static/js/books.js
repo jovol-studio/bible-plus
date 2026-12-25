@@ -736,8 +736,10 @@ const books = [
     "name": "教誨書（埃塞俄比亞傳統）",
     "english": "Ethiopic Didascalia",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）；須選定埃塞俄比亞傳本，不能以其他同名教會規章替代。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "partial": true,
+    "availabilityNote": "部分收錄：1834 年版正文導言及第 I–II 節已有中英對照；第 III–XXII 節尚待匯入及翻譯。中文為待審校 AI 初稿。 Partial text: introduction and Sections I–II only.",
+    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯，首批收錄印刷頁 1–15；該版原抄本末尾缺損，並非完整傳本。"
   },
   {
     "id": "2-esdras",

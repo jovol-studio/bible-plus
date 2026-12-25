@@ -299,7 +299,17 @@
       "englishSections": 256,
       "chineseSections": 256,
       "complete": true
+    },
+    {
+      "book": "ethiopic-didascalia",
+      "englishSections": 3,
+      "chineseSections": 3,
+      "complete": false,
+      "importComplete": false,
+      "expectedSections": 23,
+      "importedChineseComplete": true
     }
   ],
-  "allChineseComplete": true
+  "allChineseComplete": true,
+  "allImportsComplete": false
 }

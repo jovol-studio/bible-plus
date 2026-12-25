@@ -686,17 +686,30 @@
     {
       "book": "ethiopic-didascalia",
       "name": "教誨書（埃塞俄比亞傳統）",
-      "english": "not downloaded",
-      "chinese": "not translated",
-      "catalogOnly": true,
+      "english": "partially bundled",
+      "chinese": "partial AI translation draft",
+      "catalogOnly": false,
       "canonScope": "廣義新約增收",
-      "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）；須選定埃塞俄比亞傳本，不能以其他同名教會規章替代。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "廣義新約增收；不是《十二使徒遺訓》（Didache）。採 Platt 1834 年埃塞俄比亞文本英譯，原抄本末尾缺損。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12"
+      "catalogUpdated": "2026-11-12",
+      "importComplete": false,
+      "englishUrl": "https://archive.org/details/ethiopicdidascal00platrich",
+      "englishNote": "部分收錄：本批為 1834 年版正文導言及第 I–II 節（印刷頁 1–15），第 III–XXII 節尚未匯入。本版原抄本末尾缺損，不能代表完整埃塞俄比亞《教誨書》。依 Internet Archive 同一掃描逐頁核對英文 OCR；不混用其他網站措辭不同的轉錄或掃描。原書引經與現代聖經譯文有差異，照底本保留。第 6 頁原印「hair o thy head」照錄，不默補字母。",
+      "chineseUrl": "https://archive.org/details/ethiopicdidascal00platrich",
+      "chineseNote": "正文導言及第 I–II 節已完成逐段正體中文 AI 初稿，共 3 個閱讀單元、40 段；未經獨立學術審校。第 III–XXII 節尚待匯入及翻譯。",
+      "translationUpdated": "2026-12-25",
+      "sourcePages": [
+        1,
+        15
+      ],
+      "sourceSha256": "8a03aefd556e34108aed2dadc676a30252bba0880b921d23df0f4fa59a6aaf13",
+      "scanSha256": "8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf"
     }
   ]
 }

@@ -279,4 +279,14 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 ## 埃塞俄比亞正典待補書目
 
-2026-11-12：新增 13 個僅列書目的待補項目，詳見 [內容盤點](CONTENT_STATUS.md#埃塞俄比亞正典待補清單2026-11-12)。依使用者要求，未下載、匯入或翻譯任何新正文；尚未選定文本版本或授權。書目辨識依據列於該清單，並存於 `source-audit.json` 各項的 `canonReferences`；這些連結不是正文來源。閱讀器以 `available: false` 顯示「尚未備妥」，不請求正文檔案。
+2026-11-12：新增 13 個僅列書目的待補項目，當時依使用者要求未下載正文。2026-12-25 已開始匯入《教誨書》首批，其餘 12 項仍未選定正文及授權。詳見 [內容盤點](CONTENT_STATUS.md#埃塞俄比亞正典待補清單2026-11-12)。書目辨識依據存於 `source-audit.json` 各項的 `canonReferences`；這些連結不是正文來源。尚未匯入的項目維持 `available: false`，不請求正文檔案。
+
+### 埃塞俄比亞教誨書：首批（2026-12-25）
+
+底本為 Thomas Pell Platt 編譯，*The Ethiopic Didascalia*（London: Richard Bentley, 1834），[Internet Archive 加州大學藏本掃描](https://archive.org/details/ethiopicdidascal00platrich)。[Wikimedia Commons 公版標示](https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf)列明出版日期與譯者生卒年。這是埃塞俄比亞文本的歷史英譯，不是《十二使徒遺訓》。
+
+首批範圍為印刷頁 1–15 的正文導言及第 I–II 節，分為 3 個閱讀單元、40 個編輯編號段落；中英逐段對齊。未收錄出版者序言、目錄、吉茲文及校勘附註。英文以同一掃描逐頁核對 OCR，移除頁眉頁碼、合併跨頁句與斷行，修正辨識誤字；原書措辭不以現代譯文改寫。另一網站的掃描在第 9–10 頁等處措辭不同，因此未混入本批。來源及檔案雜湊保存在閱讀檔 `source` 和稽核記錄，匯入程式鎖定 OCR 雜湊並保留修正表。
+
+第 6 頁原印「hair o thy head」照錄，中文依上下文譯出；第 II 節引經中的「知識」「嘴唇」「丈夫」等異於常見箴言譯文的詞語同樣保留。中文是 Bible+ 根據此英文製作的正體中文 AI 初稿，不是吉茲文直譯，未經獨立學術審校。
+
+本書標示「部分收錄」。第 III–XXII 節（頁 16–131）尚待匯入及翻譯；Platt 序言第 ix 頁說明其抄本末尾缺損，故完成此版也不等於完整收錄埃塞俄比亞《教誨書》。`import-manifest.json` 另外列出導言及 22 節的預期定位；`--require-complete` 目前會因其餘章節尚未匯入而失敗。
