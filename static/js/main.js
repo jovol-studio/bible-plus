@@ -42,7 +42,8 @@ let group;
 for (const book of books) {
   const groupLabel = `${book.category} · ${categoryEnglish[book.category]}`;
   if (group?.label !== groupLabel) { group = document.createElement('optgroup'); group.label = groupLabel; $('book').append(group); }
-  group.append(option(book.id, `${book.name} · ${book.english}${book.available === false ? '（尚未備妥）' : book.partial ? '（部分收錄）' : ''}`));
+  const statuses = book.available === false ? ['尚未備妥'] : [book.partial && '部分收錄', book.chinesePending && '中文後補'].filter(Boolean);
+  group.append(option(book.id, `${book.name} · ${book.english}${statuses.length ? `（${statuses.join('；')}）` : ''}`));
 }
 async function fetchData(key, optional = false) {
   if (!cache.has(key)) {

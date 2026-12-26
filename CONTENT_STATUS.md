@@ -4,57 +4,57 @@
 
 「有英文」指下列指定底本的內容；殘篇、缺頁及來源原有空節保留原狀，不代表古代作品全部存世。章／段號和特殊編排見各卷 Info。
 
-| 書卷               | 英文來源                                                                                                                                       | 中文狀態及來源                                                                                                                                                      |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 多比傳             | [已收錄](https://ebible.org/eng-web/TOB01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/TOB01.htm)                                                                                                         |
-| 猶滴傳             | [已收錄](https://ebible.org/eng-web/JDT01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/JDT01.htm)                                                                                                         |
-| 以斯帖記補編       | [已收錄](https://ebible.org/eng-web/ESG.htm)                                                                                                   | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/ESG.htm)                                                                                                           |
-| 馬加比一書         | [已收錄](https://ebible.org/eng-web/1MA01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/1MA01.htm)                                                                                                         |
-| 馬加比二書         | [已收錄](https://ebible.org/eng-web/2MA01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/2MA01.htm)                                                                                                         |
-| 所羅門智訓         | [已收錄](https://ebible.org/eng-web/WIS01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/WIS01.htm)                                                                                                         |
-| 便西拉智訓         | [已收錄](https://ebible.org/eng-web/SIR01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/SIR01.htm)                                                                                                         |
-| 巴錄書             | [已收錄](https://ebible.org/eng-web/BAR01.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E5%B7%B4&chap=1&VERSION1=c1933&TABFLAG=0)                                                 |
-| 耶利米書信         | [已收錄](https://ebible.org/eng-web/BAR06.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E8%80%B6%E4%BF%A1&chap=1&VERSION1=c1933&TABFLAG=0)                                        |
-| 三童歌             | [已收錄](https://ebible.org/eng-web/DNG03.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E7%AB%A5&chap=1&VERSION1=c1933&TABFLAG=0)                                                 |
-| 蘇撒拿傳           | [已收錄](https://ebible.org/eng-web/DNG13.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E8%98%87&chap=1&VERSION1=c1933&TABFLAG=0)                                                 |
-| 比勒與大龍         | [已收錄](https://ebible.org/eng-web/DNG14.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E5%8B%92&chap=1&VERSION1=c1933&TABFLAG=0)                                                 |
-| 以斯拉續篇上卷     | [已收錄](https://ebible.org/eng-web/1ES01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/1ES01.htm)                                                                                                         |
-| 馬加比三書         | [已收錄](https://ebible.org/eng-web/3MA01.htm)                                                                                                 | AI 翻譯初稿已完成 · 7 章、228 節 |
-| 詩篇第151篇        | [已收錄](https://ebible.org/eng-web/PSX01.htm)                                                                                                 | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 瑪拿西禱言         | [已收錄](https://ebible.org/eng-web/PRM01.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E7%A6%B1&chap=1&VERSION1=c1933&TABFLAG=0)                                                 |
-| 馬加比四書（附錄） | [已收錄](https://ebible.org/eng-web/4MA01.htm)                                                                                                 | AI 翻譯初稿已完成 · 18 章、484 節 |
-| 以斯拉續篇下卷     | [已收錄](https://ebible.org/eng-web/2ES01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/2ES01.htm)                                                                                                         |
-| 革利免前書         | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 65 章及序文 · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt) |
-| 革利免後書         | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 20 章、118 段 · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt) |
+| 書卷               | 英文來源                                                                                                                                       | 中文狀態及來源                                                                                                                      |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 多比傳             | [已收錄](https://ebible.org/eng-web/TOB01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/TOB01.htm)                                                                         |
+| 猶滴傳             | [已收錄](https://ebible.org/eng-web/JDT01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/JDT01.htm)                                                                         |
+| 以斯帖記補編       | [已收錄](https://ebible.org/eng-web/ESG.htm)                                                                                                   | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/ESG.htm)                                                                           |
+| 馬加比一書         | [已收錄](https://ebible.org/eng-web/1MA01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/1MA01.htm)                                                                         |
+| 馬加比二書         | [已收錄](https://ebible.org/eng-web/2MA01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/2MA01.htm)                                                                         |
+| 所羅門智訓         | [已收錄](https://ebible.org/eng-web/WIS01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/WIS01.htm)                                                                         |
+| 便西拉智訓         | [已收錄](https://ebible.org/eng-web/SIR01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/SIR01.htm)                                                                         |
+| 巴錄書             | [已收錄](https://ebible.org/eng-web/BAR01.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E5%B7%B4&chap=1&VERSION1=c1933&TABFLAG=0)                 |
+| 耶利米書信         | [已收錄](https://ebible.org/eng-web/BAR06.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E8%80%B6%E4%BF%A1&chap=1&VERSION1=c1933&TABFLAG=0)        |
+| 三童歌             | [已收錄](https://ebible.org/eng-web/DNG03.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E7%AB%A5&chap=1&VERSION1=c1933&TABFLAG=0)                 |
+| 蘇撒拿傳           | [已收錄](https://ebible.org/eng-web/DNG13.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E8%98%87&chap=1&VERSION1=c1933&TABFLAG=0)                 |
+| 比勒與大龍         | [已收錄](https://ebible.org/eng-web/DNG14.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E5%8B%92&chap=1&VERSION1=c1933&TABFLAG=0)                 |
+| 以斯拉續篇上卷     | [已收錄](https://ebible.org/eng-web/1ES01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/1ES01.htm)                                                                         |
+| 馬加比三書         | [已收錄](https://ebible.org/eng-web/3MA01.htm)                                                                                                 | AI 翻譯初稿已完成 · 7 章、228 節                                                                                                    |
+| 詩篇第151篇        | [已收錄](https://ebible.org/eng-web/PSX01.htm)                                                                                                 | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 瑪拿西禱言         | [已收錄](https://ebible.org/eng-web/PRM01.htm)                                                                                                 | 已收錄 1933 舊譯 · [來源](https://bible.fhl.net/new/readsub.php?chineses=%E7%A6%B1&chap=1&VERSION1=c1933&TABFLAG=0)                 |
+| 馬加比四書（附錄） | [已收錄](https://ebible.org/eng-web/4MA01.htm)                                                                                                 | AI 翻譯初稿已完成 · 18 章、484 節                                                                                                   |
+| 以斯拉續篇下卷     | [已收錄](https://ebible.org/eng-web/2ES01.htm)                                                                                                 | 既有 AI 初稿 · [來源](https://ebible.org/eng-web/2ES01.htm)                                                                         |
+| 革利免前書         | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 65 章及序文 · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                           |
+| 革利免後書         | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 20 章、118 段 · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                         |
 | 依格那丟七書       | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 7 封信、91 個閱讀章、206 段（含序文） · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt) |
-| 波利甲書           | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 14 章、38 段（含序文） · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt) |
-| 波利甲殉道記       | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校） |
-| 十二使徒遺訓       | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校） |
-| 巴拿巴書           | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校） |
-| 黑馬牧人書         | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校） |
-| 帕皮亞殘篇         | [已收錄](https://www.newadvent.org/fathers/0125.htm)                                                                                           | AI 翻譯初稿（完整，待審校） |
-| 以諾一書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html)                                                           | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html)                                                                   |
-| 以諾二書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html)                                                           | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html)                                                                   |
-| 以諾三書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html)                                                           | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html)                                                                   |
-| 禧年書             | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html)                                                          | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html)                                                                  |
-| 亞當和夏娃生平     | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html)                                              | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html)                                                      |
-| 亞伯拉罕遺訓       | [已收錄](https://www.newadvent.org/fathers/1007.htm)                                                                                           | AI 初稿已完成（長本及短本共 35 個閱讀單元）                                                                                                                                                              |
-| 亞伯拉罕啟示錄     | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html)                                             | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html)                                                     |
-| 十二族長遺訓       | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html)                               | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html)                                       |
-| 摩西遺訓           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/assumption-of-moses.html)                                               | AI 初稿已完成（12 章／134 段，保留缺文）                                                                                                                                                              |
-| 以賽亞殉道記       | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/martyrdom-of-isaiah.html)                                               | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 巴錄二書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html)                                                          | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html)                                                                  |
-| 所羅門詩篇         | [已收錄](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/) | AI 初稿已完成（18 篇／605 段）                                                                                                                                                              |
-| 西卜神諭篇卷三     | [已收錄](https://elfinspell.com/SibyllineOraclesBk3.html)                                                                                      | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 戰卷               | [已收錄使用者提供檔案](https://www.qumran.org/js/qumran/hss/1qm)                      | AI 初稿已完成（19 欄／362 行，保留缺文）                                                                                                                                                              |
-| 多馬福音           | [已收錄](https://www.gospels.net/thomas)                                                                                                       | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 腓力福音           | [已收錄](https://www.gospels.net/philip)                                                                                                       | AI 初稿已完成（18 單元／103 段） |
-| 猶大福音           | [已收錄](https://www.gospels.net/judas)                                                                                                        | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 彼得福音           | [已收錄](https://www.newadvent.org/fathers/1001.htm)                                                                                           | AI 初稿已完成（現存殘篇 14 單元） |
-| 埃及人福音         | [已收錄](https://mail.earlychristianwritings.com/text/gospelegyptians.html)                                                                    | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 抹大拉的馬利亞福音 | [已收錄](https://www.gospels.net/mary)                                                                                                         | AI 翻譯初稿（依現存英文底本補齊，待審校） |
-| 巴拿巴福音         | [已收錄](https://media.zoraweb.com/gospel-barnabas)                                                                                            | AI 初稿完成（序言及全部 222 章／669 個編號段落） |
-| 水徒行紀           | [已收錄](https://www.gutenberg.org/ebooks/44073)                                                                                               | AI 初稿已完成（182 章／5343 節，待審校）                                                                                                                                                              |
+| 波利甲書           | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿已完成 · 14 章、38 段（含序文） · [英文底本](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                |
+| 波利甲殉道記       | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校）                                                                                                         |
+| 十二使徒遺訓       | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校）                                                                                                         |
+| 巴拿巴書           | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校）                                                                                                         |
+| 黑馬牧人書         | [已收錄](https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt)                                                                          | AI 翻譯初稿（完整，待審校）                                                                                                         |
+| 帕皮亞殘篇         | [已收錄](https://www.newadvent.org/fathers/0125.htm)                                                                                           | AI 翻譯初稿（完整，待審校）                                                                                                         |
+| 以諾一書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html)                                                           | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html)                                   |
+| 以諾二書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html)                                                           | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html)                                   |
+| 以諾三書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html)                                                           | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html)                                   |
+| 禧年書             | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html)                                                          | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html)                                  |
+| 亞當和夏娃生平     | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html)                                              | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html)                      |
+| 亞伯拉罕遺訓       | [已收錄](https://www.newadvent.org/fathers/1007.htm)                                                                                           | AI 初稿已完成（長本及短本共 35 個閱讀單元）                                                                                         |
+| 亞伯拉罕啟示錄     | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html)                                             | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html)                     |
+| 十二族長遺訓       | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html)                               | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html)       |
+| 摩西遺訓           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/assumption-of-moses.html)                                               | AI 初稿已完成（12 章／134 段，保留缺文）                                                                                            |
+| 以賽亞殉道記       | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/martyrdom-of-isaiah.html)                                               | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 巴錄二書           | [已收錄](https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html)                                                          | 既有 AI 初稿 · [來源](https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html)                                  |
+| 所羅門詩篇         | [已收錄](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/) | AI 初稿已完成（18 篇／605 段）                                                                                                      |
+| 西卜神諭篇卷三     | [已收錄](https://elfinspell.com/SibyllineOraclesBk3.html)                                                                                      | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 戰卷               | [已收錄使用者提供檔案](https://www.qumran.org/js/qumran/hss/1qm)                                                                               | AI 初稿已完成（19 欄／362 行，保留缺文）                                                                                            |
+| 多馬福音           | [已收錄](https://www.gospels.net/thomas)                                                                                                       | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 腓力福音           | [已收錄](https://www.gospels.net/philip)                                                                                                       | AI 初稿已完成（18 單元／103 段）                                                                                                    |
+| 猶大福音           | [已收錄](https://www.gospels.net/judas)                                                                                                        | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 彼得福音           | [已收錄](https://www.newadvent.org/fathers/1001.htm)                                                                                           | AI 初稿已完成（現存殘篇 14 單元）                                                                                                   |
+| 埃及人福音         | [已收錄](https://mail.earlychristianwritings.com/text/gospelegyptians.html)                                                                    | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 抹大拉的馬利亞福音 | [已收錄](https://www.gospels.net/mary)                                                                                                         | AI 翻譯初稿（依現存英文底本補齊，待審校）                                                                                           |
+| 巴拿巴福音         | [已收錄](https://media.zoraweb.com/gospel-barnabas)                                                                                            | AI 初稿完成（序言及全部 222 章／669 個編號段落）                                                                                    |
+| 水徒行紀           | [已收錄](https://www.gutenberg.org/ebooks/44073)                                                                                               | AI 初稿已完成（182 章／5343 節，待審校）                                                                                            |
 
 ## 版本限制
 
@@ -86,36 +86,36 @@
 
 ## 埃塞俄比亞正典待補清單（2026-11-12）
 
-2026-11-12 最初依使用者要求只更新書目。2026-12-25 使用者已要求開始補齊正文與中文翻譯；目前《教誨書》導言及第 I–III 節可閱讀，其餘 12 項仍為「尚未備妥」。這 13 項另行追蹤，不計入既有 49 部擴充書卷或《猶太古史》的完成數字。
+2026-11-12 最初依使用者要求只更新書目。2026-12-25 使用者已要求開始補齊正文與中文翻譯；目前《教誨書》導言及第 I–III 節可閱讀；2026-12-26 另已匯入《誡命書》Horner 1904 年版完整英文正文及末尾禱文（中文後補），其餘 11 項仍為「尚未備妥」。這 13 項另行追蹤，不計入既有 49 部擴充書卷或《猶太古史》的完成數字。
 
 埃塞俄比亞正教會視這些作品為其正典的一部分；本專案的「增收」以原有 66 卷為比較基準。傳統 81 卷有不同合卷與分卷方式；以下是待補項目的工作清單，不是以 81 減去現有書數，也不代表逐段版本核對已完成。中文書名為暫定編輯名稱。
 
-| 待補書卷／部件 | 書目範圍 | 狀態及辨識事項 |
-| --- | --- | --- |
-| 埃塞俄比亞馬加比一書（1 Meqabyan） | 狹義舊約 | 未下載；與現有希臘傳統《馬加比一書》不同。 |
-| 埃塞俄比亞馬加比二書（2 Meqabyan） | 狹義舊約 | 未下載；與現有希臘傳統《馬加比二書》不同；部分書目與第三書合計。 |
-| 埃塞俄比亞馬加比三書（3 Meqabyan） | 狹義舊約 | 未下載；與現有希臘傳統《馬加比三書》不同；部分書目與第二書合計。 |
-| 巴錄四書（埃塞俄比亞傳統）（4 Baruch / Rest of the Words of Baruch） | 狹義舊約 | 未下載；屬耶利米相關文集中的《巴錄餘言》，不是《巴錄書》或《巴錄二書》；須核對埃塞俄比亞文本及其編排。 |
-| 約瑟本古利安書（Josippon / Yosëf wäldä Koryon） | 廣義舊約增收 | 未下載；亦稱 Pseudo-Josephus，埃塞俄比亞傳統分八部分；不是約瑟夫《猶太古史》。 |
-| 錫安規章（Sinodos）（Sirate Tsion / Order of Zion） | 廣義新約增收 | 未下載；Sinodos 教會規章集四部分之一。 |
-| 誡命書（Sinodos）（Tizaz / Te’ezaz） | 廣義新約增收 | 未下載；Sinodos 教會規章集四部分之一。 |
-| Gitsew（Sinodos）（Gitsew / Gessew） | 廣義新約增收 | 未下載；Sinodos 教會規章集四部分之一；中文名稱暫保留原名。 |
-| Abtilis（Sinodos）（Abtilis / Abtelis） | 廣義新約增收 | 未下載；Sinodos 教會規章集四部分之一；中文名稱暫保留原名。 |
-| 盟約書上卷（埃塞俄比亞傳統）（Ethiopic Book of the Covenant I） | 廣義新約增收 | 未下載；亦稱 First Book of Dominos，屬 Mäshafä Kidan 第一部分。 |
-| 盟約書下卷（埃塞俄比亞傳統）（Ethiopic Book of the Covenant II） | 廣義新約增收 | 未下載；亦稱 Second Book of Dominos，屬 Mäshafä Kidan 第二部分。 |
-| 革利免書（埃塞俄比亞傳統）（Ethiopic Clement / Qälëmentos） | 廣義新約增收 | 未下載；不是現有《革利免前書》或《革利免後書》。 |
-| 教誨書（埃塞俄比亞傳統）（Ethiopic Didascalia） | 廣義新約增收 | 部分收錄：Platt 1834 年英譯正文導言及第 I–III 節，91 段中英對照。第 IV–XXII 節待補；本版末尾缺損。不是《十二使徒遺訓》（Didache）。 |
+| 待補書卷／部件                                                       | 書目範圍     | 狀態及辨識事項                                                                                                                      |
+| -------------------------------------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 埃塞俄比亞馬加比一書（1 Meqabyan）                                   | 狹義舊約     | 未下載；與現有希臘傳統《馬加比一書》不同。                                                                                          |
+| 埃塞俄比亞馬加比二書（2 Meqabyan）                                   | 狹義舊約     | 未下載；與現有希臘傳統《馬加比二書》不同；部分書目與第三書合計。                                                                    |
+| 埃塞俄比亞馬加比三書（3 Meqabyan）                                   | 狹義舊約     | 未下載；與現有希臘傳統《馬加比三書》不同；部分書目與第二書合計。                                                                    |
+| 巴錄四書（埃塞俄比亞傳統）（4 Baruch / Rest of the Words of Baruch） | 狹義舊約     | 未下載；屬耶利米相關文集中的《巴錄餘言》，不是《巴錄書》或《巴錄二書》；須核對埃塞俄比亞文本及其編排。                              |
+| 約瑟本古利安書（Josippon / Yosëf wäldä Koryon）                      | 廣義舊約增收 | 未下載；亦稱 Pseudo-Josephus，埃塞俄比亞傳統分八部分；不是約瑟夫《猶太古史》。                                                      |
+| 錫安規章（Sinodos）（Sirate Tsion / Order of Zion）                  | 廣義新約增收 | 尚未備妥；Sinodos 教會規章集四部分之一，正文及中文待補。                                                                            |
+| 誡命書（Sinodos）（Tizaz / Te’ezaz） | 廣義新約增收 | Horner 1904 年版英文已齊：開首、全部規條及末尾 13 篇禱文，75 個閱讀單元、227 段；中文後補。 |
+| Gitsew（Sinodos）（Gitsew / Gessew）                                 | 廣義新約增收 | 未下載；Sinodos 教會規章集四部分之一；中文名稱暫保留原名。                                                                          |
+| Abtilis（Sinodos）（Abtilis / Abtelis）                              | 廣義新約增收 | 未下載；Sinodos 教會規章集四部分之一；中文名稱暫保留原名。                                                                          |
+| 盟約書上卷（埃塞俄比亞傳統）（Ethiopic Book of the Covenant I）      | 廣義新約增收 | 未下載；亦稱 First Book of Dominos，屬 Mäshafä Kidan 第一部分。                                                                     |
+| 盟約書下卷（埃塞俄比亞傳統）（Ethiopic Book of the Covenant II）     | 廣義新約增收 | 未下載；亦稱 Second Book of Dominos，屬 Mäshafä Kidan 第二部分。                                                                    |
+| 革利免書（埃塞俄比亞傳統）（Ethiopic Clement / Qälëmentos）          | 廣義新約增收 | 未下載；不是現有《革利免前書》或《革利免後書》。                                                                                    |
+| 教誨書（埃塞俄比亞傳統）（Ethiopic Didascalia）                      | 廣義新約增收 | 部分收錄：Platt 1834 年英譯正文導言及第 I–III 節，91 段中英對照。第 IV–XXII 節待補；本版末尾缺損。不是《十二使徒遺訓》（Didache）。 |
 
 ### 已有作品或需核對的編排
 
-| 項目 | 現有對應與後續核對 |
-| --- | --- |
-| 以諾書、禧年書 | 已有《以諾一書》《禧年書》；仍須核對埃塞俄比亞版的章節編排。以諾二、三書不是其替代文本。 |
-| Tegsats／Tägsas | 對應《箴言》25–31 章，不另新增重複正文。 |
-| Ezra Sutu’el | 主要對應《以斯拉續篇下卷》3–14 章；需核對傳本與分章，不把整部 16 章視為完全相同。 |
-| 耶利米相關文集 | 已有《耶利米書》《耶利米哀歌》《巴錄書》《耶利米書信》，仍須核對埃塞俄比亞合編方式、《巴錄四書》及對巴施戶珥的短篇預言等附加內容。 |
-| 其他舊約增補 | 已有《以斯帖記補編》《三童歌》《蘇撒拿傳》《比勒與大龍》《瑪拿西禱言》及詩篇第 151 篇；埃塞俄比亞傳本（包括約伯記等）的細節仍待逐段對照。 |
-| 以賽亞升天記 | 現有《以賽亞殉道記》只是部分內容；不在本次 13 項中當作普遍承認的現行正典缺卷。若擴充歷史文獻，須另立範圍。 |
+| 項目            | 現有對應與後續核對                                                                                                                        |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| 以諾書、禧年書  | 已有《以諾一書》《禧年書》；仍須核對埃塞俄比亞版的章節編排。以諾二、三書不是其替代文本。                                                  |
+| Tegsats／Tägsas | 對應《箴言》25–31 章，不另新增重複正文。                                                                                                  |
+| Ezra Sutu’el    | 主要對應《以斯拉續篇下卷》3–14 章；需核對傳本與分章，不把整部 16 章視為完全相同。                                                         |
+| 耶利米相關文集  | 已有《耶利米書》《耶利米哀歌》《巴錄書》《耶利米書信》，仍須核對埃塞俄比亞合編方式、《巴錄四書》及對巴施戶珥的短篇預言等附加內容。        |
+| 其他舊約增補    | 已有《以斯帖記補編》《三童歌》《蘇撒拿傳》《比勒與大龍》《瑪拿西禱言》及詩篇第 151 篇；埃塞俄比亞傳本（包括約伯記等）的細節仍待逐段對照。 |
+| 以賽亞升天記    | 現有《以賽亞殉道記》只是部分內容；不在本次 13 項中當作普遍承認的現行正典缺卷。若擴充歷史文獻，須另立範圍。                                |
 
 書目依據：[埃塞俄比亞正教會官方書目](https://www.ethiopianorthodox.org/english/canonical/books.html)、[R. W. Cowley，1974 年正典研究（轉載）](https://www.islamic-awareness.org/bible/text/canon/ethiopican)、[埃塞俄比亞聖經翻譯計畫書目](https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/)。這些是正典與作品辨識資料，不是已選定的正文下載來源或再散布授權。
 
@@ -134,7 +134,10 @@
 - [ ] 獨立審校已收錄的中文初稿及原文對應。
 - [ ] 為《埃塞俄比亞馬加比一、二、三書》各自確認可用正文、版次及使用權，再匯入並翻譯。
 - [ ] 為《巴錄四書》及《約瑟本古利安書》確認埃塞俄比亞傳本與編排，再匯入並翻譯。
-- [ ] 為 Sinodos 的錫安規章、誡命書、Gitsew、Abtilis 四部分確認正文及分卷對應，再匯入並翻譯。
+- [x] 核對並匯入 Sinodos《誡命書》Horner 1904 年版開首及第 1–72 條（含 40a、40b）英文（印刷頁 127–222）。
+- [x] 匯入《誡命書》末尾 13 篇未編號禱文（頁 222–232），本版英文正文已齊。
+- [ ] 《誡命書》中文翻譯及獨立審校後補。
+- [ ] 為 Sinodos 的錫安規章、Gitsew、Abtilis 確認正文及分卷對應，再匯入並翻譯。
 - [ ] 為《盟約書》上、下卷及埃塞俄比亞《革利免書》確認正文版本，再匯入並翻譯。
 - [ ] 完成上表「已有作品或需核對的編排」的版本對照。
 
@@ -142,4 +145,22 @@
 
 ## 英文來源預下載（2026-12-25）
 
-依使用者要求先保存英文，中文後補。已下載《約翰密傳》Zinner／Mattison 公版對照文本（21 個編輯單元）、《教誨書》Harden 1920 年版完整 OCR（43 章），以及《巴錄四書》CATSS 長短版本參考資料。後續《約翰密傳》已匯入英文閱讀器；另外兩份仍為來源保存階段，《巴錄四書》須核對埃塞俄比亞傳本。原始檔、授權說明與 SHA-256 見 [英文來源保存區](sources/pending-english/README.md)。
+依使用者要求先保存英文，中文後補。已下載《約翰密傳》Zinner／Mattison 公版對照文本（21 個編輯單元）、《教誨書》Harden 1920 年版完整 OCR（43 章），以及《巴錄四書》CATSS 長短版本參考資料。後續《約翰密傳》已匯入英文閱讀器；Harden 版已續匯入第 I–IV 章；《巴錄四書》仍為來源保存階段，須核對埃塞俄比亞傳本。原始檔、授權說明與 SHA-256 見 [英文來源保存區](sources/pending-english/README.md)。
+
+## 教誨書另一英譯版本：Harden 1920（2026-12-26）
+
+已獨立匯入第 I–IV 章英文（印刷頁 1–24），52 個編輯閱讀段落；全版共 43 章，第 V–XLIII 章仍待校對及匯入，中文後補。閱讀項目為「教誨書（Harden 1920 年版）」。這是同一作品的另一版，不把未完成作品由 14 項增加為 15 項。既有 Platt 1834 年版與其 91 段中英對照保持不變。
+
+- [x] 逐頁核對開首三章，排除 OCR 混入的腳註，保留原文括注及對照標記。
+- [x] 建立獨立閱讀檔、可重建匯入程式及來源雜湊。
+- [x] 續補第 IV 章（印刷頁 12–24），新增 28 段英文，保留 † 校勘標記；開首三章 24 段不變。
+- [ ] 接續 Harden 版第 V–XLIII 章英文校對及匯入。
+- [ ] 中文另行翻譯；不直接複製 Platt 版的中文段落。
+
+2026-12-26 追加英文來源下載：《誡命書》候選底本 Horner 1904 年《使徒規章》OCR，以及 Wikisource《馬加比三書》10 章候選譯文。《誡命書》已依掃描核對並匯入開首及第 1–72 條（含 40a、40b）；《馬加比三書》仍未正式匯入，有刪除提議，須核對來源。中文後補。詳見 [英文來源保存區](sources/pending-english/README.md)。
+
+《誡命書》原版有兩條同標為第 40 條（頁 162、178）；後續以 40a、40b 區分。本版編號至 72，共 73 條，加開首共 74 個編號部分閱讀單元；末尾 13 篇禱文合為 1 閱讀單元，現共 75 個閱讀單元，全部已匯入。這些是規條／編輯段落，不當作通行經文節數。末尾禱文已匯入，中文後補。未完成作品仍為 14 項（埃塞俄比亞 13 項及《約翰密傳》）。
+
+第 65–72 條英文已核對匯入，編號規條現已齊備；其後已補齊末尾禱文，中文後補。此次亦補回第 64 條跨至頁 210 的最後一段（平信徒教師），由 4 段增至 5 段；先前四段及其他已收錄正文不變。
+
+Horner 1904《誡命書》英文正文範圍已齊（頁 127–232），共 227 個編輯閱讀段。完成狀態僅針對此歷史英譯版本；原版省略、缺文及傳本限制保留。因中文未補，仍在 14 項未完成作品清單內。

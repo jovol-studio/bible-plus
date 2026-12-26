@@ -688,8 +688,11 @@ const books = [
     "name": "誡命書（Sinodos）",
     "english": "Tizaz / Te’ezaz",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。Sinodos 教會規章集四部分之一。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "availabilityNote": "Horner 1904 年版英文已齊：開首、全部編號規條及末尾 13 篇禱文；中文後補。 English edition complete; Chinese pending.",
+    "catalogNote": "Sinodos 四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。"
   },
   {
     "id": "sinodos-gitsew",
@@ -740,6 +743,17 @@ const books = [
     "partial": true,
     "availabilityNote": "部分收錄：1834 年版正文導言及第 I–III 節已有中英對照；第 IV–XXII 節尚待匯入及翻譯。中文為待審校 AI 初稿。 Partial text: introduction and Sections I–III only.",
     "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯，已收錄印刷頁 1–34；該版原抄本末尾缺損，並非完整傳本。"
+  },
+  {
+    "id": "ethiopic-didascalia-harden-1920",
+    "name": "教誨書（Harden 1920 年版）",
+    "english": "Ethiopic Didascalia — Harden 1920",
+    "category": "埃塞俄比亞正教會增收書卷",
+    "available": true,
+    "chinesePending": true,
+    "partial": true,
+    "availabilityNote": "部分收錄：1920 年版第 I–IV 章英文可讀，全書 43 章；中文後補。 Partial English edition: Chapters I–IV of 43.",
+    "catalogNote": "《教誨書》的另一英譯版本，不另計一部正典書卷。分章與措辭不同於 Platt 1834 年版，不可直接套用其中文翻譯。"
   },
   {
     "id": "2-esdras",
@@ -895,6 +909,7 @@ const books = [
     "english": "Apocryphon of John / Secret Book of John",
     "category": "典外書卷 / 偽經",
     "available": true,
+    "chinesePending": true,
     "catalogNote": "已收錄 Zinner／Mattison 公版英譯的 Codex II 欄（含來源共用 II & IV 段落），21 個編輯單元；中文後補。"
   },
   {

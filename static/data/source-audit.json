@@ -546,7 +546,9 @@
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12"
+      "catalogUpdated": "2026-11-12",
+      "pendingEnglishSource": "sources/pending-english/manifest.json",
+      "pendingEnglishNote": "2026-12-26 已保存英文候選來源，尚未核定及匯入；中文後補。Wikisource 頁面有刪除提議，須先核查來源。"
     },
     {
       "book": "4-baruch",
@@ -596,17 +598,52 @@
     {
       "book": "sinodos-tizaz",
       "name": "誡命書（Sinodos）",
-      "english": "not downloaded",
+      "english": "bundled",
       "chinese": "not translated",
-      "catalogOnly": true,
+      "catalogOnly": false,
       "canonScope": "廣義新約增收",
-      "catalogNote": "廣義新約增收。Sinodos 教會規章集四部分之一。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "Sinodos 四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12"
+      "catalogUpdated": "2026-12-26",
+      "importComplete": true,
+      "englishUrl": "https://archive.org/details/statutesapostle00unkngoog",
+      "englishNote": "Horner 1904 埃塞俄比亞文本英譯正文已齊：開首問候、第 1–72 條（兩處第 40 條以 40a、40b 區分）及末尾 13 篇禱文，印刷頁 127–232；中文後補。未混入同冊阿拉伯或撒希迪文本英譯。原版缺文、省略及傳本問題照錄，完成僅指本版英文正文範圍，不代表所有埃塞俄比亞傳本。已逐頁核對掃描，未經獨立學術審校。",
+      "sourcePages": [
+        127,
+        232
+      ],
+      "sourceSha256": "5aa74b2247483b7b0c380cd60486c81d32eea26d6a59a82be6bd215025ff7f62",
+      "scanSha256": "c3595b5e90426eb8e71e1b2faaf99751cb1a34c9c5f2f20f940d686703dbf6a0",
+      "continuationSha256": "324be27ae262d3ef34a3a01f97a0fc6af49508b61b65aaadb11a4b16a97adfbc",
+      "continuationTranscript": "sources/reviewed-english/sinodos-tizaz-horner-1904-14-20.txt",
+      "nextBatchTranscript": "sources/reviewed-english/sinodos-tizaz-horner-1904-21-24.txt",
+      "nextBatchSha256": "ff61cce02f25f49a62c15c522f3dceae91f8f37eb720167d199e7b7bb2b0adab",
+      "batch25to32Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-25-32.txt",
+      "batch25to32Sha256": "030f3a897b8074b40c863caca82b05b16bba745569be11ce92855c011030c4d5",
+      "batch33to36Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-33-36.txt",
+      "batch33to36Sha256": "132412e429a7da15210bb7e550421cc6ce58542e5dc06b43ef28dd2c9b4c7f09",
+      "batch37to39Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-37-39.txt",
+      "batch37to39Sha256": "0f95d3789df6ce89ae0543e76fc828316cb25243d3539672e46c7c5b09dd63bc",
+      "batch40aTranscript": "sources/reviewed-english/sinodos-tizaz-horner-1904-40a.txt",
+      "batch40aSha256": "4ccaff9b3d791d26722fcad5c06ed2661a7d946179c047e811aade5dadee9e70",
+      "batch40bTo47Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-40b-47.txt",
+      "batch40bTo47Sha256": "16367febad3d179685c10aa1cb1ef73434fb0a40dc58f993a92a8bc4242e8c69",
+      "batch48to50Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-48-50.txt",
+      "batch48to50Sha256": "2ba2e9508da68405d1effd5c66f44365330a176975c51a667eaf673fd14219a4",
+      "batch51to52Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-51-52.txt",
+      "batch51to52Sha256": "4de6ba9dc44fccb41c2d752d32cf6b079dbff05392dc965f5a822812207b7e6e",
+      "batch53to64Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-53-64.txt",
+      "batch53to64Sha256": "aa7daa105b936a3cd1944da0695565f3971c198a2d78804a162e7bea3d6bc78e",
+      "batch65to72Transcript": "sources/reviewed-english/sinodos-tizaz-horner-1904-65-72.txt",
+      "batch65to72Sha256": "15c4b39840c8435f65c43209e2f54bcebe1e2107800210e53be132a1367dec62",
+      "numberedStatutesComplete": true,
+      "closingPrayersComplete": true,
+      "closingPrayersTranscript": "sources/reviewed-english/sinodos-tizaz-horner-1904-closing-prayers.txt",
+      "closingPrayersSha256": "4803cbefa38fc28a852efa27d68d82c46388f16da67f7a98936fab4a5d0d3f6f"
     },
     {
       "book": "sinodos-gitsew",
@@ -711,7 +748,7 @@
       "scanSha256": "8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
       "pendingEnglishSource": "sources/pending-english/manifest.json",
-      "pendingEnglishNote": "2026-12-25 已下載候選英文來源，待校對及匯入；中文後補。詳見來源保存區。"
+      "pendingEnglishNote": "Harden 1920 年版已另設 ethiopic-didascalia-harden-1920，匯入第 I–IV 章英文；不覆寫本版。"
     },
     {
       "book": "apocryphon-of-john",
@@ -726,6 +763,25 @@
       "englishNote": "英文已收錄；中文後補。採下載快照的第一欄：Codex II，部分段落由來源合列為 Codex II & IV；並非四份抄本合成的新文本。保留方括號、圓括號、缺文及 «頁碼»。第 10 單元第 2、3、16–20 號在此欄留空，故略過並保留原跳號；不以其他抄本補寫。第 10 單元第三欄亦被來源標為 codex-ii，視為來源標籤疑點，不併入所選第一欄。來源稱分節仍在修訂；本次鎖定下載雜湊。",
       "sourceSha256": "792cedacf98abff3a3c5c07a895554766139111aca8447db6fc3ae22b800bed0",
       "rightsUrl": "https://othergospels.com/about/#mission"
+    },
+    {
+      "book": "ethiopic-didascalia-harden-1920",
+      "name": "教誨書（Harden 1920 年版）",
+      "workId": "ethiopic-didascalia",
+      "english": "partially bundled",
+      "chinese": "not translated",
+      "catalogOnly": false,
+      "importComplete": false,
+      "englishUrl": "https://archive.org/details/cu31924096083336",
+      "englishNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–IV 章（印刷頁 1–24）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
+      "sourcePages": [
+        1,
+        24
+      ],
+      "sourceSha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
+      "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
+      "catalogUpdated": "2026-12-26"
     }
   ]
 }

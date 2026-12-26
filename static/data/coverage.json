@@ -314,6 +314,21 @@
       "englishSections": 21,
       "chineseSections": 0,
       "complete": false
+    },
+    {
+      "book": "ethiopic-didascalia-harden-1920",
+      "englishSections": 4,
+      "chineseSections": 0,
+      "complete": false,
+      "importComplete": false,
+      "expectedSections": 43,
+      "importedChineseComplete": false
+    },
+    {
+      "book": "sinodos-tizaz",
+      "englishSections": 75,
+      "chineseSections": 0,
+      "complete": false
     }
   ],
   "allChineseComplete": false,

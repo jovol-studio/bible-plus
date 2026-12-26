@@ -279,7 +279,7 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 ## 埃塞俄比亞正典待補書目
 
-2026-11-12：新增 13 個僅列書目的待補項目，當時依使用者要求未下載正文。2026-12-25 已開始匯入《教誨書》首批，其餘 12 項仍未選定正文及授權。詳見 [內容盤點](CONTENT_STATUS.md#埃塞俄比亞正典待補清單2026-11-12)。書目辨識依據存於 `source-audit.json` 各項的 `canonReferences`；這些連結不是正文來源。尚未匯入的項目維持 `available: false`，不請求正文檔案。
+2026-11-12：新增 13 個僅列書目的待補項目，當時依使用者要求未下載正文。2026-12-25 已開始匯入《教誨書》首批，2026-12-26 已補齊《誡命書》Horner 1904 年版英文正文，其餘 11 項仍待正文或版本核對。詳見 [內容盤點](CONTENT_STATUS.md#埃塞俄比亞正典待補清單2026-11-12)。書目辨識依據存於 `source-audit.json` 各項的 `canonReferences`；這些連結不是正文來源。尚未匯入的項目維持 `available: false`，不請求正文檔案。
 
 ### 埃塞俄比亞教誨書：分批匯入（2026-12-25）
 
@@ -300,3 +300,19 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 來源第 10 單元第一欄有七個空白對照位置（2、3、16–20），閱讀檔略過空白並保留原跳號；同單元第三欄重複標為 codex-ii，記錄為來源標籤疑點，不與第一欄混合。保留方括號、圓括號、缺文及 «頁碼»，移除呈現用標記，註腳留於來源；不自行修補正文。來源章節為網站編輯編排，仍在修訂；本專案只重建已鎖定快照。中文依使用者指示後補，不建立虛構中文內容。
 
 重建：`python3 scripts/import_apocryphon_of_john.py`；核對：加上 `--check`。英文完整度僅指所選來源欄已匯入，並非古抄本無缺文或四份抄本均已收錄。
+
+### 教誨書：Harden 1920 年版（2026-12-26）
+
+底本為 J. M. Harden, *The Ethiopic Didascalia*（SPCK / Macmillan, 1920），[Internet Archive 掃描](https://archive.org/details/cu31924096083336)；[Commons 公版記錄](https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf)。本批核對印刷頁 1–12，第 I–III 章，24 段英文。原始 OCR 的腳註及正文混排，故依掃描製作人工校對轉錄，保留省略號、括號、《使徒憲章》對照標記及版本措辭，排除腳註與上標註號；合併斷行及跨頁句，統一引號，不按現代聖經改寫。
+
+校對稿存於 `sources/reviewed-english/ethiopic-didascalia-harden-1920-I-III.txt`；來源 OCR、掃描及校對稿各有 SHA-256，見閱讀檔 source。`python3 scripts/import_ethiopic_didascalia_harden.py --check` 可核對校對稿與閱讀檔。這是 AI 輔助逐頁校對，未經獨立學術審校。
+
+續批補入第 IV 章（印刷頁 12–24），新增 28 段英文，累計 52 段。第 IV 章校對稿另存 `sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt`，有獨立雜湊；保留原版 † Joash †、† their †、† when †、† Achan † 校勘標記，不以 Platt 版替換。
+
+全版共 43 章，現僅匯入四章；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
+
+## Sinodos《誡命書》Horner 1904 英文正文（2026-12-26）
+
+採 George Horner《The Statutes of the Apostles》1904 年版的埃塞俄比亞文本英譯，[原書掃描](https://archive.org/details/statutesapostle00unkngoog)印刷頁 127–232，開首、第 1–72 條（含 40a、40b）及末尾 13 篇禱文；75 個閱讀單元、227 個編輯段落。依掃描核對，不混入同冊阿拉伯或撒希迪文本。人名略去長音及附加符號，保留基本拉丁字母與撇號。中文後補；尚未經獨立學術審校。
+
+原版頁 162、178 均標第 40 條，預期定位分為 40a、40b；末號為 72，共 73 條，加開首共 74 單元。末尾 13 篇未編號禱文以 closing-prayers 合為 1 個單元，75 單元已全部匯入；本版英文已齊，中文後補。轉錄及雜湊鎖定見 `scripts/import_sinodos_tizaz.py`；來源頁碼及 OCR／PDF／轉錄 SHA-256 見閱讀檔 `source` 欄位。
