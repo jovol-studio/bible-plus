@@ -920,6 +920,42 @@ const books = [
     "category": "典外書卷 / 偽經"
   },
   {
+    "id": "king-solomon-armenian-issaverdens-1901",
+    "name": "所羅門王記（亞美尼亞傳本，1901）",
+    "english": "Concerning King Solomon — Armenian recension (Issaverdens 1901)",
+    "category": "舊約偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "英文全文已收錄，3 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 209–210。與《所羅門書卷記》及《女王與所羅門問答》分開收錄；不是埃塞俄比亞待補書卷。"
+  },
+  {
+    "id": "questions-queen-solomon-armenian-1901",
+    "name": "女王與所羅門問答（亞美尼亞傳本，1901）",
+    "english": "Questions of the Queen and Answers of Solomon — Issaverdens 1901",
+    "category": "舊約偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "可見英文已收錄，27 個編輯閱讀段落；底本有五處缺文，中文後補。 English text as printed; five source gaps; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞傳本問答篇。原版有五處省略，缺文保留為 […]；章段號為編輯導覽。此作品不計作埃塞俄比亞正典待補書卷。"
+  },
+  {
+    "id": "books-of-solomon-armenian-issaverdens-1901",
+    "name": "所羅門書卷記（亞美尼亞傳本，1901）",
+    "english": "Concerning the Books of Solomon — Armenian recension (Issaverdens 1901)",
+    "category": "舊約偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "兩部分英文全文已收錄，14 個編輯閱讀段落；中文後補。 Complete English text in two parts; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞《Concerning the Books of Solomon》，原書 I、II 部分。與《所羅門詩篇》《所羅門智訓》不同，亦非埃塞俄比亞正典待補卷。"
+  },
+  {
     "id": "psalms-of-solomon",
     "name": "所羅門詩篇",
     "english": "Psalms of Solomon",

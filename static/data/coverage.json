@@ -347,6 +347,26 @@
       "englishSections": 1,
       "chineseSections": 0,
       "complete": false
+    },
+    {
+      "book": "questions-queen-solomon-armenian-1901",
+      "englishSections": 1,
+      "chineseSections": 0,
+      "complete": false,
+      "sourceIncomplete": true,
+      "sourceOmissions": 5
+    },
+    {
+      "book": "books-of-solomon-armenian-issaverdens-1901",
+      "englishSections": 2,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "king-solomon-armenian-issaverdens-1901",
+      "englishSections": 1,
+      "chineseSections": 0,
+      "complete": false
     }
   ],
   "allChineseComplete": false,

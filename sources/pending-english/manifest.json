@@ -1,6 +1,6 @@
 {
   "downloaded": "2026-12-25",
-  "stage": "John, Horner Te’ezaz and first Armenian Baruch recension English imported; Harden I–V partially imported; Chinese deferred; Ethiopian Baruch and 3 Meqabyan pending review; James 1920 Pashur prophecy quotation imported in English, Chinese deferred; Armenian History of Moses English complete, Chinese deferred",
+  "stage": "John, Horner Te’ezaz and first Armenian Baruch recension English imported; Harden I–V partially imported; Chinese deferred; Ethiopian Baruch and 3 Meqabyan pending review; James 1920 Pashur prophecy quotation imported in English, Chinese deferred; Armenian History of Moses English complete, Chinese deferred; Armenian Queen and Solomon Questions imported with five source omissions preserved; Chinese deferred; Armenian Books of Solomon Parts I–II English complete, Chinese deferred; Armenian Concerning King Solomon short text imported, Chinese deferred",
   "sources": [
     {
       "book": "apocryphon-of-john",
@@ -183,6 +183,44 @@
           ],
           "editionNote": "亞美尼亞傳本 The History of Moses 全文（印刷頁 165–175）。獨立的偽經故事參考文本，與現有《摩西遺訓》分開；不計作埃塞俄比亞正典待補書卷的完成。導言頁 162–163 介紹 St. Lazarus 所藏相關亞美尼亞抄本；導言未作正文匯入。本版英文已齊，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。",
           "reviewed": "2026-12-26"
+        },
+        {
+          "editionId": "questions-queen-solomon-armenian-1901",
+          "readerFile": "static/data/questions-queen-solomon-armenian-1901.en.json",
+          "sourcePrintedPages": [
+            211,
+            212,
+            213,
+            214,
+            215
+          ],
+          "sourceIncomplete": true,
+          "sourceOmissions": 5,
+          "editionNote": "亞美尼亞女王與所羅門問答，收錄印刷頁 211–215 的全部可見正文。底本有五處點列省略，統一以 […] 保留；不重建缺文。本版導言頁 206 說明譯者已把較晚傳本異文納入較早版本，因此此處是該歷史編輯英譯，不能當作單一抄本的逐字翻譯。中文後補；AI 輔助逐頁核對，尚待獨立學術審校。此參考作品不計作埃塞俄比亞正典待補書卷。",
+          "reviewed": "2026-12-27"
+        },
+        {
+          "editionId": "books-of-solomon-armenian-issaverdens-1901",
+          "readerFile": "static/data/books-of-solomon-armenian-issaverdens-1901.en.json",
+          "sourcePrintedPages": [
+            216,
+            217,
+            218,
+            219,
+            220
+          ],
+          "editionNote": "亞美尼亞傳本《Concerning the Books of Solomon》第一、二部分全文（印刷頁 216–220），共 2 個來源部分、14 個編輯段落。這兩篇短文分述所羅門被記載焚書與悔罪故事，中文題名為編輯用名稱。是獨立偽經參考作品，不是《所羅門詩篇》或《所羅門智訓》，也不計作埃塞俄比亞正典待補書卷。正文英文已齊，中文後補；AI 輔助逐頁核對，尚待獨立學術審校。",
+          "reviewed": "2026-12-27"
+        },
+        {
+          "editionId": "king-solomon-armenian-issaverdens-1901",
+          "readerFile": "static/data/king-solomon-armenian-issaverdens-1901.en.json",
+          "sourcePrintedPages": [
+            209,
+            210
+          ],
+          "editionNote": "亞美尼亞傳本《Concerning King Solomon》印刷頁 209–210 全文，3 個編輯閱讀段落。印刷頁 204–207 是版本與抄本介紹，沒有混入正文。與《所羅門書卷記》及《女王與所羅門問答》分別列出；不計作埃塞俄比亞正教會待補書卷。英文已齊，中文後補。AI 輔助逐頁對照掃描，尚待獨立學術審校。",
+          "reviewed": "2026-12-27"
         }
       ]
     },

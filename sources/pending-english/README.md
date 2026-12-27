@@ -24,3 +24,9 @@
 - `lost-apocrypha-james-1920.txt`：由 James 1920 全書掃描 PDF 的文字層抽出，換頁以 form feed 分隔。已校對頁 62 的《耶利米對巴施戶珥的預言》引文並匯入 1 段英文；中文後補。其餘文字未校對，並非全部已匯入。來源 URL、擷取方式及 SHA-256 見 manifest。
 
 - `issaverdens-1901.txt` 另已校對並匯入《The History of Moses》（印刷頁 165–175）全文，22 段英文；中文後補。與《摩西遺訓》分開，詳見 manifest 的 additionalReaderEditions。
+
+- `issaverdens-1901.txt` 另已匯入女王與所羅門問答篇（印刷頁 211–215），27 段英文；原版五處省略保留為 […]，中文後補。見 manifest 的 additionalReaderEditions。
+
+- `issaverdens-1901.txt` 另含已匯入的《Concerning the Books of Solomon》Part I、II（頁 216–220），共 14 段英文；中文後補，見 manifest 的 additionalReaderEditions。
+
+- `issaverdens-1901.txt` 另已校對匯入《Concerning King Solomon》（正文頁 209–210），3 段英文，中文後補；見 manifest additionalReaderEditions。

@@ -338,3 +338,19 @@ James 指明這是埃塞俄比亞《耶利米書》的短篇附錄，並引 Dill
 Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*The History of Moses*，正文頁 165–175；導言頁 162–163。[原版掃描](https://archive.org/details/cu31924091353445)。PDF 零起算頁 186 僅取右側，頁 188、190、192、194、196 各取左右兩側，按印刷頁順序閱讀。導言另述相關亞美尼亞抄本，未混入正文。
 
 本版完整英文 22 段，章段號為編輯導覽，中文後補。合併跨頁句、斷行與空白，正規化引號及撇號，斜體轉純文字；保留 Mahri、Thesbi、Eleazar、roes 及年數等原譯，不按其他聖經改寫。使用歷史公版英譯，AI 輔助逐頁校對，未經獨立學術審校。來源 OCR 與《巴錄四書》亞美尼亞參考版共用，來源／掃描／轉錄稿雜湊記於閱讀檔；`python3 scripts/import_history_of_moses.py --check` 可重驗。本作品與既有《摩西遺訓》分開，不作埃塞俄比亞正典缺卷的替代。
+
+### 女王與所羅門問答：亞美尼亞傳本（Issaverdens 1901）
+
+Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*Questions Addressed by the Queen, and Answers Given by Solomon, Son of David*，印刷頁 211–215（[原版掃描](https://archive.org/details/cu31924091353445)）；導言頁 205–207。PDF 零起算頁 232 只取右側頁 211；頁 234、236 取左右頁並按印刷頁順序閱讀。
+
+全部可見正文匯入 27 段英文。原版五處省略以 […] 標示，分別位於編輯段 9、10、11、19、20，不按省略點數猜測缺文長度，也不補寫。導言說明英譯納入較晚版本異文；這是歷史編輯版本，不代表單一抄本逐字翻譯。合併斷行、跨頁句，正規化空白及撇號，保留對話標籤。中文後補；AI 輔助逐頁對照掃描，未經獨立學術審校。原始 OCR 與同書其他篇章共用，雜湊見閱讀檔；`python3 scripts/import_queen_solomon.py --check` 可核對重建。
+
+### 所羅門書卷記：亞美尼亞傳本（Issaverdens 1901）
+
+Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*Concerning the Books of Solomon* Part I、II，印刷頁 216–220（[原版掃描](https://archive.org/details/cu31924091353445)）。PDF 零起算頁 238 包含印刷頁 216–217，頁 240 包含 218–219，頁 242 左側為頁 220，右側已是下一篇。全文 2 部分、14 段英文。
+
+保留原有 I、II 部分，段號為編輯閱讀編號；合併跨頁句、斷行及空白，正規化引號與撇號，排除頁眉、頁碼。採歷史公版英譯，中文後補；AI 輔助逐頁對照掃描，尚待獨立學術審校。它與《所羅門詩篇》《所羅門智訓》不同，不計作埃塞俄比亞正典待補卷。OCR 與同書其他篇目共用，來源／掃描／轉錄雜湊記於閱讀檔。`python3 scripts/import_books_of_solomon.py --check` 可核對重建。
+
+### 所羅門王記：亞美尼亞短篇（Issaverdens 1901）
+
+Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*Concerning King Solomon*，正文印刷頁 209–210（[原版掃描](https://archive.org/details/cu31924091353445)；PDF 零起算頁 230 取右側、頁 232 取左側）。頁 204–207 是抄本與作品介紹，未混入正文。全文 3 段英文；跨頁續句合併，清理斷行與空白，正規化引號。歷史公版譯文，中文後補；AI 輔助掃描核對，尚待獨立學術審校。與同卷其他所羅門篇目分開。OCR 及掃描雜湊見閱讀檔；`python3 scripts/import_king_solomon.py --check` 可核對轉錄稿。

@@ -2844,5 +2844,44 @@
       "1"
     ],
     "edition": "Complete Armenian History of Moses, Issaverdens 1901, pp. 165–175; one editorial reading unit. Separate work from Testament of Moses."
+  },
+  "questions-queen-solomon-armenian-1901": {
+    "chapterIds": [
+      "1"
+    ],
+    "entryCounts": [
+      27
+    ],
+    "expectedChapterIds": [
+      "1"
+    ],
+    "edition": "Queen and Solomon Questions, Armenian recension edited English in Issaverdens 1901, pp. 211–215; one editorial reading unit. Five source omissions preserved, no reconstruction."
+  },
+  "books-of-solomon-armenian-issaverdens-1901": {
+    "chapterIds": [
+      "1",
+      "2"
+    ],
+    "entryCounts": [
+      6,
+      8
+    ],
+    "expectedChapterIds": [
+      "1",
+      "2"
+    ],
+    "edition": "Issaverdens 1901, complete Part I and Part II of Concerning the Books of Solomon, printed pp. 216–220; two source parts."
+  },
+  "king-solomon-armenian-issaverdens-1901": {
+    "chapterIds": [
+      "1"
+    ],
+    "entryCounts": [
+      3
+    ],
+    "expectedChapterIds": [
+      "1"
+    ],
+    "edition": "Complete short Concerning King Solomon in Issaverdens 1901, printed pp. 209–210; one editorial reading unit."
   }
 }

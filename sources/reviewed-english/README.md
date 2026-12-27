@@ -45,3 +45,9 @@
 - `prophecy-of-jeremiah-to-pashur-james-1920.txt`：James 1920 印刷頁 62 的短篇引文，1 段英文全文；中文後補。依掃描核對，保留題名與 for (into) 括注，去除外層引用符號並正規化空白／撇號；未經獨立學術審校。由 `scripts/import_prophecy_of_jeremiah.py` 鎖定雜湊並重建。
 
 - `history-of-moses-armenian-issaverdens-1901.txt`：Issaverdens 1901 印刷頁 165–175《The History of Moses》，22 段完整英文；中文後補。逐頁核對掃描、合併跨頁段落，保留人名、年數及敘事差異；由 `scripts/import_history_of_moses.py` 鎖定雜湊重建。獨立於既有《摩西遺訓》，尚待學術審校。
+
+- `questions-queen-solomon-armenian-1901.txt`：Issaverdens 1901 頁 211–215 女王與所羅門問答，27 段可見英文；底本五處省略原樣標為 […]，不補缺文。中文後補。`scripts/import_queen_solomon.py` 依雜湊重建。
+
+- `books-of-solomon-armenian-issaverdens-1901.txt`：Issaverdens 1901 頁 216–220，原書兩部分、14 段英文全文；中文後補。依掃描核對並保留 I、II 部分，`scripts/import_books_of_solomon.py` 依雜湊重建。
+
+- `king-solomon-armenian-issaverdens-1901.txt`：Issaverdens 1901 頁 209–210 短篇全文，3 段英文，中文後補。依掃描核對，抄本介紹未併入正文；由 `scripts/import_king_solomon.py` 依雜湊重建。

@@ -1,0 +1,56 @@
+{
+  "id": "king-solomon-armenian-issaverdens-1901",
+  "title": {
+    "en": "Concerning King Solomon — Armenian recension (Issaverdens 1901)",
+    "zh-Hant": "所羅門王記（亞美尼亞傳本，1901）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://archive.org/details/cu31924091353445",
+    "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning King Solomon, printed pp. 209–210; introduction pp. 204–207.",
+    "retrieved": "2026-12-27",
+    "ocrUrl": "https://archive.org/download/cu31924091353445/cu31924091353445_djvu.txt",
+    "sha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+    "scanUrl": "https://archive.org/download/cu31924091353445/cu31924091353445.pdf",
+    "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+    "reviewedTranscript": "sources/reviewed-english/king-solomon-armenian-issaverdens-1901.txt",
+    "transcriptSha256": "df8c566527f0ca63b13d5b741ab8c2de2f74de8e93c1c0c453b96137d67200d7",
+    "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+    "editionNote": "亞美尼亞傳本《Concerning King Solomon》印刷頁 209–210 全文，3 個編輯閱讀段落。印刷頁 204–207 是版本與抄本介紹，沒有混入正文。與《所羅門書卷記》及《女王與所羅門問答》分別列出；不計作埃塞俄比亞正教會待補書卷。英文已齊，中文後補。AI 輔助逐頁對照掃描，尚待獨立學術審校。",
+    "navigationNote": "原文未分章節，設 1 個閱讀單元、3 個編輯閱讀段落，非原書節號。跨頁續句合併，清理斷行和空白，正規化引號；不按其他聖經版本改寫文字。",
+    "sourcePrintedPages": [
+      209,
+      210
+    ],
+    "scanPdfPagesZeroBased": [
+      230,
+      232
+    ],
+    "scanLayout": "PDF page 230 right side is printed p. 209; PDF page 232 left side is printed p. 210, followed by the next work on the right.",
+    "importComplete": true
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "Concerning King Solomon",
+      "sourcePages": [
+        209,
+        210
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "Moses wrote: « Thy daughter thou shalt not give unto his son, and thou shalt not allow thy son to become a son-in-law to them, lest they should seduce them after their gods; but thou shalt burn their altars with fire, and break their idols. And make not a covenant with them, for they would not help the people as did the Gibeonites and the house of Rahab with seventy people. »"
+        },
+        {
+          "number": "2",
+          "text": "But Solomon took unto himself many wives, even seven hundred; and was not satisfied with them, but addressed himself to the Gentiles, and took from the Canaanites three hundred impure concubines, daughters of their kings and their princes, who became a scandal to himself, and a contempt to the multitude of his wives, who were gathered together and came unto him on account of his wonderful wisdom; as did that wise woman, who came from among the Ethiopians, to ask for the blessing of the wise man, and to witness his wisdom, of which she had heard from the merchants of king Hiram."
+        },
+        {
+          "number": "3",
+          "text": "But he took strange wives to the great scandal of the children of Israel. Therefore he not only committed fornication, but even took part in their scandalous worship. For in spite of his wisdom he was deceived, and gave himself up to women who conspired together to lead astray his soul; so that he even set up idols upon the mountains, and publicly committed fornication over against the holy temple and before his enemies."
+        }
+      ]
+    }
+  ]
+}
