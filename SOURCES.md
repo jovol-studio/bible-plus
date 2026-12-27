@@ -309,10 +309,32 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 續批補入第 IV 章（印刷頁 12–24），新增 28 段英文，累計 52 段。第 IV 章校對稿另存 `sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt`，有獨立雜湊；保留原版 † Joash †、† their †、† when †、† Achan † 校勘標記，不以 Platt 版替換。
 
-全版共 43 章，現僅匯入四章；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
+全版共 43 章，現僅匯入五章；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
 
 ## Sinodos《誡命書》Horner 1904 英文正文（2026-12-26）
 
 採 George Horner《The Statutes of the Apostles》1904 年版的埃塞俄比亞文本英譯，[原書掃描](https://archive.org/details/statutesapostle00unkngoog)印刷頁 127–232，開首、第 1–72 條（含 40a、40b）及末尾 13 篇禱文；75 個閱讀單元、227 個編輯段落。依掃描核對，不混入同冊阿拉伯或撒希迪文本。人名略去長音及附加符號，保留基本拉丁字母與撇號。中文後補；尚未經獨立學術審校。
 
 原版頁 162、178 均標第 40 條，預期定位分為 40a、40b；末號為 72，共 73 條，加開首共 74 單元。末尾 13 篇未編號禱文以 closing-prayers 合為 1 個單元，75 單元已全部匯入；本版英文已齊，中文後補。轉錄及雜湊鎖定見 `scripts/import_sinodos_tizaz.py`；來源頁碼及 OCR／PDF／轉錄 SHA-256 見閱讀檔 `source` 欄位。
+
+Harden 1920 續補第 V 章（印刷頁 24–27），新增 7 個編輯閱讀段，累計 59 段。保留 † hath clothed † 校勘標記；頁 27 註明引文疑因同尾脫漏，不據其他聖經補寫。章題保留，原文長段按內容劃分閱讀段，並非原書節號。中文後補。
+
+### 巴錄四書：亞美尼亞短傳本（Issaverdens 1901）
+
+底本為 Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），[原版掃描](https://archive.org/details/cu31924091353445)。採第一篇 *Concerning the Prophet Jeremiah from the Book of Baruch*，序言頁 252 指明 MS 345（1220 年抄寫），正文只在偶數印刷頁 254–280／PDF 零起算頁 276–302 的左側。對頁為不同傳本，並未混合。完整收錄該短篇，56 個編輯閱讀段，中文後補；不代表埃塞俄比亞傳本已補齊。
+
+逐頁對照掃描，合併跨頁句、斷行及空白，正規化引號，斜體轉純文字，排除腳註與註號。保留原版缺少閉引號及 sixty／sixty-six 年數差異；頁 276 的疑難措辭沿用原譯，未採腳註推測替換。AI 輔助校對，未經獨立學術審校。使用 1901 年公版英譯，不使用 CATSS 現代譯文。OCR、掃描及轉錄稿 SHA-256 記於閱讀檔 source；執行 `python3 scripts/import_4_baruch_armenian.py --check` 可核對重建結果。
+
+### 耶利米對巴施戶珥的預言：James 1920
+
+M. R. James, *The Lost Apocrypha of the Old Testament: Their Titles and Fragments*（SPCK / Macmillan, 1920），印刷頁 62（[掃描 PDF](https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf)，PDF 零起算第 74 頁）。僅匯入該頁 A Prophecy of Jeremiah 的完整引文，1 段英文；不混入前後學術評論。作者 1936 年逝世，採歷史公版英譯。
+
+James 指明這是埃塞俄比亞《耶利米書》的短篇附錄，並引 Dillmann 的 Chrestomathia Æthiopica 頁 viii；此處保留 James 的歷史英譯，不據其他現代英譯改寫。全段保留為一個閱讀單元／段落；保留題名、for (into) 括注，合併斷行與空白，正規化撇號，去掉外層引用符號。中文後補；原文與現行編排尚待核對。AI 輔助校對，未經獨立學術審校。
+
+來源文字層已保存為 `sources/pending-english/lost-apocrypha-james-1920.txt`，全書其餘文字未校對。來源、掃描及校對稿各自雜湊記於閱讀檔；`python3 scripts/import_prophecy_of_jeremiah.py --check` 驗證重建一致。此短篇引文的完整匯入不表示全部失傳耶利米文獻已重建。
+
+### 摩西故事：亞美尼亞傳本（Issaverdens 1901）
+
+Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*The History of Moses*，正文頁 165–175；導言頁 162–163。[原版掃描](https://archive.org/details/cu31924091353445)。PDF 零起算頁 186 僅取右側，頁 188、190、192、194、196 各取左右兩側，按印刷頁順序閱讀。導言另述相關亞美尼亞抄本，未混入正文。
+
+本版完整英文 22 段，章段號為編輯導覽，中文後補。合併跨頁句、斷行與空白，正規化引號及撇號，斜體轉純文字；保留 Mahri、Thesbi、Eleazar、roes 及年數等原譯，不按其他聖經改寫。使用歷史公版英譯，AI 輔助逐頁校對，未經獨立學術審校。來源 OCR 與《巴錄四書》亞美尼亞參考版共用，來源／掃描／轉錄稿雜湊記於閱讀檔；`python3 scripts/import_history_of_moses.py --check` 可重驗。本作品與既有《摩西遺訓》分開，不作埃塞俄比亞正典缺卷的替代。

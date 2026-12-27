@@ -563,7 +563,8 @@
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12"
+      "catalogUpdated": "2026-11-12",
+      "pendingEnglishNote": "另設亞美尼亞傳本 4-baruch-armenian-issaverdens-1901，英文全文 56 段可讀；中文後補。埃塞俄比亞正文仍待核對，不標示本項完成。"
     },
     {
       "book": "josippon",
@@ -748,7 +749,7 @@
       "scanSha256": "8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
       "pendingEnglishSource": "sources/pending-english/manifest.json",
-      "pendingEnglishNote": "Harden 1920 年版已另設 ethiopic-didascalia-harden-1920，匯入第 I–IV 章英文；不覆寫本版。"
+      "pendingEnglishNote": "Harden 1920 年版已另設 ethiopic-didascalia-harden-1920，匯入第 I–V 章英文；不覆寫本版。"
     },
     {
       "book": "apocryphon-of-john",
@@ -773,14 +774,90 @@
       "catalogOnly": false,
       "importComplete": false,
       "englishUrl": "https://archive.org/details/cu31924096083336",
-      "englishNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–IV 章（印刷頁 1–24）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
+      "englishNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–V 章（印刷頁 1–27）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
       "sourcePages": [
         1,
-        24
+        27
       ],
       "sourceSha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
       "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
+      "catalogUpdated": "2026-12-26"
+    },
+    {
+      "book": "4-baruch-armenian-issaverdens-1901",
+      "name": "巴錄四書（亞美尼亞傳本，1901）",
+      "workId": "4-baruch",
+      "english": "bundled",
+      "chinese": "not translated",
+      "catalogOnly": false,
+      "importComplete": true,
+      "englishUrl": "https://archive.org/details/cu31924091353445",
+      "englishNote": "亞美尼亞傳本參考版：原書第一篇 Concerning the Prophet Jeremiah from the Book of Baruch 全文。序言頁 252 指出來自 1220 年抄寫的 MS 345。僅取左頁（偶數印刷頁 254–280）；右頁為另一傳本，不混合。此短篇英文已齊，中文後補；並不表示埃塞俄比亞《巴錄四書》已補齊。原書其餘傳本不在本閱讀項目的範圍內。AI 輔助逐頁校對，尚待獨立學術審校。",
+      "sourcePrintedPages": [
+        254,
+        256,
+        258,
+        260,
+        262,
+        264,
+        266,
+        268,
+        270,
+        272,
+        274,
+        276,
+        278,
+        280
+      ],
+      "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+      "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+      "catalogUpdated": "2026-12-26"
+    },
+    {
+      "book": "prophecy-of-jeremiah-to-pashur-james-1920",
+      "name": "耶利米對巴施戶珥的預言（James 1920）",
+      "workId": "prophecy-of-jeremiah-to-pashur",
+      "english": "bundled",
+      "chinese": "not translated",
+      "catalogOnly": false,
+      "importComplete": true,
+      "canonScope": "耶利米相關附錄參考；非新增獨立正典書卷",
+      "englishUrl": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+      "englishNote": "短篇附錄參考文本：僅收錄 James 1920 頁 62 引出的 A Prophecy of Jeremiah 全段；James 指出它在埃塞俄比亞傳統中通常附於《耶利米書》，並引 Dillmann 的 Chrestomathia Æthiopica 頁 viii。這是歷史英譯參考，不是《耶利米書》20 章或《巴錄四書》，也不是所有失傳耶利米文獻的完整重建。此引文英文已齊，中文後補；Geʽez 原文、抄本異文與現行正典編排仍待核對。AI 輔助對照掃描，尚待獨立學術審校。",
+      "sourcePrintedPages": [
+        62
+      ],
+      "sourceSha256": "b7e925f5c93807844609328a9e99e3acab2359b1759c8109e6301c6c1dc089a4",
+      "scanSha256": "ce40d9ade4682f1a4cbc2af3ab7abb9e56acc018f9fa4399a2869947de821114",
+      "catalogUpdated": "2026-12-26"
+    },
+    {
+      "book": "history-of-moses-armenian-issaverdens-1901",
+      "name": "摩西故事（亞美尼亞傳本，1901）",
+      "workId": "history-of-moses-armenian",
+      "english": "bundled",
+      "chinese": "not translated",
+      "catalogOnly": false,
+      "importComplete": true,
+      "canonScope": "亞美尼亞偽經參考文本；不計作埃塞俄比亞正典待補書卷",
+      "englishUrl": "https://archive.org/details/cu31924091353445",
+      "englishNote": "亞美尼亞傳本 The History of Moses 全文（印刷頁 165–175）。獨立的偽經故事參考文本，與現有《摩西遺訓》分開；不計作埃塞俄比亞正典待補書卷的完成。導言頁 162–163 介紹 St. Lazarus 所藏相關亞美尼亞抄本；導言未作正文匯入。本版英文已齊，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。",
+      "sourcePrintedPages": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+      "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
       "catalogUpdated": "2026-12-26"
     }
   ]

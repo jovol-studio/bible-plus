@@ -317,7 +317,7 @@
     },
     {
       "book": "ethiopic-didascalia-harden-1920",
-      "englishSections": 4,
+      "englishSections": 5,
       "chineseSections": 0,
       "complete": false,
       "importComplete": false,
@@ -327,6 +327,24 @@
     {
       "book": "sinodos-tizaz",
       "englishSections": 75,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "4-baruch-armenian-issaverdens-1901",
+      "englishSections": 1,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "prophecy-of-jeremiah-to-pashur-james-1920",
+      "englishSections": 1,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "history-of-moses-armenian-issaverdens-1901",
+      "englishSections": 1,
       "chineseSections": 0,
       "complete": false
     }

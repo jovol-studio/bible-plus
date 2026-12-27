@@ -1,0 +1,164 @@
+{
+  "id": "questions-queen-solomon-armenian-1901",
+  "title": {
+    "en": "Questions of the Queen and Answers of Solomon — Issaverdens 1901",
+    "zh-Hant": "女王與所羅門問答（亞美尼亞傳本，1901）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://archive.org/details/cu31924091353445",
+    "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Questions Addressed by the Queen, and Answers Given by Solomon, Son of David, printed pp. 211–215; introduction pp. 205–207.",
+    "retrieved": "2026-12-26",
+    "ocrUrl": "https://archive.org/download/cu31924091353445/cu31924091353445_djvu.txt",
+    "sha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+    "scanUrl": "https://archive.org/download/cu31924091353445/cu31924091353445.pdf",
+    "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+    "reviewedTranscript": "sources/reviewed-english/questions-queen-solomon-armenian-1901.txt",
+    "transcriptSha256": "14c2f72144aaf8c95a623d9845383bff2946ecacbedd0c68dc1c9e79d6b61dba",
+    "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+    "editionNote": "亞美尼亞女王與所羅門問答，收錄印刷頁 211–215 的全部可見正文。底本有五處點列省略，統一以 […] 保留；不重建缺文。本版導言頁 206 說明譯者已把較晚傳本異文納入較早版本，因此此處是該歷史編輯英譯，不能當作單一抄本的逐字翻譯。中文後補；AI 輔助逐頁核對，尚待獨立學術審校。此參考作品不計作埃塞俄比亞正典待補書卷。",
+    "navigationNote": "原文未分章節，設 1 個閱讀單元、27 個編輯閱讀段落，並非原書節號。保留 Queen／Solomon 對話標籤；合併跨頁句及斷行，正規化空白與撇號，斜體轉純文字。五組點列各轉為一個 […]，不以點數推定缺文長度；不填補缺字或修正古代宇宙觀、措辭。",
+    "sourcePrintedPages": [
+      211,
+      212,
+      213,
+      214,
+      215
+    ],
+    "scanPdfPagesZeroBased": [
+      232,
+      234,
+      236
+    ],
+    "scanLayout": "PDF page 232: right side only (printed 211); pages 234 and 236: both sides, left-to-right (printed 212–215).",
+    "sourceIncomplete": true,
+    "sourceOmissionEntries": [
+      "1:9",
+      "1:10",
+      "1:11",
+      "1:19",
+      "1:20"
+    ],
+    "importComplete": true
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "Questions Addressed by the Queen, and Answers Given by Solomon, Son of David",
+      "sourcePages": [
+        211,
+        215
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "Queen. — Whom is thy God, and to what is he like, or what is his form?"
+        },
+        {
+          "number": "2",
+          "text": "Solomon. — My God is HE WHO IS, and every being is derived from him; He is superior to all beings, and has no form. Everything is subject to change and has its opposite; but my Lord neither suffers change nor has any opposite."
+        },
+        {
+          "number": "3",
+          "text": "Queen. — How does the sphere of heaven move, to the right or to the left? And in its rotation does it make a complete circle or not?"
+        },
+        {
+          "number": "4",
+          "text": "Solomon. — Its rotation is double."
+        },
+        {
+          "number": "5",
+          "text": "Queen. — How?"
+        },
+        {
+          "number": "6",
+          "text": "Solomon. — The circle of the firmament moves eastward to the right, and goes southward toward the west, thence coming back, northward, to the same place; and thus moving rapidly by force of command, in a day and a night completes one round. But the stars which are called planets, turn westward to the left, toward the east; and each of them, according to the high or low position of its orbit, and according to the extent or the smallness of that orbit, completes its revolution in thirty years as well as in thirty days, beginning from Chronos proceeding to Sahra, that is from Saturn to the Moon."
+        },
+        {
+          "number": "7",
+          "text": "Queen. — Before the existence of all creatures, where did the Creator of all dwell? And after the destruction of all in what place shall He dwell who is immutable?"
+        },
+        {
+          "number": "8",
+          "text": "Solomon. — Before the existence of beings the Creator dwelt in Himself, and He was perfect in His uncreated nature, and rejoiced in eternal good. And when the created beings shall be no more, He as before shall dwell in His immutability; now all are in Him, and then the souls of the pure shall be in Him and He in them. He will glorify and be glorified immutably and for ever in the same manner."
+        },
+        {
+          "number": "9",
+          "text": "Queen. — Why is it that an Indian woman after she has eaten a pomegranate […]?"
+        },
+        {
+          "number": "10",
+          "text": "Solomon. — The pomegranate is cold and moist, and the country of the Indians is hot and dry; but the Indian woman is moist and cold; and the woman’s nature mingling with that of the pomegranate, […]"
+        },
+        {
+          "number": "11",
+          "text": "Queen. — Why is it that an Indian wine-bibber […]?"
+        },
+        {
+          "number": "12",
+          "text": "Solomon. — The nature of wine is hot and dry and makes one sleepy, and so much the more in the Indian man; the nature of the wine and that of the country mingling together render him unproductive."
+        },
+        {
+          "number": "13",
+          "text": "Queen. — Is wisdom general or partial? Is it natural or is it a gift?"
+        },
+        {
+          "number": "14",
+          "text": "Solomon. — It is general and partial; it is general as genus, and it is partial as species. It is natural and it is a gift. As natural it is common, especially to animated beings. As given, it is not common but particular. And the choice depends upon the giver, upon whom depends also that which is natural."
+        },
+        {
+          "number": "15",
+          "text": "Queen. — The plant encircled itself with a diadem, but not by nature; and rays with flame were fixed on it; and it wore a crown of glory for its unworthy sons."
+        },
+        {
+          "number": "16",
+          "text": "Solomon. — Thou hast heard that God appeared to Moses in the bush in a flame of fire, and from that apparition there came on questions and answers."
+        },
+        {
+          "number": "17",
+          "text": "Queen. — To an alien mother alien sons; murderer and fosterer of impious men; the theft discovered, the thief escaped; she became the mother of kings by infamy."
+        },
+        {
+          "number": "18",
+          "text": "Solomon. — Dost thou insult my father and myself? for Thamar the pretended murderer of men, by stealing from Judah became the ancestress of our fathers."
+        },
+        {
+          "number": "19",
+          "text": "Queen. — What is that filthy thing which by being transformed nourishes kings, and surrounded by clouds proceeds to […]"
+        },
+        {
+          "number": "20",
+          "text": "Solomon. — It is that which from the […] is changed into the breast of the clouds, and nourishes the kings and the poor."
+        },
+        {
+          "number": "21",
+          "text": "Queen. — The chief-cook of the king augments the number of the cooking-men, and wearies himself and makes others weary in order to give to the dishes different savours, nevertheless the taste is one."
+        },
+        {
+          "number": "22",
+          "text": "Solomon. — If thou hast an excellent cook of thine own land, let him be added to our thousands, but according to thy saying, the taste is one. Nevertheless the wicked is better and far away from his lord, and waits for his judgment."
+        },
+        {
+          "number": "23",
+          "text": "Queen. — The bride-groom is invisible, and the wedding cannot be changed, and the bride-chamber is pure; and the bride falling into a violent passion, is confounded."
+        },
+        {
+          "number": "24",
+          "text": "Solomon. — Do not insult our people that is wedded perpetually to God through an ineffable promise, and therefore we do not worship alien gods; but if we are confounded, you too are confounded for adoring the bird Thraué (Phoenix)."
+        },
+        {
+          "number": "25",
+          "text": "Solomon. — But do thou also take from us a parable."
+        },
+        {
+          "number": "26",
+          "text": "A strong tower, and a murderous tool, with a triangular temple, the stones of which are gaiety, its base love, and its shell water; the laying of its foundations caresses, and its ceiling dancing, its columns joy, its contrivance strange, its inhabitants are not persons, and its imitation is of no use and inconstant; its battlements are in it and in it; its windows are particular and isolated, the tools are diverse to the construction, and its guardians are invisible."
+        },
+        {
+          "number": "27",
+          "text": "Queen. — We were told concerning thy wisdom, but we did not know that thou seest the secret thoughts. And now I believe that thy God is the true God, and God of all things visible and invisible."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "prophecy-of-jeremiah-to-pashur-james-1920",
+  "title": {
+    "en": "Prophecy of Jeremiah to Pashur — James 1920",
+    "zh-Hant": "耶利米對巴施戶珥的預言（James 1920）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+    "credit": "M. R. James, The Lost Apocrypha of the Old Testament: Their Titles and Fragments (London: SPCK; New York: Macmillan, 1920), p. 62, A Prophecy of Jeremiah.",
+    "retrieved": "2026-12-26",
+    "sourceSnapshot": "sources/pending-english/lost-apocrypha-james-1920.txt",
+    "snapshotMethod": "Text layer extracted from all 125 PDF pages with PyMuPDF; form feeds separate pages. Unreviewed except the selected quotation.",
+    "sha256": "b7e925f5c93807844609328a9e99e3acab2359b1759c8109e6301c6c1dc089a4",
+    "scanUrl": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+    "scanSha256": "ce40d9ade4682f1a4cbc2af3ab7abb9e56acc018f9fa4399a2869947de821114",
+    "reviewedTranscript": "sources/reviewed-english/prophecy-of-jeremiah-to-pashur-james-1920.txt",
+    "transcriptSha256": "301a79f45135354a85ddcf48bb79fcc9a3ab23c55da08076d11d341e1a05b0a3",
+    "rightsNotice": "M. R. James 1920 年公版英譯（作者 1936 年逝世）。依原版掃描轉錄，不包含現代網站的編輯內容。",
+    "editionNote": "短篇附錄參考文本：僅收錄 James 1920 頁 62 引出的 A Prophecy of Jeremiah 全段；James 指出它在埃塞俄比亞傳統中通常附於《耶利米書》，並引 Dillmann 的 Chrestomathia Æthiopica 頁 viii。這是歷史英譯參考，不是《耶利米書》20 章或《巴錄四書》，也不是所有失傳耶利米文獻的完整重建。此引文英文已齊，中文後補；Geʽez 原文、抄本異文與現行正典編排仍待核對。AI 輔助對照掃描，尚待獨立學術審校。",
+    "navigationNote": "來源未分章節，整段保留為 1 個閱讀單元、1 個編輯段落，並非原書節號。保留開首題名及 for (into) 異譯括注；合併斷行與空白，正規化撇號，去掉包住整段的外層引號。周圍的學術評論不作經文匯入。",
+    "sourcePrintedPages": [
+      62
+    ],
+    "scanPdfPagesZeroBased": [
+      74
+    ],
+    "importComplete": true
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "A Prophecy of Jeremiah",
+      "sourcePages": [
+        62,
+        62
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "A Prophecy of Jeremiah. And Jeremiah spake thus unto Pashur: But ye all your days fight against the truth, with your fathers and your sons that shall come after you. And they shall commit a sin more damnable than you: they shall sell him who hath no price, and shall hurt him who will heal pain, and shall condemn him who will forgive sin, and shall take thirty pieces of silver, the price of him that was valued, whom the children of Israel shall sell, and shall give that money for (into) the potter’s field. As the Lord commanded me, so I speak. And therefore shall there come upon them judgment and destruction for ever, and upon their sons after them, because in their judgment they have shed innocent blood."
+        }
+      ]
+    }
+  ]
+}

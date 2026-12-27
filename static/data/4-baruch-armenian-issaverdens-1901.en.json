@@ -1,0 +1,292 @@
+{
+  "id": "4-baruch-armenian-issaverdens-1901",
+  "title": {
+    "en": "4 Baruch — Armenian recension (Issaverdens 1901)",
+    "zh-Hant": "巴錄四書（亞美尼亞傳本，1901）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://archive.org/details/cu31924091353445",
+    "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning the Prophet Jeremiah from the Book of Baruch, even printed pages 254–280.",
+    "retrieved": "2026-12-26",
+    "ocrUrl": "https://archive.org/download/cu31924091353445/cu31924091353445_djvu.txt",
+    "sha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+    "scanUrl": "https://archive.org/download/cu31924091353445/cu31924091353445.pdf",
+    "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+    "reviewedTranscript": "sources/reviewed-english/4-baruch-armenian-issaverdens-1901.txt",
+    "transcriptSha256": "fb259f9c09c2e302cfc2d268b8315d07cc923c7734ddfcfbce513ff1f5ac947c",
+    "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不使用現代 CATSS 譯文或網頁編輯內容。",
+    "editionNote": "亞美尼亞傳本參考版：原書第一篇 Concerning the Prophet Jeremiah from the Book of Baruch 全文。序言頁 252 指出來自 1220 年抄寫的 MS 345。僅取左頁（偶數印刷頁 254–280）；右頁為另一傳本，不混合。此短篇英文已齊，中文後補；並不表示埃塞俄比亞《巴錄四書》已補齊。原書其餘傳本不在本閱讀項目的範圍內。AI 輔助逐頁校對，尚待獨立學術審校。",
+    "navigationNote": "原文未分章節：1 個閱讀單元、56 個編輯段落，非原書節號。合併跨頁句與斷行，正規化空白及引號；排除頁眉、頁碼、腳註與上標註號，斜體轉為純文字。保留原版缺少的閉引號及 sixty／sixty-six 年數差異；保留 whom I have seen adorned by my father 的原譯，相關疑義見頁 276 註腳。",
+    "sourcePrintedPages": [
+      254,
+      256,
+      258,
+      260,
+      262,
+      264,
+      266,
+      268,
+      270,
+      272,
+      274,
+      276,
+      278,
+      280
+    ],
+    "scanPdfPagesZeroBased": [
+      276,
+      278,
+      280,
+      282,
+      284,
+      286,
+      288,
+      290,
+      292,
+      294,
+      296,
+      298,
+      300,
+      302
+    ],
+    "scanSide": "left",
+    "importComplete": true
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "Concerning the Prophet Jeremiah from the Book of Baruch",
+      "sourcePages": [
+        254,
+        280
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "When the Chaldeans were preparing to besiege Jerusalem, the Lord spake unto Jeremiah, saying: « Jeremiah, my chosen, go thy way out of the city, thou and Baruch the reader; for I am going to let the sons of Israel to be carried away captives, on account of the multitude of their sins. Now make haste and go out before the Chaldeans come. »"
+        },
+        {
+          "number": "2",
+          "text": "Jeremiah said: « Why, O Lord, dost thou deliver up this thy chosen city, into the hands of the Chaldeans, and the king and his troops shall pride themselves, saying: ‘We have overcome the holy city of God?’ Do not this, O Lord; but if Thou art highly provoked against us, let it be overthrown by Thy hands. »"
+        },
+        {
+          "number": "3",
+          "text": "The Lord said: « Neither the king nor his troops shall be able to go into the city until I open its door. Do thou go and tell it unto Baruch, and at midnight get upon the walls and I will show thee that without me they cannot take the city. »"
+        },
+        {
+          "number": "4",
+          "text": "And Jeremiah arose and quickly went to Baruch and told him all these things. And they both went together and entered into the temple of the Lord; they rent their garments, and cast dust upon their heads, and greatly sighed and mourned. And at the sixth hour of the night they went to the wall, and on a sudden there was heard the sound of a trumpet; and they saw angels coming down from heaven, holding lighted lamps in their hands, and making a ring round about the walls."
+        },
+        {
+          "number": "5",
+          "text": "And Jeremiah and Baruch said: « Now we recognize that the word Thou hast said, is true. » And lifting their eyes up to heaven they said: « Now we perceive that Thou hast delivered up this city into the hands of the enemy. What dost Thou command us to do with the precious vessels of the service of Thy temple? »"
+        },
+        {
+          "number": "6",
+          "text": "And the Lord said: « Take them yourselves and conceal them under ground, and say: « Hearken, O thou earth, to the voice of thy Creator, and take and keep the holy vessels of the Lord’s temple, until the coming into it of the Beloved One. »"
+        },
+        {
+          "number": "7",
+          "text": "Jeremiah said: « Tell me what shall I do with Abimelech the Ethiopian, to whom I am very grateful; for he brought me out of the pit of mire, and I am not pleased that he should see the destruction of this Thy holy city, and that it should grieve him. »"
+        },
+        {
+          "number": "8",
+          "text": "And the Lord said: « Send him to the village of Agrippa, and I will hide him until I make the people return from captivity into this city. And thou, go thy way after the people into Babylon, but let Baruch remain in this city, and I will take care of him. »"
+        },
+        {
+          "number": "9",
+          "text": "And the Lord having said this went up into heaven; and Jeremiah and Baruch went into the sanctuary of God, and they took the vessels destined for the service of the temple, and hid them underground, and instantly the earth swallowed them up. And they both sat and did mourn greatly."
+        },
+        {
+          "number": "10",
+          "text": "And in the morning Jeremiah said unto Abimelech: « Take a fruit-basket and go thy way to the village of Agrippa, by the road of the mountains, and bring green figs for the people who are ill, and the hand of the Lord will shelter thee. »"
+        },
+        {
+          "number": "11",
+          "text": "So Abimelech departed with the fruit-basket, according as Jeremiah commanded him. And lo, the troops of the Chaldeans arrived and formed a ring round about the city of Jerusalem. And the angel of the Lord sounded the trumpet, saying: « Go into that city, all ye troops of the Chaldeans, for, behold, all the doors have been opened unto you, and take into captivity all the people of Jerusalem. »"
+        },
+        {
+          "number": "12",
+          "text": "And Jeremiah ran and shut up the temple of the Lord, and took the keys, and going out of the city, threw them towards the sun, and weeping, he said: « Take unto thee and keep the keys of the Lord’s temple, until God shall ask for them. We are not worthy to keep them. »"
+        },
+        {
+          "number": "13",
+          "text": "And the Chaldeans entered into the city of Jerusalem, and they plundered all the treasures, and made the children of Israel captives, and carried them away into Babylon; and Jeremiah went after them. But Baruch, with great mourning, putting dust upon his head, went and dwelt alone among the tombs; and the angel of the Lord appeared unto him every day and gave him comfort."
+        },
+        {
+          "number": "14",
+          "text": "And Abimelech went and gathered figs, and when he carried them, he felt consumed by burning heat, and retired to rest under the shadow of a tree. And being much fatigued, he bent down his head and laid it upon the fruit-basket and fell asleep; and thus he remained asleep sixty-six years. And according to the command of the Lord God, as long as the children of Israel remained in Babylon, he did not awake."
+        },
+        {
+          "number": "15",
+          "text": "But sixty-six years after he awaked and said: « I slept a little and sweetly, and I feel my head heavy, because I have not taken my fill of sleep. »"
+        },
+        {
+          "number": "16",
+          "text": "Then he opened the fruit-basket and found the figs still green, for the milk still dropped down from them, and he said: « If I sleep again, I fear I may be late, and Jeremiah my father may be angry with me, for he bid me hasten to carry the figs for the sick people. »"
+        },
+        {
+          "number": "17",
+          "text": "So he arose and took up the fruit-basket and went on his way. And when he arrived at Jerusalem he did not recognize the city, and did not find the house of Jeremiah, nor any of his acquaintances, and said: « Blessed be God, I fell into a great trance, and I have gone astray, as I came by the road of the mountain, being drowsy through sleep! And how dare I say to Jeremiah that I have slept and gone astray in my path? »"
+        },
+        {
+          "number": "18",
+          "text": "So he went again out of the city, and observed the landmarks and recognized them. Again he entered into the city and found no one, and he looked earnestly."
+        },
+        {
+          "number": "19",
+          "text": "And again out of the city went he, and putting down the fruit-basket sat on the ground, and through the Spirit of God having seen an old man, he asked him, saying: « What city is this? »"
+        },
+        {
+          "number": "20",
+          "text": "And he said: « Jerusalem. »"
+        },
+        {
+          "number": "21",
+          "text": "And Abimelech said: « And where is Jeremiah, the priest of God, and Baruch the reader, and all the people of this city, for I did not find any of them? »"
+        },
+        {
+          "number": "22",
+          "text": "The old man said: « Art thou one of this city, and dost thou remember Jeremiah after so long a time has passed by? for Jeremiah went a captive with the people into Babylon, when they were carried away by Nebuchadnezzar, king of the Babylonians. »"
+        },
+        {
+          "number": "23",
+          "text": "Abimelech said: « Since thou art an old man, it is not seemly to abuse thee, but it is only a little while since Jeremiah sent me to the village of Agrippa, to gather some figs for the sick. Look at the figs, they are still green and the milk drops down from them. I slept a little while on the way under a tree, and was not satisfied with sleep, but hastened to come back; and thou sayest that the people and Jeremiah are gone captives to Babylon! »"
+        },
+        {
+          "number": "24",
+          "text": "And he drew out the figs and showed them to him."
+        },
+        {
+          "number": "25",
+          "text": "And when the old man saw them, he said: « My son, thou art a righteous man, and God was not pleased to show thee the destruction of this city, but caused a trance to come upon thee. Know, my son, that it is sixty years since this city was besieged, and they carried Jeremiah and the people to Babylon. Look, my son, this is not the time of figs, the trees have no leaves as yet, this being the month of Nisan. »"
+        },
+        {
+          "number": "26",
+          "text": "And Abimelech lifting up his hands, said: « Blessed be the God of heaven and earth, who everywhere and always giveth rest to the righteous. »"
+        },
+        {
+          "number": "27",
+          "text": "Then he took out a fig and gave it to the old man."
+        },
+        {
+          "number": "28",
+          "text": "And Abimelech prayed to God, and the angel of the Lord took hold of his right hand and put him, with the fruit-basket, in the tomb where Baruch was, and on seeing one another, they were seized with fear, and they embraced and kissed each other and wept sore."
+        },
+        {
+          "number": "29",
+          "text": "And Baruch, having seen the figs green, as they still dropped down milk, prayed, saying: « Blessed be the Lord God who rewards His beloved ones. He has prepared for thee, O my soul, a reward, and my heart shall rejoice, for my mourning has been turned into joy. This is the sixty-sixth year since these figs have been gathered and they are not corrupt, but they drop down milk as if they had been cut down from the tree this same day. »"
+        },
+        {
+          "number": "30",
+          "text": "And having finished these words, Baruch said unto Abimelech: « Let us pray God that he should show to us, what we may do that this wonderful thing may reach the ears of Jeremiah and of the people. »"
+        },
+        {
+          "number": "31",
+          "text": "And the prayer being over, an eagle appeared unto them and sat upon a tree, and speaking in a man’s voice, he said: « Hail, thou Baruch, the chosen of God. »"
+        },
+        {
+          "number": "32",
+          "text": "Baruch answered: « May He be blessed, who sends thee; tell us, for what thou art come? »"
+        },
+        {
+          "number": "33",
+          "text": "And the eagle said: « That thou shouldest send by me to Jeremiah the wonderful thing that has been wrought. »"
+        },
+        {
+          "number": "34",
+          "text": "And Baruch wrote upon a roll, and fastened upon it seventeen figs, then tied them about the neck of the eagle and said: « Go thy way and carry this answer to Jeremiah and to the captive people, the children of Israel, and return and bring us an answer. »"
+        },
+        {
+          "number": "35",
+          "text": "And the eagle took his flight and went peacefully to Babylon, and sat upon a tree outside the town. And Jeremiah, at the head of many people, men and women, was coming out to bury their dead; for he had solicited from the king some place for the people outside the city."
+        },
+        {
+          "number": "36",
+          "text": "And when they came near to the tree, the eagle cried out in a human voice, saying: « I say unto thee, Jeremiah, servant of God the Most High; hear the message of God, which Baruch and Abimelech have sent unto thee. »"
+        },
+        {
+          "number": "37",
+          "text": "And when they heard the voice of the eagle, they sent up praise unto God. And the eagle came down upon the dead, beating his face with his wings, and instantly the dead arose up. And all the people were sore afraid and said that God, as through Moses, so through this eagle has appeared unto us."
+        },
+        {
+          "number": "38",
+          "text": "And the eagle said to Jeremiah: « Loose the roll from my neck, and read it to the people; look also at the green figs. »"
+        },
+        {
+          "number": "39",
+          "text": "And when he had done with the reading, the people said unto Jeremiah: « Now command us what we shall do? »"
+        },
+        {
+          "number": "40",
+          "text": "Jeremiah said: « Fulfil the commandments of the Lord God, and He will quickly carry us into Jerusalem, our city."
+        },
+        {
+          "number": "41",
+          "text": "And Jeremiah wrote unto Baruch and unto Abimelech a letter before all the people, in which he related all the sufferings that Nebuchadnezzar had caused them, and fastened it about the neck of the eagle."
+        },
+        {
+          "number": "42",
+          "text": "The eagle took his flight and went to Baruch and Abimelech. And they took the letter and read it and wept a great deal when they knew the torments and the sufferings of Jeremiah and the people."
+        },
+        {
+          "number": "43",
+          "text": "And Jeremiah took the green figs and gave them to the sick ones to eat, and they were healed, and he commanded the people to abstain from the abominable meats of the heathen."
+        },
+        {
+          "number": "44",
+          "text": "Then God commanded the people to depart from Babylon, and they departed peacefully."
+        },
+        {
+          "number": "45",
+          "text": "And when Baruch and Abimelech saw them, they took hold of the feet of Jeremiah and worshipped him. And they kissed one another, and offered praise unto God with all thankfulness; and during eight days they offered sacrifices unto God. And on the tenth day Jeremiah alone offered sacrifice, and prayed to God, and his mind was exalted, and he said: « Holy, holy, Holy true Light that hast enlightened me when I came unto Thee. » And as soon as he said this, he fell upon his face on the ground, like one dead. And Baruch and Abimelech thought he was dead, and they wept sore, and they cast dust upon their heads, and the people gathered together to bury him. But a voice came unto them, saying: « Bury not the living one. » So they left him three days."
+        },
+        {
+          "number": "46",
+          "text": "And then Jeremiah opened his eyes and got up, and in a loud voice said: « Give blessing unto God, and unto his Son the Anointed One, our Awakener. For He is the inextinguishable Lamp, and the Life of faith, Who after two hundred and seventy-five years, and some days, shall come upon the earth. He is the Tree of life which was planted in the midst of the Garden, and which shall render fruitful the trees that bear no fruit. He shall cause Jordan to become white like wool and like snow; He shall grant His blessing to the isles, and through the words that come out of the mouth of Christ, they shall bring forth fruits. And He shall go in and out, and shall choose twelve apostles to spread the good tidings among the heathen. — He, whom I have seen adorned by my father, — shall come upon earth to satisfy the hungry people. »"
+        },
+        {
+          "number": "47",
+          "text": "And when the people heard these words, they were angry, and said: « These are the words that Isaiah, the son of Amos, spake, when he said: ‘I saw God and His Son.’ Let us not slay him like as we slew Isaiah, but let us stone him. »"
+        },
+        {
+          "number": "48",
+          "text": "And Baruch and Abimelech were filled with much grief, for they wished to hear the secret mysteries that he had seen."
+        },
+        {
+          "number": "49",
+          "text": "And Jeremiah said unto them: « Weep not, and be not grieved, for they shall not slay me until I have told you all. »"
+        },
+        {
+          "number": "50",
+          "text": "And he added: « Bring a large stone. »"
+        },
+        {
+          "number": "51",
+          "text": "And they brought it."
+        },
+        {
+          "number": "52",
+          "text": "And Jeremiah said: « O Lord God, Light of the true knowledge, Ray without shadow, hear me, and make of this stone a man in my likeness, until I have told Baruch and Abimelech all the mysteries that Thou hast revealed unto me. »"
+        },
+        {
+          "number": "53",
+          "text": "Then by God’s commandment the stone became a man in the likeness of Jeremiah, and the people began to cast stones at the stone, thinking that it was Jeremiah himself. And Jeremiah told everything, and Baruch wrote it in his book. And then Jeremiah went and halted among the people."
+        },
+        {
+          "number": "54",
+          "text": "And the stone raised its voice, saying: « Mad and foolish, children of Israel, why do ye stone me, a stone, thinking that I am Jeremiah? Behold, Jeremiah is standing among you! »"
+        },
+        {
+          "number": "55",
+          "text": "And the stone once more became a mass of rock. And when the people saw Jeremiah, they all ran upon him and stoned him. And Jeremiah was put to death by them on the first day of May. And Baruch and Abimelech buried him, and set up the stone upon his tomb, and they wrote upon it, that « This stone came to the assistance of Jeremiah. »"
+        },
+        {
+          "number": "56",
+          "text": "And some time afterwards, Nephtali, a king of Alexandria, removed the bones of Jeremiah unto Alexandria, and around the walls of the city buried with honour each one of the bones; and all the crocodiles that were hurtful things died, and those who saw the wonders gave praise unto God. Amen."
+        }
+      ]
+    }
+  ]
+}

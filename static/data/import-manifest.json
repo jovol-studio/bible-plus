@@ -2517,13 +2517,15 @@
       "1",
       "2",
       "3",
-      "4"
+      "4",
+      "5"
     ],
     "entryCounts": [
       10,
       8,
       6,
-      28
+      28,
+      7
     ],
     "expectedChapterIds": [
       "1",
@@ -2806,5 +2808,41 @@
     ],
     "edition": "Horner 1904 Ethiopic translation: opening and numbered statutes only. Printed 40 occurs twice (pp. 162, 178); reserve 40a/40b. Unnumbered prayers after Statute 72 excluded from this import scope.",
     "editionNote": "Horner 1904 Ethiopic translation: opening, numbered statutes through 72 (duplicate 40 retained as 40a/40b), and 13 closing prayers, pp. 127–232. English edition import complete; paragraph numbers editorial; Chinese deferred."
+  },
+  "4-baruch-armenian-issaverdens-1901": {
+    "chapterIds": [
+      "1"
+    ],
+    "entryCounts": [
+      56
+    ],
+    "expectedChapterIds": [
+      "1"
+    ],
+    "edition": "Issaverdens 1901, first Armenian recension only, even pp. 254–280; one editorial reading unit. Reference edition of 4-baruch, not the Ethiopian text."
+  },
+  "prophecy-of-jeremiah-to-pashur-james-1920": {
+    "chapterIds": [
+      "1"
+    ],
+    "entryCounts": [
+      1
+    ],
+    "expectedChapterIds": [
+      "1"
+    ],
+    "edition": "Complete short quotation A Prophecy of Jeremiah in James 1920, p. 62. One editorial paragraph; not a reconstruction of the lost Jeremiah corpus."
+  },
+  "history-of-moses-armenian-issaverdens-1901": {
+    "chapterIds": [
+      "1"
+    ],
+    "entryCounts": [
+      22
+    ],
+    "expectedChapterIds": [
+      "1"
+    ],
+    "edition": "Complete Armenian History of Moses, Issaverdens 1901, pp. 165–175; one editorial reading unit. Separate work from Testament of Moses."
   }
 }

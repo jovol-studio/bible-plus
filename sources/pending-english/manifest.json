@@ -1,6 +1,6 @@
 {
   "downloaded": "2026-12-25",
-  "stage": "John and Horner Te’ezaz English editions imported; Harden I–IV partially imported; Chinese deferred; Baruch and 3 Meqabyan pending review",
+  "stage": "John, Horner Te’ezaz and first Armenian Baruch recension English imported; Harden I–V partially imported; Chinese deferred; Ethiopian Baruch and 3 Meqabyan pending review; James 1920 Pashur prophecy quotation imported in English, Chinese deferred; Armenian History of Moses English complete, Chinese deferred",
   "sources": [
     {
       "book": "apocryphon-of-john",
@@ -29,7 +29,8 @@
         "I",
         "II",
         "III",
-        "IV"
+        "IV",
+        "V"
       ],
       "reviewed": "2026-12-26"
     },
@@ -150,6 +151,55 @@
       "bytes": 100964,
       "sha256": "caac3548c3cccfadc03c132076fd64f6728dcb9c704fb7dd645cb1c0de0b85e9",
       "imported": false
+    },
+    {
+      "book": "4-baruch",
+      "editionId": "4-baruch-armenian-issaverdens-1901",
+      "file": "issaverdens-1901.txt",
+      "url": "https://archive.org/download/cu31924091353445/cu31924091353445_djvu.txt",
+      "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning the Prophet Jeremiah from the Book of Baruch, even printed pages 254–280.",
+      "bytes": 870254,
+      "sha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+      "rightsNote": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不使用現代 CATSS 譯文或網頁編輯內容。",
+      "editionNote": "亞美尼亞傳本參考版：原書第一篇 Concerning the Prophet Jeremiah from the Book of Baruch 全文。序言頁 252 指出來自 1220 年抄寫的 MS 345。僅取左頁（偶數印刷頁 254–280）；右頁為另一傳本，不混合。此短篇英文已齊，中文後補；並不表示埃塞俄比亞《巴錄四書》已補齊。原書其餘傳本不在本閱讀項目的範圍內。AI 輔助逐頁校對，尚待獨立學術審校。",
+      "readerFile": "static/data/4-baruch-armenian-issaverdens-1901.en.json",
+      "reviewed": "2026-12-26",
+      "additionalReaderEditions": [
+        {
+          "editionId": "history-of-moses-armenian-issaverdens-1901",
+          "readerFile": "static/data/history-of-moses-armenian-issaverdens-1901.en.json",
+          "sourcePrintedPages": [
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175
+          ],
+          "editionNote": "亞美尼亞傳本 The History of Moses 全文（印刷頁 165–175）。獨立的偽經故事參考文本，與現有《摩西遺訓》分開；不計作埃塞俄比亞正典待補書卷的完成。導言頁 162–163 介紹 St. Lazarus 所藏相關亞美尼亞抄本；導言未作正文匯入。本版英文已齊，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。",
+          "reviewed": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "book": "prophecy-of-jeremiah-to-pashur",
+      "editionId": "prophecy-of-jeremiah-to-pashur-james-1920",
+      "file": "lost-apocrypha-james-1920.txt",
+      "url": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+      "credit": "M. R. James, The Lost Apocrypha of the Old Testament: Their Titles and Fragments (London: SPCK; New York: Macmillan, 1920), p. 62, A Prophecy of Jeremiah.",
+      "bytes": 242562,
+      "sha256": "b7e925f5c93807844609328a9e99e3acab2359b1759c8109e6301c6c1dc089a4",
+      "scanSha256": "ce40d9ade4682f1a4cbc2af3ab7abb9e56acc018f9fa4399a2869947de821114",
+      "snapshotMethod": "Text layer extracted from all 125 PDF pages with PyMuPDF; form feeds separate pages. Unreviewed except the selected quotation.",
+      "rightsNote": "M. R. James 1920 年公版英譯（作者 1936 年逝世）。依原版掃描轉錄，不包含現代網站的編輯內容。",
+      "editionNote": "短篇附錄參考文本：僅收錄 James 1920 頁 62 引出的 A Prophecy of Jeremiah 全段；James 指出它在埃塞俄比亞傳統中通常附於《耶利米書》，並引 Dillmann 的 Chrestomathia Æthiopica 頁 viii。這是歷史英譯參考，不是《耶利米書》20 章或《巴錄四書》，也不是所有失傳耶利米文獻的完整重建。此引文英文已齊，中文後補；Geʽez 原文、抄本異文與現行正典編排仍待核對。AI 輔助對照掃描，尚待獨立學術審校。",
+      "readerFile": "static/data/prophecy-of-jeremiah-to-pashur-james-1920.en.json",
+      "reviewed": "2026-12-26"
     }
   ],
   "evidenceFiles": [

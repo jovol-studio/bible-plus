@@ -7,7 +7,7 @@
   "language": "en",
   "source": {
     "url": "https://archive.org/details/cu31924096083336",
-    "credit": "J. M. Harden, The Ethiopic Didascalia (London: SPCK; New York: Macmillan, 1920), Chapters I–IV, printed pp. 1–24.",
+    "credit": "J. M. Harden, The Ethiopic Didascalia (London: SPCK; New York: Macmillan, 1920), Chapters I–V, printed pp. 1–27.",
     "retrieved": "2026-12-26",
     "ocrUrl": "https://archive.org/download/cu31924096083336/cu31924096083336_djvu.txt",
     "sha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
@@ -19,11 +19,15 @@
       {
         "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt",
         "sha256": "0fabeb7f375ec597e017d949a6942daae5450c7e80556ca71ae9b5340708b10a"
+      },
+      {
+        "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-V.txt",
+        "sha256": "ab8230be99151f6185aad92d6d626a198637fb4cc5770124ccc516972abac5fe"
       }
     ],
     "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
     "rightsNotice": "J. M. Harden 1920 年歷史英譯；譯者於 1931 年逝世。Commons 將此掃描標示公版。僅收錄原版正文，不包含網站現代編輯內容。",
-    "editionNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–IV 章（印刷頁 1–24）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
+    "editionNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–V 章（印刷頁 1–27）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
     "navigationNote": "章號沿用 Harden 版；段號是 Bible+ 編輯閱讀編號，不是原書節號。保留 [AC. i.]、[i., 1.] 等原版《使徒憲章》對照標記；它們不是本書章節。合併跨頁句、斷行與空白，統一引號；註釋請查原版掃描。",
     "importComplete": false,
     "expectedSourceSections": 43,
@@ -31,7 +35,8 @@
       "I",
       "II",
       "III",
-      "IV"
+      "IV",
+      "V"
     ]
   },
   "chapters": [
@@ -284,6 +289,45 @@
         {
           "number": "28",
           "text": "We ought not to follow the steps and the works of the extortioners and the unjust and murderers, who seek occasions for evil, men of hatred, who are ready to (inflict) death, for everyone shall be requited according to his works, even as David saith, “For thou wilt requite everyone according to his works.” Therefore it is right that we should help the afflicted, and visit the sick, and convert the sinners, who have been wounded by deeds of sin. Let us teach them and instruct them with the word of admonition, that they may be saved from the death of sin. For it is not the whole who need a physician, but the sick; since our Father who is in heaven desireth not that one of these little ones should perish. Now, brethren, let us not hearken to the words of fools and those whose hearts are darkened, but let us accomplish the good pleasure of God the Father, the Creator of all things by our Lord Jesus Christ, to whom be glory for ever and ever. Amen."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Chapter V",
+      "section": "THAT THE BISHOP OUGHT NOT TO HEARKEN TO THE WORD OF ACCUSATION FROM AN EVIL MAN WHO SPEAKETH FALSELY AGAINST HIS NEIGHBOUR.",
+      "sourcePages": [
+        24,
+        27
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "But do thou put thy trust in God and order the people as is fitting. And let not the son magnify himself against his father, nor the servant against his lord, nor the disciple against his master, nor the official against the king, nor the layman against the bishop. For the teacher ought to have no fellowship with the disobedient and the wicked, for the sinner desireth not the word of admonition. Ezekiel the prophet saith, “As I live, saith the Lord God, they shall no more speak this proverb in Israel. For the soul of every man is mine; as the soul of the father so the souls of his children are mine. The soul that sinneth, it shall die."
+        },
+        {
+          "number": "2",
+          "text": "But the man that doeth righteousness and uprightness, and hath not eaten upon the mountains, nor lifted up his eyes to the thoughts of the house of Israel, and hath not defiled his neighbour's wife, nor come near to a woman in her uncleanness, nor done his neighbour violence, and hath returned the pledge of his debt, and hath not extorted, nor oppressed, and hath given of his food to the poor, and † hath clothed † the naked with his garment; and hath not lent his money on interest, nor taken (aught) unjustly; and hath turned his hand from sin, and hath done judgment and righteousness between a man and his neighbour, and hath walked in my commandment, and hath kept my law, and done righteousness, he shall surely live, saith the Lord God."
+        },
+        {
+          "number": "3",
+          "text": "And if he beget a son (who is) a sinner and a murderer, and doeth wickedness and walketh not in the way of his righteous father, but hath eaten on the mountains, and hath defiled his neighbour's wife, and oppressed the poor and needy, and hath plundered and wrought injustice, and hath not returned the pledge of his debt, and hath turned his eyes towards idols, and committed wickedness, and hath lent on interest, and robbed (his neighbours) and taken that which was stolen, such a one shall in no wise live, in all this sin of his which he hath committed, he shall surely die, and his blood shall return on himself."
+        },
+        {
+          "number": "4",
+          "text": "And if he beget a son, and he see all the sin of his father that he committeth, and fear, and do not likewise, and have not eaten upon the mountains, nor lifted his eyes towards the thoughts of the house of Israel, nor defiled his neighbour's wife, nor oppressed any man, but have returned the pledge of his debt, and have not robbed (his neighbours) nor plundered, but have given of his food to the hungry, and clothed the naked with his garment, and have turned his hand from wrong, and have not taken interest or bribes wrongfully, but have done righteousness, and walked in my commandment, he shall not die in his father's sin, but shall surely live for ever. But his father, if he oppress, and plunder, and commit injustice, and defraud, and do what should not be done in the midst of my people, shall die in his iniquity."
+        },
+        {
+          "number": "5",
+          "text": "And ye say, Why is the son requited for his father's sin? Because the son is righteous and hath given alms, and kept my law and done (it), he shall surely live. And the soul that sinneth, it shall die. But the son shall not be requited for the sin of his father; the righteousness of the righteous (shall be) upon him, and the sin of the sinner on him."
+        },
+        {
+          "number": "6",
+          "text": "If the sinner turn from his sin which he hath done, and keep all my law and my commandment, and do righteousness, and (give) alms, he shall surely live, and shall not die; and all his sin which he hath done I will not remember unto him, but in his righteousness which he hath done he shall live. Do I at all desire that the sinner should die, saith the Lord, (and not) rather that he should turn from his evil way and live? And if the righteous man turn from his righteousness, and commit injustice and sin, in all his iniquity which he hath done, the sinner shall die: all his righteousness which he hath done I will not remember unto him, and in his sin which he hath sinned, in it he shall die. But ye say, It is not right. When the righteous man turneth from his righteousness and committeth sin, he shall die in his iniquity which he hath done. And if the sinner turn from his sin which he hath done, and do righteousness and uprightness, such a one hath kept his soul; and hath seen, and turned from all his sin which he hath done; he shall surely live, and shall not die."
+        },
+        {
+          "number": "7",
+          "text": "And the house of Israel saith, The way of the Lord is not right. Is not my way right, O house of Israel? Is it not your way (which) is not right? And for this will I judge all of you according to your way, O house of Israel, saith the Lord God. Turn, and repent of your evil, and let not the punishment of your sin come upon you. Put away from you all your evil and your iniquity and your sin which ye have sinned against me; and make you a new heart and a new spirit; and why will ye die in your sins, O house of Israel? For I desire not that ye should in any wise die, saith the Lord God, but that ye should repent and live.”"
         }
       ]
     }

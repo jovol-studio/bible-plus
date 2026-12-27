@@ -37,3 +37,11 @@
 更正前批頁界：第 64 條在頁 210 開首仍有一段平信徒教師規章，現已補回 `53-64.txt`，第 64 條變為 5 段、頁界 209–210，更新該稿雜湊。原四段不變。編號規條雖已全數匯入，頁 222–232 的末尾未編號禱文仍待補；預期清單新增 closing-prayers，避免把全版誤標完成。
 
 末批 `sinodos-tizaz-horner-1904-closing-prayers.txt`：末尾 13 篇未編號禱文，印刷頁 222–232（PDF 零起算 268–278），逐頁核對。每篇合為一個編輯閱讀段，題名放在段首；保留所有應答、括注、N(egale) 及 etc. 省略，略去長音與附加符號。新增 closing-prayers 閱讀單元；先前 214 段不變。本版英文正文已齊，75 個閱讀單元共 227 段，中文後補；不表示其他版本齊備，亦未經獨立學術審校。
+
+`ethiopic-didascalia-harden-1920-V.txt`：第 V 章，印刷頁 24–27，PDF 零起算 52、54 的雙頁掃描，逐頁核對；頁 24 從章題開始，頁 27 在第 VI 章題前結束。新增 7 個編輯閱讀段（原版長段依內容分段），保留 † hath clothed † 及跨段引號；排除腳註、上標註號、頁眉及頁碼。頁 27 註釋所述引文缺字未自行補寫。前四章不變，中文後補。
+
+- `4-baruch-armenian-issaverdens-1901.txt`：Issaverdens 1901 第一篇亞美尼亞 Baruch/Jeremiah 傳本，僅偶數印刷頁 254–280 左頁，56 段。全篇英文已校對匯入，中文後補；不替代埃塞俄比亞傳本。匯入器 `scripts/import_4_baruch_armenian.py` 鎖定轉錄與 OCR 雜湊。引號、空白及斷行正規化，排除腳註／註號，保留原文疑難措辭與年數差異；未經獨立學術審校。
+
+- `prophecy-of-jeremiah-to-pashur-james-1920.txt`：James 1920 印刷頁 62 的短篇引文，1 段英文全文；中文後補。依掃描核對，保留題名與 for (into) 括注，去除外層引用符號並正規化空白／撇號；未經獨立學術審校。由 `scripts/import_prophecy_of_jeremiah.py` 鎖定雜湊並重建。
+
+- `history-of-moses-armenian-issaverdens-1901.txt`：Issaverdens 1901 印刷頁 165–175《The History of Moses》，22 段完整英文；中文後補。逐頁核對掃描、合併跨頁段落，保留人名、年數及敘事差異；由 `scripts/import_history_of_moses.py` 鎖定雜湊重建。獨立於既有《摩西遺訓》，尚待學術審校。

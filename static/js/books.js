@@ -665,7 +665,31 @@ const books = [
     "english": "4 Baruch / Rest of the Words of Baruch",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": false,
-    "catalogNote": "狹義舊約。屬耶利米相關文集中的《巴錄餘言》，不是《巴錄書》或《巴錄二書》；須核對埃塞俄比亞文本及其編排。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "catalogNote": "狹義舊約。屬耶利米相關文集中的《巴錄餘言》，不是《巴錄書》或《巴錄二書》。埃塞俄比亞正文與編排尚待核對；另有獨立的亞美尼亞傳本（1901）英文參考版可讀，不能視為本項已完成。"
+  },
+  {
+    "id": "4-baruch-armenian-issaverdens-1901",
+    "name": "巴錄四書（亞美尼亞傳本，1901）",
+    "english": "4 Baruch — Armenian recension (Issaverdens 1901)",
+    "category": "舊約偽經",
+    "available": true,
+    "chinesePending": true,
+    "partial": false,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "此亞美尼亞短傳本英文全文已收錄，56 個編輯段落；中文後補。 Complete English recension; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年版第一篇（MS 345），獨立參考版本；不是埃塞俄比亞傳本的替代文本，也不另計一部待補作品。"
+  },
+  {
+    "id": "prophecy-of-jeremiah-to-pashur-james-1920",
+    "name": "耶利米對巴施戶珥的預言（James 1920）",
+    "english": "Prophecy of Jeremiah to Pashur — James 1920",
+    "category": "舊約偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "短篇引文英文已齊：1 個閱讀段落；中文後補。 Complete English quotation; Chinese pending.",
+    "catalogNote": "埃塞俄比亞耶利米相關附錄的歷史英譯參考，採 James 1920 頁 62；不是獨立正典書卷。Geʽez 原文、抄本異文與現行編排待核對。"
   },
   {
     "id": "josippon",
@@ -752,7 +776,7 @@ const books = [
     "available": true,
     "chinesePending": true,
     "partial": true,
-    "availabilityNote": "部分收錄：1920 年版第 I–IV 章英文可讀，全書 43 章；中文後補。 Partial English edition: Chapters I–IV of 43.",
+    "availabilityNote": "部分收錄：1920 年版第 I–V 章英文可讀，全書 43 章；中文後補。 Partial English edition: Chapters I–V of 43.",
     "catalogNote": "《教誨書》的另一英譯版本，不另計一部正典書卷。分章與措辭不同於 Platt 1834 年版，不可直接套用其中文翻譯。"
   },
   {
@@ -870,6 +894,18 @@ const books = [
     "name": "摩西遺訓",
     "english": "Testament of Moses",
     "category": "典外書卷 / 偽經"
+  },
+  {
+    "id": "history-of-moses-armenian-issaverdens-1901",
+    "name": "摩西故事（亞美尼亞傳本，1901）",
+    "english": "History of Moses — Armenian recension (Issaverdens 1901)",
+    "category": "舊約偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "本版英文全文已收錄，22 個編輯閱讀段落；中文後補。 Complete English edition; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞《The History of Moses》，印刷頁 165–175；獨立偽經故事參考文本，與《摩西遺訓》分開，不計作埃塞俄比亞待補正典書卷。"
   },
   {
     "id": "martyrdom-of-isaiah",
