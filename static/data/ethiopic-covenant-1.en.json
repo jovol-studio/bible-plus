@@ -1,0 +1,2588 @@
+{
+  "id": "ethiopic-covenant-1",
+  "title": {
+    "en": "First Book of the Covenant — Ethiopic working translation",
+    "zh-Hant": "盟約書上卷（埃塞俄比亞傳統）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/cov1/",
+    "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working/source edition, snapshot 2026-12-28.",
+    "retrieved": "2026-12-28",
+    "editionCheckUrl": "https://ucbf-aether.github.io/aingel-chronicles-/sources/",
+    "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+    "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁明示取得副本後可自由散布；此處只擷取 Standard 版正文、保留措辭與疑讀標記，移除網頁標記並合併空白。這不是公版或 AGPL 授權聲明，亦未取得對新譯稿另作中文翻譯的明示授權。",
+    "editionNote": "採來源所稱由 BnF Éthiopien d’Abbadie 51 ff. 78ra–113va 新譯，並參照 d’Abbadie 90、199 的 Geʽez 形式；不是 Cooper／Maclean 1902 年敘利亞文版。保留來源 60 章編排及 [?] 疑讀；來源稱有 237 處疑讀。第 32 章只有來源編輯註，稱相關內容在第 31 章，沒有獨立正文；該註清楚標示為註，不作經文節數。共 534 個正文段及 1 項編輯註。抄本對應與英譯仍待獨立審校。 英文待審校；中文後補。",
+    "translationNote": "來源網站稱使用 Muse AI 建立本項目。此處收錄其英文工作／來源版本，來源所述抄本校勘不等於本專案已獨立驗證。",
+    "navigationNote": "章段號沿用此來源的編輯編排。匯入完成只指已保存選定來源的全部閱讀頁，並非判定原文完整、正典範圍或譯文可靠。 第 32 章只有來源編輯註，閱讀器以「註」標示，未創造經文。",
+    "importComplete": true,
+    "reviewPending": true,
+    "snapshotManifest": "sources/pending-english/aingel-ethiopic/manifest.json",
+    "editorialOnlyChapters": [
+      "32"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "Chapter 1",
+      "section": "TESTAMENT OF OUR LORD AND OUR SAVIOUR JESUS CHRIST",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And it came to pass, after our Lord Jesus Christ rose from the dead, he appeared unto us — Matthew and John and the rest of us."
+        },
+        {
+          "number": "2",
+          "text": "And we fell upon our faces, and blessed him who saved us through Jesus Christ our Lord, the Father who sanctified the world."
+        },
+        {
+          "number": "3",
+          "text": "And fear seized us truly, and we remained fallen upon the ground, as men who are silent[?]."
+        },
+        {
+          "number": "4",
+          "text": "And our Lord Jesus Christ, laying his hand upon each one of us, raised us up, saying, Why doth your heart thus fall? But he who sent me is able to work salvation for those who believe in him from the heart; be not terrified."
+        },
+        {
+          "number": "5",
+          "text": "Children of light, ask for the Spirit of knowledge and of strength; and he will give you, and grant you, the Holy Spirit, that ye may be with me for ever."
+        },
+        {
+          "number": "6",
+          "text": "And we answered and said unto him, What then is the Holy Spirit, and what is the power of which thou toldest us, Ask my Father?"
+        },
+        {
+          "number": "7",
+          "text": "And he said unto us, Amen, amen, I say unto you, ye shall not become children of light except by the Holy Spirit."
+        },
+        {
+          "number": "8",
+          "text": "He gave us the Holy Spirit, and breathed upon us the Holy Spirit, Jesus; and after this, behold, I the Holy Spirit, he said unto us, Ye who have learned the kingdom of heaven, without doubting of heart ye believed me and followed me."
+        },
+        {
+          "number": "9",
+          "text": "My likeness ye shall follow; know me by your faith."
+        },
+        {
+          "number": "10",
+          "text": "Do the will of my Father, and keep his commandment, and know my law; those shall be sanctified, and shall dwell in the dwelling of my Father, and shall be saved from the days wherein evils come, and I shall be with them."
+        },
+        {
+          "number": "11",
+          "text": "And I shall reveal unto them his will; if a man doeth it, he shall live."
+        },
+        {
+          "number": "12",
+          "text": "And Peter and John answered and said unto him, Tell us the sign of the latter days, and all that shall be from now until upon the earth, that we also may tell those who believe in thy name among the people, that they may be kept until the generation."
+        },
+        {
+          "number": "13",
+          "text": "And Jesus answered and said unto them, Did I not tell you beforehand concerning the latter days."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "Chapter 2",
+      "section": "OF THE SIGNS OF THE END OF THE WORLD",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And we answered and said unto him, Lord, now also we desire to inquire concerning the deeds of the signs of the end of the world, that we may know; and if God wills, we shall be ready, we and those who hear us shall know."
+        },
+        {
+          "number": "2",
+          "text": "And Jesus answered and said, In the days of the world, when they do not glorify, I told you its signs."
+        },
+        {
+          "number": "3",
+          "text": "As it draweth near unto its end, then there shall be famine upon the earth,"
+        },
+        {
+          "number": "4",
+          "text": "and pestilence, and much trouble; and nation shall rise against nation, and the like thereof."
+        },
+        {
+          "number": "5",
+          "text": "Behold, I command you, watch and pray."
+        },
+        {
+          "number": "6",
+          "text": "Now also, as children of light, for my Father who sent me first ordained in his inheritance for you: pure, and holy, and honoured, and hidden, that ye may be in the latter days and in the latter generation."
+        },
+        {
+          "number": "7",
+          "text": "Concerning this, carefully I tell you what shall be."
+        },
+        {
+          "number": "8",
+          "text": "The son of sin shall rise, opposing."
+        },
+        {
+          "number": "9",
+          "text": "This shall be for the righteous kingdom thus: after famine, and pestilence, and trouble, nations shall become rulers, lovers of gold, desiring wealth, hating righteousness, killing their brethren, liars, hating the faith, proud, lovers of"
+        },
+        {
+          "number": "10",
+          "text": "gold, proud, counsellors of denial, not choosing good counsel, erring, one soul of another by that which afflicteth."
+        },
+        {
+          "number": "11",
+          "text": "By their striving then there shall be great affliction, and flight, and shedding of blood."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "Chapter 3",
+      "section": "CONCERNING THE SIGNS THAT SHALL BE",
+      "verses": [
+        {
+          "number": "1",
+          "text": "From a stranger shall be born a ruler of iniquity, Sabul, affliction, a killer of men, a mad lover of gold, whose counsel is much for evil, hating the faith, a persecutor judging enemy nations, and shedding the blood of many."
+        },
+        {
+          "number": "2",
+          "text": "Then silver shall be tested, and gold shall be refined; and land and cities, the rising of robbers, and shedding of blood, and destruction."
+        },
+        {
+          "number": "3",
+          "text": "Then there shall be a sign in heaven: the bow of the covenant shall appear,"
+        },
+        {
+          "number": "4",
+          "text": "and the moon, and the stars also, out of their season, shall appear."
+        },
+        {
+          "number": "5",
+          "text": "And there shall be a flame of fire, and the depths shall be disturbed, and the sea shall be poured out, and the earth shall cry, and there shall be a sign and a wonder upon the earth."
+        },
+        {
+          "number": "6",
+          "text": "And dragons shall be born from men, and also evil beasts."
+        },
+        {
+          "number": "7",
+          "text": "And new shepherds, and children shall be born who speak impure speech at once, and tell of the latter days, and ask, and they are seen as elders in their days."
+        },
+        {
+          "number": "8",
+          "text": "Their birth with grey hair, and women shall bear children of ten feet, and houses shall bear double souls, and half of them."
+        },
+        {
+          "number": "9",
+          "text": "And children shall speak in the womb, and many other signs shall be."
+        },
+        {
+          "number": "10",
+          "text": "And among the nations, and among the churches, and denial,"
+        },
+        {
+          "number": "11",
+          "text": "and trouble shall be: for shepherds shall rise, oppressors, despisers, greedy, fornicators, lovers of wealth, and many of words."
+        },
+        {
+          "number": "12",
+          "text": "Lovers of name and glory, opposing the perfect gospel, fleeing the narrow gate, lazy toward the sufferings of righteousness, who are not afflicted in my suffering, who despise the true word, and reject all perfect meekness, and do not mourn for their sins, and pour out upon the nations when the time of faith cometh: hatred of brethren, and evil, and bitterness, envy, denial, theft, desire of marriage, fornication, and every deed that opposeth the commandment of life."
+        },
+        {
+          "number": "13",
+          "text": "And they shall flee then from many,"
+        },
+        {
+          "number": "14",
+          "text": "humility, and peace, and meekness, patience, kindness, and weeping; they hear prayers and do not do them, and do not see this my covenant."
+        },
+        {
+          "number": "15",
+          "text": "And they themselves shall become a spectacle of iniquity unto the nations."
+        },
+        {
+          "number": "16",
+          "text": "And the time shall come when they deny me from among them, and make trouble upon the earth, and trust in mortal kings; but those who trust in my name shall live."
+        },
+        {
+          "number": "17",
+          "text": "Then they shall ordain for men a commandment that is not from my writings, from their[?] which my Father knoweth not."
+        },
+        {
+          "number": "18",
+          "text": "And they shall make my saints and my chosen bitter, and[?] before them, as double among them: the righteous, pure, patient, merciful, meek, and good, who always know what is among them, always fools appointed"
+        },
+        {
+          "number": "19",
+          "text": "for my sake, who saved them and strengthened them."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "Chapter 4",
+      "section": "CONCERNING THOSE WHO SHALL BE IN THE LATTER DAYS",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And it shall be in those days, my Father shall gather from that generation pure men and pure women in soul, and faithful men and faithful women, unto whom I appeared, and I shall dwell among them, and send counsel, and knowledge, and holy counsel, righteousness, and wisdom, until glorifying."
+        },
+        {
+          "number": "2",
+          "text": "And they shall praise their God, my Father who sent me, and speak the remaining righteousness unto their neighbour, and teach those whose spirit desireth to be righteous in the law of my kingdom, and teach them wisdom, and strength, and heart."
+        },
+        {
+          "number": "3",
+          "text": "And those who are persecuted for the life of righteousness shall receive the reward of their glory."
+        },
+        {
+          "number": "4",
+          "text": "And it shall be in those days, all the kingdom of the earth shall be shaken, and all the world"
+        },
+        {
+          "number": "5",
+          "text": "shall be affliction, famine, sin; all that is of the world shall be vain, and all shall perish by much winter."
+        },
+        {
+          "number": "6",
+          "text": "And angels gold and silver, and all that is in the world, and the children of the world shall store treasures and their houses, and rule over, and many shall be afflicted, calling upon their gods to save them."
+        },
+        {
+          "number": "7",
+          "text": "Blessed are those who are not in those days, and those who are, and endure in my name."
+        },
+        {
+          "number": "8",
+          "text": "And when this cometh, as a woman who draweth near to bear, in the pain of her travail, then the son of sin shall come, opposing, and enduring."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Chapter 5",
+      "section": "CONCERNING WHAT SHALL BE UPON THE LANDS",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Much, when he deceiveth all that is under heaven, but the saints, blessed, who endure in those days, and there is no Syria."
+        },
+        {
+          "number": "2",
+          "text": "The daughter of Cilicia, long of neck, until she appeareth judging, shall rise from the seat of glory, the daughter of Babylon, to pour the cup for her, and Phrygia, and Lycaonia."
+        },
+        {
+          "number": "3",
+          "text": "For many nations shall perish in their sins; the camp of the enemy shall be loosened, and armies shall come and spoil the earth: Armenia, Pontus, Bithynia, and their corpses shall fall by the sword, their sons and their daughters shall call, and Lycaonia in blood, great trusting in wealth,"
+        },
+        {
+          "number": "4",
+          "text": "upon the earth, the land of the Phoenicians, the sword shall enter, for they are children of corruption."
+        },
+        {
+          "number": "5",
+          "text": "The land of Judah shall wear mourning, and prepare for the day of sin because of uncleanness; then corruption gathereth in the morning, and ways are opened, and sword and fire in its days, wrath and scourge of fire."
+        },
+        {
+          "number": "6",
+          "text": "This is the judgment that was for corruption; the creation of the faithful ways of error, and power for blasphemy, hands for destruction, and for reproach."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "Chapter 6",
+      "section": "CONCERNING THE SIGN OF THE FALSE MESSIAH",
+      "verses": [
+        {
+          "number": "1",
+          "text": "His eye is a flame of fire; his right eye in blood, his left eye, concerning his eye: his two eyebrows white, his lips, the lower great, his right arm thin, his feet flat,"
+        },
+        {
+          "number": "2",
+          "text": "his shoulders, which is of corruption."
+        },
+        {
+          "number": "3",
+          "text": "Concerning this I tell you, children of light: his time is arrived, and he standeth to reap, that those who are fit for judgment may be reaped for many, as he opposeth them, and sanctifieth their deeds."
+        },
+        {
+          "number": "4",
+          "text": "And for his nearness a sign shall be given unto the chosen, who keep the hidden thing of my Father, and fear my words, and trust in me in true righteousness."
+        },
+        {
+          "number": "5",
+          "text": "I desire then that ye watch and pray always, sorrow of head always in the day, that this passing world defile them not, and they think not."
+        },
+        {
+          "number": "6",
+          "text": "With firm soul and unshaken heart let a man take up the day of his cross, and do the will of my Father with humble heart; and God thinketh for those who"
+        },
+        {
+          "number": "7",
+          "text": "believe, and pray, which is."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "Chapter 7",
+      "section": "CONCERNING WHAT OUR LORD SPOKE TO THE APOSTLES",
+      "verses": [
+        {
+          "number": "1",
+          "text": "I have told you all this, that wheresoever ye go and test the spirit of meekness, ye may tell them what is fitting and what is better, all that I ordered, without[?]."
+        },
+        {
+          "number": "2",
+          "text": "Those who believe, pure, for from now suffering shall be, and hidden things for destruction; and ye, O churches, set in order well, place all righteous and holy, doing as is fitting, as your Father in heaven is glorified."
+        },
+        {
+          "number": "3",
+          "text": "Be wise, heal your sick, who was stolen by error, who in ignorance; know them: God liveth in his fear, and in purity glorify my Father,"
+        },
+        {
+          "number": "4",
+          "text": "your God."
+        },
+        {
+          "number": "5",
+          "text": "And after our Lord Jesus Christ spoke this, Peter, and John, and Thomas, and Matthew, and Andrew, and the others, all said, Lord, truly a strong and righteous word hast thou now spoken unto us, though we are not worthy; much grace hast thou strengthened us, and given us, for the generations to come, who ought to know thy word."
+        },
+        {
+          "number": "6",
+          "text": "And we beseech thee and ask thee, complete the light, shine upon us and upon those before thy knowledge; for many things we ask thee: show us, Lord, how a man ought to stand for the church, and in what order the church ought to stand, for we must be sent among the nations to preach from"
+        },
+        {
+          "number": "7",
+          "text": "thy kingdom, that we also ought to minister unto its hidden things for the church."
+        },
+        {
+          "number": "8",
+          "text": "Concerning this we desire to know and to ask, what ought to minister concerning this, from thee, O word, our Saviour and our end: how ought the ruler of the holy to be, by the hand of a teacher pleasing thee before him, and all who minister in it?"
+        },
+        {
+          "number": "9",
+          "text": "Then Martha, and Mary, and Salome, who were with us, answered and said unto him, Lord, teach us also what we ought to do, by which our soul may live for thee."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "Chapter 8",
+      "section": "CONCERNING WHAT OUR LORD ANSWERED MARY AND MARTHA AND SALOME",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And the Lord answered them, Ye ought to endure in prayer"
+        },
+        {
+          "number": "2",
+          "text": "and in fasting, serving in my gospel, and be an example of salvation unto those who hope in me in holiness, and in all things with me be for the kingdom of heaven."
+        },
+        {
+          "number": "3",
+          "text": "And unto us also Jesus said, Ye asked me concerning the order of the church; I tell you how ye ought to ordain him who standeth for the church, the canon of the law of Adam perfectly to keep, in which he who sent me is pleased."
+        },
+        {
+          "number": "4",
+          "text": "Amen, amen, I say unto you, my children, who knoweth the power of this covenant, and doeth that which is written in it, resembleth the angels who glorify my Father, and becometh holy of holies in God, and my Father dwelleth among him, and all his power."
+        },
+        {
+          "number": "5",
+          "text": "And those who were sinners, as a land that passeth not, know this law, leaving deed, and doeth this law,"
+        },
+        {
+          "number": "6",
+          "text": "it shall be forgiven him, and he shall live, and be sanctified."
+        },
+        {
+          "number": "7",
+          "text": "But if among the house of the nations the desire of the flesh aboundeth, much have I told you, without ye know and understand, for my mystery is given unto my, who are with them, they rejoice not when they return and come unto me."
+        },
+        {
+          "number": "8",
+          "text": "And the remaining of my words gather ye and ordain; and every day my faithful thirst for the knowledge of righteousness, to do upon this covenant which is."
+        },
+        {
+          "number": "9",
+          "text": "I dwell among them, and glorify in them, and make my dwelling, and show them by the power of my Father."
+        },
+        {
+          "number": "10",
+          "text": "Guard ye: give not the holy unto dogs, nor the pearl; as always I tell you, give not my holy things unto the double,"
+        },
+        {
+          "number": "11",
+          "text": "who embitter my words and do not my commandment, and unto others in meekness teach not my word, for unto them it shall be for the destruction of their soul."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "Chapter 9",
+      "section": "CONCERNING WHAT SHALL BE GIVEN TO THE STRONG",
+      "verses": [
+        {
+          "number": "1",
+          "text": "But it shall be given unto the strong; tell ye who strive and do my will, faith keeping them, holy, meek, and pure, strengthen for me their flight from the wicked, sin, and death, the Holy Spirit giving grace, that they believe righteously, for the spirit upon them knoweth the Holy Spirit."
+        },
+        {
+          "number": "2",
+          "text": "And their labour in hope they endure, and in song serve my gospel, and this my cross in boasting"
+        },
+        {
+          "number": "3",
+          "text": "they bear."
+        },
+        {
+          "number": "4",
+          "text": "Amen, amen, I say unto you, who thus endured, whether man or woman, in rest, a dwelling for my Father who sent me, he shall inherit."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "Chapter 10",
+      "section": "CONCERNING THE HOLY CANON OF THE CHURCH, HOW IT OUGHT TO BE",
+      "verses": [
+        {
+          "number": "1",
+          "text": "I tell you now how the holy ones shall be; I tell you, my children, priests of the church, concerning the holy canon of the church, how it ought to be: its building shall have three doors, in the likeness of the Trinity."
+        },
+        {
+          "number": "2",
+          "text": "And the house of the deacons shall be made at the face of the right door, that the entrance of thanksgiving be not seen; and before it a court, a standing place for the priests; and its inner face the house of baptism, which is thirty-one cubits, the appearance of the houses and three, and again in cubits the appearance of those who are given to preach the gospel of the kingdom."
+        },
+        {
+          "number": "3",
+          "text": "The baptistery shall be made one, and a third of water; and for the church a house, one for the new Christian, and another for[?], and they shall be not separated, when people enter there and read the books, and psalms, and hymns of the Spirit, they hear and read unto them."
+        },
+        {
+          "number": "4",
+          "text": "And also there shall be made in the eastern side walls, on the right and on the left, places; and at the right face shall read those who are truly elders, who thirst in teaching and word; and at the left face, those younger in days."
+        },
+        {
+          "number": "5",
+          "text": "That seat in the middle shall be for the upper part of the building, one step, for there also is the place of the altar; and in that house there shall be shadows, two, on the right and on the left, for men and for women; and its houses, an appearance bright, an appearance"
+        },
+        {
+          "number": "6",
+          "text": "of books, and veils, pure, without blemish; and for the baptistery likewise veils."
+        },
+        {
+          "number": "7",
+          "text": "And a memorial house shall be built, that the priest, or the archdeacon, sitting with the reader, write the names of those who bring the offering, and know concerning that which they brought; when the bishop offereth the offering, the reader shall stand, and the archdeacon remember their names, that the priests and the people pray for them."
+        },
+        {
+          "number": "8",
+          "text": "Thus it shall be, in the likeness of the heavens, for the priests inside the veil, at the side, the place of memorial; and the alms box shall be at the side of the house of the deacons; and the reading of the books shall not be from the altar."
+        },
+        {
+          "number": "9",
+          "text": "And the dwelling of the bishop shall be in the court of the church, and the dwelling of the priests inside, and of the deacons at the face"
+        },
+        {
+          "number": "10",
+          "text": "outside the baptistery; and the deaconesses shall dwell before the church."
+        },
+        {
+          "number": "11",
+          "text": "And also there shall be built for it a house for the church, near where the stranger is received by the archdeacon."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "Chapter 11",
+      "section": "CONCERNING HIM WHO IS APPOINTED BISHOP",
+      "verses": [
+        {
+          "number": "1",
+          "text": "After the church is, a bishop shall be appointed, chosen from all the people by the pleasure of the Holy Spirit, thus: without, pure in flesh, meek, having no thought of the world, not loving gold, not deceiving, not[?], merciful, a teacher, not talkative, a lover of good, a lover of fasting, standing for widows and orphans, a knower of hidden things, despising all this world, fasting in all, perfect in the law of God, and also without"
+        },
+        {
+          "number": "2",
+          "text": "a wife, or if not, married to one wife, that he know the sufferings of marriage, not young, nor old, of middle age, nor a youth."
+        },
+        {
+          "number": "3",
+          "text": "Thus he shall be appointed from the church on the Sabbath, when all are pleased with his appointment, the bishops who are present lay their hands upon him, and the priests stand on the left, raising their hands in fear and in silence."
+        },
+        {
+          "number": "4",
+          "text": "And after they lay their hands, the bishops say, We have laid our hands upon the chosen servant of God, in the order and strength and likeness of God, in the one unshaken church of the living God who is not seen, for the judgment of righteousness, which"
+        },
+        {
+          "number": "5",
+          "text": "is revealed unto the saints, and grace unto the righteous, and teaching unto the faithful, the Trinity, the cross, and its resurrection, shall not destroy in the holy church of God."
+        },
+        {
+          "number": "6",
+          "text": "And after this, one who is commanded from among the bishops shall lay his hand upon him, and say the prayer of appointment."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "Chapter 12",
+      "section": "PRAYER OF THE APPOINTMENT OF A BISHOP",
+      "verses": [
+        {
+          "number": "1",
+          "text": "O God, who madest all things by thy power and by thy strength, and establishedst the world by thy will, and by thy power crownedst those who were made from thee, who gavest us in fear to obey thee, to keep thy strength, the true thought, and showedst us thy good Spirit, and thy beloved Son, whom thou sentest unto us, our salvation, by birth unspeakable, for our salvation, from God his Father, of our Lord Jesus Christ, the Father of mercies, and Lord of all, the comforter who dwelleth"
+        },
+        {
+          "number": "2",
+          "text": "in hearts, who was before the world was created, who is not seen, in thy high, and glorious, and terrible, and great, and thou seest all, and knowest all before it be, who was born from thee without being made, who gavest light and grace unto the church by thy only Son Jesus Christ, whom thou first ordainedst for those who in righteousness hope in thee, to dwell in thy holiness, and madest them a rest, chosen Abraham, who pleased thee in truth, and Enoch thy holy one in the dwelling of life, rulers and priests thou ordainedst, thy sanctuary, O high Lord, thou calledst rulers in thy place, to glorify and thank thy name, O Lord, and thine only Son, and thy Spirit, high, without, who left not before the world, O Lord, again"
+        },
+        {
+          "number": "3",
+          "text": "from the creation of the world thy holiness, and faithful priests adorned in the likeness of the heavens; thou, O Lord, willedst to be glorified; now also, O Lord, in this thy servant, whom thou pleasedst to be a ruler for thy people, wisdom and grace of the Holy Spirit, mighty; thou gavest unto thy beloved Son Jesus Christ; give, O Lord, wisdom, and counsel, and strength, and power of the Spirit alone, in all things to do thy will; O Lord, give thy Spirit, which strengthened thy saints, send into thy church, pure in all holy places; give, O Lord, unto this thy servant, that he please thee in glory, in his[?], who receive prayers in the asking of the faithful, in counsel"
+        },
+        {
+          "number": "4",
+          "text": "righteous, and perfect thought, and humility, deed of life, meekness, and righteousness, in the knowledge of God, righteous; give, O Father, a knowing heart unto this thy servant for the bishopric, to shepherd thy holy flock, a chief priest without blemish, serving thee day and night, appearing; make him, O Lord, to offer thine offering in the holy church, in strength, with all goodness and fear, and the Spirit glorious, to forgive sins, and loose every bond, as thou strengthenedst thine apostles, pleasing in meekness, and love, and certainty, and knowledge, and teaching, perfect strength, with pure heart to pray over the people, and bless over, O Lord,"
+        },
+        {
+          "number": "5",
+          "text": "glorify them with perfect help, and offer unto thee glory and thanksgiving, prayers, a sweet savour, and thy beloved Son Jesus Christ, to whom with thee is glory, together with the Holy Spirit, before the world, now also, and always, and unto generation of generations, and unto world of worlds unending, for ever."
+        },
+        {
+          "number": "6",
+          "text": "And all the people say, Amen, amen; and also they say, The bishop is worthy."
+        },
+        {
+          "number": "7",
+          "text": "And after he is appointed, the people make a feast on the third day, the appearance of the hidden resurrection, that day, and all offer unto him peace."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "Chapter 13",
+      "section": "CONCERNING THAT THE BISHOP BE READY FOR THE ALTAR AND FOR PRAYER",
+      "verses": [
+        {
+          "number": "1",
+          "text": "For the altar and for prayer let him be ready; for the altar, for prayer also, patient day and night, especially those in deed, the hours of the night, the first sleep,"
+        },
+        {
+          "number": "2",
+          "text": "and half the night, and deep morning, before the morning star, and again morning, and the third hour, and at three, and at six, and at nine, and at twelve hours, and at the lighting of the lamp."
+        },
+        {
+          "number": "3",
+          "text": "And if at all times he asketh prayer unto God, for himself and for the people, a very good deed he doeth."
+        },
+        {
+          "number": "4",
+          "text": "And let him dwell in the court of the church, his house alone; and if there be two ready, let them dwell with him, for fellowship in the day; and where two and one are hidden in my name, know that I am among them."
+        },
+        {
+          "number": "5",
+          "text": "And if he cannot all the night, the angels of God visit the church."
+        },
+        {
+          "number": "6",
+          "text": "Let the bishop fast, as is fitting, a fast one year, for three Sabbaths after"
+        },
+        {
+          "number": "7",
+          "text": "he is sick, he doeth in their division[?], a year, at one and three for the deacon[?], who[?] the only Son suffered."
+        },
+        {
+          "number": "8",
+          "text": "And on the Christian Sabbath alone let him taste bread, and oil and honey, and all for the filling; and wine in the year let him not taste without the holy cup; and this alone let him taste in suffering, and in its life; this also is fitting for the priests and deacons."
+        },
+        {
+          "number": "9",
+          "text": "Let him tell the hidden things unto those who ask, the hearer; and if suffering befalls one of the holy ones, and the sick, let him hasten to heal[?], always, and the holy cup of wine let him drink little by little, that he be not drunk, and the church not[?], and those who are taught not[?]."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "Chapter 14",
+      "section": "CONCERNING HIM WHO TEACHETH IN THE CHURCH",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when he teacheth in the church, thus let him say firmly, as a knower of all the Father, for unto this teaching he was called in truth, a witness let him be, until he tell what is truth, remembering the first; and if what he saith he knoweth, it seemeth unto them an interpretation, unto those who hear him, they know"
+        },
+        {
+          "number": "2",
+          "text": "with much suffering they ask God, that the fruit of the Holy Spirit make for them a word unto those who hear."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "Chapter 15",
+      "section": "CONCERNING THE TEACHING OF FOUNDATION",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A standing place for all teaching; and the new Christians, when they are taught in the teaching of the prophets and the word of the apostles, being taught, they know by what they approach; and unto the faithful also the hidden things he revealeth, that they know by the hand; holy, called in fear, let them approach."
+        },
+        {
+          "number": "2",
+          "text": "And on the Sabbath let them bring three, for the completion of the Trinity, and on the Christian Sabbath two, when a man offereth concerning the first people, who know him not in the law."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "Chapter 16",
+      "section": "CONCERNING THE ORDER OF THE OFFERING",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when he offereth, let the veil be spread inside; let him offer with the priests, and deacons, and monks, and widows, and subdeacons."
+        },
+        {
+          "number": "2",
+          "text": "And the women deacons, and the readers, to whom grace was given. And the bishop shall stand, when he offers, in the midst of them, and the priests on his right and on his left; and the widows shall be behind them on the side of the left; and the deacons on the right; and the readers behind the deacons; and the subdeacons behind the readers; and the women deacons behind the subdeacons."
+        },
+        {
+          "number": "3",
+          "text": "Let one bishop stand alone, and say, while he offers the bread upon the altar; and the priests shall look upon his hands with fear. And the others also shall stand in silence; and the new Christians shall not be present at the praise."
+        },
+        {
+          "number": "4",
+          "text": "And if there be one from abroad[?], and a woman, let him not give to a man who is not a believer and not baptized. And before the bishop offers, and the priest also, the people shall give the peace to one another, man to man and woman to woman."
+        },
+        {
+          "number": "5",
+          "text": "And let there be much silence; and the deacon shall silence them, saying thus: And now, before the thanksgiving, let your heart be in heaven; and if there be one who has been wronged by his fellow, let him forgive him."
+        },
+        {
+          "number": "6",
+          "text": "If there be one who has thought in his heart of a division, let him be reconciled. If there be one whose thought has gone astray, let him be rebuked. If there be one who has fallen into sin, let him not be forgetful, for he is not forgotten."
+        },
+        {
+          "number": "7",
+          "text": "If there be one who turns aside in thought, let him not offer. If there be one who is drawn[?] and is not pure, let him be examined. If there be one who is a stranger to the commandment of Jesus, let him be rebuked. If there be one who despises the prophets, let him separate himself from the One and save his soul."
+        },
+        {
+          "number": "8",
+          "text": "Let him not despise the cross, and let him not flee from the One: God, for he who sees him is with us, the Father of light, with his Son and his holy angels who are called."
+        },
+        {
+          "number": "9",
+          "text": "O Christians, look to your souls and purify your souls; and do not remember the offences of your fellows either. See that no one be in wrath with his fellow. God sees the lifting up of your hearts; let us offer for the salvation of life and holiness, by the grace of God; let us receive the grace that was given to us."
+        },
+        {
+          "number": "10",
+          "text": "Thus the bishop shall say, giving thanks with a strong and fearful voice: God be with you all. And the people shall say: With your spirit."
+        },
+        {
+          "number": "11",
+          "text": "The bishop shall say: Lift up your hearts. The people, from all their thought, shall say: Ours are with God."
+        },
+        {
+          "number": "12",
+          "text": "The bishop shall say: Let us give thanks to God. And all the people shall answer and say: It is right and just, it is fitting."
+        },
+        {
+          "number": "13",
+          "text": "The bishop shall say: Holy. Among the holy ones they shall say praise in turn, in heaven and on earth."
+        },
+        {
+          "number": "14",
+          "text": "We give thanks to you, O holy God, healer of our soul and giver of our life, who did not withhold the treasury of his Father from his only Son, our Saviour, whose will is your will, for your will is that we be saved through him."
+        },
+        {
+          "number": "15",
+          "text": "Our heart gives thanks to you, O Lord; you are peace to the Father and grace to the peoples, right knowledge, the grace[?] that heals our soul, the great joy of our land. You are the refuge of the righteous, the hope of those who are in affliction, the guide of those who are troubled, the light of the perfect, the Son, the messenger of his life."
+        },
+        {
+          "number": "16",
+          "text": "Enlighten our eyes, that your grace may not be withheld[?]; and strength and wisdom and power, faith that does not waver and hope that is not changed, knowledge of the Spirit; give us joy, that always in purity we may be your servants."
+        },
+        {
+          "number": "17",
+          "text": "O Lord, and all the people say: Amen. O Lord, yours is the glory, and yours is thanksgiving; and always we ask of you, O Lord, Father of our heart, who leads us to the treasury of light."
+        },
+        {
+          "number": "18",
+          "text": "You sent to us Jesus Christ, your only Son, who was crucified for our sins; who, by the covenant of your word, was your servant, and in whom you were well pleased; and you sent him, a virgin conceived him, and he was conceived in the womb and became flesh, and was born of a virgin; he was conceived by the Holy Spirit, and from a virgin he was born, that your will might be fulfilled."
+        },
+        {
+          "number": "19",
+          "text": "And the people shall say: Holy. Let him stretch out his hands in silence, that he may save the sick and loose the dead, for those who trust in you, who were given by your will for suffering."
+        },
+        {
+          "number": "20",
+          "text": "As he saves the sick and strengthens them, for those who are afflicted[?], the lepers[?] are healed and the dead live, and death is loosed, and the bond of Satan is broken; he who trusts in you, your will is fulfilled, and he is healed of every sickness; and he opens the gates of life."
+        },
+        {
+          "number": "21",
+          "text": "To the righteous he gives light; the ordinance is planted, darkness is removed, and the shadow is made to pass away, and his resurrection is made known. On the night in which he was betrayed, he took bread in his holy and blessed hands, and broke it, and gave it to his disciples, saying: Take, eat; this is my body, which is broken for you, for the forgiveness of sins."
+        },
+        {
+          "number": "22",
+          "text": "And likewise, when he had supped, he took the cup and gave thanks, and gave it to them, saying: Drink, all of you; this is my blood, which is poured out for you. When you do this, remember me."
+        },
+        {
+          "number": "23",
+          "text": "Now, O Lord, remembering your death and your resurrection, we believe in you, and we offer to you this bread and this cup, giving thanks to you through you alone, for you are God, our Saviour, our helper."
+        },
+        {
+          "number": "24",
+          "text": "For you commanded us to stand before you and to serve you as priests; and for this we your servants, O Lord, and the people, shall say thus: Again we offer to you this thanksgiving, which is for ever, O Lord, Father of Jesus Christ, by whom all creation was made and by whom the soul is made alive and strengthened; and let this, your offering, be to you, this holy offering which we have offered to your holiness."
+        },
+        {
+          "number": "25",
+          "text": "Make it to be for us not for judgment, and not for reproach; and let it be for healing and for strength of our spirit; for you are God, our helper; for your sake, as you gave us, in that we take refuge[?] from all the thought that does not please you."
+        },
+        {
+          "number": "26",
+          "text": "O Lord, give us healing, that we may be healed[?] from every sickness and every disease; and break Satan, as it is written in your sanctuary: the veil is torn, death is swallowed up, the deep is dried up, the spirit of error is driven away; the serpent is crushed, the adversary is put to shame, the enemy is afflicted, the adversary is bound[?]."
+        },
+        {
+          "number": "27",
+          "text": "Wrath is made to pass away, and lovers of gold are cast away; envy shall not profit, and the ordinance is planted. The lamp of knowledge shines, and the light[?] is kindled; the flock is gathered; the life of all who were created is made known by you."
+        },
+        {
+          "number": "28",
+          "text": "O Lord, through your beloved Son, by the eyes of our heart, as they remember you and serve you, and we glorify you and honour you while we remember you; and we ask of you, for you are our portion, and the word says: God; and all who are subject to you, for in grace you have revealed your righteousness; and you have not forsaken those who are in grace, to guard those who are in grace."
+        },
+        {
+          "number": "29",
+          "text": "May they glorify you, Amen, with the word of the tongue, taught rightly, who do your will; to save the widows without death, received in faith, resting, received. Give us a portion with your holy ones, and give us power to please you, as you are pleased with us."
+        },
+        {
+          "number": "30",
+          "text": "Your people, your righteous flock, and your holy church: O Lord, give to us all, that we may draw near to your holiness, that we may receive the Holy Spirit, strength, faith in righteousness, as for your glory; we give thanks to you and to your beloved Son Jesus Christ, for to you is glory and honour. And the people shall say: Amen."
+        },
+        {
+          "number": "31",
+          "text": "The deacon shall say: With all our heart let us pray to God, our God of mercy, of the Holy Spirit, that he may be gracious to us. The bishop shall say: Give us to be joined in this your Holy Spirit, and heal us in this"
+        },
+        {
+          "number": "32",
+          "text": "offering, that in our purity we may be for ever and ever. And the people shall say: Amen. And the priest shall pray this prayer; and after he has sealed the thanksgiving, thus he shall say: Blessed be the name of God for ever and ever. And the people shall say: Amen."
+        },
+        {
+          "number": "33",
+          "text": "And the priest shall say: Blessed is he who comes in the name of God, and blessed is the name of his glory; and he shall say: Let it be, let it be. The bishop shall say: Send the grace of your Holy Spirit upon us. And when the bishop has sealed, the women shall not offer; but the priest shall offer, and shall not gather with those who are without, for the honour of the altar and of the cup."
+        },
+        {
+          "number": "34",
+          "text": "And he shall be washed with pure water; and he shall come and offer and gather. And if there be a place where she stands, she shall not gather; and as for the laypeople, and the women who are among them,"
+        },
+        {
+          "number": "35",
+          "text": "in the order of monastic life, without speaking, for the honour of the altar; and if she is washed, she shall be gathered. And again the bishop, the priests, the deacons and the widows, the readers and the subdeacons, and the others who are in grace, there shall be with us a great Christian."
+        },
+        {
+          "number": "36",
+          "text": "And when they stand and the people are thus elders and are terrified; and when two are together and there are women who remain,"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "Chapter 17",
+      "section": "PRAYER WHICH THE FAITHFUL PRAY WHEN THEY RECEIVE THE THANKSGIVING",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The faithful: when they have received the thanksgiving, when they have received the thanksgiving, he shall say: Amen. Yes, he shall pray thus, after he has taken the thanksgiving, and shall say: Holy, holy, holy, the Trinity that is not spoken of; give us, as men, for life, this your flesh, which is without corruption; give us, O God, the fruit of your pleasure, as you have shown us in your mercy, and have made us alive, that we may do your will"
+        },
+        {
+          "number": "2",
+          "text": "in the knowledge of your coming, O Father, and your coming, your kingdom; your name be hallowed, O Lord, in your saints, for you are mighty, you are the help and the glory for ever and ever. Amen, to the doer of his flesh and his blood."
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "Chapter 18",
+      "section": "AND AFTER ALL THE PEOPLE HAVE RECEIVED, THE DEACON SHALL SAY fresh rubric in this witness: the rubric wording itself opens the text in black body script, so the chapter begins here, not at 17:3]",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And after all the people have received, the deacon shall say: We give thanks to God, the holy one; thus, for the life of our soul, let the healing which we have received be; let us ask and be strengthened, while we glorify God, our God."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "Chapter 19",
+      "section": "PRAYER: AFTER THEY HAVE RECEIVED THE THANKSGIVING, THE BISHOP SHALL SAY THUS",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The thanksgiving: the bishop shall say: O merciful one of the soul, for the holy ones, a guide, and a giver of rest, a helper; give us, O Lord, your eyes, knowledge, and the rest of your glory, and your commandment, that you alone may hear, as you have satisfied our soul with your grace, with a pure heart, our Creator, O Lord; as always, in your Son, we have hope, for the place of praise, our God."
+        },
+        {
+          "number": "2",
+          "text": "that it may be for our soul, and thought that does not waver, the grace which we have received, your flesh; and you, your blood, we have received, O Lord, your servants who are humble. For your kingdom, O Lord, is blessed and glorified, Father and Son and Holy Spirit, now and always and for ever and ever. And the people shall say: Amen."
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "label": "Chapter 20",
+      "section": "PRAYER OVER THE OIL FOR THE SICK",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And if there be oil for healing for the sick, let him sanctify it in silence; and let him set it upon the altar, a vessel for the oil, and thus he shall say: O God, who gave us the spirit of salvation, by the name of your strength, who is hidden from the adversaries and from the wise; let Christ, who sanctifies us, be revealed."
+        },
+        {
+          "number": "2",
+          "text": "And make us, by your anointing, alive, your servants, O Lord, by your wisdom, which is the knowledge of the Spirit; you sent him to us, to our sins, by your cross, the might of the Holy Spirit, your grace, which is for all."
+        },
+        {
+          "number": "3",
+          "text": "And healing of the soul, healing: give grace, healing to those who are sick[?]; send grace upon this oil, that it may heal your mercy; your mercy is upon us, and heal them, and sanctify them, that they may be turned in your fear. Amen, O Lord, for you are mighty, O Lord, for ever and ever. Amen."
+        },
+        {
+          "number": "4",
+          "text": "And the deacon shall answer and say: Amen. And thus over the water also, and over the fruits[?], again let the people be gathered, as until the sun rises, it shall be fulfilled."
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "Chapter 21",
+      "section": "CONCERNING THE PRAISE OF THE CONGREGATION",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The first praise of the morning: the bishop shall say, while the priests and the widows are with him, thus he shall say: Glory to God; and the people shall say: It is right and just. O Lord, maker of all, who art not seen, our God, we spread forth our soul and praise toward you, O Lord."
+        },
+        {
+          "number": "2",
+          "text": "In wisdom, all might, much mercy, our God, rest to us; our glory, we praise you. To you, for him who before the world was born, the word, the only one, in his sanctuary, at rest. Yours is the glory, from the praise which is silent, and from the hosts of angels."
+        },
+        {
+          "number": "3",
+          "text": "Yours is that which is done by the hand, the creation of the hidden things, which is not seen, pure, and holy, the heavenly one, who speaks to us with wisdom, the hidden things of your holiness; and in the light to us, which is not extinguished, our glory. Praise and thanksgiving and holiness, pure, we offer; we are your servants, O Lord, and your people; yours is the glory."
+        },
+        {
+          "number": "4",
+          "text": "And the second shall say: God of light, and the life of the head, to knowledge, the giver of grace which is from perfect grace; he made the soul in strength of the Holy Spirit; the treasure of wisdom, the teacher of the holy ones, and the foundation of the world, by which the prayer of the pure is received."
+        },
+        {
+          "number": "5",
+          "text": "We praise your only Son, the firstborn, the word of the Father, to whom is all your grace; and you gave us to call upon you. O Father, pure, who is without blemish, in whom is hidden treasure, and you do not reject us; and this is all thought, to those who are called by you; you give to the angels who minister, to him who is before the world, the light, our keeper, who does not withhold the treasury of darkness."
+        },
+        {
+          "number": "6",
+          "text": "You, in the pleasure of your Father, you enlightened us, who brought us out from the deep into the light, and gave us the life of the dead, and strengthened us from affliction, to him who is by your cross, who brought us near to your Father, the exalted in heaven. By the gospel you guided us, and by the prophets you comforted us, our heart; we brought ourselves near, our God, to you, for the gift of light, O Lord; to you, our God, we are sanctified."
+        },
+        {
+          "number": "7",
+          "text": "As always, in that which does not cease, we say thanksgiving, we, with the priests and our people."
+        },
+        {
+          "number": "8",
+          "text": "Yours is the glory; and the people shall say: Yours is the glory, O Lord. And the bishop shall say: We ask of you this praise, from our mouth, your kingdom which is for ever: Jesus, Son of God, who is above all, with the Father, all creation praises you, in rest and in fear of the Spirit; every soul fears, and all the souls of the righteous call upon you."
+        },
+        {
+          "number": "9",
+          "text": "You who removed from us the waves and the [?] of the spirits, and that which was made a portion, the life that was made a treasure[?]; that which was hoped for and the hope which is for ever, in the sea, while they are afflicted, the saved; and to those who are in affliction, in grace, he heals; and to those who are in bonds, the strong ones with them, he is, who from the bondage of death loosed us; to those who are poor he comforts them; and to those who are in a prison he gives rest; to all who are in wrath he gives rest and is[?] with them."
+        },
+        {
+          "number": "10",
+          "text": "In the faith of those who are in the house, received; the prophets and the apostles, the thanksgiving, in a hidden voice, yours is the glory, O Lord, and we praise you, as you have made us to live through you, to know, in the dwelling of our life; and while we do your will, give us to go in your commandment; and all, O Lord, in your mercy, visit the small and the great; our place, and the shepherds, for your kingdom is blessed, O Lord, our God."
+        },
+        {
+          "number": "11",
+          "text": "Glory to the Father and the Son and the Holy Spirit, before the world, now and always and for ever and ever, and to the offspring of the offspring, which does not pass away, for ever and ever. And the people shall say: Amen."
+        },
+        {
+          "number": "12",
+          "text": "And they shall read the psalms of David: three psalms, and two of Solomon; and in the evening also, the prophets, thus: a psalm, and the other, a reading[?]; another psalm, another reading[?]; and the women deacons, three priests. And again let the praise be kept: the bishop, if there be a bishop, shall say: The grace of God be with you all. And the people shall say: With your spirit. The priest shall say: We praise our God. And the people shall say: It is right and just. The priest shall say: Lift up your hearts. And the people shall say: Ours are with God, our God, who is in heaven. The priest, after the sealing, shall speak thus:"
+        },
+        {
+          "number": "13",
+          "text": "[rubric faint] Giver of light, who is for all might, and for every soul, the giver of light, who is before the world, the keeper of life, who is undying and does not pass away; and you brought us out from the darkness, and the light which is not hidden, your grace, from the Father, to those who believe in you; by your will, in faith we are all crowned, who does not depart from his servants, and"
+        },
+        {
+          "number": "14",
+          "text": "with them he is[?]; who did not withhold from the shepherd, who asks for the soul; who is before all thought, all who know, and before thought he is[?]; and that which is without asking he gives, our desire which is from his will; he hears us, to those who are without sin, we call upon you."
+        },
+        {
+          "number": "15",
+          "text": "That which is not spoken, the king of the hosts of heaven, praise of the psalm, the elders, the angels, and those who are with them, who rest, hear us. O Lord, give us in the trust of the word which is not silent, yours is the glory, yours is thanksgiving, and yours is the glory; and in you we call upon you, we are sanctified, O Lord. And the people shall say: Yours is the glory."
+        },
+        {
+          "number": "16",
+          "text": "And again the priest shall say: O Lord Jesus Christ, the holy one, in faith, the word of the praise of the refuge of the broken, and the light to the blind, and the way to the lame, O Lord."
+        },
+        {
+          "number": "17",
+          "text": "Healer of the thirsty, the healer of the dead, of the night and of darkness, the sun; who made the light of the sun, which does not set, the lamp that is not extinguished; the sun which always shines upon the holy ones, and all creation, in the order of the world, in the pleasure of his holiness, he made to rise for all, with praise, salvation."
+        },
+        {
+          "number": "18",
+          "text": "The giver of the spirit to the soul, in all, by which the one who was before you is praised, his thought; he made the angels, Father of all, the order of the world, rest to the soul, wisdom, knowledge from the Father, who is, before the world was sent, who is ours, who does not rise and is not interpreted, the spirit, in that which is not seen, the heavenly one, in silence you are, and the teacher in your hearing."
+        },
+        {
+          "number": "19",
+          "text": "And for this we your servants are sanctified to you, O Lord. The priest shall say: We ask of you this holy praise, which you gave us, your faith which does not rise, which was your work for us; let us hope in the death which you created, O"
+        },
+        {
+          "number": "20",
+          "text": "righteous ones, who are planted in you, that from men they shall be your gods, who gave us by the hidden Spirit, upon all might, as he looses that which is not loosed; for your work to us, the mercy of your Father, and rest in our midst. Hear, O Lord, who is yours, we ask of you, O Lord; we ask of you, in our time, upon the prayer, give us, that the evening prayer may be kept, with the hearing of the world, we shall be kept; the widows, comforted, received, forgiven in your mercy."
+        },
+        {
+          "number": "21",
+          "text": "Cleanse us; forgive us our sins; and wipe away our transgressions which are in the prison, and save us. And for all, be a helper to us, for to you, O Lord, our God, your kingdom is blessed; and in the second, the people shall say: Amen."
+        },
+        {
+          "number": "22",
+          "text": "And when there is prayer of the prophets, the women deacons shall read, and the second, the priest; and if there be a deacon, he shall read the gospel; and if there be a bishop, and if there be a priest, he shall read what is fitting; and when the prayer is done for the small Christians, they shall read the hand."
+        },
+        {
+          "number": "23",
+          "text": "And he shall be gathered[?], and when the bishop teaches the congregation, and if there be no bishop, the priest shall speak thus, as he understands the faithful; and he shall have a portion[?], and he shall give to him in the name of our God; and he[?]"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "label": "Chapter 22",
+      "section": "CONCERNING THE TEACHING OF THE MYSTERIES, WHICH IS SPOKEN BEFORE THE OFFERING, WHICH IS READ TO THE FAITHFUL per rubric list]",
+      "verses": [
+        {
+          "number": "1",
+          "text": "That which is spoken to the faithful: the hidden things. The hidden things thus shall be spoken: he who was before the world, who is and shall be, who came and suffered and was buried and rose, and loosed the afflictions of death, and rose."
+        },
+        {
+          "number": "2",
+          "text": "He was not only become man, he who is from the Holy Spirit; the flesh of Adam, with his soul, which he did not abandon in death; which by the Holy Spirit"
+        },
+        {
+          "number": "3",
+          "text": "he called Adam, and made him live; who ascended to the heavens, having descended for death; and after the cross, he conquered by it, his bond of death. Because the devil of old had brought us low, therefore by his suffering he showed us the destruction of the devil; he tore his net, and the devil was terrified."
+        },
+        {
+          "number": "4",
+          "text": "The devil, whose face is wholly wrapped in darkness, feared; he saw the Only-begotten, in a body, divinity in Sheol, and was afraid."
+        },
+        {
+          "number": "5",
+          "text": "He who descended from the high heavens, who is not spoken of, and descended, whose thought is not divided, by one counsel, with his Father, he made the heavens; he is the crown of the angels, to the elders, the angels of might, and to the dominions, the spirit who is before the world, his kingdom, the strength of the holy ones, his might; his thought is to the Father, and he is the wisdom of the Father, and he is his power, and he is his right hand."
+        },
+        {
+          "number": "6",
+          "text": "and his counsel, and his thought, as the arm of the Father, while we believe in faith; we say that he is the light, the washing of salvation, the refuge of help; the teacher who stands for us, who rewards us, the foundations of our wall; and he is the shepherd, the gate, the door; the way of life, the healer, the food, the drink, the judge."
+        },
+        {
+          "number": "7",
+          "text": "We believe the suffering of him who cannot suffer, who was born in the flesh, who cannot be born; dead, living; the Son of the Father, who was contained, who cannot be contained; who took away our sins, while in him there is no sin; dead, he lived."
+        },
+        {
+          "number": "8",
+          "text": "And from the heavens, from beside the Father, he came down in his flesh; and by the suffering of his flesh he redeemed us. And he gave us his honoured blood, the spirit of life, and the holiness of the Spirit, and the water, the instrument of our purification, which shines in the hearts of those who fear him; for he is with them for ever, who made us strangers to all the ways of Satan, the pilot of souls, in whom we all trust."
+        },
+        {
+          "number": "9",
+          "text": "This God, who was before the world, with the Father, saw the world perishing in the bond of Satan, while it was perishing, by the power of his wisdom, that the beast might be trampled; he subjected himself to death, while he knew no sin."
+        },
+        {
+          "number": "10",
+          "text": "Wishing to heal mankind, he was conceived in the womb of a virgin; hidden from all the hosts who are in heaven, and from the powers who stand; by their ignorance he was hidden from them."
+        },
+        {
+          "number": "11",
+          "text": "Flesh he put on, corruptible and incorruptible; the flesh of a mortal man he made incorruptible, which in appearance was mortal flesh; the incorruptible appearance which is his was abolished by a corruptible appearance."
+        },
+        {
+          "number": "12",
+          "text": "And the commandment of righteousness by the gospel he gave, who is the caller, that, having learned this, we might live in the kingdom; and by this gospel the bond of Satan was broken, that instead of death we might receive life, and instead of ignorance we might take understanding."
+        },
+        {
+          "number": "13",
+          "text": "This one, having become man, the Son of God, God who was born of mortal man, having slipped into his appearance, took what was first; to be born, he was conceived as man."
+        },
+        {
+          "number": "14",
+          "text": "He who in truth is God, whose knowledge was announced by the prophets of old, and who was preached by the apostles, and was praised by the angels, and was glorified by all; he was crucified for our sake, and by his cross he became our life, and our strength, and our redemption; this is the hidden mystery, unending joy."
+        },
+        {
+          "number": "15",
+          "text": "No desire of man can remove the soul far from God, while it always bears it; this is praise; love does not turn away from God."
+        },
+        {
+          "number": "16",
+          "text": "And by these fleshly lips the word cannot be precise concerning the things which from the beginning were hidden; now they have become a mystery revealed to the believers, not that it may be seen, but that it may be meditated; this is the cross, in which we glorify, that we may exalt him."
+        },
+        {
+          "number": "17",
+          "text": "And by it those who are baptized are perfect believers; they have saved their souls from all that was said, from all that appears but does not exist in truth."
+        },
+        {
+          "number": "18",
+          "text": "You who shall become strong by it, examine yourselves; make deaf your ears, and for the things that appear, make blind your eyes to what is manifest, that you may know the will of Jesus Christ, and all the mysteries of your salvation, O men and women, holy ones who are in glorification in the Lord."
+        },
+        {
+          "number": "19",
+          "text": "Let the inward man hear this: Christ put us under the yoke, he brought us near to his Father; having come, after he had suffered, he descended into Sheol, he who took captive for life the souls of the dead."
+        },
+        {
+          "number": "20",
+          "text": "Death saw him descend clothed in flesh; he misled it, and it likened him to that which it was accustomed to devour; it saw upon him the beauty of his divinity, and cried with a loud voice, saying:"
+        },
+        {
+          "number": "21",
+          "text": "Who is this, to whom a body that belongs to me was given, who would carry me away to destruction? Who is this, who has put on earth, while he is heavenly? Who is this, who was born of a corruptible body, while he is incorruptible? Who is this, who is a stranger to my law? Who is this, who makes captive what is mine? Who is this, who by the power of the flame of fire enters into struggle with death? Who is this, who has vanquished the darkness?"
+        },
+        {
+          "number": "22",
+          "text": "Who is this new glory, by whose appearance I am prevented from doing what I will? Who is this, without sin, who died? Who is this, who by the intensity of his light has blinded the darkness, and has not let me govern my own, but draws toward heaven all the souls that had been given to me?"
+        },
+        {
+          "number": "23",
+          "text": "What is this glory which prevents the bodies from corrupting? Who is this, who cannot be touched? Who is this, whom the glory that cannot be turned aside surrounds? By him I perish, and to do evil to his own I have nothing."
+        },
+        {
+          "number": "24",
+          "text": "This is Jesus Christ, who was crucified, by whom the left became the right, and the lower as the upper, and the last as the first. Having risen from the dead, having trampled Sheol, by his death he destroyed death."
+        },
+        {
+          "number": "25",
+          "text": "And after he rose on the third day, he gave thanks to the Father, saying: The word of God is accomplished[?]. I glorify you, Father, not by these fashioned lips, nor by this fleshly tongue, by which truth and falsehood go forth, nor by this speech, by which the work of bodily artifices is done, but by this Word."
+        },
+        {
+          "number": "26",
+          "text": "I glorify you, King, by this Word, who in you is known to all, and who is unknowable, and does not come into bodily beings, and does not pass by fleshly ears, and does not exist in this world, and is not left upon the earth; but, I say, by this Word, who is spirit above us, whom the Father employs for you alone."
+        },
+        {
+          "number": "27",
+          "text": "You whom the Father loves, you whom he praises, you in whom is the dwelling of all the perfect holy ones, you they call friend, you the Father, you the steward, you the help. God of all, for to you is all, and all is in you; that which is, is for you; there is no other thing that is not of you, you who exist to yourself, alone, for ever and ever. Amen."
+        },
+        {
+          "number": "28",
+          "text": "Let the shepherd therefore know the spirits of mystery of all, after he has prayed to the Father, that you may know and that you may see: I shall ascend, said Jesus Christ. For this reason, therefore, it is fitting that the shepherd say the exposition of the hidden things, that you may know with whom you are in communion in the holy mysteries, and of whom you make solemn mention."
+        },
+        {
+          "number": "29",
+          "text": "And let him speak again, saying: As for us, my brethren, it is in him that we take refuge; he alone, whose gift we have learned, let us take it. He who spoke, to give us that which eye does not see and ear does not hear, and that which was not imagined by the understanding of men, and that which God has prepared for those who love him."
+        },
+        {
+          "number": "30",
+          "text": "As Moses says, and likewise the other prophets: trusting in him, let us give him glory; to whom be glory and power, for ever and ever. Amen."
+        },
+        {
+          "number": "31",
+          "text": "And after the teaching of the hidden things to the people by the priests, the thanksgiving is offered; and again the hidden things which are spoken are for those who are in the church of Christians, on the Sabbath of the Christians, on Epiphany and on the feast of Thursday."
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "label": "Chapter 23",
+      "section": "CONCERNING THE APPOINTMENT OF A PRIEST",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A priest, then, shall be appointed while he is heard; and all the people shall be as he has spoken before; wise in the books, humble, who does not love gold, who labours much in ministry to the sick, who is received without reproach; for the death which was, as a father, and to the poor he ministers, who is not far from the house of Christians."
+        },
+        {
+          "number": "2",
+          "text": "Christians: who is in all fear of God, who is gentle and merciful; in all, then, a perfect man shall be, ready, revealed, as the grace of healing rises. And the order for a priest shall be thus: after he has been named, he who is appointed, the bishop shall lay his hand upon his head; and the priests, then, shall touch him, the bishop shall pray and say thus:"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "label": "Chapter 24",
+      "section": "PRAYER OF THE APPOINTMENT OF A PRIEST",
+      "verses": [
+        {
+          "number": "1",
+          "text": "O God, Father of our Lord Jesus Christ, who is not spoken of, the light which has no end and no limit, O Lord, who appointed all in the order; and in the counsel of your thought to all who believe in you, who do, hear me, O Lord, and look upon this your servant; and give him a portion, the spirit of grace and counsel and strength; give the Holy Spirit, which does not pass away and does not rise,"
+        },
+        {
+          "number": "2",
+          "text": "that he may be a lover of faith, a helper with you; and as he is received and shepherds your people, being diligent in fear and in purity of heart, which is holy, and wisdom, and the word of your Holy Spirit; in your goodness, O Lord, as you have desired from your people, let him be a helper, as you have commanded; who commanded Moses, who asked for elders, and you gave them the spirit of your grace upon your children."
+        },
+        {
+          "number": "3",
+          "text": "Now, O Lord, give to this one who does not pass away, the spirit which you gave through those who are in the faith, taught; and to the elders also, in their teaching, their faith in purity; give him, O Lord, wisdom of your hidden things, and he shall shepherd your people in righteousness of heart, and a righteous praise, giving thanks in the work of the psalm, always, by night and by day, as is yours, O Lord, while he is cleansed in joy and"
+        },
+        {
+          "number": "4",
+          "text": "in peace and in patience; he shall be a vessel, a chosen one, and in the house he shall be borne, with your only Son Jesus Christ, to whom with you is glory and dominion, for ever and ever. Amen. And the people shall say: Amen. And the priests shall kiss him, and our people in the kiss of holiness, all of them."
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "label": "Chapter 25",
+      "section": "CONCERNING A PRIEST, HOW HE SHALL DEVOTE HIMSELF TO THE ALTAR AND PRAYERS",
+      "verses": [
+        {
+          "number": "1",
+          "text": "He shall devote himself to the altar and prayers: after a priest has been appointed, then he shall devote himself to the altar in silence, always, in prayer, while he works and honours, and in the house of the sanctuary, which is in the house of Christians, he shall rest alone, while he asks for the hours for prayer, and sits while he thinks; his food shall be a fast of one year, that he may be perfect; let his thought be according to his strength, while in all his soul he is not lifted up with pride."
+        },
+        {
+          "number": "2",
+          "text": "The priest shall work; if there be a bishop, if he is revealed, the speech shall be spoken, and he shall be silent; and the work which is his, let him think."
+        },
+        {
+          "number": "3",
+          "text": "And in our houses, the speech which is fitting shall be spoken; and if there be asking of God, that he may heal, and for those who are revealed, the speech shall be spoken, and he shall carry him who is slain, and shall pray for all the people."
+        },
+        {
+          "number": "4",
+          "text": "The priest, and if there be a bishop, the bishop's portion, and the rest which is his; for God knows him, by what he knows; and if there be a portion and the rest, if he is revealed, from another he shall rise, and he shall be crowned, when he has given what is fitting, alone he shall rise, and he shall not take excess. The priest shall be revealed always, in might, in faith, which does not waver, for as this"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "label": "Chapter 26",
+      "section": "CONCERNING THE ORDER OF A PRIEST",
+      "verses": [
+        {
+          "number": "1",
+          "text": "...God wills and tries the heart and the kidneys, that thorns grow not within thee."
+        },
+        {
+          "number": "2",
+          "text": "And do not forget the stranger from the grace of God...[?]...[?], and do not leave it to the tares, that they grow."
+        },
+        {
+          "number": "3",
+          "text": "But...[?] the sun...[?], for it is fitting for the fire. Thy light shall not be hidden by darkness."
+        },
+        {
+          "number": "4",
+          "text": "Teach, O priest, all the faithful continually, while day and night thou finishest thy course, for the children of light walk not in darkness."
+        },
+        {
+          "number": "5",
+          "text": "The teaching of a priest shall be with wisdom, with fear and with trembling...[?]."
+        },
+        {
+          "number": "6",
+          "text": "And likewise a bishop, in our teaching, shall not multiply speech, but those who hear him and those who can strengthen, and it is fitting."
+        },
+        {
+          "number": "7",
+          "text": "A priest who teacheth shall be remembered, for in the day of God the word shall be examined, that, as he heard, he shall rebuke the people, but not...[?]."
+        },
+        {
+          "number": "8",
+          "text": "If there is none who heareth him, he standeth before his Father alone, dwelling concerning what he taught; thus teach, that the order perish not."
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "label": "Chapter 27",
+      "section": "CONCERNING THOSE WHO HEAR AND ARE DILIGENT",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And they shall be diligent concerning those who hear; they shall pray, that God give wisdom and a spirit of knowledge and righteousness."
+        },
+        {
+          "number": "2",
+          "text": "And he shall not cast away, as he found, according to nature before...[?]; but he shall try those who are fitting for them, but those who hear and are diligent."
+        },
+        {
+          "number": "3",
+          "text": "...[?] it shall be reckoned upon them, a word heard by them; and as for those who are destroyed, they heard not, and...[?]."
+        },
+        {
+          "number": "4",
+          "text": "And they shall rebuke them for their sins; to the dogs the holy thing shall not be given; those who hear in word and do not do the good work shall know their signs."
+        },
+        {
+          "number": "5",
+          "text": "And in all things a bishop, reading...[?], shall be kept, that for those who do the teaching and the good...[?]...they shall...[?] them."
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "label": "Chapter 28",
+      "section": "AND CONCERNING THOSE WHO PERISH, THEIR SIGNS",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Thus: in the spirit they are tried in grief and in weeping; be diligent in silence, patience; do not shake the head which is in suffering."
+        },
+        {
+          "number": "2",
+          "text": "Weeping and...[?], in watchfulness, in purity of body, in prayer continually, the teaching of faith, humility, love of the brethren, suffering and labour, love of the stranger."
+        },
+        {
+          "number": "3",
+          "text": "Obedience...[?] in all things, light. And as for those who do not do the fruit of life, their signs are thus: sloth,...[?], murmuring, anger,...[?]."
+        },
+        {
+          "number": "4",
+          "text": "Desire of food, corruption, death, unbelief, vain laughter, sloth,...[?],...[?] singing, greed, love of gain, love of gold, jealousy."
+        },
+        {
+          "number": "5",
+          "text": "drunkenness, pride, speech, love of glory, for all is darkness; as he seeketh, it shall be known to the Father; they are fitting for them in the matter."
+        },
+        {
+          "number": "6",
+          "text": "And as for those who do not hear, do not fast for them; and as for those who sow in the earth which does not sprout, suffering shall seek them upon their own heads."
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "label": "Chapter 29",
+      "section": "CONCERNING THAT A PRIEST OUGHT TO GO ABOUT TO THE SICK",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A priest ought to go about to the sick; he ought to go about in the houses of the sick with the deacons, and they shall visit the sick."
+        },
+        {
+          "number": "2",
+          "text": "That which is fitting he shall consider, their need, abundantly for the faithful; there is none who is sick and poor but from the church they shall be nourished, that there be none in servitude."
+        },
+        {
+          "number": "3",
+          "text": "They shall bring offerings into the joy of their Lord. New Christians shall be strengthened by the prophets and by the word of the Gospel and by the words of the apostles; the teaching they shall not err in, for he is the seed of the angels."
+        },
+        {
+          "number": "4",
+          "text": "...who teacheth them this, they shall know that the angels...[?]...[?] shall not...[?] them."
+        },
+        {
+          "number": "5",
+          "text": "Let a priest fast, then, and if he is tested let him take wine from the holy cup. What...[?] to him, as that which was given for healing, let him drink."
+        },
+        {
+          "number": "6",
+          "text": "It shall not be for suffering, and in his suffering let him not...[?]...[?]. And for his work he shall consider; in every likeness he shall be for the faithful."
+        },
+        {
+          "number": "7",
+          "text": "Priests shall not be far from the work of the holy thing; a priest shall sanctify and give thanks, as thou, O bishop."
+        },
+        {
+          "number": "8",
+          "text": "In his place always, in the church, they shall speak one by one in its season; they shall speak thus, saying, His grace be with you all in God."
+        },
+        {
+          "number": "9",
+          "text": "And the people shall say, And with thy spirit. The priest shall say, Let us give thanks to God. The people shall say, It is right and fitting."
+        },
+        {
+          "number": "10",
+          "text": "To thee, to the Father who cannot be corrupted, the Saviour of our souls, and the foundation of wisdom, the keeper of our hearts, who within our eyes hast enlightened us, and we have passed by darkness."
+        },
+        {
+          "number": "11",
+          "text": "By thy knowledge thou hast overshadowed us, thou who wast given for corruption, who was slain by death, thou didst save us by the cross for thy Only-begotten, and didst revive us by that which cannot be corrupted, the errors by the dew of thy commandment, and by the death of thy Son thou didst save thy people, and what was cast away thou didst seek."
+        },
+        {
+          "number": "12",
+          "text": "And concerning this we thy servants praise thee, O Lord. And the people shall say, We praise thee."
+        },
+        {
+          "number": "13",
+          "text": "The priest shall say, We glorify thee, O Lord, whom they praise always in the place of song, the chiefs of the angels in Jerusalem, without ceasing, praise and thanksgiving which thou hast purified."
+        },
+        {
+          "number": "14",
+          "text": "With songs they praise thee, O Lord, who didst send a messenger who is not a word, who is not wisdom, and thy visitor who was with thee from before the world, who art not made, the word manifested in the flesh for salvation,...[?], and thy Son, and thy beloved Jesus Christ, who freed us from error and sin."
+        },
+        {
+          "number": "15",
+          "text": "And concerning this we thy servants glorify thee. And the people shall say, We glorify thee, O Lord."
+        },
+        {
+          "number": "16",
+          "text": "The priest shall say, To thee, from our heart, and prayer...[?], and give life, O Lord, visitor of souls,...[?] the Holy Spirit...[?]."
+        },
+        {
+          "number": "17",
+          "text": "For those who are...[?] in pain, for those who are in...[?], and for the afflicted, salvation, for the hungry who pray, and vengeance for the oppressors."
+        },
+        {
+          "number": "18",
+          "text": "Friend of the faithful,...[?] for the righteous, and a dwelling for the pure, and for those who in righteousness are called from the world, for...[?], and...[?] of death...[?] guide...[?] for the church, a resting-place in the place of faith,...[?] of the Holy Spirit...[?], and...[?] for him while we glorify thee."
+        },
+        {
+          "number": "19",
+          "text": "And we...[?] in our hearts, we liken the likeness of thy kingdom, in thy...[?], and concerning thy beloved Son Jesus Christ; to him be glory with thee and...[?] for ever and ever. Amen."
+        },
+        {
+          "number": "20",
+          "text": "And from the prophets, by...[?] their...[?], they shall take...[?] at night, as prayer; and others shall be mocked by the people."
+        },
+        {
+          "number": "21",
+          "text": "They shall praise, for in that day the rising of the Lord...[?], glory...[?] light...[?] before him God goeth...[?],...[?] for ever, that he dwell where he is."
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "label": "Chapter 30",
+      "section": "CONCERNING THE APPOINTMENT OF A DEACON",
+      "verses": [
+        {
+          "number": "1",
+          "text": "He who is appointed deacon shall be appointed as was spoken before, who is chosen, pure, and who is not for others and is not a liar."
+        },
+        {
+          "number": "2",
+          "text": "Who hath taken one wife, taught with all the faithful. Who is not joined to the works of this world, and who does not multiply possessions and work."
+        },
+        {
+          "number": "3",
+          "text": "And if he hath children, and if there is in him a wife and children, swiftly he shall teach them good and pure work, that they minister for the church, and for hymnody he shall think for them."
+        },
+        {
+          "number": "4",
+          "text": "Let the church be...[?] in them, and they themselves shall be ready for the law and for...[?]."
+        },
+        {
+          "number": "5",
+          "text": "And as for a deacon, he is for the church a ministry, and his ministry for a deacon is thus: first, from the word of the bishop he shall be commanded; and he shall not...[?] the Gospel to do, while he does not...[?]."
+        },
+        {
+          "number": "6",
+          "text": "And for all the church with...[?] he shall be for the fathers[?]."
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "label": "Chapter 31",
+      "section": "CONCERNING A DEACON: HE SHALL MINISTER AND RECEIVE THE STRANGER",
+      "verses": [
+        {
+          "number": "1",
+          "text": "He shall minister and receive the stranger. A deacon shall keep the widows, shall stand for the orphans, shall be as a father."
+        },
+        {
+          "number": "2",
+          "text": "In the houses he shall go about, that if there is affliction in...[?] and if also in...[?]. And the houses of the new Christians also, going, that he strengthen those who doubt, and those also who do not know he shall teach them, and those also who have died he shall gather them."
+        },
+        {
+          "number": "3",
+          "text": "While they wrap them for burial; a stranger who passeth from land to land, he shall guide."
+        },
+        {
+          "number": "4",
+          "text": "For those who wait and seek help they shall tell the bishop and the church. And always, but he shall not...[?] on the sabbath of the Christians; he shall remember, that he may know."
+        },
+        {
+          "number": "5",
+          "text": "And he shall be watchful for the time of prayer, and while he goes about in the church he shall be...[?], that he may see if there is one who stands in the church in...[?] and...[?], and all that he saw and heard he shall rebuke."
+        },
+        {
+          "number": "6",
+          "text": "And for what is fitting outside he shall rebuke them, that they fear. And if he repents, he shall beseech for him."
+        },
+        {
+          "number": "7",
+          "text": "And if there is one who does not submit and remains in his sin, he shall go; they shall tell the bishop, and he shall stand seven days, and after this he shall fast, that Satan do not call him."
+        },
+        {
+          "number": "8",
+          "text": "And if also he does not repent of his work, he shall be cut off until he repents in purity; alone he shall come and submit."
+        },
+        {
+          "number": "9",
+          "text": "And as for a deacon, whether in a city or whether on the shore of the sea, he shall go about, who is honoured in the land...[?], that he wrap their bodies for burial."
+        },
+        {
+          "number": "10",
+          "text": "Likewise then in the congregation, and the stranger also he shall seek; and the sick also, and the cast-out and the...[?], and if it is not what he saw, they shall tell the church, that what is fitting, for each one, he think for their help."
+        },
+        {
+          "number": "11",
+          "text": "His blessing: and the sick, he ought to wash them, that he lighten them from affliction; and to each one from the church their help shall be given."
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "label": "Chapter 32",
+      "section": "CONCERNING THE ORDER OF THE OFFERING",
+      "verses": [
+        {
+          "number": "paragraph",
+          "text": "No separate rubric for this chapter stands in the Ge'ez witnesses used for this translation; what belongs to it is written without a new heading inside chapter 31, and the next rubric is chapter 33. The number is kept, empty, so that the sixty chapters of the Ge'ez form stay true and nothing is invented to fill it.",
+          "editorial": true
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "label": "Chapter 33",
+      "section": "CONCERNING THE MEASURE THAT IS FITTING: PRIESTS AND DEACONS AND SUBDEACONS WHO STAND FOR THE CHURCH",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Priests, twelve; and deacons, seven; and subdeacons, fourteen; widows who sit before, thirteen."
+        },
+        {
+          "number": "2",
+          "text": "From the deacons, a hundred: one ready shall be a guide, who thus shall minister for the stranger; the church he shall minister, and pure upon his shoulder shall be."
+        },
+        {
+          "number": "3",
+          "text": "They shall be as thou, an eye in it for the church, which in fear...[?] and their likeness for the people in the congregation, while they...[?] thus."
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "label": "Chapter 34",
+      "section": "CONCERNING THE ORDER OF THE HYMNODY OF THE CHURCH",
+      "verses": [
+        {
+          "number": "1",
+          "text": "...the church, let us stand, each in our knowledge, our place; the new Christians shall...[?] the hand in their midst...[?]"
+        },
+        {
+          "number": "2",
+          "text": "...she shall be found in...[?] and if she is shaken. Lift up your eyes, your heart; the angels shall visit."
+        },
+        {
+          "number": "3",
+          "text": "The vision of him who does not believe shall be sought in hidden thought; we ask. Let there not be among us a fornicator; let there not be a vengeful one in evil and in deceit; there is none who...[?] shall be chastised."
+        },
+        {
+          "number": "4",
+          "text": "The vision, as children of light, let us draw near to beseech our Lord and our Saviour Jesus Christ. And whether a priest, and whether a deacon, they shall...[?] them."
+        },
+        {
+          "number": "5",
+          "text": "The people shall pray while they bow. And then the deacon shall say thus: Concerning the holy heavenly peace, let us beseech, that God grant us peace in his mercy."
+        },
+        {
+          "number": "6",
+          "text": "Concerning faith, let us beseech, that God until the end give us his faith; in purity let us keep it."
+        },
+        {
+          "number": "7",
+          "text": "Concerning our congregation, let us beseech, that God until the end in the communion of the Holy Spirit keep us."
+        },
+        {
+          "number": "8",
+          "text": "Concerning patience of soul, let us beseech, that God in all our affliction the end of patience grant us."
+        },
+        {
+          "number": "9",
+          "text": "Concerning the apostles, let us beseech, that God give us to please them, as they pleased, and their portions share with us."
+        },
+        {
+          "number": "10",
+          "text": "Concerning the holy prophets, let us beseech, that God with them count us; concerning the holy martyrs, let us beseech, that God give us to finish it in grace."
+        },
+        {
+          "number": "11",
+          "text": "Concerning the bishop, let us beseech, that God keep him...[?], in our heart straighten the word of faith in purity which is without blemish, standing in the church."
+        },
+        {
+          "number": "12",
+          "text": "Concerning the priests, let us beseech, that God shall not withhold from them a spirit of priesthood and...[?] and fear of God, until the end grant them, and their prayer be received."
+        },
+        {
+          "number": "13",
+          "text": "Concerning the deacons, let us beseech, that God give them a perfect guide, and in holiness they stand, and their labour and their love he remember."
+        },
+        {
+          "number": "14",
+          "text": "Concerning the widows, let us beseech, that God in their prayer hear; and abundantly grace of the Spirit grant for their hearts, and they be received."
+        },
+        {
+          "number": "15",
+          "text": "Concerning the subdeacons and the women deaconesses, let us beseech, that God give them...[?] faith, they finish."
+        },
+        {
+          "number": "16",
+          "text": "Concerning the virgins, let us beseech, that God give them a crown of virginity, and they be for God, and children...[?]...their labour."
+        },
+        {
+          "number": "17",
+          "text": "Concerning the congregation of the faithful, let us beseech, that God give them their reward, patience they take."
+        },
+        {
+          "number": "18",
+          "text": "Concerning the lay faithful, let us beseech, that God give them perfect faith, they keep it."
+        },
+        {
+          "number": "19",
+          "text": "Concerning the new Christians, let us beseech, that God give them a portion of...[?], in the...[?] of holiness...[?] them."
+        },
+        {
+          "number": "20",
+          "text": "Concerning the king, let us beseech, that God in this peace grant him."
+        },
+        {
+          "number": "21",
+          "text": "Concerning the magistrates and those in authority, let us beseech, that God give them wisdom and his fear."
+        },
+        {
+          "number": "22",
+          "text": "Concerning all the world, let us beseech, that God go before in thought, and for each one who is pure."
+        },
+        {
+          "number": "23",
+          "text": "Concerning those who travel by sea and by land, let us beseech, that God guide them by the right hand of power"
+        },
+        {
+          "number": "24",
+          "text": "...mercy he shall show them. Concerning the exiles, let us beseech, that God give them patience and good teaching, and grant them their labour complete."
+        },
+        {
+          "number": "25",
+          "text": "Concerning those who slept from the church, let us beseech, that God grant them a place of rest."
+        },
+        {
+          "number": "26",
+          "text": "Concerning the sick, let us beseech, that God swiftly heal them, and send mercy and compassion upon them."
+        },
+        {
+          "number": "27",
+          "text": "Concerning our brethren who sinned against us, let us beseech, that God do not avenge them, and good...[?] give them, from...[?]."
+        },
+        {
+          "number": "28",
+          "text": "Concerning the rains, let us beseech, that God send rain where a place is in need."
+        },
+        {
+          "number": "29",
+          "text": "Concerning the fruit of the earth, let us beseech, that God give fruit to the earth, for seed and for harvest."
+        },
+        {
+          "number": "30",
+          "text": "And all of us, in prayer let us ask, and let us beseech in the Spirit he share with us, and grant us, let us draw near and ask God, our prayer shall be received."
+        },
+        {
+          "number": "31",
+          "text": "And after this the deacon shall...[?] the bishop; by his hand he shall be...[?]. And the deacon shall say, Let us arise in the Holy Spirit, that for the church we pray in his grace."
+        },
+        {
+          "number": "32",
+          "text": "In his grace let us glory in his name, and we be built in the foundation of the apostles. Let us draw near and ask God, that our prayer shall be received."
+        },
+        {
+          "number": "33",
+          "text": "[rubric faint] And then the bishop shall say, He shall finish the prayer, and the people shall say, Amen."
+        },
+        {
+          "number": "34",
+          "text": "Thus also a deacon, that in fear and in desire he look concerning the order of the Spirit, perfect life shall be."
+        },
+        {
+          "number": "35",
+          "text": "For those who enter the sanctuary, they shall examine and inquire who they are, whether sheep or wolves, and inquiry for what is fitting...[?]...that...[?] in the...[?] of the church, sin upon the head shall not be."
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "label": "Chapter 35",
+      "section": "CONCERNING THE APPOINTMENT OF A DEACON",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If there is one who afterwards came, glory of the morning afterwards, before finishing what was outside, let him stand; a deacon shall not bring him in."
+        },
+        {
+          "number": "2",
+          "text": "A likeness is this, which is in the last day, as by the voice of a wife there shall not be sloth for those who are fitting, and he came and found...[?], concerning that which we put first...[?]."
+        },
+        {
+          "number": "3",
+          "text": "And after gathering the holy thing, a believer shall enter, and if also a believing woman, and the deacon shall say, And if not, concerning the thanksgiving let us beseech, that God in the book of life write us, and the God who is in the world remember us in the rank of the saints, in his light."
+        },
+        {
+          "number": "4",
+          "text": "Concerning those who afterwards are not, let us beseech, that God...[?] and make them diligent, turn from them the bond of this world, and give work of love in hope."
+        },
+        {
+          "number": "5",
+          "text": "And again the...[?] deaconesses...[?] and...[?] them, that they say thus: a deacon...[?] in prayer shall be strengthened, and bonds of love...[?], and what was...[?] and afterwards shall be reproved."
+        },
+        {
+          "number": "6",
+          "text": "And if in evil thou art...[?] in...[?] a deacon for...[?], for...[?], and...[?]."
+        },
+        {
+          "number": "7",
+          "text": "...[?], as in...[?],...[?], and if a believer...[?] in...[?], and repentance...[?] a deacon...[?], and if also a new Christian...[?]"
+        },
+        {
+          "number": "8",
+          "text": "...and he repented, shall be baptized and gathered. If there is a deacon, he shall tell the priests; and if not, to the bishop, that he be counselled and know the teaching."
+        },
+        {
+          "number": "9",
+          "text": "A guide among the stranger, wise, who can do ministry; and he shall finish...[?] in prayer, ready, a deacon watchful for ministry and for good teaching."
+        },
+        {
+          "number": "10",
+          "text": "[rubric faint: concerning the appointment of a deacon] For love and...[?] before his eyes, the fear of God, who thus in light is named. The order for a deacon is thus: let the bishop alone lay his hand upon him, for he was not appointed for the priests, except for hymnody, a ministry for the bishop and for the church."
+        },
+        {
+          "number": "11",
+          "text": "Concerning the appointment of a deacon, the bishop shall say thus: O God, who didst create all things and by thy word didst adorn the world in rest, and in a deacon thou didst minister to us, in thy prophets, life which is in the world, enlightened above us, knowledge of God, great counsel, and for all work, Father, for our Lord Jesus Christ, Lord of light, who didst send thy beloved, who...[?]."
+        },
+        {
+          "number": "12",
+          "text": "And thou didst reveal thy wisdom, thy beloved Son Jesus Christ, Lord of lights; and ruler of rulers, Lord of lords and God of gods, give a spirit of grace and strength upon this thy servant, that thou give him, as is fitting, strength and power."
+        },
+        {
+          "number": "13",
+          "text": "...[?] Lord,...[?], and love without death, and love of good; love...[?]...[?] that he be for the Holy Spirit. Enlighten him, O Lord, whom thou pleasedst shall minister for the church; he shall draw near in the sanctuary of thy holiness, which for him...[?] the chief of the priests, who is without...[?] purity."
+        },
+        {
+          "number": "14",
+          "text": "Right in heart, thought of ministry great in degree; share thy will, O Lord, while he praiseth with thy Son Jesus Christ our Lord; to thee be glory and might for ever and ever."
+        },
+        {
+          "number": "15",
+          "text": "And the people shall say, Amen. And if he heareth and believeth, in the sanctuary...[?], in affliction, as thou hearest God, his hand upon him he shall not lay, authority of holiness, for the priests are judged, they believe God in...[?]."
+        },
+        {
+          "number": "16",
+          "text": "And if also the bishop appointeth, authority of the hand he shall take, for a priest...[?], for teaching he shall give thanks, while he layeth his hand upon the rebel."
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "label": "Chapter 36",
+      "section": "CONCERNING A WIDOW WHO SITS FOR THE MINISTRY, CHOSEN",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A chosen widow who sits for the ministry shall be appointed, if she has long remained without a husband; and if they compelled her...[?] and she did not desire houses for the sake of the faith; and not one who has merely been counselled, but let her be tested over time, if she is in the fear of God in holiness; if she has children,...[?] them in holiness,"
+        },
+        {
+          "number": "2",
+          "text": "and she did not teach them the wisdom of this world; and if she kept them in the holy law for the church and in their order."
+        },
+        {
+          "number": "3",
+          "text": "And if she receives a stranger, and if she is ready for prayer, and has lived in humility, and if she receives the afflicted with a good soul,"
+        },
+        {
+          "number": "4",
+          "text": "and if she is made known to the saints concerning her, and if she does not...[?] the saints, and if she has ministered in all her service, and she can bear a burden,"
+        },
+        {
+          "number": "5",
+          "text": "and she is appointed and prays, and always completes everything, that there be watchfulness of her eyes and her heart open; and always in all...[?] and in meekness she is trusted, while there is nothing she seeks from this world;"
+        },
+        {
+          "number": "6",
+          "text": "but the cross: she shall kill all evil; night and day she is joined to the altar in everything, that she may be with the kingdom, apart from hidden thought;"
+        },
+        {
+          "number": "7",
+          "text": "she serves in secret...[?], and if not, there is another, as a soul...[?] among them;"
+        },
+        {
+          "number": "8",
+          "text": "she shall then be a prayer to God, that she may be visited by the Holy Spirit who appears to her, with fear and...[?] she shall minister to afflicted women and visit them; for those who do not know, the perfect teaching shall be their instruction, and for the deaconesses, humility; thou art...[?] to those who enter,"
+        },
+        {
+          "number": "9",
+          "text": "tell how...[?] and patience; teach those who hear, knowing a sign...[?]; and to those who...[?] after a third rebuke, do not speak; and to those who love virginity,"
+        },
+        {
+          "number": "10",
+          "text": "and they shall cleanse their heads...[?] them; and all who are in stumbling-blocks she shall rebuke in silence and in...[?], with all peace she shall be for the prophets;"
+        },
+        {
+          "number": "11",
+          "text": "alone she shall...[?]; and if she is not such, a priest shall arise with her, and if not, she shall report to the bishop; and in the church she shall be silent, and in prayer she shall endure; she shall visit the sick; on the sabbath of the Christians she shall arise with two deacons, and for the sick, if she has of her goods, she shall give, and this she shall do for the poor, and if she has not, she shall be helped from the church."
+        },
+        {
+          "number": "12",
+          "text": "And there is none of this world who does...[?]; her work and her deeds shall be of the Spirit: hymnody and prayer and fasting; and she shall endure then, and shall not think a...[?] thought, nor seek deep things which God gave; and she shall receive...[?], and shall not...[?] for the church; they shall deliver her...[?],"
+        },
+        {
+          "number": "13",
+          "text": "as in the church...[?] shall be for the hymnody of the priests, righteous, and...[?] to God shall be, and...[?] a pillar of fire, an altar, shall be prayer; and good ministry from the chiefs of the angels shall be praised; and for...[?] and gluttons and drunkards and prophets and...[?],"
+        },
+        {
+          "number": "14",
+          "text": "evil words of...[?]...[?] shall be: souls who stand before the Father in light shall...[?] in darkness they shall dwell, for their deeds, which appear to the Most High, shall draw them to the depth of perdition, as after they have perished from this world, so shall their deeds be, and they shall not bring them in; they shall...[?];"
+        },
+        {
+          "number": "15",
+          "text": "as for every soul there is a likeness of standing before God from the creation of the world."
+        },
+        {
+          "number": "16",
+          "text": "Therefore...[?] thou who canst...[?] to the holy...[?] of the saints: the twelve chiefs who praise my Father who is in heaven, who receive the prayer of all righteous souls and bring it before the Most High, as a fragrance...[?] shall be their appointment; as she goes...[?] under the altar she shall bow her head; the bishop shall say alone, in silence, as the priests hear thus."
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "label": "Chapter 37",
+      "section": "PRAYER FOR THE WIDOW WHO IS APPOINTED TO THE MINISTRY",
+      "verses": [
+        {
+          "number": "1",
+          "text": "God, the holy Son, and...[?] — he sees the weak and the strong,...[?] the honoured, and...[?]."
+        },
+        {
+          "number": "2",
+          "text": "Give strength, O Lord, to this thy maidservant, and strengthen her in thy righteousness, as she does thy commandment; thy holiness shall be a vessel of glory, and she shall be praised in the day which thou gavest her; she shall praise thee, O Lord."
+        },
+        {
+          "number": "3",
+          "text": "And give strength, that in thy will she do the teaching which thou didst ordain; in...[?] give, O Lord, to thy maidservant a spirit of meekness."
+        },
+        {
+          "number": "4",
+          "text": "Strength and patience and...[?], that in joy she shall not speak; bearing, for toil she shall...[?], O Lord, God who knowest my weakness."
+        },
+        {
+          "number": "5",
+          "text": "Direct her to the praise of thy house, for...[?] and for an example and good power; holy, make wise and give understanding, O Lord, for to thee, O Lord, blessed is thy kingdom; and glory to the Father and the Son and the Holy Spirit, now and always and for ever and ever. Amen. And amen, let it be, let it be."
+        },
+        {
+          "number": "6",
+          "text": "...[?] she shall not...[?], but she shall be alone concerning prayer, the foundation of holiness and life; but thus a widow who, as I said, is alone — another...[?] except God of gods, Father of heaven; at dawn she ought to praise alone in the deep night."
+        },
+        {
+          "number": "7",
+          "text": "And if there is upon her...[?] before the church, to sit; and to the altar she shall not draw near — and not because she is...[?], but for the honour of the altar; and after this, fasting and washing, she shall prepare herself; and on the day of Pentecost she shall not fast, and to the poor she shall give from...[?], and she shall wash herself."
+        },
+        {
+          "number": "8",
+          "text": "And thus she shall draw near when she praises; and if not, she shall sanctify, if in her there are as it were souls of good virgins, that they answer her, Amen. And if she has no...[?] alone in her church and in her house, and especially in the middle of the night and at dawn, she ought to...[?] on the sabbath and on the sabbath of the Christians, whether at...[?] or at Epiphany or at the feast of fifty, and on the remaining days,...[?] of humility and psalms, hymns, teaching; and thus she shall fast, and he shall sanctify her above, and he shall forgive all who formerly did sin in their ignorance."
+        },
+        {
+          "number": "9",
+          "text": "And my heavenly Father shall strengthen us and make our face shine as the face of his saints, and he shall shine in his glory on the day of...[?]; and while she praises thus, she shall speak in knowledge."
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "label": "Chapter 38",
+      "section": "THUS SHALL A WIDOW PRAY",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Holy, holy, who is not spoken, whose dwelling is in light; God of Abraham and Isaac and Jacob, who art God of Henoch and of Noah and of...[?] and of Elias and of Elisaeus and of Moses and of Isaiah and of the other prophets who in righteousness preached thy name; their God, God of the apostles,...[?] for all in thy good pleasure; and those who trust in thee shall rely on thee. Blessed art thou; my belly praises thee, and the strength of my spirit; and my heart praises thee, bowing to thy power; always all my soul praises thee, O Lord."
+        },
+        {
+          "number": "2",
+          "text": "For I have desired thee, O Lord, God of...[?];...[?] help me, and always...[?]; and for the proud,...[?]. Receive me, O Lord, as thine own: thou hast made me thy maidservant, whose name is great; thou hast...[?] me, that I be named a Christian woman, whom thou freedst from servitude, that she be not subject to thee."
+        },
+        {
+          "number": "3",
+          "text": "God for ever, power who...[?] all, give without judgment that I praise thee. I praise thee, O Lord my God, healer of my heart until its end, Father of Christ our God. Give that my work be perfect in the Holy Spirit, my labour for the...[?] of the church. Son and Word and Counsel of the Father, Christ, who came for the kinship of man, and suffered and was buried and rose."
+        },
+        {
+          "number": "4",
+          "text": "And then, sent again, she praises thee: appear and see, O Lord; and make straight our counsel in perfect faith and in the renewal of the Holy Spirit; and thy name shall be praised over us, for in the Father and in thee and in the Holy Spirit is our hope for ever and ever. Amen."
+        },
+        {
+          "number": "5",
+          "text": "Amen. And the praise of the morning thus she shall say to thee, who art for ever, God, guide of our soul, and maker of light, treasury of life which is in praise, and in the prayer of the saints he rests."
+        },
+        {
+          "number": "6",
+          "text": "Lover of man and merciful and...[?] king, who cares for all: my God, my spirit praises thee, which is thine; always she sends forth the word. And thy maidservant, O Lord, while she asks thee: give that she complete the work; give, O Lord, a spirit of counsel and fear of God, right knowledge. I praise thee, O Lord, who hast...[?] me from my humiliation: all sloth and jealousy of wrath and...[?] and evil habit thou hast turned...[?] my mind, that to thee alone it shall bow; to God who...[?] thy holy church with...[?] hymn."
+        },
+        {
+          "number": "7",
+          "text": "And thou hast driven from thy maidservant all...[?] and fear and...[?] and weeping; they shall be strengthened in wisdom, all who bow to thee. I praise thee, my God, who hast made the light of knowledge shine in thy only Son Jesus Christ, in whom to thee is glory and might for ever and ever. Amen."
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "label": "Chapter 39",
+      "section": "CONCERNING A SUBDEACON, HOW HE SHALL BE APPOINTED",
+      "verses": [
+        {
+          "number": "1",
+          "text": "How he shall be appointed is thus: a subdeacon shall be appointed, fearing God; thus the bishop shall say on the day of the sabbath of the Christians, while all the people hear: Thou...[?], serve thou, and look to the fear of God, and submit to the gospel in right teaching; keep purity which is without blemish of flesh, keep humility and look to prayer and fasting, and do not be negligent, that God may grant thee the greater rank of priesthood, and they shall say, Let it be, let it be."
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "label": "Chapter 40",
+      "section": "CONCERNING THE READER WHO IS APPOINTED",
+      "verses": [
+        {
+          "number": "1",
+          "text": "He who is appointed reader shall be appointed pure and understanding and wise, knowing much teaching; taught and remembering and...[?], who keeps his head, that he may obtain the greater rank in his...[?]."
+        },
+        {
+          "number": "2",
+          "text": "Then the bishop shall give him the book before all the people on the day of the sabbath, and the bishop shall not lay his hand upon him, but the bishop shall call him and say,...[?], Christ has called thee; be a minister of his words."
+        },
+        {
+          "number": "3",
+          "text": "Be diligent then, that there be justice for the canon and for the greater rank, and for our Lord Jesus Christ, as he who was in his dwelling before the world...[?], and the priests shall say, Amen; let it be, let it be."
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "label": "Chapter 41",
+      "section": "CONCERNING VIRGINS",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A virgin shall not be appointed, except by her will she shall be tried and she shall be named; a hand shall not be laid upon her for the...[?], for it is from her will; she ought to be a virgin in her flesh,...[?] in fasting and in prayer and weeping and mourning; all her days she shall endure, while she spends the whole day in the world that is of the world."
+        },
+        {
+          "number": "2",
+          "text": "And as one who...[?], let her be diligent, not in abundance of her food, nor in drunkenness, nor in the conduct of the world, nor in...[?], nor in abundance of speech, but let her be thus in...[?]: let her lift up her heart with all humility; her order shall be in the teaching of the holy books among the faithful, in confession of her...[?], that her prayer may be heard concerning...[?]."
+        },
+        {
+          "number": "3",
+          "text": "As we have set forth before, let the faithful women be diligent, not despising with one another, that for their sake a portion of life may be divided to them; and let them accomplish love and purity and humility, always finding favour by prayer."
+        },
+        {
+          "number": "4",
+          "text": "While they always pray for their neighbours, let them teach great wisdom to the new Christians. And let knowledge and kindness call them, the example of holiness being in the midst of them in every blessing."
+        },
+        {
+          "number": "5",
+          "text": "So also let the women speak and work in measure, in teaching, that they may truly be the salt of the earth, the salt of the earth."
+        },
+        {
+          "number": "6",
+          "text": "Virgin women shall not cover their heads in the church; only their hair shall be cleansed[?]. But honour shall they receive from all, that the rest may emulate them, seeing the good that is seen upon them, a grace of healing."
+        },
+        {
+          "number": "7",
+          "text": "But if there is a gift of knowledge, or a gift of tongues, a hand shall not be laid upon him, for the work itself is knowledge, and such shall be in honour."
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "label": "Chapter 42",
+      "section": "CONCERNING THE LAYPEOPLE",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Thus let those who come near to hear the word come near first to a teacher at his house, before they enter into all the matters. All their conduct shall be examined with exactness, why they have come near, and with what will they have loved to come near; and they shall be taught diligently."
+        },
+        {
+          "number": "2",
+          "text": "And those who bring them shall be elders of the church, the faithful; and witnesses shall be with them, that they are able to hear. And their life shall be examined: whether they are peaceable and sensible and meek, and whether they are not talkers and speakers, pure and...[?]."
+        },
+        {
+          "number": "3",
+          "text": "And if any of them has a wife; and if he has no wife, he shall be examined whether he wishes to marry, that he may be taught concerning singleness, and shall be taught in all kindness, in all meekness, turning from his former errors."
+        },
+        {
+          "number": "4",
+          "text": "The bishop shall care for him, while he repents and turns, with the teaching of the prophets, that he may lead him to purity. And if he completes the teaching of the prophets, again he shall learn the teaching of the apostles and of the Gospel; and the word of the teaching being completed and made known to him, if he is worthy, he shall be baptized."
+        },
+        {
+          "number": "5",
+          "text": "And if he is worthy to hear the word of the hidden things, he alone shall hear it. And a man who is being taught shall be a teacher; and for him who wishes to marry a wife, she shall not be forbidden him, lest he be taken by the enemy in fornication."
+        },
+        {
+          "number": "6",
+          "text": "And if he marries, he shall marry a Christian woman, a faithful one, of the race of the Christians, who can keep her husband in the faith; and the bishop shall command that he be taught thus."
+        },
+        {
+          "number": "7",
+          "text": "Again, he who comes near shall be examined, whether he is a slave or free, and whether he is a Christian, and whether his master permits him to hear."
+        },
+        {
+          "number": "8",
+          "text": "And if his master is not a Christian and does not permit him, he shall be persuaded to permit him. And if he truly says of him that he wishes to become a Christian because he hates his master, he shall be cast out."
+        },
+        {
+          "number": "9",
+          "text": "But if no hatred of his master is found upon him, and he wishes to become a Christian, he shall be received. And if his master is a Christian and does not bear witness for him, he shall be cast out."
+        },
+        {
+          "number": "10",
+          "text": "Likewise a woman who has a husband shall be taught to please her husband in the fear of God. And if both of them wish to cleanse themselves, a reward is theirs with God."
+        },
+        {
+          "number": "11",
+          "text": "And he who has no wife shall not commit fornication, but shall marry lawfully. And if he wishes to remain thus, enduring in God, a reward is his."
+        },
+        {
+          "number": "12",
+          "text": "He who is seized by a demon shall not hear the word of the teacher until he is cleansed; for his mind, while the evil spirit is upon him, does not receive the holy word. And if he is cleansed, he shall be received for the holy baptism."
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "label": "Chapter 43",
+      "section": "CONCERNING HOW THEY OUGHT TO BE RECEIVED the rubric at p-31 names the holy baptism that shall be]",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And if she is a harlot, or a drunkard, or an oppressor, or one of the festivals, or a theatre-player, or a horse-racer, or a wrestler, or a beast-fighter, or a priest of idols, or a keeper of them, they shall not be received at all."
+        },
+        {
+          "number": "2",
+          "text": "And if any such wishes to become a Christian, he shall cease from his conduct, and be in truth faithful; and being baptized, he shall be received and shall partake. And if he does not cease, he shall be cast out."
+        },
+        {
+          "number": "3",
+          "text": "He who teaches children the wisdom of the world: it is good if he ceases. And if he has no other craft by which he lives, he shall be excused."
+        },
+        {
+          "number": "4",
+          "text": "And if he is a soldier, or in authority, he shall be taught not to oppress, not to kill, not to rob, not to covet another's goods, not to boast in himself; and the rations given him shall suffice him."
+        },
+        {
+          "number": "5",
+          "text": "And if he wishes to be baptized in the Lord, he shall cease from being a soldier, and from authority; and if not, he shall not be received."
+        },
+        {
+          "number": "6",
+          "text": "A new Christian, or one of the faithful of the people, if he wishes to become a soldier, shall cease from his intention; and if not, he shall be cast out, for he has despised God in his thought, and leaving the things of the Spirit has made himself flesh, and has treated the faith with contempt."
+        },
+        {
+          "number": "7",
+          "text": "A harlot, or a fornicator, or a drunkard, if they do not do these things and wish, believing, to become new Christians, they may; and if they make progress in the faith, they shall be baptized; and if not, they shall be cast out."
+        },
+        {
+          "number": "8",
+          "text": "A woman who is a servant, kept as a concubine by a man, if she wishes to become faithful, and she rears the children born of her, and separates from her master, or is joined to him alone in marriage, she shall hear; and being baptized she shall partake of the offering; and if not, she shall be cast out."
+        },
+        {
+          "number": "9",
+          "text": "He who does things that may not be spoken of, or a diviner, or a magician, or a necromancer, is defiled, and shall not draw near to the resurrection."
+        },
+        {
+          "number": "10",
+          "text": "A charmer, or an astrologer, or an interpreter of dreams, or a sorcerer, or one who gathers the people, or a star-gazer, or a diviner by idols, shall either cease, and when he ceases be exorcised and baptized, or if not, be cast out."
+        },
+        {
+          "number": "11",
+          "text": "A man who has a concubine shall put her away and marry lawfully, and hear the word of the teaching."
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "label": "Chapter 44",
+      "section": "CONCERNING HOW THEY SHALL BE RECEIVED FOR THE HOLY BAPTISM THAT SHALL BE",
+      "verses": [
+        {
+          "number": "1",
+          "text": "He who is taught with all care, and hears the teaching of the new Christians in all exactness and in fellowship of the word, while he hungers and thirsts for baptism, shall be instructed not less than three years; and if he loves and strives to be baptized, he shall be baptized."
+        },
+        {
+          "number": "2",
+          "text": "And if he is quiet and meek and earnest, enduring with his teacher in labour and watching and confession and subjection and prayers, and wishes to be baptized sooner, he shall be baptized; for it is not the length of the time that is looked at, but the earnestness of faith."
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "label": "Chapter 45",
+      "section": "CONCERNING HOW THE PEACE OF THE FAITHFUL SHALL BE GIVEN",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The teacher shall pray, separating the faithful from the new Christians, that the faithful may learn, while the presbyter or the deacon reads the Gospel."
+        },
+        {
+          "number": "2",
+          "text": "The faithful women shall stand in the church by themselves, and the new Christian women by themselves, apart from the faithful women; and all the women apart from the men, and the girls apart, each according to her order."
+        },
+        {
+          "number": "3",
+          "text": "The men shall stand on the right and the women on the left; the faithful virgins first, and the new Christian women behind them."
+        },
+        {
+          "number": "4",
+          "text": "After the prayer, the new Christians shall give the peace among themselves: men to men and women to women."
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "label": "Chapter 46",
+      "section": "CONCERNING THAT WOMEN COVER THEIR HEADS WHEN THEY PRAY",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Women shall cover themselves when they pray; and all women shall cover their heads, all of them, their hair. And virgin women shall be adorned with wisdom in humility, not with adornment of the world, and not in secret, that they may not steal away from those of the church, but in modesty and good teaching."
+        },
+        {
+          "number": "2",
+          "text": "And if they are not taught by the widows who sat before, and if any resists in rebellion, the bishop shall reprove them."
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "label": "Chapter 47",
+      "section": "CONCERNING THE NEW CHRISTIANS: LAYING ON OF HAND",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Laying on of hand: after the prayer of the new Christians, a hand shall be laid upon them, and he shall say thus: O God, who sendest thunder and turnest the lightning, who hast founded the heavens and established the earth, and enlightenest the faithful and turnest back those who err, who hast quickened the dead and given hope to those who had no hope, and hast freed the world from error by the coming of thine only-begotten Son Jesus Christ;"
+        },
+        {
+          "number": "2",
+          "text": "grant them, O Lord, to be in the spirit of knowledge, of righteousness, that they may be worthy of a higher degree, through the holy name of thee and of thy beloved Son Jesus Christ; by whom be glory and might to thee, for ever and ever. And they shall say, Amen."
+        },
+        {
+          "number": "3",
+          "text": "And when a new Christian is seized for the name, and is judged with torments, and hastens to receive baptism, the shepherd shall not delay, but shall give it to him. And if he suffers violence and is killed, not having received baptism, he shall not be anxious; for he is baptized in his own blood, and is justified."
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "label": "Chapter 48",
+      "section": "CONCERNING HOW THEY OUGHT, WITH ALL TESTING, TO RECEIVE THE NEW CHRISTIANS, AND HOW THEY OUGHT TO BE",
+      "verses": [
+        {
+          "number": "1",
+          "text": "With all testing they shall be received, and proved how they have lived while new Christians: whether they have honoured widows, whether they have visited the sick, whether they have walked in all kindness and love and humility, whether they have been earnest in good works; and those who brought them shall bear witness for them."
+        },
+        {
+          "number": "2",
+          "text": "And when they hear the Gospel, a hand shall be laid upon them every day, and they shall be exorcised from the day they are chosen; and they shall be baptized in the days of Pascha."
+        },
+        {
+          "number": "3",
+          "text": "And when the days of Pascha draw near, the bishop shall exorcise each one of them by himself, that he may know whether they are pure; and if there is one who is not pure, or in whom is an unclean spirit, he shall be reproved by that unclean spirit."
+        },
+        {
+          "number": "4",
+          "text": "And if any is found such, he shall be separated from the midst of them, and reproved and reproached, that he did not hear the word of the commandments and of the teaching faithfully, because the evil and strange spirit abided in him."
+        },
+        {
+          "number": "5",
+          "text": "Those who are about to receive baptism shall be taught on the fifth day of the last week only, to wash and bathe their bodies and their heads. And if a woman is then in her customary flux, she shall wash and bathe beforehand, and take another day in addition."
+        },
+        {
+          "number": "6",
+          "text": "They shall fast on the Friday and on the Saturday of Pascha; and on the Saturday the bishop shall gather those who are about to be baptized, and bid them kneel, while the deacon proclaims; and when there is silence, he shall exorcise them, laying a hand upon them and saying thus:"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "label": "Chapter 49",
+      "section": "EXORCISM OF THE NEW CHRISTIANS, THAT THOSE IN WHOM IS A STRANGE SPIRIT MAY BE KNOWN",
+      "verses": [
+        {
+          "number": "1",
+          "text": "O God of lights, God of dominions, God of angels, who hast made the angels who stand before thee, and all creation and the kingdom; O Lord, who art worshipped by the holy ones, in fear and trembling, before whom the holy powers stand, and the archangels, and the cherubim."
+        },
+        {
+          "number": "2",
+          "text": "The innumerable seraphim, the angels veiled in light, and the face of fire before his face, whose throne of glory is not interpreted,...[?] which is not spoken of, which overshadows the saints, who are clothed with glory and with honour in thy presence; and the holy angels tremble and are terrified at thy sight."
+        },
+        {
+          "number": "3",
+          "text": "The mountains melt before thee, and none has power to speak; the depths of the heavens are shaken by thy hand; the earth trembles, and the abysses are joined together; the sea trembles, and what is in it, the beasts in the earth, are shaken with trembling."
+        },
+        {
+          "number": "4",
+          "text": "From thy face, in fear, the mountains melt, and the heaven and the strength of the winter winds and the storm; while they tremble, they keep thy commandment, that the word of fire may not pass beyond its limit."
+        },
+        {
+          "number": "5",
+          "text": "Those who sit in fear of thee cry out; by this thy commandment all creation is in pain, and groans, while it waits for its time. All creation flees in fear, and does not speak; it waits in thy commandment. All creation, in fear, flees from thee."
+        },
+        {
+          "number": "6",
+          "text": "All the armies of the adversary are subdued by thee, and the devil is fallen, and the serpent is trodden down, and the dragon is killed. The nations who have confessed thee are enlightened and strengthened in thee, O Lord."
+        },
+        {
+          "number": "7",
+          "text": "Life is revealed, and hope is confirmed, and faith is strengthened, and the Gospel is preached; corruption is brought to nothing, and incorruptibility grows strong. Man was fashioned from the earth, but having believed in thee he is no longer earth."
+        },
+        {
+          "number": "8",
+          "text": "O Lord God Almighty, I exorcise these in the name of thee and of thy beloved Son Jesus Christ."
+        },
+        {
+          "number": "9",
+          "text": "Drive away from the souls of these thy servants every disease and illness, every stumbling-block, all unbelief and doubt and contempt, and every unclean spirit that works, that is a witch, that kills, that is under the earth, that is fiery, dark, evil-smelling, given to witchcraft, lascivious, loving gold, uplifted, money-loving."
+        },
+        {
+          "number": "10",
+          "text": "Yea, O Lord God, overthrow from these thy servants, who have been named in thee, the weapons of the devil: all magic, witchcraft, fear of idols, divination, astrology, necromancy, observation of the stars, pleasure of the passions, love of disgraceful things, sadness, love of money, drunkenness, fornication, adultery, lasciviousness, contumacy, contentiousness, wrath, confusion, wickedness, evil suspicion."
+        },
+        {
+          "number": "11",
+          "text": "Yea, O Lord God, hear me, and breathe upon these thy servants the spirit of tranquillity, that, being guarded by thee, they may bring forth in thee fruits of faith, of virtue, of wisdom, of purity, of self-discipline, of patience, of hope, of concord, of modesty, of praise."
+        },
+        {
+          "number": "12",
+          "text": "For by thee they have been called as servants, in the name of Jesus Christ, being baptized in the Trinity, in the name of the Father and of the Son and of the Holy Spirit, the angels and glories and dominions and all the heavenly army being witnesses."
+        },
+        {
+          "number": "13",
+          "text": "O Lord, the true life of our life and of theirs, guard their hearts, O God, for thou art mighty and glorious for ever and ever. Amen."
+        },
+        {
+          "number": "14",
+          "text": "And all the people and the priests shall say, So be it, so be it, so be it."
+        },
+        {
+          "number": "15",
+          "text": "And if any, in the endurance of anything, rises suddenly while the bishop is speaking, and weeps or cries out, or foams, or gnashes his teeth, or stares, or is much uplifted, or runs away altogether, being quickly carried off, such a one shall be put aside by the deacons, that there be no disturbance while the bishop is speaking; and such a one shall be exorcised by the priests until he is cleansed, and so shall be baptized."
+        },
+        {
+          "number": "16",
+          "text": "After the priest exorcises those who have drawn near, or him who is found unclean, the priest shall breathe upon them and seal them on the forehead, on the nose, on the heart, on the ears; and so shall raise them up."
+        },
+        {
+          "number": "17",
+          "text": "[Paschal vigil:] In the forty days of Pascha the people shall abide in the church, keeping vigil and praying, hearing the Scriptures and hymns of praise and the books of the teaching. On the last Saturday they shall rise early in the night, while the new Christians are being exorcised until midnight of the Saturday; and those who are about to be baptized shall bring nothing with them except one loaf for the offering."
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "label": "Chapter 50",
+      "section": "CONCERNING THE ORDER OF BAPTISM WHICH IS DONE FOR THE FAITHFUL",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Baptism shall be done thus over the water: the water shall be pure and flowing. First the children shall be baptized, then the men, then the women."
+        },
+        {
+          "number": "2",
+          "text": "And if any wishes to approach as it were to virginity, he shall first be baptized by the hand of the bishop. And the women, when they are baptized, shall loose their hair."
+        },
+        {
+          "number": "3",
+          "text": "All the children who can answer in baptism shall make the responses after the priest; and if they cannot, their parents shall answer for them, or one of their household."
+        },
+        {
+          "number": "4",
+          "text": "And when those who are being baptized go down to the water, after they make the responses, the bishop shall see whether there is any of them, a man having a ring of gold, or a woman having gold upon her; for no one shall have any strange thing with him in the water, but shall give it to those near him."
+        },
+        {
+          "number": "5",
+          "text": "And when they are about to receive the oil of anointing, the bishop shall pray over it and give thanks, and shall exorcise another oil with an exorcism, as for the new Christians; and the deacon shall bear that which is exorcised, and the presbyter shall stand by him."
+        },
+        {
+          "number": "6",
+          "text": "He who stands by the oil over which thanksgiving is said shall be on the right hand, and he who stands by that which is exorcised on the left."
+        },
+        {
+          "number": "7",
+          "text": "And when he takes hold of each one, he shall ask him, he that is being baptized turning to the west, and shall say: Say, I renounce thee, Satan, and all thy service, and thy shows and thy pleasures and all thy works."
+        },
+        {
+          "number": "8",
+          "text": "And when he has said these things and confessed, he shall be anointed with the oil that was exorcised, he who anoints him saying thus: I anoint thee with this oil of exorcism, for deliverance from every evil and unclean spirit, and for deliverance from every evil."
+        },
+        {
+          "number": "9",
+          "text": "And turning him to the east, he shall say: Say, I submit to thee, Father and Son and Holy Spirit, before whom all nature trembles and is moved; grant me to do all thy will without blame."
+        },
+        {
+          "number": "10",
+          "text": "Then he shall give him over to the presbyter who baptizes; and they shall stand in the water naked, and the deacon shall go down with him likewise."
+        },
+        {
+          "number": "11",
+          "text": "When he who is being baptized goes down into the water, he that baptizes him shall say, putting his hand upon his head: Dost thou believe in God the Father, who holds all?"
+        },
+        {
+          "number": "12",
+          "text": "And he who is being baptized shall say, I believe; and immediately he shall baptize him once."
+        },
+        {
+          "number": "13",
+          "text": "And the presbyter shall say again: Dost thou believe also in Jesus Christ, the Son of God, who came from the Father, who was of old with the Father, who was born of the virgin by the Holy Spirit, who was crucified in the days of Pontius Pilate, and died and rose on the third day, and came to life from the dead, and ascended into heaven and sat down on the right hand of the Father, and comes to judge the living and the dead?"
+        },
+        {
+          "number": "14",
+          "text": "And when he says, I believe, he shall baptize him the second time."
+        },
+        {
+          "number": "15",
+          "text": "And he shall say again, a third time: Dost thou believe also in the Holy Spirit, and in the holy church? And he who is being baptized shall say, I believe; and so he shall baptize him the third time."
+        },
+        {
+          "number": "16",
+          "text": "Then when he comes up, he shall be anointed by the presbyter with the oil over which thanksgiving has been said, saying over him: I anoint thee with oil in the name of Jesus Christ."
+        },
+        {
+          "number": "17",
+          "text": "And the women shall be anointed by the widows who sit in front, the presbyter saying the words over them; and the widows in baptism shall also receive them under a veil, the bishop saying those confessions, and so they shall stand together in the church."
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "label": "Chapter 51",
+      "section": "PRAYER OF ANOINTING",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Then they shall be together in the church, and the bishop shall lay a hand upon them after baptism, saying and invoking over them thus:"
+        },
+        {
+          "number": "2",
+          "text": "O Lord God, who by thy beloved Son Jesus Christ didst fill thy holy apostles with the Holy Spirit, and by the Spirit didst permit thy blessed prophets to speak; who hast counted these thy servants worthy of forgiveness of sins through the laver of the second birth, and hast cleansed them of all the mist of error and darkness of unbelief;"
+        },
+        {
+          "number": "3",
+          "text": "make them worthy to be filled with thy Holy Spirit, by thy love of man, bestowing upon them thy grace, that they may serve thee according to thy will truly, O God, and do thy commandments in holiness, and cultivating always the things that are of thy will, may enter into thine eternal tabernacles;"
+        },
+        {
+          "number": "4",
+          "text": "through thee and through thy beloved Son Jesus Christ, by whom be to thee praise and might with the Holy Spirit for ever and ever. Amen."
+        },
+        {
+          "number": "5",
+          "text": "And they shall say, Amen. And likewise, pouring the oil and placing a hand upon his head, he shall say: Anointing, I anoint thee in God Almighty, and in Jesus Christ, and in the Holy Spirit, that thou mayest be his soldier, having a perfect faith, and a vessel pleasing to him."
+        },
+        {
+          "number": "6",
+          "text": "And sealing him on the forehead, he shall give him the peace, and say: The Lord God of the meek be with thee. And he who has been sealed shall answer and say, And with thy spirit. And so each one severally."
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "label": "Chapter 52",
+      "section": "CONCERNING THE ORDER WHICH IS DONE OVER THE OFFERING",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Thenceforward they shall pray together with all the people. The offering shall be offered by the deacon, and so the shepherd shall give thanks; for the bread is offered for a type of my body."
+        },
+        {
+          "number": "2",
+          "text": "The cup shall be mixed with wine and water, for it is a sign of blood and of the laver, that also the inner man, that is, that of the soul, may be counted worthy of those things which are like them, that is, those of the body also."
+        },
+        {
+          "number": "3",
+          "text": "And all the people, according to what has been said before, shall receive with Amen of the thanksgiving that is offered; and the deacons shall hover over them, as has been said before."
+        },
+        {
+          "number": "4",
+          "text": "He who gives shall say: The body of Jesus Christ, the Holy Spirit, for the healing of soul and body. And he who receives shall say, Amen."
+        },
+        {
+          "number": "5",
+          "text": "He who spills of the cup gathers judgment to himself; likewise also he who sees and is silent and does not reprove him, whoever he may be."
+        },
+        {
+          "number": "6",
+          "text": "Those who take the offering shall be exhorted by the priests to be careful to do good works, to love strangers, to labour in fasting, and in every good work to engage in servitude."
+        },
+        {
+          "number": "7",
+          "text": "And they shall be taught also concerning the resurrection of the body. Before any one receives baptism, let no one know the word concerning the resurrection, for this is the new decree, which has a new name that none knows but he who receives it."
+        },
+        {
+          "number": "8",
+          "text": "The deacon does not give the offering to a presbyter; he shall present it on the paten, and the presbyter shall receive. The deacon shall give to the people in their hands; and the deacon, when the presbyter is not present, of necessity shall baptize."
+        },
+        {
+          "number": "9",
+          "text": "[Service to the poor; Paschal lamp:] If any receives a service to carry to a widow or a poor woman or any one constantly engaged in a church work, he shall give it the same day; and if not, on the morrow he shall add something to it from his own and so give it, for the bread of the poor has been kept back in his possession."
+        },
+        {
+          "number": "10",
+          "text": "In the last week of Pascha, on the fifth day of the week, the bread and the cup shall be offered; and for him who suffered for that which he has offered."
+        },
+        {
+          "number": "11",
+          "text": "The lamp shall be offered in the church by the deacon, saying: The grace of our Lord be with you all. And all the people shall say, And with thy spirit."
+        },
+        {
+          "number": "12",
+          "text": "The little boys shall say spiritual psalms and hymns of praise by the light of the lamp; and all the people shall respond Hallelujah to the psalm and to the chant sung together, with one accord, with voices in harmony; and no one shall kneel until he who speaks ceases. Likewise also when a lection is read or the word of the teaching is spoken."
+        },
+        {
+          "number": "13",
+          "text": "And if the name of the Lord is spoken, and the rest, as has been sufficiently made known, no one shall bow his head, leaving the place where he stands."
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "label": "Chapter 53",
+      "section": "CONCERNING PENTECOST",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The end of Pascha shall be after the Saturday, at the middle of the night. At Pentecost no one shall fast or kneel, for these are days of rest and joy."
+        },
+        {
+          "number": "2",
+          "text": "Those who bear the burdens of labour shall refresh themselves a little in the days of Pentecost, and on every first day of the week."
+        },
+        {
+          "number": "3",
+          "text": "The bishop, before he offers the offering, shall say what is fitting for the offering, while those who are clothed in white receive from one another and say to one another, Hallelujah."
+        },
+        {
+          "number": "4",
+          "text": "A new Christian shall not take another teacher than him who was his fellow in labour; and if he is a partner, he shall not eat in fellowship, nor because of those who have come."
+        },
+        {
+          "number": "5",
+          "text": "And as for the offering that is not spoken of, he shall not taste of the strangled thing, nor take it; it is condemnation."
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "label": "Chapter 54",
+      "section": "CONCERNING THOSE WHO ARE CALLED WITH THE BISHOP",
+      "verses": [
+        {
+          "number": "1",
+          "text": "At the supper or feast, those who have come together shall receive from the shepherd, as for a blessing; but a new Christian shall not receive."
+        },
+        {
+          "number": "2",
+          "text": "If any is of the household of, or related to, one who is a teacher of heathenism, he shall not accord with him and give praise with him, nor eat with him because of relationship or for concord, lest he deliver ineffable things to a wolf and receive judgment."
+        },
+        {
+          "number": "3",
+          "text": "Those who are called with the bishop to the house of one who is faithful shall eat with gravity and knowledge, not with drunkenness or debauchery, and not so that he who is present may laugh, or so as to annoy the household of him that called him; but so shall they enter that he who called them may pray that the saints may enter into his house, for ye are the salt of the earth, as ye have heard."
+        },
+        {
+          "number": "4",
+          "text": "When they eat, they shall eat abundantly, but so that there may be left over both for you and for those to whom he that called you wishes to send, that he may have them as foods left over by the saints, and rejoice at that which remains over."
+        },
+        {
+          "number": "5",
+          "text": "Those who come to a feast, being called, shall not stretch out a hand before those who are elder; but the last shall eat when the first have done."
+        },
+        {
+          "number": "6",
+          "text": "Those who eat shall not strive in speech, but eat in silence; but if any wishes, or the bishop or presbyter asks a question, he shall return answer."
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "label": "Chapter 55",
+      "section": "CONCERNING THE FRUIT WHICH THEY BRING IN",
+      "verses": [
+        {
+          "number": "1",
+          "text": "[Property:] If any departs from the world, a faithful man or a faithful woman, having children, they shall give their possessions to the church, that the church may provide for their children, and from the things which they have the poor may be given rest, that God may give mercy to their children and rest to those who have left them behind."
+        },
+        {
+          "number": "2",
+          "text": "And if a man has no children, he shall not have much possessions, but shall give much of his possessions to the poor and to the prisoners, and only keep what is right and sufficient for himself."
+        },
+        {
+          "number": "3",
+          "text": "And if a man has children and wishes to discipline himself in virginity, he shall give all his possessions to the poor, and discipline himself and abide in the church, being constant in prayers and thanksgivings."
+        },
+        {
+          "number": "4",
+          "text": "If any brings forward fruits or the first produce of crops as first fruits, he shall offer them to the bishop; and the bishop shall bless the fruit that is brought in, thus:"
+        },
+        {
+          "number": "5",
+          "text": "We give thanks to thee always, O God, and also in this day when we offer to thee the first fruits of the fruits which thou hast given us for food, having ripened them by thy power and by thy word, having commanded from the beginning of the creation of the worlds that the earth should bring forth different fruits for the joy and delight of man and of all beasts."
+        },
+        {
+          "number": "6",
+          "text": "We praise thee, O Lord, for all these things with which thou hast benefited us, adorning for us all the earth with various fruits. Bless also this thy servant, and receive his earnestness and his love, through thine only-begotten Son Jesus Christ, through whom be praise and honour and might to thee with the Holy Spirit for ever and ever. Amen."
+        },
+        {
+          "number": "7",
+          "text": "Vegetables are not blessed, but fruits of trees, flowers, and the rose and the lily."
+        },
+        {
+          "number": "8",
+          "text": "[Paschal solemnities:] On the days of Pascha, especially in the last days, on Friday and on Saturday, by night and by day, the prayers shall be according to the number of the hymns of praise; the word shall be interpreted at length, and the lections various and continuous; and the vigils and anticipations of the night shall be in good order."
+        },
+        {
+          "number": "9",
+          "text": "The readers shall assist the deacons who go and pass among the women, lest the women go about with their children in disorder; likewise also the subdeacons. They shall not allow them to sleep, for that night is a figure of the kingdom, and especially that of the Saturday."
+        },
+        {
+          "number": "10",
+          "text": "Those who labour and work shall work till midnight. The new Christians shall first be dismissed, having received blessings from the bread which is broken."
+        },
+        {
+          "number": "11",
+          "text": "When the faithful are dismissed, they shall go in order and knowledge to their houses; in their feasts they shall not forget the prayers. The priests shall not abbreviate their ministrations."
+        },
+        {
+          "number": "12",
+          "text": "The women shall go, each cleaving to her husband. The widows shall stay till dawn in the church, having food there."
+        },
+        {
+          "number": "13",
+          "text": "The virgins shall abide together in the church, and the bishop shall help and provide for them, and the deacons shall minister to them. The old women shall stay by the bishop's side until dawn comes. Likewise also those who were lately baptized."
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "label": "Chapter 56",
+      "section": "CONCERNING THE WEDDING PAIR OF THE CHURCH",
+      "verses": [
+        {
+          "number": "1",
+          "text": "[In this witness no wedding order follows; the matter here is:] Virgin women who are ready for marriage shall go, cleaving to their mothers; this is thus fitting."
+        },
+        {
+          "number": "2",
+          "text": "The bishop shall command that they proclaim that no one taste anything until the offering is completed; and the whole body of the church shall receive a new food. Then in the evening those who are to be baptized shall be baptized, after one lection."
+        },
+        {
+          "number": "3",
+          "text": "And if any, before he approaches and receives of the thanksgiving, eats something else, he sins, and his fast is not reckoned to him."
+        },
+        {
+          "number": "4",
+          "text": "When the new Christians are dismissed, a hand shall be laid on them."
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "label": "Chapter 57",
+      "section": "CONCERNING THAT THEY SEND THE THANKSGIVING TO A NEW CHRISTIAN WHO IS SICK",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a faithful man, because of sickness, remains away, the deacon shall carry the thanksgiving to him. And if a presbyter cannot come, a presbyter shall carry it to him."
+        },
+        {
+          "number": "2",
+          "text": "Likewise a woman who is pregnant and sick, and cannot fast these two days, shall fast that one day, taking on the first day bread and water; and if she cannot come, a deaconess shall carry the thanksgiving to her."
+        },
+        {
+          "number": "3",
+          "text": "[The sick; psalms:] The sick shall be taken up to the hearing of the bishop, that if it seems good to the bishop he may visit them; for the sick man is much comforted when the high priest remembers him, especially when he is faithful."
+        },
+        {
+          "number": "4",
+          "text": "In answer to him who sings the psalms in the church, the virgins and boys shall respond and sing. And if they sing the psalms in a house privately, if they be two or three, they shall respond to one another, singing the psalms; likewise the men. And the children shall not raise their voices; and if they are in their houses, two or three of them shall answer one another, as also the men."
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "label": "Chapter 58",
+      "section": "CONCERNING IF THERE IS ONE WHO DIES POOR",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a poor man dies, those who provide for each one shall provide for his clothing. If a stranger dies and has no place to be buried, those who have a place shall give it; and if the church has a place, it shall give it. And if he has no covering, the church shall likewise give it; and if he has no grave clothes, he shall be shrouded."
+        },
+        {
+          "number": "2",
+          "text": "And if a man is found to have possessions, and does not leave them to the church, they shall be kept for a time; and after a year the church shall not appropriate them, but they shall be given to the poor for his soul."
+        },
+        {
+          "number": "3",
+          "text": "And if he wishes to be embalmed, the deacons shall provide for this, a presbyter standing by."
+        },
+        {
+          "number": "4",
+          "text": "And if the church has a graveyard, and there is one who abides there and keeps it, the bishop shall provide for him from the church, that he be no burden to those who come there; for Christians, that in nothing they burden those who come."
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "label": "Chapter 59",
+      "section": "CONCERNING HOW THE PEOPLE SHALL PRAY",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The people shall always take care about the early dawn, that arising and washing their hands they immediately pray; and so each shall go to the work which he wishes."
+        },
+        {
+          "number": "2",
+          "text": "All shall take care to pray at the third hour with mourning and labour, either in the church, or in the house because they cannot go to the church; for this is the hour of the fixing of the Only-begotten on the cross."
+        },
+        {
+          "number": "3",
+          "text": "At the sixth hour likewise there shall be prayer with sorrow, for then the daylight was divided by the darkness; then shall there be that voice which is like to the prophets, and to creation mourning."
+        },
+        {
+          "number": "4",
+          "text": "At the ninth hour also prayer shall be protracted, as with a hymn of praise that is like to the souls of those who give praise to God that does not lie, as one who has remembered his saints and sent his Word and Wisdom to enlighten them; for in that hour life was opened to the faithful, and blood and water were shed from the side of our Lord."
+        },
+        {
+          "number": "5",
+          "text": "At evening, when it is the beginning of another day, showing an image of the resurrection, he has caused us to give praise."
+        },
+        {
+          "number": "6",
+          "text": "At midnight they shall arise praising and lauding because of the resurrection. At dawn they shall arise praising with psalms, because after he rose he glorified the Father while they were singing psalms."
+        },
+        {
+          "number": "7",
+          "text": "And if any has a wife who is not faithful, the husband who is faithful shall go and pray at these times without fail. Those who are chaste shall not lessen them."
+        },
+        {
+          "number": "8",
+          "text": "For the adornments of heaven give praise: the lights, the sun, the moon, the stars, the lightnings, the thunders, the clouds, the angels, the archangels, the glories, the dominions, the whole heavenly army, the depths, the sea, the rivers, the wells, fire, dew, and all nature that produces rain."
+        },
+        {
+          "number": "9",
+          "text": "All the saints also give praise, and all the souls of the righteous. These, then, who pray are numbered together in the remembrance of God."
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "label": "Chapter 60",
+      "section": "CONCERNING HOW THE FAITHFUL RECEIVE THE THANKSGIVING",
+      "verses": [
+        {
+          "number": "1",
+          "text": "All the faithful, before they taste anything, shall receive the thanksgiving; receiving this, there is nothing that shall harm them."
+        },
+        {
+          "number": "2",
+          "text": "And when ye teach these things and keep them, ye shall be saved and sanctified; and bitter heresy shall not prevail against you."
+        },
+        {
+          "number": "3",
+          "text": "And if ye ask me concerning all this, I have told you according to your desire; and without suffering also ye know what I have told you. Lo, then, I have taught you now all things that ye desire; and those things which I have spoken with you from the beginning, and have taught and commanded you before I should suffer, ye know."
+        },
+        {
+          "number": "4",
+          "text": "And thou especially, John, and Andrew and Peter, even now ye know all the things which I have spoken to you while I am with you, as also that which is in this Testament, in order that when ye deliver them to the nations the will of my Father may always be accomplished, abiding firm in carefulness, that there may be good fruits in them that hear."
+        },
+        {
+          "number": "5",
+          "text": "Ye know that I have spoken with you that a good tree cannot bring forth evil fruit. All things, then, that I have commanded you openly and secretly, do; and the God of tranquillity be with you."
+        },
+        {
+          "number": "6",
+          "text": "And falling down we worshipped him, saying, Glory to thee, O Jesus, whose name is Light, who hast given us what thou lovest, that we may be like thee, we and all who hear thee."
+        },
+        {
+          "number": "7",
+          "text": "And he spoke with us all this, and gave us authority of judgment and much power; and he ascended from us, leaving his peace to us."
+        },
+        {
+          "number": "8",
+          "text": "John and Peter and Matthew wrote this Testament, our Lord causing them to write; and they sent, in the likeness of the Testament, openly from Jerusalem, Dositheus and Silas and Magnus and Aquila, whom they chose as messengers to all the lands. Amen."
+        }
+      ]
+    }
+  ]
+}

@@ -321,5 +321,72 @@
       208
     ],
     "status": "All chapters of the selected English snapshots imported; English review and Chinese pending. 1 Meqabyan has 11 marked source gaps; 2 Meqabyan skips 16:9 and 21:9. Earlier download notes describe the acquisition state at that time."
+  },
+  "aingelWorkingEditionsImport": {
+    "date": "2026-12-28",
+    "books": [
+      "4-baruch",
+      "josippon",
+      "ethiopic-covenant-1",
+      "ethiopic-covenant-2"
+    ],
+    "readingChapters": [
+      9,
+      75,
+      60,
+      62
+    ],
+    "textEntries": [
+      142,
+      637,
+      534,
+      212
+    ],
+    "editorialNotes": {
+      "ethiopic-covenant-1:32": 1
+    },
+    "snapshotManifest": "sources/pending-english/aingel-ethiopic/manifest.json",
+    "status": "All pages of selected working/source editions imported; identity, translation accuracy and canonical correspondence remain subject to independent review. Chinese deferred. 4 Baruch underlying corpus is CC BY-NC-SA 4.0; other permission is publisher free-distribution statement, not a blanket CC license."
+  },
+  "remainingEthiopicEnglishImport": {
+    "date": "2026-12-28",
+    "snapshotManifest": "sources/pending-english/aingel-remaining/manifest.json",
+    "editions": [
+      {
+        "book": "sinodos-sirate-tsion",
+        "readingUnits": 5,
+        "entries": 72,
+        "reviewPending": true,
+        "chinesePending": true
+      },
+      {
+        "book": "sinodos-gitsew",
+        "readingUnits": 57,
+        "entries": 165,
+        "reviewPending": true,
+        "chinesePending": true
+      },
+      {
+        "book": "sinodos-abtilis",
+        "readingUnits": 7,
+        "entries": 83,
+        "reviewPending": true,
+        "chinesePending": true
+      },
+      {
+        "book": "ethiopic-clement",
+        "readingUnits": 94,
+        "entries": 1150,
+        "reviewPending": true,
+        "chinesePending": true
+      },
+      {
+        "book": "ethiopic-didascalia-harden-1920",
+        "readingUnits": 43,
+        "entries": 870,
+        "reviewPending": true,
+        "chinesePending": true
+      }
+    ]
   }
 }

@@ -317,12 +317,9 @@
     },
     {
       "book": "ethiopic-didascalia-harden-1920",
-      "englishSections": 7,
+      "englishSections": 43,
       "chineseSections": 0,
-      "complete": false,
-      "importComplete": false,
-      "expectedSections": 43,
-      "importedChineseComplete": false
+      "complete": false
     },
     {
       "book": "sinodos-tizaz",
@@ -387,6 +384,54 @@
     {
       "book": "3-meqabyan",
       "englishSections": 10,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "4-baruch",
+      "englishSections": 9,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "josippon",
+      "englishSections": 75,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "ethiopic-covenant-1",
+      "englishSections": 60,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "ethiopic-covenant-2",
+      "englishSections": 62,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "sinodos-sirate-tsion",
+      "englishSections": 5,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "sinodos-gitsew",
+      "englishSections": 57,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "sinodos-abtilis",
+      "englishSections": 7,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "ethiopic-clement",
+      "englishSections": 94,
       "chineseSections": 0,
       "complete": false
     }

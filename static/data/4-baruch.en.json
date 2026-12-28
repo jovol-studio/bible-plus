@@ -1,0 +1,657 @@
+{
+  "id": "4-baruch",
+  "title": {
+    "en": "4 Baruch — Ethiopic working translation",
+    "zh-Hant": "巴錄四書（埃塞俄比亞傳統）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/4bar/",
+    "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working/source edition, snapshot 2026-12-28.",
+    "retrieved": "2026-12-28",
+    "editionCheckUrl": "https://ucbf-aether.github.io/aingel-chronicles-/sources/",
+    "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+    "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁明示取得副本後可自由散布；此處只擷取 Standard 版正文、保留措辭與疑讀標記，移除網頁標記並合併空白。這不是公版或 AGPL 授權聲明，亦未取得對新譯稿另作中文翻譯的明示授權。 來源另列 IAM Geʽez 數碼底本為 CC BY-NC-SA 4.0；本項須保留該署名及非商業、相同方式分享限制，不視為可商用素材。 底本署名：IAM — Divine Word Restoration Project，所列來源 Beta maṣāḥəft TEI XML（Universität Hamburg）；授權 https://creativecommons.org/licenses/by-nc-sa/4.0/ 。",
+    "editionNote": "來源自述由 IAM Divine Word Restoration Project 的 Geʽez 數碼文本新譯；9 章、142 個來源編輯段號，並非通行節號。未經本專案逐段核對 Geʽez 或獨立學術審校；不可當作已核定的教會英譯本。與既有亞美尼亞 1901 年版分開，不混合正文。 英文待審校；中文後補。",
+    "translationNote": "來源網站稱使用 Muse AI 建立本項目。此處收錄其英文工作／來源版本，來源所述抄本校勘不等於本專案已獨立驗證。",
+    "navigationNote": "章段號沿用此來源的編輯編排。匯入完成只指已保存選定來源的全部閱讀頁，並非判定原文完整、正典範圍或譯文可靠。",
+    "importComplete": true,
+    "reviewPending": true,
+    "snapshotManifest": "sources/pending-english/aingel-ethiopic/manifest.json",
+    "underlyingTextCredit": "IAM — Divine Word Restoration Project Geʽez corpus; credits Beta maṣāḥəft TEI XML (Universität Hamburg).",
+    "underlyingTextRightsUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "Chapter 1",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And it came to pass, when the king of the Chaldeans had taken the children of Israel captive, that the Lord spake unto Jeremiah, saying:"
+        },
+        {
+          "number": "2",
+          "text": "Jeremiah, my chosen, arise and go forth out of this city, thou and Baruch; for I will destroy it because of the multitude of the sins of them that dwell therein. For thy prayer is as a strong pillar in the midst of the city, and as a wall of adamant round about it. Now therefore arise ye, and go and depart, before the host of the Chaldeans come and compass the city."
+        },
+        {
+          "number": "3",
+          "text": "And Jeremiah answered, saying: I beseech thee, my Lord, suffer thy servant to speak before thee."
+        },
+        {
+          "number": "4",
+          "text": "And the Lord said unto him: Speak, my chosen Jeremiah."
+        },
+        {
+          "number": "5",
+          "text": "And Jeremiah answered and said: O Lord of all, wilt thou deliver this chosen city into the hands of the Chaldeans, that the king with his people may boast and say, I have prevailed against the city of God?"
+        },
+        {
+          "number": "6",
+          "text": "Nay, my Lord; but if it please thee, destroy it with thine own hands."
+        },
+        {
+          "number": "7",
+          "text": "And the Lord said unto Jeremiah: Because thou art my chosen, arise and go forth, thou and Baruch; for I will destroy it because of the sins of them that dwell therein. And neither the king nor his host shall be able to enter into the city, except I first open and enlarge the gates thereof."
+        },
+        {
+          "number": "8",
+          "text": "Arise now, and go unto Baruch, and tell him this word; and when the sixth hour of the night is come, enter ye within the walls of the city, and I will shew you: for except I first destroy the city, they shall not be able to enter into it."
+        },
+        {
+          "number": "9",
+          "text": "And when the Lord had spoken these things, he departed from Jeremiah."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "Chapter 2",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And Jeremiah rent his garments, and cast ashes upon his head, and entered into the house of the sanctuary."
+        },
+        {
+          "number": "2",
+          "text": "And Baruch saw Jeremiah [with] ashes strewn upon his head, and his garments rent; and he cried with a loud voice, saying: My father Jeremiah, what aileth thee? and what sin have the people committed? For when the people sinned, Jeremiah mourned, and cast ashes upon his head, and prayed for the people, that their iniquity might be forgiven them."
+        },
+        {
+          "number": "3",
+          "text": "And Baruch asked him, saying: My father Jeremiah, what aileth thee, and what is become of the people?"
+        },
+        {
+          "number": "4",
+          "text": "And Jeremiah said unto him: Take heed that we rend not our garments, but let us rend our hearts; and let us put no water into the basins, that we may weep bitterly until we fill them with our tears: for from henceforth he will have no mercy on this people."
+        },
+        {
+          "number": "5",
+          "text": "And Baruch said: My father Jeremiah, what aileth thee?"
+        },
+        {
+          "number": "6",
+          "text": "And Jeremiah said unto him: God will deliver the city into the hand of the king of the Chaldeans; for he shall lead the people captive in affliction."
+        },
+        {
+          "number": "7",
+          "text": "And when Baruch heard all this, he rent his garments, and said: My father Jeremiah, who hath shewed thee this?"
+        },
+        {
+          "number": "8",
+          "text": "And Jeremiah said unto him: Abide with me until the sixth hour of the night, that thou mayest know that the word is true."
+        },
+        {
+          "number": "9",
+          "text": "And they abode in the house of the sanctuary, weeping."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "Chapter 3",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when the sixth hour of the night was come, whereof the Lord had told Jeremiah, that he should go up with Baruch, they went up within the walls of the city, and abode watching."
+        },
+        {
+          "number": "2",
+          "text": "And there was the sound of a trumpet, and angels came forth from heaven, holding torches of fire in their hands, and stood within the walls of the city."
+        },
+        {
+          "number": "3",
+          "text": "And when Jeremiah and Baruch saw them, they wept, saying: Now we know that the word is true."
+        },
+        {
+          "number": "4",
+          "text": "And Jeremiah besought the angels, saying: I beseech you all, destroy not the city, until I ask one word of the Lord;"
+        },
+        {
+          "number": "5",
+          "text": "and the Lord answered the angels, saying: Destroy not the city, until I speak with Jeremiah my chosen."
+        },
+        {
+          "number": "6",
+          "text": "Then spake Jeremiah, saying: I beseech thee, my Lord, give me leave to speak with thee. And he said unto him: Speak, my chosen Jeremiah, whatsoever thou wilt."
+        },
+        {
+          "number": "7",
+          "text": "And Jeremiah said unto him: Behold, now we know, my Lord, that thou wilt deliver the city into the hand of the enemy, and the people shall be carried away to Babylon. What wilt thou that I do with the holy vessels of our ministry, which thou hast committed unto us? and what wilt thou that I do concerning them?"
+        },
+        {
+          "number": "8",
+          "text": "And the Lord said unto him: Take them, and commit them to the earth, and to the house of the sanctuary, saying:"
+        },
+        {
+          "number": "9",
+          "text": "And thou, O earth, hear the voice of thy Creator, who formed thee in the abundance of waters, who sealed thee with seven seals: take again thy beauty, and guard the vessels of thy ministry until the coming of the Beloved."
+        },
+        {
+          "number": "10",
+          "text": "And Jeremiah answered and said: I beseech thee, my Lord, shew me what I shall do for Abimelech the Ethiopian; for he hath done many kindnesses unto the people and unto thy servant Jeremiah: he was distinguished above all the men of the city, and he drew me out of the miry pit; and I would not that he should see the destruction and desolation of the city, lest he be grieved."
+        },
+        {
+          "number": "11",
+          "text": "And the Lord said unto Jeremiah: Send him into the vineyard of Agrippa, by the mountain way; and I will hide him, until I bring the people again into the city;"
+        },
+        {
+          "number": "12",
+          "text": "and thou, Jeremiah, go with the people until ye come to the land of Babylon, and abide prophesying unto them, until I bring them into their city;"
+        },
+        {
+          "number": "13",
+          "text": "but leave thou Baruch here in Jerusalem."
+        },
+        {
+          "number": "14",
+          "text": "And when the Lord had spoken all this unto Jeremiah, he departed from Jeremiah into heaven."
+        },
+        {
+          "number": "15",
+          "text": "And Jeremiah and Baruch entered into the house of the sanctuary, and committed all the vessels of their ministry unto the earth, as the Lord had commanded them; and straightway the earth swallowed them, and they twain abode and wept."
+        },
+        {
+          "number": "16",
+          "text": "And in the morning Jeremiah sent Abimelech, saying: Take a basket, and go by the mountain way into the vineyard of Agrippa, and bring a few figs for the sick of the people; for the favour of the Lord is upon thy head, and his glory. And he went as he commanded him."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "Chapter 4",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And in the morning the host of the Chaldeans compassed the city; and a great angel blew the trumpet, saying: Enter ye, O host of the Chaldeans; behold, the gates are opened unto you."
+        },
+        {
+          "number": "2",
+          "text": "Then the king entered with his army, and they took all the people captive."
+        },
+        {
+          "number": "3",
+          "text": "And then Jeremiah took the keys of the house of the sanctuary, and went forth out of the city, and cast these keys before the sun, saying: Unto thee I speak, O sun: take the keys of the house of God, and keep them until the day wherein the Lord shall require them of thee; for we were not found worthy to keep them, for we have been found unfaithful in our sins."
+        },
+        {
+          "number": "4",
+          "text": "And while Jeremiah was yet weeping for the people, they brought him forth and dragged him, and led him away with the people unto Babylon."
+        },
+        {
+          "number": "5",
+          "text": "But Baruch took ashes and cast them upon his head, and abode and wailed this wailing, saying:"
+        },
+        {
+          "number": "6",
+          "text": "Wherefore is Jerusalem made desolate? but for the sin of the beloved people was she delivered into the hand of her enemies, for our sins and for the sins of the people;"
+        },
+        {
+          "number": "7",
+          "text": "but let not the sinners boast, neither let them say: We were able to take the city of God by our might; it was not by your strength that ye prevailed against her, but for our sins was she delivered unto you;"
+        },
+        {
+          "number": "8",
+          "text": "and our God will have mercy upon us, and bring us again into our city; but as for you, there shall be no life. Blessed are our fathers, Abraham, and Isaac, and Jacob; for they departed out of this world, and saw not the destruction of this city."
+        },
+        {
+          "number": "9",
+          "text": "And after he had spoken this, he went forth weeping, and said: I mourn for thee, O Jerusalem. And he went out of the city, and abode in a tomb; and the angels came unto him, and shewed him concerning all things."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Chapter 5",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And Abimelech took the figs at the time of midday, as Jeremiah had sent him; and he found a shady tree, and abode and rested, to take a little rest; and he leaned his head upon the basket of figs, and slept sixty and six years, and awoke not from his sleep."
+        },
+        {
+          "number": "2",
+          "text": "And after a time he arose and awoke from his sleep, and said: I have slept sweetly a little while; for my head is heavy, and I have not had my fill of sleep."
+        },
+        {
+          "number": "3",
+          "text": "And he uncovered that basket of figs, and found the figs fresh, and their milk dripping."
+        },
+        {
+          "number": "4",
+          "text": "And he desired to sleep again, for his head was heavy, and he was not sated with slumber; and he said: I fear lest I sleep and be late, lest my father Jeremiah rebuke me; for he sent me early in the morning. And now I will arise and go; for is there not heat, is there not toil, every day?"
+        },
+        {
+          "number": "5",
+          "text": "And he arose, and took up the basket of his figs, and entered into the city Jerusalem; and he knew not the city, nor his house. And he said: Blessed art thou, O Lord; for a great trance is fallen upon me."
+        },
+        {
+          "number": "6",
+          "text": "And he said: Is this indeed the city Jerusalem? I have surely gone astray, for I came by the mountain way; and if my head be heavy and I have not had my fill of sleep, my heart is perplexed within me; and how shall I declare this thing unto Jeremiah, that the city is hidden from me?"
+        },
+        {
+          "number": "7",
+          "text": "And he sought out all the landmarks that were in the city, to know whether this were Jerusalem. And he went again into the city, and sought if he knew any, and found none. And he said: Blessed art thou, O Lord; for a great trance is fallen upon me. And he went again out of the city afar off, and abode mourning; and whither he would go, he knew not."
+        },
+        {
+          "number": "8",
+          "text": "And he set down that basket of figs, and said: I will abide here, until the Lord take this trance from me. And after he had sat, he saw an old man coming from the field. And Abimelech said unto him: Unto thee I speak, thou old man: which is this city? And the old man said unto him: This is Jerusalem."
+        },
+        {
+          "number": "9",
+          "text": "And Abimelech said unto him: Where is Jeremiah the priest, and Baruch the Levite, and all the people of this city? for I have found none. And the old man said unto him: Art thou not of this city? and dost thou remember Jeremiah even now, that thou askest concerning him after all this time?"
+        },
+        {
+          "number": "10",
+          "text": "But Jeremiah is in Babylon with the people; for they were taken captive, and delivered into the hand of Nebuchadnezzar the king of Persia; and he went thither to prophesy unto them."
+        },
+        {
+          "number": "11",
+          "text": "And when Abimelech heard this from the old man, Abimelech said unto him: If thou wert not an old man, I would laugh thee to scorn; but it is not meet that men should mock an old man; and were it not so, [I would shew thee]."
+        },
+        {
+          "number": "12",
+          "text": "But as for that thou sayest, that the people were taken captive into Babylon — though the floods of heaven had descended upon them, there hath not been time for them to go into Babylon; and thou sayest the people were taken captive into Babylon!"
+        },
+        {
+          "number": "13",
+          "text": "And I, as my father Jeremiah sent me, went into the vineyard of Agrippa for a few figs, to give unto the sick that are among the people. I went and came thither, and took that which he commanded me, and returned; and as I went I found a tree, and abode under it to rest, for it was midday; and there I leaned upon the basket of figs, and slept; and I awoke, thinking I had been late, and uncovered this basket of figs, and found them dripping with milk, as when I gathered them, my chosen ones. And thou sayest the people were taken captive into Babylon!"
+        },
+        {
+          "number": "14",
+          "text": "But behold, see that my figs are not withered. And he uncovered for him the basket of figs, and shewed him; and the old man looked, and lo, the figs were fresh, and their milk dripping."
+        },
+        {
+          "number": "15",
+          "text": "Then that old man marvelled, and said unto Abimelech: Thou art righteous, my son; for God would not that thou shouldest see the destruction of the city, and God brought this trance upon thee, and kept thee alive. Behold, it is sixty and six years this day since the people were taken captive into Babylon."
+        },
+        {
+          "number": "16",
+          "text": "And if thou wilt know and be sure, my son, look and see in thy field that the crops have not put forth their increase, and that it is not the season for my figs; and know that the time is not the time for all this."
+        },
+        {
+          "number": "17",
+          "text": "Then Abimelech cried with a loud voice, saying: I bless thee, O Lord my God; the God of heaven and earth; the rest of the souls of the righteous in all the world."
+        },
+        {
+          "number": "18",
+          "text": "And he said unto the old man: What month is this? And he said unto him: The tenth and second of the month Nisan, which is Miyazya. And after this Abimelech gave unto that old man of these figs, and said unto him: God lighten thy way unto the city above, Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "Chapter 6",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And Abimelech arose, and went forth out of the city, and prayed unto the Lord; and behold, an angel came and led him unto Baruch, and he found him abiding in the tomb."
+        },
+        {
+          "number": "2",
+          "text": "And when they knew each other, and had wept between themselves, and kissed one another, he saw the figs in his basket; and he lifted up his eyes unto heaven, and prayed, saying:"
+        },
+        {
+          "number": "3",
+          "text": "Great is God, who giveth their reward unto his righteous. Rejoice, my soul, and be glad, saying unto the tabernacle of flesh, O holy house; and thy shall be turned into light; and after this the Faithful One cometh, and shall bring thee into thy tabernacle. Abide in thine own virgin faith, and believe, and thou shalt live."
+        },
+        {
+          "number": "4",
+          "text": "Behold these figs: lo, sixty and six years since they were gathered, and they are not withered nor rotten, but their milk drippeth until this day. So shall it be done unto thee, my flesh, for thou hast kept thy commandment from the angel of righteousness; who kept the basket of figs, the same shall again keep thee by his power."
+        },
+        {
+          "number": "5",
+          "text": "And when Baruch had thus spoken, he turned unto Abimelech and said: Arise, let us pray again, that the Lord may shew us the words which we shall write unto Jeremiah in Babylon, concerning the shelter wherewith he sheltered me."
+        },
+        {
+          "number": "6",
+          "text": "And Baruch prayed, and said: My strength, O God, the Lord, and the light that proceedeth out of his mouth: I beseech thee for thy chosen. Great is thy name, and there is none that can know it. Hearken unto the prayer of thy servant, that may be manifest in my heart, thy will to do; and prosper thy priest Jeremiah in Babylon."
+        },
+        {
+          "number": "7",
+          "text": "And while he was praying this, an angel came and said unto him: Baruch, minister of light, be not anxious how thou shalt send unto Jeremiah; for at the hour of light an eagle shall come unto thee, and do thou send him concerning Jeremiah; and write in a book, and say unto them thus:"
+        },
+        {
+          "number": "8",
+          "text": "Unto the children of Israel: as for the stranger that is among you, let him be set apart until fifteen days; and after this I will bring you into the city, saith the Lord."
+        },
+        {
+          "number": "9",
+          "text": "He that is not set apart in fifteen [days] from Babylon Jeremiah into the city; and the men of Babylon, saith the Lord."
+        },
+        {
+          "number": "10",
+          "text": "And when the angel had said this, he departed from Baruch. And Baruch sent unto the market, and brought papyrus and ink, and wrote, saying:"
+        },
+        {
+          "number": "11",
+          "text": "By Baruch the servant of God. He writeth a book unto Jeremiah in the captivity of Babylon."
+        },
+        {
+          "number": "12",
+          "text": "Rejoice and be glad; for God hath not forsaken us in affliction and desolation; wherefore the Lord remembered us for our tears, and remembered the covenant which he made of old with our fathers, Abraham, Isaac, and Jacob."
+        },
+        {
+          "number": "13",
+          "text": "And he sent his angel unto me, and told me these words which I send unto thee. These are the words which the Lord, the God of Israel, spake, who brought us out of the land of Egypt: Because ye kept not all his righteousnesses, but lifted up your glory and were haughty before him, he delivered you into the furnace of Babylon, because ye hearkened not unto my word, saith the Lord God, by the mouth of Jeremiah his prophet."
+        },
+        {
+          "number": "14",
+          "text": "Them that hear, I will bring out of Babylon; and they shall not be strangers from Jerusalem in Babylon. And if ye will know them and prove them, prove them by the water of Jordan; and he that hearkeneth not shall be by this sign, this which the great seal"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "Chapter 7",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And Baruch arose and went forth from the tomb, and found the eagle sitting without."
+        },
+        {
+          "number": "2",
+          "text": "And the eagle said unto him: Hail, Baruch, steward of the faith. And Baruch said unto him: For thou art chosen above all the fowls of heaven, that thou speakest; by the brightness of thine eyes it is manifest; and now shew me what thou doest here."
+        },
+        {
+          "number": "3",
+          "text": "And the eagle said unto him: I am sent hither, that thou mayest send by me every word which thou wilt."
+        },
+        {
+          "number": "4",
+          "text": "And Baruch said unto him: Canst thou indeed bring this word unto Jeremiah in Babylon? And the eagle said unto him: For this was I sent."
+        },
+        {
+          "number": "5",
+          "text": "And Baruch took the book, and fifteen figs from the basket of figs which Abimelech brought, and bound them upon the neck of the eagle."
+        },
+        {
+          "number": "6",
+          "text": "And he said: Unto thee I speak, O eagle, king of all birds: go in peace and in safety; carry the message for me; and be not like the raven which Noah sent forth, and it returned not again unto him; but be like the dove which the third time brought word unto Noah. So do thou also take these good words unto Jeremiah, and unto them that are with him, the Israelites, that it may be well with thee; and take this gladness unto the people, the chosen of God."
+        },
+        {
+          "number": "7",
+          "text": "And if all the birds surround thee, and all the enemies of righteousness, desiring to kill thee, be strong; and the Lord shall give thee strength. And turn not aside to the right nor to the left, but as a flying arrow go straight; go in the strength of God."
+        },
+        {
+          "number": "8",
+          "text": "And when Baruch had said this, the eagle flew with the book, and went into Babylon; and rested upon a post without the city, in a desert place; and abode there until Jeremiah passed by, and some of the people."
+        },
+        {
+          "number": "9",
+          "text": "And they passed by there to bury a man that was dead; for Jeremiah had asked Nebuchadnezzar, saying: Give me a place where I may bury [my dead] of my people; and he gave it him."
+        },
+        {
+          "number": "10",
+          "text": "And as they went weeping for him that was dead, they came before that eagle; and the eagle cried with a loud voice, saying: Unto thee I speak, Jeremiah, chosen of God: go and gather all the people, and bring them hither, that they may hear the good message which I have brought."
+        },
+        {
+          "number": "11",
+          "text": "And when he heard this, he glorified God; and then he gathered all the people, and their wives, and their children, and they came where the eagle was."
+        },
+        {
+          "number": "12",
+          "text": "And that eagle came down upon the corpse, and it revived and lived; and this he did that they might believe. And all the people marvelled because of that which was done."
+        },
+        {
+          "number": "13",
+          "text": "And they said: Of a truth this is God, who appeared unto our fathers in the wilderness by Moses; and in the likeness of an eagle he appeared unto us, as it were a great eagle."
+        },
+        {
+          "number": "14",
+          "text": "And the eagle said unto Jeremiah, saying: Come, loose this book, and read it unto the people; and he read it unto them."
+        },
+        {
+          "number": "15",
+          "text": "And when the people heard it, they wept all together, and cast ashes upon their heads; and they said unto Jeremiah: Save us; what shall we do, that we may enter into our city?"
+        },
+        {
+          "number": "16",
+          "text": "And Jeremiah arose and said unto them: All that ye have heard in the book, so do; and he shall bring you into your city."
+        },
+        {
+          "number": "17",
+          "text": "And Jeremiah wrote a book unto Baruch, saying thus: My beloved son, be not weary in prayer, beseeching God for us; that he may lighten our way, until we come out from under the command of this sinful king."
+        },
+        {
+          "number": "18",
+          "text": "And thou art found righteous before God, who suffered thee not to come with us, that thou shouldest not see the evil that is done unto them, unto the people in Babylon."
+        },
+        {
+          "number": "19",
+          "text": "As a father who hath an only son, and he is delivered up to be punished; and they that are with his father, even they that comfort him, cover their faces, that they may not see the father, who is consumed with grief."
+        },
+        {
+          "number": "20",
+          "text": "Even so God had pity on thee, and suffered thee not to come to Babylon, that thou shouldest not see the affliction of the people."
+        },
+        {
+          "number": "21",
+          "text": "For since we came into this land, we have had no rest from grief until this day, sixty and six years this day; when we go forth we find of the people some hanged by Nebuchadnezzar the king, weeping and saying: Have mercy upon us, O god of Sor."
+        },
+        {
+          "number": "22",
+          "text": "And when I heard this word, I mourned and wept, because the hanged called upon a strange god, saying: Have mercy upon us. And again I remembered the feasts which we kept in Jerusalem, before we were taken captive; and when I remembered, I entered into my house, crying and weeping."
+        },
+        {
+          "number": "23",
+          "text": "And now make supplication unto our God, where ye are, thou and Abimelech, for the people, that they may hearken unto my voice and unto the word of my mouth, that they may go out from Persia."
+        },
+        {
+          "number": "24",
+          "text": "And now I tell thee: all the time that we have abode here, they have held us, saying: Sing us new songs from the hymns of Zion, the song of your God. And we say unto them: How shall we sing unto you, while we are in a strange land?"
+        },
+        {
+          "number": "25",
+          "text": "And when Jeremiah had thus written, he bound his book upon the neck of the eagle, and said unto him: Go in peace, and may the Lord keep thee."
+        },
+        {
+          "number": "26",
+          "text": "And the eagle went and flew, and brought the book unto Baruch; and Baruch took it and read the book, and wept when he heard of the afflictions of the people and their tribulations."
+        },
+        {
+          "number": "27",
+          "text": "And Jeremiah took those figs, and gave them unto the sick that were among the people; and abode teaching them, that they should not do the deeds of the people of Babylon."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "Chapter 8",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when the day came wherein God brought the people out of Babylon, and the Lord said unto Jeremiah: Arise, thou and thy people, and come unto Jordan, and say unto the people: Let him that loveth the Lord forsake the works of the people of Babylon."
+        },
+        {
+          "number": "2",
+          "text": "And as for the men that took wives from among you, and the women that took [husbands] from them, let us prove them."
+        },
+        {
+          "number": "3",
+          "text": "And them that hearken unto thee, bring thou into Jerusalem; but them that hearken not unto thee, suffer them not to enter with thee."
+        },
+        {
+          "number": "4",
+          "text": "And Jeremiah thus read unto them all this, and brought them unto Jordan to prove them."
+        },
+        {
+          "number": "5",
+          "text": "And as he told them this word which the Lord spake, they that had taken wives murmured, and would not hearken unto Jeremiah; and there were some that said: We will not forsake our wives for ever; we will take them with us into our city."
+        },
+        {
+          "number": "6",
+          "text": "And they crossed over Jordan, and came into Jerusalem."
+        },
+        {
+          "number": "7",
+          "text": "And Jeremiah and Baruch and Abimelech stood up, saying: Let no man that took [a wife] from Babylon enter into our city."
+        },
+        {
+          "number": "8",
+          "text": "And they said unto them that had taken wives for themselves: Arise, let us go into Babylon. And they departed and went."
+        },
+        {
+          "number": "9",
+          "text": "And when the men of Babylon saw them, they went forth, that they should not receive them, and suffered them not to enter into Babylon, saying: Ye are our enemies from of old; and secretly ye departed from us. And for this cause ye shall not enter into our city; for we have sworn by the name of our god that ye and your children shall not, for secretly ye departed from us."
+        },
+        {
+          "number": "10",
+          "text": "And when they heard this, they returned into Jerusalem, and built for them a town in the districts of Jerusalem; and they called that city Samaria."
+        },
+        {
+          "number": "11",
+          "text": "And Jeremiah sent unto them, saying: Repent; and behold, the angel of righteousness shall come, and shall bring you into your place."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "Chapter 9",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And they abode rejoicing and offering sacrifice seven days for the people."
+        },
+        {
+          "number": "2",
+          "text": "And when the tenth day was come, after this was done, Jeremiah offered sacrifice alone."
+        },
+        {
+          "number": "3",
+          "text": "And Jeremiah prayed, saying: Holy, holy, holy art thou, the sweet savour unto men, and the light of truth, which enlightenest me until I come before thee."
+        },
+        {
+          "number": "4",
+          "text": "I beseech thee for thy people, and I ask thee for the sake of the voice of the seraphim, and for the sake of the sweet savour of the cherubim."
+        },
+        {
+          "number": "5",
+          "text": "I ask thee, yea, Michael, the angel of righteousness, who I beseech thee, O Lord of all, and Lord of all, who and didst create all, who and, who didst finish all, and all creation before they were made in secret."
+        },
+        {
+          "number": "6",
+          "text": "And when he had prayed this, and finished his prayer, Jeremiah stood up in the temple, and with him Baruch and Abimelech; and Jeremiah became as one whose soul had gone forth from him."
+        },
+        {
+          "number": "7",
+          "text": "And then fell Baruch and Abimelech, and cried with a loud voice, saying: Woe unto us, our father Jeremiah, the priest of God, is departed from us."
+        },
+        {
+          "number": "8",
+          "text": "And when the people heard this, they ran unto him, and found Jeremiah fallen and dead; and they wept, and rent their garments, and cast ashes upon their heads, and wept with bitter weeping."
+        },
+        {
+          "number": "9",
+          "text": "And after they had prepared that wherein they should bury him, there came a voice saying: Bury him not; he is alive, and his soul shall enter into his body again."
+        },
+        {
+          "number": "10",
+          "text": "And when they heard this voice, they buried him not; but abode watching him three days, until his soul should enter into his body."
+        },
+        {
+          "number": "11",
+          "text": "And there was a voice in the midst of them all, saying: Praise ye with one voice, praise God; and praise ye all the Messiah, the Son of God, who you and you, Jesus, the Son of God, the light of all the world, and the that faileth not, and the life of faith."
+        },
+        {
+          "number": "12",
+          "text": "And it shall be after three hundred and three weeks of time for his coming into the land, the tree of life that was in the garden, and was not planted, shall unto every tree that bringeth forth fruit."
+        },
+        {
+          "number": "13",
+          "text": "that they may come unto him, and them, that they may bring forth fruit, and; and their fruit shall abide with the angels."
+        },
+        {
+          "number": "14",
+          "text": "And for the planting of his tree, that they may and, unto the air, that their roots may not wither, as a plant whose root hath not taken hold of the earth."
+        },
+        {
+          "number": "15",
+          "text": "And the red shall ascend as wool; and sweet water shall become bitter, and bitter shall become sweet, with great gladness."
+        },
+        {
+          "number": "16",
+          "text": "And the rejoicings of God for the that they may bring forth fruit by the word of his mouth, his Son."
+        },
+        {
+          "number": "17",
+          "text": "And he in the night shall enter into the world, and shall choose unto him twelve apostles, that they may see that I have seen which was sent from his Father, who cometh into the world, and upon the mount of Olives he shall and the soul."
+        },
+        {
+          "number": "18",
+          "text": "And thus spake Jeremiah concerning the Son of God, that he should come into the world."
+        },
+        {
+          "number": "19",
+          "text": "And when the people heard this, they marvelled concerning this, and said: This is the word of Isaiah the son of Amoz, who saith: I have seen God, the Son of God."
+        },
+        {
+          "number": "20",
+          "text": "Now arise, let us do unto him as we did unto Isaiah. And they said:; with a stone let us stone him."
+        },
+        {
+          "number": "21",
+          "text": "And Baruch and Abimelech cried unto them, saying: With this death ye shall not kill him."
+        },
+        {
+          "number": "22",
+          "text": "And Baruch and Abimelech mourned for Jeremiah, and they suffered not the hidden things which he saw."
+        },
+        {
+          "number": "23",
+          "text": "And Jeremiah said unto them: weep not; for they cannot kill me, until I make known unto you all that I have seen."
+        },
+        {
+          "number": "24",
+          "text": "And now bring ye unto me one stone, and bring ye unto him one stone; and he set it up and said: O light of eternity, this stone, that the likeness of man may be."
+        },
+        {
+          "number": "25",
+          "text": "And then the stone became in the likeness of Jeremiah."
+        },
+        {
+          "number": "26",
+          "text": "And they took and stoned the stone, supposing it was Jeremiah."
+        },
+        {
+          "number": "27",
+          "text": "And Jeremiah made known unto Baruch and Abimelech all the hidden things which he saw; and after he had finished telling them, he went and stood in the midst of the people that he might finish."
+        },
+        {
+          "number": "28",
+          "text": "And then that stone cried unto them, saying: O ye lost children of Israel, wherefore do ye stone me, supposing me to be Jeremiah? And Jeremiah, behold, standeth in the midst of you."
+        },
+        {
+          "number": "29",
+          "text": "And when they saw, they ran with many stones, and upon him, and buried him; and they took that stone, and placed it in his tomb, and it as a door, and wrote therein, saying: Behold, this is the helper of Jeremiah."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "id": "sinodos-abtilis",
+  "title": {
+    "en": "Abtilis / Abtelis",
+    "zh-Hant": "教會規章文集（Sinodos）：教會法規（Abtilis，暫譯）"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/",
+    "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working translation, snapshot 2026-12-28.",
+    "retrieved": "2026-12-28",
+    "editionCheckUrl": "https://ucbf-aether.github.io/aingel-chronicles-/sources/",
+    "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+    "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁允許取得副本後自由散布。僅移除 HTML、合併空白及調整閱讀定位，保留英文措辭；不宣稱現代新譯稿為公版或 AGPL，亦不推定自由散布聲明允許另作中文翻譯。 此部分來源明示 share-alike，Geʽez 文本署名 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg），CC BY-SA 4.0；本文及其衍生文本須保留署名及相同授權：https://creativecommons.org/licenses/by-sa/4.0/ 。",
+    "editionNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2677ACABt1 新譯，含八十一條使徒規條。此處保留來源 Sinodos 第 43–49 章的七個編輯閱讀單元及 83 段；七個單元不是七條規條，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
+    "navigationNote": "章段號沿用來源編輯編排；完成匯入只指選定來源頁面均已保存，不表示原文完整、正典範圍或譯文已核定。",
+    "importComplete": true,
+    "reviewPending": true,
+    "snapshotManifest": "sources/pending-english/aingel-remaining/manifest.json"
+  },
+  "chapters": [
+    {
+      "id": "43",
+      "label": "Chapter 43",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "In the name of the Father and the Son and the Holy Spirit, one God. This is the Sinodos of the holy apostles, and Clement proclaimed it concerning Peter his teacher, and it is called Abtilisat, concerning which the apostles of our Lord Jesus Christ gathered together, and their number is eighty-one Abtilis."
+        },
+        {
+          "number": "2",
+          "text": "The first Abtilis, 1. It tells us concerning how many bishops ought to be present for the ordination of an archbishop. For this is not completed except by the presence of the assembly of the bishops and the presence of the metropolitan, who is the patriarch. And it tells again concerning those who are in that place, and commands the people by the counsel of their elders."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 2. If there is a man whom they bring to be appointed bishop, this shall be with the consent of all the people of his country, and the patriarch or archbishop who appoints him shall be present. And two or three bishops shall be present at his ordination, for this is what increases honor; and the ordination of a presbyter and deacon and what is below that, the bishop alone shall appoint them in their ranks in the ordinance of their priesthood, and this shall be with the consent of those who share with them."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 3. If a bishop or presbyter or deacon transgresses the law of Christ in the oblation and offers on the altar honey or milk, or if he offers instead of wine a drink of sugar, and not any mead of wine made by fire or wine made by the sun, nor anything from birds or from beasts, nor another thing that they sacrifice, except the oblation which our Lord Jesus Christ commanded, from pure wheat bread and wine pressed from the grape cluster which they take from its vine: who does other than this shall be expelled from his office and deposed, and they shall not receive him. The grape cluster also, in its season, reaches its taste, and it is at the sign of the feast which is called the feast of John Awet, and they shall offer on the altar a cluster and offer with it an offering in its season. Firstfruits and offering shall be counted. And apart from this, it is not fitting that they bring to the altar anything, nor any oil except the lamp which they light, and the oil of myron which is made as God commanded, and olive oil, and incense of storax of sweet fragrance, which is qanat and seliḥot, at the time of the liturgy and prayer, and when they open [the sentence breaks off in the source]."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 4. All that the faithful vow for their souls, the firstfruits of their fruits and the firstborn of their beasts, from sheep and goats and cattle, they shall bring them to the church, as God commanded. From the fruits of trees also, what resembles this, they shall bring them to the church or to the dwelling of the bishop, for it is his portion and he alone has authority over it for the ministry of the church, and he shall not offer any of it on the altar. And the bishop shall be the one who divides them to the presbyters according to their ranks and their ministry; and the presbyters also shall divide them to the deacons and to all the ministers of the church."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 5. If a bishop or presbyter or deacon puts his wife out of his dwelling on the pretext of abstinence, and thinks that nearness to her is uncleanness, with her consent and the consent of those who are joined with him, that they go out to monastic life; and if they do it by agreement and pretext, it is not permitted them, for it is then as though they hate one another. And who does such a deed, the people shall depose him and bar him from his affair. And if he persists in this, let him go out from his office and be cut off."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 6. For it is not fitting for bishops and presbyters and deacons who are planted for the ministry of the church to do work from the works of the world; and if they do so, they shall not be cast out, but shall be fed from the goods of the church."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 7. If a bishop or presbyter or deacon keeps Pascha before the forty days and forty nights are completed, and seeks in this to resemble the Jews and keeps Pascha with them, he shall be deposed and cut off. Except after the forty days and forty nights are completed, who keeps Pascha shall be deposed; let him be cut off from his office and cast out."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 8. If a bishop or presbyter or deacon or one of the ministers of the church does not approach and receive the oblation with the people at the time they complete the liturgy, let him tell his reason and his sickness; and if there is a reason by which his delay that time is fitting, and not at another time, they shall forgive him. And if he does so and it becomes his habit, they shall rebuke him and expel him from the people, for he became a pattern and a stumbling-block to many, and makes it seem concerning the priest who consecrates the oblation as though he did not consecrate with a pure mind and right faith, and as though he is in uncleanness."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 9. If there is a man from the believers who enters the church at the time of the liturgy and hears the holy books and does not endure until they complete prayer and liturgy and does not receive the oblation, let him be expelled from the church, for he corrupted the law and despised his station before the heavenly King, King of flesh and spirit."
+        },
+        {
+          "number": "11",
+          "text": "Abtilis 10. If there is a man who speaks with a priest who is excommunicated or a deacon who is expelled for blasphemy he spoke or another sin, and if he does not bar him from praying with the priests secretly, let him be expelled from priesthood and they shall bar him from the oblation and from the fellowship of the people."
+        },
+        {
+          "number": "12",
+          "text": "Abtilis 11. If there is a man who speaks with one who does not approach the oblation for a sin found upon him, or is expelled, and if he shares with him in prayer or calls him to his house for a meal, he shall be expelled and cast out and barred."
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "label": "Chapter 44",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Abtilis 12. If there is a priest who goes from his country to another country except by permission of the bishop who appointed him priest, they shall not receive him into the number of priests; and if they receive him, he also and who received him shall be expelled. And if he is expelled or excommunicated and goes out in that deed for which he was expelled from the gates of the east and wealth, let his expulsion from the people be prolonged, for he is a liar and provoked God and the church and is small in faith."
+        },
+        {
+          "number": "2",
+          "text": "Abtilis 13. If there is a bishop who leaves his throne and his work and his command which is fitting for him, and well ordains his people, and goes to another country, even if in affliction and constraint and evil, let him be expelled and cast out from his office. Except if the bishops ask him to stay with them for his need, or for what will be benefit to the people of his city in which he was planted, and they help him until his need is completed."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 14. If there is a presbyter or deacon or others from the priests who leaves his place and his church, the place where the bishop or archbishop or patriarch appointed him, except by his own command, to seek benefit and gain honor from the people of that country, his office shall be deposed from both places together, and he shall not be counted in the number of priests, but his station shall be in the church with the believers. And especially if the bishop calls him to return to his place and he does not do this and does not agree to return to his place, let him be deposed from his priesthood and from their assembly, and his dwelling shall be with the believers, for he chose to cut the ordinance of priesthood and to be as the believing people."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 15. And if one of the bishops receives a man whose pattern and conduct are such, and despises this, and that man has honor with him and he counts him in the likeness of those who are with him from the priests, let them rebuke that bishop, and he shall be with them in the likeness of one who acts in rebellion against the law and cuts the law of the church and its ordinance."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 16. If there is a man from the faithful and priests who married two wives and gathered uncleanness between them, or a concubine over his wife, or after his wife married another; and if he is one who married a second virgin wife, for it is not fitting that he be appointed bishop nor presbyter nor deacon nor anything from the rank of priesthood."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 17. If there is a man who married a wife of marriage whom they put away in fornication and in the manner we have said, or a pagan woman, or one who is in uncleanness, for it is not fitting that he be bishop nor presbyter nor deacon nor what is below these from the rank of priesthood."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 18. If there is a man who married two sisters, or married his sister's daughter or his brother's daughter, for it is not fitting that he be appointed bishop nor presbyter nor deacon nor anything from the rank of priesthood, and he shall be expelled from the people and has no portion with the believers."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 19. If there is a man from the priests who gave his own sustenance for his soul's sake and gave himself to them as surety for another, or seized another man, as pagans do, let him be expelled from the church."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 20. If there is a man who is a eunuch, whom they castrated, or if they overpowered him, or he was castrated likewise from his mother's womb, or by a disease that befell him which bars him from marriage, and his faith is good, which is fitting that he be appointed bishop and is right for him, let him be appointed."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 21. If there is a man who castrated himself by his own will, without their overpowering him, it is not fitting that he be appointed bishop nor presbyter nor deacon nor anything from the rank of priesthood, for he became an enemy to himself in killing himself, and became an enemy to God's creation."
+        },
+        {
+          "number": "11",
+          "text": "Abtilis 22. If there is a man who castrated himself newly after priesthood, let him be deposed from his office and expelled from the church three years, for he became an enemy to his life and loved killing himself."
+        },
+        {
+          "number": "12",
+          "text": "Abtilis 23. If there is a believer who castrated himself, he shall be expelled from the church three years, for he became an enemy to God's creation and a killer of his soul."
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "label": "Chapter 45",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Abtilis 24. If a bishop or presbyter or deacon or what is below them from the rank of priesthood is found in fornication or in false oath or stole, let him be cut off from priesthood and not expelled from the church, for God saith in the book: God does not avenge twice for one sin."
+        },
+        {
+          "number": "2",
+          "text": "Abtilis 25. If there is a man who entered the church and received priesthood from righteousness, we command that he marry if he desires this, and otherwise there is none."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 26. If a bishop or presbyter or deacon strikes a faithful man when he commits a sin of the flesh or errs an error in his right, or strikes one who does not believe when he commits sin or wrongs, let him be cut off from his office, that others may fear by him. For we saw our Lord and our God, when they struck him, he did not strike, and likewise when they blasphemed against him, he did not blaspheme."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 27. If a bishop or presbyter or deacon whom they expelled from the church for a sin he did, or there was upon him a bond greater than he, and that sin does not grieve him, and he took ministry from the ministry of the church by force, without fear, and that sin does not terrify him, which is fitting that he fear in it, let him be cut off from the church for ever."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 28. If a bishop or presbyter or deacon or anything from the rank of priesthood in which he is obtained it for a price for it, and gave money or promised to give money that he be appointed in persistence and in fraud, they shall not receive his ordination for it. And if he prevails in it by force, he shall not be with them except as an idol-worshipper, and he is deposed and excommunicated and accursed, and shall be deposed and expelled from the church, and they shall reject his affair and his fellowship, as I, Peter, rejected the fellowship of Simon the sorcerer and expelled him from God's church by command of the Holy Spirit."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 29. If there is a bishop who relied for his ordination on men from outside and rulers and appointed ones of this world, that they help him over the ordination of the church, and desires to weaken God's pure and holy people which bore him, the pure vessel which is holy baptism, and to be exalted over them in what is not fitting and make for himself a church which is not his and he is not appointed over it; and likewise a church in which there is a chief priest and priests under the hand of that chief priest, and that bishop stretched his hand to command that church and to command its priests or monks, which is a monastery, without permission of that chief priest who is theirs: he is accursed and excommunicated, and shall be cut off from God's church, he also and all who helped him in this and delivered him in it."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 30. If there is a presbyter whom the bishop cut off for denial he spoke or a known sin, or a command in truth which is fitting, or rebuke of the bishop, which is a sign of a day in abstinence and purity and faith, despising the bishop, and made for himself an altar and brought people and divided the church into two parts, let him be cut off from God's church, for he loved ordination for himself and left the bishop's command and became a stumbling-block. And they shall excommunicate him and do this to him and to all who turn to him from presbyters and deacons and all priests who followed him. And the faithful shall put them to shame without error. And this is after the bishop has helped those priests and the people, and they gather at their dwelling once and again and a third time, that they do not do and do not make according to their deed; and if they do not hear him, then he has stayed with them."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 31. If there is a presbyter or deacon whom the bishop deposed for a word of denial he speaks or blasphemy against God on pretext of a reason of ordination, no one from the bishops shall receive him. Except if he who deposed him left or fled or died, for he is permitted to him who was appointed in his place, and permitted also to another to look into his work, and he who looks into his work shall be in the track of his law."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 32. A bishop shall not receive anyone from the presbyters and deacons, strangers who came from far countries, nor shall they ordain the ordinance of priesthood, except if they have a letter of permission in what is fitting for them. And if they have a letter, they shall inquire into their work; and if the witness of believing and righteous men in truth is for them, that the work is as they say, they shall receive them with good reception. And if the witness is not for them as it is, they shall give them what they desire and not be joined with the children of the church, for such will be much in folly; they write for themselves a letter while they do not know their conduct with true knowledge."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 33. And it is fitting for the bishop to know what is fitting for him. For he was commanded to ordain himself also and do it over all the people, that God may know this in him. And if he is such, he shall do all by his will, and shall be one who knows the honor of the chiefs who are over him, whether archbishop or patriarch, and shall do nothing except by their counsel, except only what all the people of his country and his ordination desire, for it is what makes his deed and his being for the throne good. And again it is fitting for the archbishop and patriarch to honor the bishops; and if the archbishop desires to appoint a patriarch, he shall bring from the bishops who are in his ordination, and he also is a great work."
+        },
+        {
+          "number": "11",
+          "text": "Abtilis 34. It is not fitting for a bishop to appoint by money, whether presbyter or deacon, in what is not his deed. And if he transgresses and does so, or witnesses are against him that he did this without permission of the people of that place, let him be cut off, he also and those whom he appointed also."
+        },
+        {
+          "number": "12",
+          "text": "Abtilis 35. If there is a man who was appointed bishop and did not stand in righteousness for the episcopate and did not stand in his rank, in negligence from him and delay and smallness of knowledge in its ministry, as is fitting to minister to God's church which was planted for it, and could not ordain them as is fitting, he shall be deposed from them until he leaves this. And if there is a man whom they took by force and it was not partiality from him, and he was appointed bishop with the consent of half the people of that city, and went to that city and the people did not receive him and did not come, for his episcopate was not by his will, but God chose him and appointed him and half the people of his country; but the priests who rejected him opposed him and hated him with them, that he not be appointed over them, and the patriarch knew this with them: he shall be bishop whether those men love him or hate him. And if the priests of that place separate from him and make for themselves a church by themselves, the priests of that place shall be cut off and the people of that church bound, for they did not agree with him and did not know his conduct and were not commanded by him and did not say yes."
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "label": "Chapter 46",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Abtilis 36. We commanded that there be an assembly. They shall gather every year twice and examine one another for renewal of the fear of God, and that there be no stumbling-block in the faith, and know all that is renewed with them by inquiry concerning the law and concerning the ordinance of their churches and concerning their judgment and all that a man was overpowered in from judgment, and nothing in what their patriarch or archbishop saw. And if there is disagreement among the people, divide it and reconcile them. And the first assembly shall be in the fourth week from Pentecost and before May, which is the month of Ayar, and in the reckoning of Egypt in Sans, which is Genbot, at Pentecost; and the second assembly on the twelfth of the first Tesrin, and in the reckoning of Egypt the middle of the month in Aba, which is Tekemt, after the feast of the Cross."
+        },
+        {
+          "number": "2",
+          "text": "Abtilis 37. All the goods of the church and all that is hers shall be in the hand of the bishop. He shall rule its keeping and its holding, for it is fitting for him and he was faithful in it; and he also shall be who rules its division among the priests as is fitting and as God commanded in this, that priests be in their dwellings and in their ranks in justice. There are of them who take two portions, and there are who take three portions, and there are who take one portion, as we ordained in the book of division. And it is not fitting that he do this by his will and his consent, or divide it in the presence of those he desires from his loved ones or his kin, but he shall divide in righteousness as is fitting in their assembly, to the priests and to the elders also according to their greatness, and to the small also according to their measure. And if poor men come, they shall give them food in measure and not in abundance, for it is what is theirs, the priests'; and he shall not multiply food for himself also."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 38. And no one from the presbyters and deacons shall do anything in the church except by the will of the bishop, for he is who was trusted over God's church and he is who will be examined concerning the souls of the people."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 39. Let the bishop's goods be by themselves from the goods of the church, that the bishop have authority over his own goods, to do what he desires and chooses and bequeath it to whom he desires and loves from his people, or bequeath it to the church. Likewise it is permitted him and fitting for him, and his goods shall not be ruined on pretext of the church's goods, nor the church's goods on pretext of his goods, for there is then a bishop who has kin or a wife or children or relatives or another, or a servant who desires his place, or a helper who grew old, and he bequeaths him as he loves. And this, our brethren, is right with God. If there is a command such, nothing shall be ruined from the church's goods nor from the bishop's goods, and the bishop's heirs shall not seek anything except what is theirs, and the people of the church shall not act unjustly over the bishop's goods, nor the bishop's people over the church's goods, except what he loved from his soul; the people of his house, the bishop's, and his kin shall not act unjustly over his goods and the church's goods, and it shall be shame and reproach and evil report for the bishop after he dies, and it shall be a stumbling-block to God's people."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 40. A law we command: the bishop shall have authority over the church's goods, while he is awesome and patient, from what they trusted him over the souls of men, honored and great; and it is fitting for him also to be trusted over all the church's goods, to divide them to presbyters and deacons, and he shall be in the fear of God in purity and fear. And the bishop shall be who takes from it as much as he desires for himself and for his brethren the priests, that nothing be diminished from their need, for God's law commanded such: everyone who is planted for the ministry of the altar, let his food be from the goods of the altar; and likewise a soldier who guards the king's gates, that he be fed from the king's goods. And he seeks the food of his perseverance for his soul, who was appointed for the ministry which was planted for it, and in what he is laden, and goods of the field in which he fights in the war of the king's enemy."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 41. If there is a bishop or presbyter or deacon who was baptized with the baptism of the rebels or who approaches from their oblation, they shall be deposed from their office, for there is no fellowship between Christ and Satan, nor portion for the faithful with a pagan, nor for the righteous with the lame."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 42. If there is a bishop or presbyter or deacon who sought from a lender help or interest, he shall be deposed from his rank, except only if he leaves that deed and turns from it."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 43. If a bishop or presbyter or deacon prayed with the rebels, the patriarch or archbishop shall depose the bishop, and for presbyter and deacon their command is permitted to the bishop, to do over them what he desires. And it is fitting that they leave from now, and if they turn from that; and if not, the bishop shall depose them; and if he permits them to enter with him into the altar and stay in the number of priests, he also shall be deposed from his office."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 44. If there is a man from the laymen who put his wife out of his house without a reason fitting for this, in what we ordained, or married another wife with her and gathered both of them, or who took a wife whom they put away, or committed fornication, let him be expelled from the church."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 45. If a bishop or presbyter or deacon or what is below these, from the people or from small priests, refuses marriage and eating flesh and drinking wine, despising, and makes himself better than others in this, and as though it is not fitting that they eat them on this pretext, as unclean, and did this in his folly, if it is for him, for he is pure, let him who does such be cut off."
+        },
+        {
+          "number": "11",
+          "text": "Abtilis 46. And likewise a faithful man also who leaves all this for worship of abstinence and leaving desire for the fear of God and his pleasure, he is permitted."
+        },
+        {
+          "number": "12",
+          "text": "Abtilis 47. If there is a bishop or presbyter or deacon who does not receive the repentance of a sinner, if he sinned and repented and turned to him, let him be cut off from the church, for he rebelled against the word of God, our Lord Jesus Christ, who saith: For there will be great joy in heaven concerning one sinner who repents and turns to God."
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "label": "Chapter 47",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Abtilis 48. If a bishop or presbyter or deacon does not eat flesh and does not drink wine on the days of feasts and on the day of Sabbaths, let him be cut off from the church, for he became a guide for the corruption of men and a follower of Christ's enemies."
+        },
+        {
+          "number": "2",
+          "text": "Abtilis 49. If there is a man from the priests who ate food in taverns, which is the dwelling of evil men, and if he drank a drink of drunkenness at the dwelling of fornicators and is joined with those who have no good, except only if he is a traveler and eats in the dwelling of travelers, or buys from a shop what he eats and has no punishment, he shall go to his dwelling where he stays. And who does what we said before, let him fall from his office."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 50. If there is a priest who cursed a bishop when he rejected him and reviled him, as the word of outside men, and he had no error, let him be cut off from his office. And likewise also it is fitting for the bishop, if one of the priests lied against him and says against him as this word, let him be cut off from his office. For it is said in the law: Thou shalt not speak evil word against the ruler of thy people."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 51. If there is a man from the believing priests who reviled a presbyter or deacon or what is below these, or what is exalted, and if he cursed them as we said before, let him be expelled."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 52. If there is a man from the priests or laymen who mocked or laughed at a deaf man or blind man or mute man or lame man or sick man or crippled man or palsied man, let him be deposed, for thus God saith in the law: Thou shalt not make a stumbling-block for the blind, and thou shalt not mock the mute, and thou shalt not revile anyone from whom affliction befell him, for it is from God. He makes great and small, makes poor and rich, kills and gives life, makes sick and heals. And who does such, if he is a priest, shall be deposed from his priesthood, and if he is a layman, they shall bar him from the oblation, and he is expelled from God's law, old and new."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 53. If there is a man from the priests or faithful who reviled a presbyter or deacon and cursed them, let him be expelled."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 54. If there is a bishop or presbyter who judges a city and despised priesthood and people and did not keep them in command and did not teach them the fear of God, let him be deposed from them, and if he stays in this, he shall be deposed from his office."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 55. If there is a bishop or who judges a city and saw a man from the priests sinning and bound, and did not give him his need for his poverty and did not bar his affliction and did not help him, he shall be deposed and judgment shall befall him."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 56. If there is a man who took false books which the rebels, Christ's enemies, placed, and brought them into the church and counted them with the holy books, and it is for error and corruption of the people, let him be expelled from the church and deposed."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 57. If there is a man from the faithful who fell in abundance of fornication and it became his habit always, or lying with males, for this desire is bound in this, and likewise from women who are such in conduct, and others also who are such in conduct from error and fornication and idol, which was said in the book of the law, let him prolong his lamentation over his soul and his repentance, and he shall not be appointed into anything from the rank of priesthood. And if he prolongs this and repents well, they shall receive him."
+        },
+        {
+          "number": "11",
+          "text": "Abtilis 58. If there is a man from the priests or laymen who denied his faith for fear of Jews and pagans and rebels, and did not make his faith known, he is a calling to rebellion and denial of Christ. Let him be expelled from the church, and if he denied priesthood, he shall be deposed from his rank, and if he repents, they shall receive him with the faithful."
+        },
+        {
+          "number": "12",
+          "text": "Abtilis 59. If there is a bishop or presbyter or deacon or what is below these from the priests who ate flesh that was not slaughtered, or which a beast killed, or carrion, and what resembles this from unclean things, let him be deposed from his rank."
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "label": "Chapter 48",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Abtilis 60. If there is a man from the priests and laymen who compelled a fast on the day of Sabbath and great Sunday, which is Pascha, let the priest be deposed from his office, and for the layman they shall bar him from the oblation."
+        },
+        {
+          "number": "2",
+          "text": "Abtilis 61. If there is a priest or believing layman who entered a synagogue of the Jews for prayer and a church of rebels, to pray in it or be healed by its blessing, he shall be deposed from his office and expelled from the church."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 62. If there is a man from the priests who opposed another man and struck him and he died by it, let him be deposed from his office. If he drew him, he who separated him in it, for the killed one; and if he is a layman, he shall be expelled from God's holy church."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 63. If there is a man who overpowered a virgin girl, or one whom they did not marry, or betrothed to another and not his, and overpowered her soul, and if he is in her will and corrupted her virginity, let him be expelled from the church. If he received, and it shall not be for him to marry except her, as he loved her for himself, even if she is poor. And they agreed in this in the first law and in the new also, both of them."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 64. If there is a bishop or presbyter or deacon who married two wives before he was appointed into his rank, let him be cut off, he also and who appointed him, except if they say that who appointed him did not know his deed, and it is fitting for him to be cut off alone, for he hid his sin in love of priesthood. And this was written in another book. And if there is a priest who was appointed a second time and who is such, let him be deposed from his office, he also and who appointed him also. Except if he says that who appointed him first was a rebel, for he who received their baptism and their priesthood, it was not priesthood and it is not what is received from him, a faithful man in truth."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 65. If there is a man from the priests who does not fast the great fast of forty pure days and Wednesday and Friday, as the law of the church, let him be deposed from his office, except if a disease of the flesh barred him or a known sickness which excuses him in it. And if a layman does likewise, let him be expelled."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 66. If there is a man from the priests and laymen who fasts with the Jews in their fast and keeps Pascha with them, or receives from them from the coming of their feast and their unleavened bread and what resembles it, and who trusts them and follows them, if he is a priest he shall be deposed, and if he is a layman he shall be expelled from the church."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 67. If there is a man from the priests and laymen who sends to a synagogue of the Jews or to idol-worshippers or to worship of gods or to a place of pagans and rebels an offering of oil or wax, let him be expelled from the church."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 68. If there is a priest or layman who steals from the church oil or wax, and he is not from its ministers, let him be deposed and return what he took with a fifth."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 69. Everything that is the church's, from holy goods or silver goods, it is not fitting for anyone to use it in his dwelling, for this is transgression of the law which God commanded his loved ones, you faithful. You know what God did to Nebuchadnezzar king of Babylon. And if he used God's church goods, and who does such, they shall avenge him and expel him from the church."
+        },
+        {
+          "number": "11",
+          "text": "Abtilis 70. Concerning a bishop, if appointed priests and faithful accuse him, and if they have no judge in that country, as archbishop or patriarch, where they are judged, for he transgressed the law and changed the ordinance of their faith and did not agree in what we ordained, they shall be judged before the bishops who are near them, and the bishops shall call him to them and examine his deed and see concerning what they accused him. And if he comes to them and confesses his sin, they shall rebuke him for what was from him and judge him for this, and he shall keep what we ordained concerning what he changed of the law of their city. And if he refuses coming to them, they shall send to him again, and if he does not come to them, they shall send to him people, two bishops again and a third time; and if he despises and does not follow them, let him be expelled from the people and deposed, and his refusal shall not seem to the people what benefits him."
+        },
+        {
+          "number": "12",
+          "text": "Abtilis 71. They shall not receive the witness of two rebel men against a bishop, nor the witness of one faithful man, for thus it is written in the law: By the mouth of two and three every word shall stand."
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "label": "Chapter 49",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Abtilis 72. For it shall not be for a bishop to bequeath his office, nor to anyone from the people of his house, nor to his brother, nor to his mother's brother, nor to his son, nor to anyone from his kin or from his loved ones. And it is not fitting to make priesthood inherited and leave God's command. And the bishop's command shall not be as he desires and wishes, to bequeath God's church."
+        },
+        {
+          "number": "2",
+          "text": "Abtilis 73. It shall not bar him who is to be appointed bishop, whether lame or one-eyed, nor another also, if witness is for him in goodness and in good and humility and wisdom and faith and work of the church, for he does not neglect, for defect of flesh is not defect, but defect is defect of soul, which is reproach and reviling and deceit and mocking and wronging men and speaking against them in what is not with them, while he seeks to increase good report. And all this is a pattern of blasphemy against God, who saith in the holy Gospel: Every sin shall be forgiven men, except blasphemy against God and against the Holy Spirit. And again he saith: It is not everything that enters into the mouth that defiles a man, but what comes out from the mouth."
+        },
+        {
+          "number": "3",
+          "text": "Abtilis 74. It is not fitting that a blind man or deaf man or mute man or madman or one possessed or one of unclean spirit be appointed bishop; it is not that he is defect, but because he cannot accomplish what is needed from the gates of angels and stand in the command of the church and the command of his priesthood."
+        },
+        {
+          "number": "4",
+          "text": "Abtilis 75. If there is a man who is possessed or possessed, he shall not be appointed priest nor be joined again with the faithful. And if he is cleansed and lives, he shall be joined with the faithful, and if he is fitting for priesthood in wisdom and in his knowledge of the ordinance of the church, he shall be appointed."
+        },
+        {
+          "number": "5",
+          "text": "Abtilis 76. If there is a pagan man who was baptized and was an evil man and his evil deed was known before him, and then repented after he received pure baptism in the midst of men for a pattern, and they do not know his former hidden things, it is not fitting that he be appointed bishop nor presbyter nor deacon nor what resembles it in the first deed. For it is not fitting that he be a teacher, for he was not taught. Except if he is taught in his understanding from God and his deed is known in good and in goodness, and if he stands in this, he shall be appointed bishop and priest."
+        },
+        {
+          "number": "6",
+          "text": "Abtilis 77. That it is not fitting for a bishop to cast himself from Christ's army and defile his spiritual office. And he shall not be appointed in anything from the work of rulers, except his entry into the church and its office, which is fitting and good. And if he presses into the work of rulers and entry into the earthly army, and leaves the army of the heavenly King, he shall be deposed from his office, for thus our Lord saith: There is none who can serve two masters; and if not, he will obey one and refuse one."
+        },
+        {
+          "number": "7",
+          "text": "Abtilis 78. Slaves shall not be appointed in anything from priesthood except by permission of their masters, for in this there will be compulsion and hatred among them. And if there is a slave who is fitting for priesthood, as Onesimus, and his masters permitted him and freed him and brought him out from among them, and he is fitting for this, let him be appointed priest."
+        },
+        {
+          "number": "8",
+          "text": "Abtilis 79. If a bishop or presbyter or deacon becomes a soldier and wishes the ministry of the altar and the office of the church and becomes a soldier for rulers, he shall be deposed, for God, blessed be his name, saith: Give what is Caesar's to Caesar, and what is God's to God."
+        },
+        {
+          "number": "9",
+          "text": "Abtilis 80. Everyone who reviled a king without force which was overpowered over him, or cursed one of the rulers without justice and without oppression which they oppressed him, shall be judged with a judgment that makes him sick. And if he is a priest he shall be deposed, and if he is a layman he shall be expelled."
+        },
+        {
+          "number": "10",
+          "text": "Abtilis 81. And the faithful shall keep these books. And these are their names which we commanded the faithful in Christ, from the old and from the new. And it is the book of the account which came down from God the Father and the Holy Spirit, which is the ordinance of the number of eighty-one books with the book of Sinodos which we proclaimed to Clement. The old also tells concerning the latter, and the latter is its completion for the first. A witness was for it concerning it, one word from one voice from one speech, God its maker and creator by his word and by his Spirit. First the Law, and it is the old. In it are five sections. The first section is Genesis. And the second section is the going out of the children of Israel from Egypt. And the third section is Priests. And the fourth section is the numbering of the children of Israel. And the fifth section is the repetition of the Law. That of Joshua son of Nun. That of Judges. The section of Ruth. The four sections of Kings and the remainder of Kings. The book of Ezra, two sections. That of Zephaniah. That of Malachi. That of Micah. That of Joel. That of the Preacher son of David. That of Job the righteous. The Psalms of David, one hundred fifty. The Proverbs of Solomon. That of Ecclesiastes. The Song of Songs. The children of the prophets, twelve. That of Habakkuk. That of Isaiah. That of Jeremiah. That of Ezekiel. That of Daniel. That of Hosea. That of Zechariah son of Barachiah. That in which you teach your children, which is the Wisdom of Solomon. And Judith. And the book of Jubilees, three. That of Joshua son of Sirach, its writer, for Solomon son of David. The twelve children of the prophets. The twelve great prophets. The number of their books from the first law is completed. And our books also, ours of the apostles, from the new law: the four Gospels. That which Matthew proclaimed. That which Mark proclaimed. That which Luke proclaimed. That which John proclaimed. And again our work, ours of the apostles. Two of Peter. Three of John. One of James. One of Judah. Paul's letters, fourteen. Abu Qalemsis, which is the likeness of John. The fifty-six stations. That of Clement from the apostles, eight books. And in it is partiality. What they left shall not go out. Fathers, know the letter of Clement and all that I commanded you in it, O fathers, bishops and patriarchs and archbishops and chief priests, by the hand of Clement, helper of Peter the apostle. And they are eight books which it is not fitting to show to all the faithful, because in it is law and ordinance which it is not fitting to command in it except to chiefs from appointed priests."
+        },
+        {
+          "number": "11",
+          "text": "The completion of the knowledge of the books and their names. O assembly of the faithful, hear our word and our command, for it is from the Holy Spirit, the Lord, the life-giver, and we commanded you. And if you keep it, your salvation shall be in it, and there shall be fellowship of peace among you and peace. And if you do not keep it, you shall be judged for it and punishment shall seize you and you shall be examined for what you did in leaving his command and transgressing the command and doing sin. And we ask God the Father alone, and Christ who was incarnate from the Holy Spirit and from Mary the virgin, that he strengthen you for obedience to him by the Holy Spirit, the Lord, the life-giver, who is the Holy Spirit, the Paraclete, who descended upon his disciples in the upper Zion, that he teach you that spiritual thing and help you to do good things in the knowledge of our Lord Jesus Christ his Son and his beloved, God the Saviour, our redeemer, who was incarnate from the Holy Spirit and became man and was crucified and rose on the third day, as the prophets prophesied concerning him. To him be glory and honor with his Father, wise and great, and the Son, speaker and creator, and the Holy Spirit, the Lord, the life-giver. Now also and always, for ever and ever. Amen. The Abtilisat is completed by the help of God."
+        }
+      ]
+    }
+  ]
+}

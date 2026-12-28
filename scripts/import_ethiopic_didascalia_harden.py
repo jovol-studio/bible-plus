@@ -1,4 +1,4 @@
-"""Build the reviewed first seven chapters of Harden's 1920 edition.
+"""Build Harden 1920: reviewed I–VII plus source transcription VIII–XLIII.
 
 The curated transcript was checked against printed pages 1–47 of the IA scan.
 This is a separate edition from Platt 1834; do not reuse that edition's Chinese.
@@ -51,7 +51,7 @@ def build(raw, raw_iv, raw_v=None):
             'sourcePages': [(1, 6), (6, 9), (9, 12), (12, 24), (24, 27), (27, 37), (37, 47)][i-1],
             'verses': [{'number': str(n), 'text': p} for n, p in enumerate(paragraphs, 1)],
         })
-    return {
+    data = {
         'id': SLUG,
         'title': {'en': 'Ethiopic Didascalia — Harden 1920', 'zh-Hant': '教誨書（Harden 1920 年版）'},
         'language': 'en',
@@ -76,6 +76,8 @@ def build(raw, raw_iv, raw_v=None):
         },
         'chapters': chapters,
     }
+    from import_remaining_ethiopic import extend_harden
+    return extend_harden(data)
 
 
 def main():
@@ -88,10 +90,10 @@ def main():
     data = json.loads(json.dumps(data))
     target = ROOT / 'static/data' / f'{SLUG}.en.json'
     if args.check:
-        assert json.loads(target.read_text()) == data, 'Reader data differs from reviewed transcript'
+        assert json.loads(target.read_text()) == data, 'Reader data differs from reviewed transcript/source snapshots'
     else:
         target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
-    print(f'Harden 1920: 7/43 chapters, {sum(len(c["verses"]) for c in data["chapters"])} English reading paragraphs; Chinese deferred.')
+    print(f'Harden 1920: 43/43 chapters (VIII–XLIII transcription pending review), {sum(len(c["verses"]) for c in data["chapters"])} English reading paragraphs; Chinese deferred.')
 
 
 if __name__ == '__main__':

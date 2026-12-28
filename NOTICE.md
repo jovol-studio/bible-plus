@@ -95,3 +95,21 @@ as provided in Sections 15 and 16 of the AGPL-3.0 license.
 `static/data/1-meqabyan.en.json`: The Biblical Record, AI-assisted English working translation, [source](https://www.biblicalrecord.com/bsb/1-meqabyan/).
 `static/data/2-meqabyan.en.json` and `3-meqabyan.en.json`: Wikisource contributors, revisions 16044810 and 16044811; attribution and contributor-history links are in each file's `source` metadata and SOURCES.md.
 These texts are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), not the application's AGPL license. Bible+ extracts the text, normalizes whitespace and converts it to chapter/verse JSON; these adaptations are shared under CC BY-SA 4.0. Preserve credit, source and license links, and the stated source gaps and review limitations.
+
+### Aingel Chronicles working/source English editions
+
+The English in `4-baruch.en.json`, `josippon.en.json`, `ethiopic-covenant-1.en.json`, and `ethiopic-covenant-2.en.json` is credited to Cory Brent / Aingel Chronicles (Standard edition), with the historical sources identified in each file and SOURCES.md. The publisher's [home page](https://ucbf-aether.github.io/aingel-chronicles-/) permits free distribution of copies. Text is preserved with HTML removed and whitespace normalized; source uncertainties and editorial notes remain identified. This is not a blanket public-domain, Creative Commons, or AGPL grant for these new translations, nor an asserted right to create new translations.
+
+For **4 Baruch**, the publisher additionally identifies the underlying IAM Divine Word Restoration Project Geʽez corpus (crediting Beta maṣāḥəft, Universität Hamburg) as [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Retain attribution and those noncommercial/share-alike restrictions; commercial-use permission is not established. See the source-specific notices before redistribution. All four editions remain pending independent review.
+
+### Additional Ethiopic English working editions (2026-12-28)
+
+Sirate Tsion (Aingel Sinodos chapters 38–42) and Abtilis (43–49): credit Cory Brent / Aingel Chronicles and Beta maṣāḥǝft, Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg (Geʽez works LIT2673CanonsAscension and LIT2677ACABt1). The source identifies these translations as share-alike, based on CC BY-SA 4.0 material; retain that licence: https://creativecommons.org/licenses/by-sa/4.0/ .
+
+Gitsew/Gessew (57 reading units) and Qalementos chapters 44–94: © Cory Brent / Aingel Chronicles, redistributed under the source homepage's express permission to distribute copies. These modern working translations are not relicensed as AGPL or declared public domain. This redistribution permission is not treated as express permission to make a Chinese translation.
+
+Qalementos chapters 1–43: Verses Across AI translation from Sylvain Grébaut's French; credit Verses Across, Skylar Knapp and Michael Knapp. Their LICENSES.md at revision `feb126dd5de51eb58c0e56bf28d26c9e460668a5` releases Qalementos AI translation under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/ . This does not cover Aingel's chapters 44–94.
+
+Harden's *The Ethiopic Didascalia* (1920) is a public-domain historical English translation. Chapters I–VII retain the existing scan-checked transcript; VIII–XLIII use Aingel's transcription and remain pending scan review, including visible OCR errors. Credit J. M. Harden and the Aingel transcription source.
+
+Changes are limited to HTML removal, whitespace normalization and reading navigation. Qalementos chapter 94's restarted source numbers 1–3 (manuscript colophon) are retained in metadata and displayed as reading entries 8–10 with an explanatory chapter note. All source uncertainty marks remain. Provenance, licence snapshots and SHA-256 are in `sources/pending-english/aingel-remaining/manifest.json` and each reader file. All newly imported English material remains marked for review; Chinese is pending.

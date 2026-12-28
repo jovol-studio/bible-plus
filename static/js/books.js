@@ -678,24 +678,36 @@ const books = [
     "name": "巴錄四書（埃塞俄比亞傳統）",
     "english": "4 Baruch / Rest of the Words of Baruch",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "狹義舊約。屬耶利米相關文集中的《巴錄餘言》，不是《巴錄書》或《巴錄二書》。埃塞俄比亞正文與編排尚待核對；另有獨立的亞美尼亞傳本（1901）英文參考版可讀，不能視為本項已完成。"
+    "available": true,
+    "catalogNote": "來源自述由 IAM Divine Word Restoration Project 的 Geʽez 數碼文本新譯；9 章、142 個來源編輯段號，並非通行節號。未經本專案逐段核對 Geʽez 或獨立學術審校；不可當作已核定的教會英譯本。與既有亞美尼亞 1901 年版分開，不混合正文。 英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄 9 章英文工作譯稿（來源稱譯自 Geʽez）；英文待審校，中文後補。來源底本有非商業使用限制，詳見來源說明。"
   },
   {
     "id": "josippon",
     "name": "約瑟本古利安書",
     "english": "Josippon / Yosëf wäldä Koryon",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義舊約增收。亦稱 Pseudo-Josephus，埃塞俄比亞傳統分八部分；不是約瑟夫《猶太古史》。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "採來源於 2026-12-15 更正後的 75 個編輯章、637 個編輯段，原抄本為八部分、沒有這些章段號。來源自述底本為 British Library Or. 824 ff. 3r–135r，參照 Strasbourg Éthiop. 5 及 Or. 822；舊版誤收的 104 章 Sawiros 神學文集未匯入。來源承認第 60–65 章曾替換首輪填充文字，Or. 824 的 f. 67v 附近可能有抄寫跳頁，全文逐句校勘仍待完成；保留目前譯文的疑讀及未讀提示。底本辨識與翻譯準確度尚待本專案獨立核查。 英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄 75 個編輯章英文工作譯稿（來源稱依 Or. 824）；英文待審校，中文後補。來源曾更正錯誤書目，抄本及譯文仍待獨立核查。"
   },
   {
     "id": "sinodos-sirate-tsion",
     "name": "教會規章文集（Sinodos）：錫安規章",
     "english": "Sirate Tsion / Order of Zion",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。教會規章文集（Sinodos）四部分之一。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2673CanonsAscension 新譯，含三十條規章。此處保留來源 Sinodos 第 38–42 章的五個編輯閱讀單元及 72 段；五個單元不是五條規章，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄英文工作譯稿：5 個閱讀單元（來源第 38–42 章）、72 段，來源稱含 30 條規章。英文待審校；中文後補。"
   },
   {
     "id": "sinodos-tizaz",
@@ -713,40 +725,60 @@ const books = [
     "name": "教會規章文集（Sinodos）：規章釋義（Gitsew，暫譯）",
     "english": "Gitsew / Gessew",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。教會規章文集（Sinodos）四部分之一；中文書名為編輯暫譯，保留原名以供辨識。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "來源稱由 W. Fell《Canones apostolorum Aethiopice》（1871）的 Geʽez 文本新譯，含 56 條及結語（第 57 單元），共 165 段。這不是 Schodde 1885 年歷史英譯；來源只稱以 Schodde 核對編號。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄英文工作譯稿：57 個閱讀單元、165 段（56 條及結語）。英文待審校；中文後補。"
   },
   {
     "id": "sinodos-abtilis",
     "name": "教會規章文集（Sinodos）：教會法規（Abtilis，暫譯）",
     "english": "Abtilis / Abtelis",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。教會規章文集（Sinodos）四部分之一；中文書名為編輯暫譯，保留原名以供辨識。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2677ACABt1 新譯，含八十一條使徒規條。此處保留來源 Sinodos 第 43–49 章的七個編輯閱讀單元及 83 段；七個單元不是七條規條，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄英文工作譯稿：7 個閱讀單元（來源第 43–49 章）、83 段，來源稱含 81 條規條。英文待審校；中文後補。"
   },
   {
     "id": "ethiopic-covenant-1",
     "name": "盟約書上卷（埃塞俄比亞傳統）",
     "english": "Ethiopic Book of the Covenant I",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。亦稱 First Book of Dominos，屬 Mäshafä Kidan 第一部分。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "採來源所稱由 BnF Éthiopien d’Abbadie 51 ff. 78ra–113va 新譯，並參照 d’Abbadie 90、199 的 Geʽez 形式；不是 Cooper／Maclean 1902 年敘利亞文版。保留來源 60 章編排及 [?] 疑讀；來源稱有 237 處疑讀。第 32 章只有來源編輯註，稱相關內容在第 31 章，沒有獨立正文；該註清楚標示為註，不作經文節數。共 534 個正文段及 1 項編輯註。抄本對應與英譯仍待獨立審校。 英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄 60 章編排的英文工作譯稿，保留 237 處 [?] 疑讀；第 32 章只有來源編輯註，正文在第 31 章。英文待審校，中文後補。"
   },
   {
     "id": "ethiopic-covenant-2",
     "name": "盟約書下卷（埃塞俄比亞傳統）",
     "english": "Ethiopic Book of the Covenant II",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。亦稱 Second Book of Dominos，屬 Mäshafä Kidan 第二部分。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "按來源的 62 章編排收錄：第 1–11 章是從 Guerrier／Grébaut 1913 年法文《加利利遺訓》新譯；第 12–62 章採 M. R. James 1924 年《使徒書信》英譯。後者涉及科普特及埃塞俄比亞傳本，不能說成全書直接由 Geʽez 翻譯。此來源編排與埃塞俄比亞《盟約書》下卷的完整對應尚待獨立核對。共 212 個來源段號，保留括注及版本差異。 英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄來源版本 62 章英文，含《加利利遺訓》及《使徒書信》；與埃塞俄比亞傳本的完整對應待核對。英文待審校，中文後補。"
   },
   {
     "id": "ethiopic-clement",
     "name": "革利免書（埃塞俄比亞傳統）",
     "english": "Ethiopic Clement / Qälëmentos",
     "category": "埃塞俄比亞正教會增收書卷",
-    "available": false,
-    "catalogNote": "廣義新約增收。不是現有《革利免前書》或《革利免後書》。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。"
+    "available": true,
+    "catalogNote": "來源以 94 個編輯章收錄所稱七卷，共 1150 個編號條目（包括末尾三段抄寫跋語）。第 1–43 章採 Verses Across 從 Grébaut 法文製作的 AI 英譯（第一、二卷及第三卷前十章）；第 44–94 章是 Aingel 從 BnF Éthiopien d’Abbadie 78 ff. 104v–206v 所作新譯，僅用一個抄本，未校合第二抄本，也未參照 Bausi 1992 年譯本。正文保留 1028 處 [?] 疑讀；不能視為已核定完整譯本。不是《革利免前書》或《革利免後書》。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "partial": false,
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "availabilityNote": "已收錄來源英文工作譯稿：94 個編輯章、1150 條目（含末尾三段抄寫跋語）；保留正文 1028 處 [?] 疑讀。七卷的對應及譯文尚待獨立核查。英文待審校；中文後補。"
   },
   {
     "id": "ethiopic-didascalia",
@@ -765,9 +797,10 @@ const books = [
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
     "chinesePending": true,
-    "partial": true,
-    "availabilityNote": "部分收錄：1920 年版第 I–VII 章英文可讀，全書 43 章；中文後補。 Partial English edition: Chapters I–VII of 43.",
-    "catalogNote": "《教誨書》的另一英譯版本，不另計一部正典書卷。分章與措辭不同於 Platt 1834 年版，不可直接套用其中文翻譯。"
+    "partial": false,
+    "availabilityNote": "已收錄 43 章英文、870 段；前七章沿用既有校對稿，其餘 36 章為來源轉錄，仍有 OCR 疑誤待逐頁校對。英文待審校；中文後補。",
+    "catalogNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII–XLIII 章 794 段採 Aingel 的 Harden 1920 年版轉錄，仍有 OCR 疑誤，尚未由本專案逐頁校對，不等於已審校正文。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+    "englishReviewPending": true
   },
   {
     "id": "2-esdras",

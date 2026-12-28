@@ -5,7 +5,7 @@
 | 檔案 | 內容與下一步 |
 | --- | --- |
 | apocryphon-of-john-zinner.json | Zinner／Mattison 公版《約翰密傳》；21 個來源編輯單元，保留四份抄本對照結構與缺文標記。已選取 Codex II 所在欄，匯入 21 單元、279 段英文；中文後補。 |
-| ethiopic-didascalia-harden-1920.txt | Harden 1920 年《教誨書》43 章完整版本的原始 OCR，包含前後附屬材料。開首七章已對照掃描校正，另設 1920 年版英文閱讀檔；其餘 36 章待補，與 Platt 1834 年版分開處理。 |
+| ethiopic-didascalia-harden-1920.txt | Harden 1920 年《教誨書》43 章完整版本的原始 OCR，包含前後附屬材料。開首七章已對照掃描校正，另設 1920 年版英文閱讀檔；其餘 36 章現採 Aingel 轉錄匯入，仍待逐頁校對；與 Platt 1834 年版分開處理。 |
 | 4-baruch-kraft-1987.html | CATSS《巴錄四書》長、短版本英文參考資料。需核對埃塞俄比亞傳本，不能直接冒充該版本。完整保留來源頁首的非商業使用條件。 |
 
 `manifest.json` 記錄下載來源、版次、檔案大小、SHA-256 及使用條件。兩份 Other Gospels HTML 為來源／授權說明快照，不是正文；不下載或執行其外部程式。Zinner 公版計畫與頁面另列的 Davies 保留權利譯本須區分。
@@ -44,3 +44,13 @@
 以上候選來源紀錄保留歷史狀態。最新閱讀器採用：第一卷 `meqabyan-biblical-record/` 的 36 章 HTML；第二卷固定修訂 16044810；第三卷新增固定修訂 16044811 原始 Wiki 文本。全部章已匯入，共 67 章／1385 條目，三卷均英文待審校、中文後補。第一卷有 11 處節末缺文；第二卷有兩處跳號。第一卷原 Wikisource 7 章候選稿未匯入或混用。
 
 署名、CC BY-SA 4.0 授權與限制見 `SOURCES.md` 及各閱讀檔 source；每個來源檔 URL、大小與 SHA-256 見 `meqabyan-import-sources.json`。`meqabyan-deletion-discussion.html` 記錄 Wikisource 因未附原文掃描而提出刪除的討論。檔案僅作來源快照，不執行 HTML 內程式。匯入器：`scripts/import_meqabyan.py`。
+
+## Aingel Chronicles 英文工作／來源版本（2026-12-28）
+
+`aingel-ethiopic/` 保存 Standard 版巴錄四書 9 章、Josippon 75 章及盟約書上／下卷 60／62 章，以及首頁散布聲明和來源頁。已匯入現有四個閱讀項目，英文待審校、中文後補。盟約書上卷第 32 章只有來源編輯註，非經文；保留 237 處疑讀。來源的 Josippon 及 Covenant 曾更正錯置版本，本次採目前更正後版本並保留限制。完整版次與權利說明見 SOURCES.md，4 Baruch 底本具非商業限制；不能把新英譯一概視為公版。每頁 URL、大小及雜湊見該目錄 manifest.json。只保存文字 HTML，不執行其中程式或擷取音樂。
+
+## 餘下埃塞俄比亞英文來源（2026-12-28）
+
+`aingel-remaining/` 保存 Sinodos 38–49、Gessew 1–57、Qalementos 1–94、Didascalia 1–43 的文字 HTML（206 頁），另有來源目錄、轉載聲明及 Verses Across CC0 授權紀錄。未下載音樂、錄音、腳本或連結資產。逐檔 URL、SHA-256 及大小見同目錄 `manifest.json`。
+
+`python3 scripts/import_remaining_ethiopic.py --check` 核對四份新閱讀檔；`python3 scripts/import_ethiopic_didascalia_harden.py --check` 核對 Harden 全 43 章（前七章原校對稿保持不變）。HTML 第 94 章的重啟段號保留於 `sourceNumber`，末三段抄寫跋語另標 `sourcePart`。所有新譯／新增轉錄待審校，中文後補。

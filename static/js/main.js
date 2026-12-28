@@ -211,7 +211,7 @@ function updateVerseOptions() {
   $('chapter').min = String(Math.min(...chapterNumbers));
   $('chapter').max = String(Math.max(...chapterNumbers));
   $('verse').max = String(Math.max(1, ...(chapter?.verses || []).map(v => Number(v.number)).filter(Number.isFinite)));
-  $('verse-options').replaceChildren(...(chapter?.verses || []).filter(v => v.number !== 'preface').map(v => option(verseValue(v), v.number === 'paragraph' ? '正文' : v.number)));
+  $('verse-options').replaceChildren(...(chapter?.verses || []).filter(v => v.number !== 'preface').map(v => option(verseValue(v), v.editorial ? '來源編輯註' : v.number === 'paragraph' ? '正文' : v.number)));
 }
 function render() {
   if (activeBook().available === false) { persist(); return; }
@@ -233,7 +233,7 @@ function render() {
   base.verses.forEach((verse, i) => {
     const row = document.createElement('article'); row.className = 'passage'; row.id = `passage-${i}`;
     const ref = document.createElement('span'); ref.className = 'ref';
-    ref.textContent = verse.number === 'preface' ? '序' : verse.number === 'paragraph' ? '文' : `${activeBook().index !== undefined ? base.id : chapterLabel(base)}:${verse.number}`;
+    ref.textContent = verse.editorial ? '註（來源編輯說明，非經文）' : verse.number === 'preface' ? '序' : verse.number === 'paragraph' ? '文' : `${activeBook().index !== undefined ? base.id : chapterLabel(base)}:${verse.number}`;
     row.append(ref);
     const add = (v, lang) => {
       const p = document.createElement('p'); p.className = 'text'; p.lang = lang;

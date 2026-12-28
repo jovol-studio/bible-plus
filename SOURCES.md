@@ -378,3 +378,32 @@ Harden 1920 續補第 VII 章（印刷頁 37–47），新增 10 個編輯閱讀
 Wikisource [刪除提議](https://en.wikisource.org/wiki/Wikisource:Proposed_deletions#Post-2013_Bible_translations_with_no_scan_on_the_appropriate_language_Wikisource)的理由是未提供適當語言 Wikisource 的原文掃描；此核查不等於逐節審校或證明作者歸屬。保存討論快照，三卷仍明示待審校。
 
 改動限於擷取正文、移除 HTML／Wiki 標記、合併空白、轉成閱讀 JSON。保留原用字、括注、省略與節號，不擅自補文。改作及本批擷取文本依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 分享，須保留各來源署名及授權。來源 HTML、固定版 Wiki 原文及 SHA-256 見 `sources/pending-english/meqabyan-import-sources.json`；可用 `python3 scripts/import_meqabyan.py --check` 重建核對。
+
+## 埃塞俄比亞四項英文工作／來源版本：Aingel Chronicles
+
+2026-12-28 保存 Cory Brent 的 [Aingel Chronicles Standard 版](https://ucbf-aether.github.io/aingel-chronicles-/standard/)與[來源說明](https://ucbf-aether.github.io/aingel-chronicles-/sources/)。[首頁](https://ucbf-aether.github.io/aingel-chronicles-/)明示取得副本後可自由散布；這是來源的散布允許，不是本專案替新英譯宣稱公版或 AGPL，也不假定授權新的中文翻譯。網站自述以 Muse AI 建立；來源聲稱的抄本比對尚未由本專案獨立核實。
+
+- [4 Baruch](https://ucbf-aether.github.io/aingel-chronicles-/standard/4bar/)：9 章、142 編輯段號。來源自述從 IAM Geʽez 數碼文本新譯；底本署名 IAM — Divine Word Restoration Project，所列來源 Beta maṣāḥəft TEI XML（Universität Hamburg）。原網站明列此底本 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，此項保留非商業、署名及相同方式分享限制；不可當作已取得商用權。與現有亞美尼亞 1901 版分開。
+- [Josippon](https://ucbf-aether.github.io/aingel-chronicles-/standard/josip/)：75 編輯章、637 編輯段。採來源在 2026-12-15 更正後自述的 British Library Or. 824 ff. 3r–135r 工作譯稿，參照 Strasbourg Éthiop. 5、Or. 822；舊 104 章 Sawiros 神學文集未匯入。來源承認第 60–65 章曾替換首輪填充文字、f. 67v 附近可能有抄寫跳頁，完整逐句校勘仍欠缺。此風險保存在讀者來源說明，不當作可靠性已核定。
+- [1 Covenant](https://ucbf-aether.github.io/aingel-chronicles-/standard/cov1/)：來源稱 BnF d’Abbadie 51 ff. 78ra–113va 底本，參照 90、199，60 章 Geʽez 形式的新英譯，保留 237 個 [?]。第 32 章僅有來源編輯註，說明正文在第 31 章；匯入為標有 `editorial: true` 的註，並非第 32 章經文。合計 534 正文段、1 項註。未混入先前在該網站同位置使用的 74 章敘利亞版本。
+- [2 Covenant](https://ucbf-aether.github.io/aingel-chronicles-/standard/cov2/)：62 章、212 來源段。前 11 章來源稱從 Guerrier／Grébaut 1913《Le Testament en Galilée》法文新譯；後 51 章稱採 M. R. James 1924《Epistle of the Apostles》，涉及科普特及埃塞俄比亞傳本。此合編與埃塞俄比亞《盟約書》下卷的完整對應仍待核實，不能說成 62 章全部直接譯自 Geʽez。
+
+只擷取 Standard 版正文與原版標題，移除 HTML、合併空白；不現代化、不補造缺文，不用讀來更流暢但刪去疑讀標記的 Modern 版。英文待獨立審校，中文後補；以上章數為所選來源編排。原始頁面、來源及散布聲明的 SHA-256 見 `sources/pending-english/aingel-ethiopic/manifest.json`；匯入器為 `scripts/import_ethiopic_working_editions.py`。下載僅為文字頁面，未執行其內嵌程式，亦未下載來源網站的音樂或其他媒體。
+
+## 餘下埃塞俄比亞英文來源：Sinodos、Gitsew、Qalementos、Harden（2026-12-28）
+
+採 [Aingel Chronicles Standard](https://ucbf-aether.github.io/aingel-chronicles-/standard/) 的文字頁及其[來源說明](https://ucbf-aether.github.io/aingel-chronicles-/sources/)，以工作譯稿／待校對轉錄呈現，不宣稱獨立驗證其抄本辨識或譯文。
+
+| 閱讀項目 | 所選來源範圍 | 條目與限制 |
+| --- | --- | --- |
+| 錫安規章 | Sinodos 38–42，5 單元 | 72 段；來源稱含 30 條規章；Beta maṣāḥǝft LIT2673CanonsAscension 新譯 |
+| 規章釋義（Gitsew） | Gessew 1–57 | 165 段；來源稱由 Fell 1871 Geʽez 新譯，非 Schodde 1885 英譯 |
+| 教會法規（Abtilis） | Sinodos 43–49，7 單元 | 83 段；來源稱含 81 條規條；Beta maṣāḥǝft LIT2677ACABt1 新譯 |
+| 埃塞俄比亞革利免書 | Qalementos 1–94 | 1150 條目，含三段抄寫跋語；正文 1028 處 `[?]`；來源編排與七卷原文尚待核對 |
+| 教誨書 Harden 1920 | 保留既有 I–VII；新增 VIII–XLIII | 76 + 794 = 870 段；新增部分仍有 OCR 疑誤，未經本專案逐頁校對 |
+
+Sinodos 的兩份新譯保留 Cory Brent / Aingel Chronicles 與 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg）署名及 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。Gitsew 及 Qalementos 44–94 依 Aingel 首頁允許自由散布副本的聲明收錄；不是公版，不推定允許另譯中文。Qalementos 1–43 為 Verses Across 從 Grébaut 法文作的 AI 英譯，按其[固定版本 LICENSES.md](https://github.com/sknapp1991/snoopwiggy/blob/feb126dd5de51eb58c0e56bf28d26c9e460668a5/LICENSES.md) 為 CC0 1.0；保留 Verses Across、Skylar Knapp / Michael Knapp 署名。CC0 不延伸至 44–94。Harden 原版為 1920 年公版歷史英譯；現代轉錄來源另明示。
+
+僅擷取文字正文、段號及章內未編號說明；HTML 標記去除、空白合併，措辭及疑讀不補寫。Qalementos 94 原號為 1–7 後重啟 1–3；後三項是抄寫跋語，以 8–10 供閱讀定位，原號存 `sourceNumber`，章首顯示說明。來源 44–94 的編輯警語以章首說明保留，不計經文條目或疑讀總數。
+
+`aingel-remaining/manifest.json` 記錄 206 個閱讀頁與四份來源／授權檔的 URL、大小、SHA-256。`scripts/import_remaining_ethiopic.py --check` 及 Harden 原匯入器的 `--check` 可重建核對。既有 Platt 1834 版及其中文不變，該參考版 IV–XXII 仍待補。

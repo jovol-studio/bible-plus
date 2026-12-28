@@ -1,0 +1,347 @@
+{
+  "id": "sinodos-sirate-tsion",
+  "title": {
+    "en": "Sirate Tsion / Order of Zion",
+    "zh-Hant": "教會規章文集（Sinodos）：錫安規章"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/",
+    "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working translation, snapshot 2026-12-28.",
+    "retrieved": "2026-12-28",
+    "editionCheckUrl": "https://ucbf-aether.github.io/aingel-chronicles-/sources/",
+    "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+    "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁允許取得副本後自由散布。僅移除 HTML、合併空白及調整閱讀定位，保留英文措辭；不宣稱現代新譯稿為公版或 AGPL，亦不推定自由散布聲明允許另作中文翻譯。 此部分來源明示 share-alike，Geʽez 文本署名 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg），CC BY-SA 4.0；本文及其衍生文本須保留署名及相同授權：https://creativecommons.org/licenses/by-sa/4.0/ 。",
+    "editionNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2673CanonsAscension 新譯，含三十條規章。此處保留來源 Sinodos 第 38–42 章的五個編輯閱讀單元及 72 段；五個單元不是五條規章，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
+    "navigationNote": "章段號沿用來源編輯編排；完成匯入只指選定來源頁面均已保存，不表示原文完整、正典範圍或譯文已核定。",
+    "importComplete": true,
+    "reviewPending": true,
+    "snapshotManifest": "sources/pending-english/aingel-remaining/manifest.json"
+  },
+  "chapters": [
+    {
+      "id": "38",
+      "label": "Chapter 38",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "This book is the account of the apostles after our Lord and our God Christ ascended, and of the Sinodos which they commanded, which Clement wrote concerning the apostles, how they ordained for the holy Church which he purchased with his precious blood."
+        },
+        {
+          "number": "2",
+          "text": "And they gave it to him who followed them and entered into their calling and believed in God by their hands, from all the nations and the Jews also. And they commanded their successors after them, the bishops before the Council of Nicaea, who established the law of God and overcame the rebels who oppose righteousness, and gave a commandment from the Gospel and from other books of God. And God showed righteousness in all days, in victory and in open word, and put the rebels to shame with an everlasting curse."
+        },
+        {
+          "number": "3",
+          "text": "And his disciples, after he rose from the dead, were scattered in the land of Galilee and the city of Nazareth, where he had commanded them. And on the fortieth day after his resurrection they gathered at the Mount of Olives in Jerusalem, and Christ was with them, though they did not know him in their midst. And he appeared to them on that day and laid his hand on the head of each one of his eleven disciples and blessed them and made them priests in place of the rejected priests of the children of Israel."
+        },
+        {
+          "number": "4",
+          "text": "For thus saith God by the mouth of Micah the prophet, saying: O children of Aaron, behold, I have rejected the priesthood of Levi your father, and the priesthood of Aaron shall no more be remembered, for a priest is a messenger of God. And he saith in the Gospel: Behold, I send my messenger before thy face, who shall prepare thy way."
+        },
+        {
+          "number": "5",
+          "text": "And then a bright cloud took him and lifted him from their midst while they watched, until he was raised up to heaven while they gazed with their eyes. And they worshipped God, for they saw him ascending to heaven as he had told them, and they rejoiced with great joy, for he had laid his hand upon them and appointed them priests."
+        },
+        {
+          "number": "6",
+          "text": "And when he was hidden from them, they returned to the upper room where they had eaten the Passover with him, and stayed there praying and fasting ten days, and considered where they should go to call men to the faith."
+        },
+        {
+          "number": "7",
+          "text": "They did not know their languages and did not understand their speech. And Peter said to them, he who is head, in Christ, over all the apostles, whom he named Simon Peter: This work is not ours, but our Lord's, who promised us that he would send us the Paraclete, who is the Holy Spirit, and he will teach us all that we ought to hear and do."
+        },
+        {
+          "number": "8",
+          "text": "And while Peter was speaking this to them, behold, they heard a sound like the sound of a rushing wind, and smelled a sweet fragrance, the like of which they did not know in the world. And tongues of fire appeared in their midst, descending upon each one of them."
+        },
+        {
+          "number": "9",
+          "text": "And they began to speak in a new tongue, where they would go to call men to the faith and to teach them what they ought to do, and to teach men prayer and service and law and ordinance. And they gave thanks to God for what he had taught them, and fasted forty days in thanksgiving to him. Then they were scattered into far countries to call men to the faith, as Christ had commanded them."
+        },
+        {
+          "number": "10",
+          "text": "And James, the brother of our Lord, who was first in priesthood, became preacher and baptizer and ordainer of priests, and he who made all the Jews believe, and the men who dwell in Jerusalem and in the land of Palestine and its districts and all the five cities and Caesarea and Samaria and the land of Arabia; and he has authority over the apostles' church, which is Zion."
+        },
+        {
+          "number": "11",
+          "text": "And Mark the evangelist, in Alexandria and Egypt and Nubia and the land of Ethiopia to its border;"
+        },
+        {
+          "number": "12",
+          "text": "And in India and Sind and what surrounds it, as far as the Red Sea, Thomas the apostle;"
+        },
+        {
+          "number": "13",
+          "text": "And in Syria and Antioch and Galatia, as far as Crete and Pontus, Simon Cephas, who is Peter."
+        },
+        {
+          "number": "14",
+          "text": "And while he was ministering, news reached him of Simon the sorcerer, who was in the city of Rome and led its people astray by his sorcery and his rebellion. And he went to it, and all its people believed by his hand, and he baptized them all, and also the people of Antioch and Spain and the cities around them, and all Rome."
+        },
+        {
+          "number": "15",
+          "text": "And God destroyed Simon the sorcerer by the prayer and supplication of the saint, and faith appeared in all that land through his holiness and purity and patience."
+        },
+        {
+          "number": "16",
+          "text": "And John the evangelist, in Ephesus and Thessalonica and Asia and Tyre and Achaia and all the land of Phrygia;"
+        },
+        {
+          "number": "17",
+          "text": "Andrew, Simon's brother, in Nicaea and Nicomedia and all the land of Dinunya and its districts from its border;"
+        },
+        {
+          "number": "18",
+          "text": "Luke, writer of the Gospel, in Byzantium and Barqiya and Phrygia and what surrounds it, as far as the districts of the west, to the great sea;"
+        },
+        {
+          "number": "19",
+          "text": "And Mermari, one of the seventy disciples, in the islands and Persia and the land of Babylon and all the dark peoples and what surrounds them, and the land of Teman and the islands and the land of the Arabs who dwell in tents, as far as the sea of Yam;"
+        },
+        {
+          "number": "20",
+          "text": "And Akay, helper of Mermari, in the land of the mountains and Ahwaz and Tarsus, as far as the land of Sind and as far as Gog and Magog;"
+        },
+        {
+          "number": "21",
+          "text": "And the other apostles were sent to the sheep that were cast away, and called men to the faith and baptized them as our Lord Christ commanded them, in the name of the Father and the Son and the Holy Spirit, until they departed from the world and went into rest and everlasting joy."
+        },
+        {
+          "number": "22",
+          "text": "And before they separated into the cities, they made an ordinance and a canon and commanded those who believed and taught it to them and established them in it, while they were gathered in Zion. Then they separated and taught everywhere those who believed by their hands, in all the countries where they went."
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "label": "Chapter 39",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Order 1. Their prayer shall be toward the east, for our Lord Jesus Christ said that God himself shall come from heaven in the last days like lightning that cometh out of the east and appeareth as far as the west; and therefore we know that his coming shall be from the east."
+        },
+        {
+          "number": "2",
+          "text": "Order 2. Concerning the Christian Sabbath. They shall gather every Sunday at the third hour for prayer and reading of the books of the old and of the new, and offering of the oblation, for on it the angel announced to Mary that she would conceive her Christ, and on it he rose from the dead, and on it he shall descend from heaven on the day of resurrection with his angels in great glory and dwell with his holy disciples and judge the living and the dead."
+        },
+        {
+          "number": "3",
+          "text": "Order 3. Concerning Wednesday. They shall make prayer, gathering on Wednesday, for on it Jesus told them that they would seize him and crucify him and he would die and rise on the third day, and they sorrowed and were grieved for him."
+        },
+        {
+          "number": "4",
+          "text": "Order 4. Concerning Friday. They shall make prayer on Friday at the ninth hour, for what Christ told them on Wednesday concerning his suffering and his crucifixion on Friday came to pass. And it was known when the earth quaked and the sun darkened on that day."
+        },
+        {
+          "number": "5",
+          "text": "Order 5. Concerning chiefs. The believers shall appoint for themselves chiefs, archbishops and patriarchs and bishops, to be in the likeness of Moses and Aaron, chief priests, and to command all the people."
+        },
+        {
+          "number": "6",
+          "text": "Order 6. They shall appoint presbyters, to be in the likeness of the priests of the children of Israel."
+        },
+        {
+          "number": "7",
+          "text": "Order 7. They shall appoint deacons and subdeacons and readers, to be for the ministry like the children of Levi, and to carry the vessels of the oblation and the vessels of the sanctuary and the vessels of the altar."
+        },
+        {
+          "number": "8",
+          "text": "Order 8. Concerning the Nativity. They shall keep the feast of our Lord's birth every year on the day he was born, on the twenty-ninth of Tahsas, for it is the head of all feasts."
+        },
+        {
+          "number": "9",
+          "text": "Order 9. Concerning Baptism. They shall keep the feast of our Lord's baptism, for it is a day of sanctification, when he was baptized by John the Baptist, which is the eleventh of Ter."
+        },
+        {
+          "number": "10",
+          "text": "Order 10. Concerning the fast of Pascha. They shall fast every year forty days, as Moses and Elijah and the prophets fasted of old, and our Lord Jesus Christ began likewise in his flesh and decreed that they do it before his sufferings, and remember Christ's suffering and crucifixion and death and descent into the grave. And on the day of his resurrection they shall keep Pascha, and keep the feast at the end of the fast, apart from the Sabbaths and Sundays, having fasted forty days; and Friday and the first Sabbath, both of them, on the day he was crucified and buried, and Sunday, his resurrection; and there is no fast after these days until the end of fifty days."
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "label": "Chapter 40",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Order 11. Concerning the feast of forty. They shall keep the feast of our Lord's ascension into heaven forty days after his resurrection."
+        },
+        {
+          "number": "2",
+          "text": "Order 12. Concerning the reading of the books. They shall read the books on a high pulpit in the church, from the Law and the books of all the prophets and the account of the apostles. And after it they shall read from the Gospel, for it is the completion of all books, and all the people shall hear standing on their feet, for it is the account of life and salvation and grace for all men, and they ought to magnify it above all books, and men shall pray to God while it is read."
+        },
+        {
+          "number": "3",
+          "text": "Order 13. Concerning the ordinance of ordination. No one who does not know law and ordinance shall be appointed over Christians nor command them, but one who acts by it and is good in conduct and patient in humility and good in his ways. And if he changes this and does not do all that we have said, he shall be deposed from his office with authority, and they shall not accept his word and his command, for he is not faithful in his ordinance."
+        },
+        {
+          "number": "4",
+          "text": "Order 14. Again concerning ordination. They shall bar from ordination and the ministry of the church and judging among men everyone who dares a false oath and false witness and laying a stumbling-block for men, and who accuses them of what they did not do."
+        },
+        {
+          "number": "5",
+          "text": "Order 15. Everyone who trusts in the reckoning of the stars and believes in the word of diviners and sorcerers and star-gazers and the reckoning of birth, and asks them about what is not fitting, and accepts their word and despises God's command and ordinance and judgment, and makes Christians equal with those who do not know God, shall be removed from ordination; let him fall from the priestly office, for he acted like the idol-worshipping Jews."
+        },
+        {
+          "number": "6",
+          "text": "Order 16. If there is in the ministry of the church one who is double-dealing in his ministry and is not trusted in it, and they do not trust him over it, they shall bar him from his office, for he is not faithful nor good in his ministry, but leads men and himself astray, for God does not desire deceit."
+        },
+        {
+          "number": "7",
+          "text": "Order 17. Every presbyter and deacon who is known in fornication and covetousness and who seeks this world shall be deposed from his office."
+        },
+        {
+          "number": "8",
+          "text": "Order 18. One who loves the Jews and is their friend, like Iscariot, and a lover of the idolaters who worship idols, shall not be in office and the ministry of the church, nor be joined with the priests. Whoever is such in conduct, they shall expel him from among them and not leave him in their midst, and he shall not minister with them nor share with them."
+        },
+        {
+          "number": "9",
+          "text": "Order 19. They shall receive everyone who comes to the faith and join him with them, and not bar him from coming to his people, from the Jews and idol-worshippers; and if, after joining, he returns to his former deed and then turns back to those who do not believe, they shall not receive him except as idol-worshippers."
+        },
+        {
+          "number": "10",
+          "text": "Order 20. They shall not make a chief who commands God's church who does the work of this world. And he shall not enter into the affairs of the people except by the counsel of his companions who preceded him, who establish prayer like him. And it is not fitting except by his counsel and their counsel together, in what pleases God and what is fitting for the people and right judgment. And in his judgment he shall not wrong half of them, nor act unjustly, transgressing righteousness. Whoever is such in conduct shall be separated. And a presbyter and deacon shall not leave the prayer he has begun and go out to another matter. And who does so shall not return to his former place."
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "label": "Chapter 41",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Order 21. Concerning memorial. They shall make for all the faithful martyrs whose blood was shed for Christ our Lord in faith their memorial on the day they were crowned."
+        },
+        {
+          "number": "2",
+          "text": "Order 22. Concerning the ordinance of prayer. They shall multiply prayer by night and day with the Psalms of David, and sing prayer with it, for he saith: I will bless God at all times, and his praise shall always be in my mouth. And again he saith: Thy word is sweet to my throat, sweeter than honey and sugar to my mouth. And therefore reading ought to be with sweet chant, for magnifying God and praising him and thanking his grace and praying to him and doing good in all things for his awesome and holy name. And again it tells concerning perseverance and praise and submission and confession of sins and supplications that are fitting for the faithful. They shall pray with it when affliction and sorrow and distress befall them, and they shall be snatched from temptation."
+        },
+        {
+          "number": "3",
+          "text": "Order 23. Concerning the number of priests. The ministers shall be seven, chosen from the people for the ministry of the sanctuary, good and upright and understanding in wisdom and knowledge and fearing God, who know his ordinance, for they tell concerning prayer. And they shall sanctify the oblation and reconcile the people in salvation and peace, for they are children of God in truth, as it is said in the holy Gospel. And the ministers of prophecy shall be bound together, not troubled by the work of the world, but their work shall be the ministry of knowing his law."
+        },
+        {
+          "number": "4",
+          "text": "Order 24. There shall be a chief who commands the people and rebukes them with the cross, for we command and do not bind except in righteousness. And if a priest wrongs them while they are innocent, they shall appoint priests over him in righteousness; and if he overpowers them, they shall send him to the patriarch or to the archbishop and set him right, and not leave him to transgress against Christ's sheep, which he purchased with his precious blood. And they shall not provoke them to go out into blasphemy against God and denial of his holy name. And the faithful shall be good, enduring oppression as is fitting, so that God may avenge for them. And an appointed one shall not show partiality in judgment among the people, nor pervert his judgment. And who justifies the oppressor for what he gives him, and wrongs the innocent for his weakness and poverty, shall be excommunicated and accursed, and they shall regard him only as an idol-worshipper. They shall bar the office of him who does so and rebuke him for his oppression; and let not his episcopate frighten thee."
+        },
+        {
+          "number": "5",
+          "text": "Order 25. One who is proud in his soul and boasts over men and sees himself as greater than men and honored and better, and sees God's people with an eye of contempt, shall not be in office nor draw near. But he is rejected before God and despised, having no good remembrance in his life nor mercy before God in his death, and deposed from his priesthood. Concerning him God saith in the book: I will transfer grace to another from those who are proud."
+        },
+        {
+          "number": "6",
+          "text": "Order 26. They shall appoint a chief priest over the presbyters of the surrounding districts, who visits them and commands them and rebukes them; and they shall know that he has authority over them and knows their work, and they ought to do his command, as Samuel the prophet, who went about the districts of Jerusalem and commanded them and rebuked them."
+        },
+        {
+          "number": "7",
+          "text": "Order 27. Concerning the king. The king's station shall be with the faithful at the time of prayer before all men, and he shall stand with the chiefs and appointed priests and enter with them into the altar, and his station shall be there, for David the king and the kings who are like him precede all men in prayer and enter the sanctuary and have a station inside."
+        },
+        {
+          "number": "8",
+          "text": "Order 28. The king shall not be allowed to act in the sanctuary by his own will, but in the fear of God and in goodness, so that God may establish his throne in righteousness and prolong his days and bequeath him everlasting spiritual grace, and not bar his children who sit on his throne for ever."
+        },
+        {
+          "number": "9",
+          "text": "Order 29. Priests. Priests and appointed ones shall not be hindered from the work they were commanded, nor transgress the command from what was permitted them, to command and to rebuke. And they appointed them in what is fitting and right, and not in what finds sin and punishment and brings a curse upon him."
+        },
+        {
+          "number": "10",
+          "text": "Order 30. Concerning the oblation. They shall offer the bread that is made for the oblation on the altar on the day it was made, and not keep it for tomorrow, and consume it on its day and not leave it for another day, for it is not fitting. And thus we commanded you to do, as God showed you after us."
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "label": "Chapter 42",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And this the apostles ordained while they were gathered in the upper room in Jerusalem, for those who heard them and followed them and believed in God by their hands, from the Jews and from all the nations, and they ordained it for all the world, for the Holy Spirit who descended upon them in the upper Zion at the feast of fifty made them wise and taught them all that was needed, as our Lord Christ promised them in all their work."
+        },
+        {
+          "number": "2",
+          "text": "And they had no labor concerning it, for help was theirs, in that authority was given and they understood the knowledge of God and did it, for they feared for those who followed them and believed by their hands, from the deceiving wolves, lest they come and snatch them after them, for there are men who resemble the apostles and come in the likeness of sheep, but they are snatching wolves."
+        },
+        {
+          "number": "3",
+          "text": "And our Lord told them this beforehand. And Paul also, the messenger of righteousness, and Silvanus his helper, when they went about the land of Syria and elsewhere, commanded those who believed by their hands and by the hands of all the apostles."
+        },
+        {
+          "number": "4",
+          "text": "And again they gathered and made this command while reading the interpretation of the holy books. And they revealed to men what has benefit for their souls and made law and ordinance for the holy Church, in humility and gentleness, and brought out hidden things to men and showed miracles as their Lord did, and likewise it was by their hands."
+        },
+        {
+          "number": "5",
+          "text": "And many men came to them every day and believed in Christ by their hands. And they came to them from a far country and heard their word and received their command and their teaching truly in truth."
+        },
+        {
+          "number": "6",
+          "text": "And Nicodemus and Gamaliel, chief priests, and the assembly of the Jews came secretly and received their teaching and their command, seeing that they brought out hidden things. And Anqo and Alewi and Qeday and Neri and Hannah and Caiaphas and Alexander, priests of the Jews, came by night and believed and confessed that he is Christ whom we falsely accused; he is the true Messiah whom the prophets prophesied concerning him; he is the Son of God in truth; and they did not make it known for fear of the Jews."
+        },
+        {
+          "number": "7",
+          "text": "And the apostles received them and rejoiced in them and said to them: It is not fitting that you do so and be ashamed before men and fear them. You will spend your life in error and vanity. But you ought to fear God, from whom nothing is hidden, and not die in the midst, and be sought with your fathers for the blood of our Lord Christ which your fathers dared to shed; but if you believe in Christ, you ought to be bold openly and believe in the faith which the apostles proclaimed and receive all to which we call men."
+        },
+        {
+          "number": "8",
+          "text": "And hearing their word, the priests of the Jews cried with a great voice in the midst of all the apostles and said: Truly we believe in Christ, whom the Jews crucified and who was buried and rose on the third day, and we believe that he is the ancient God from of old and will avenge those who crucified him. And we are departed from them."
+        },
+        {
+          "number": "9",
+          "text": "And they revealed to men all hidden things and believed openly and did not separate from the apostles, for they taught them all that they taught men from the new law, which is the chosen ordinance that came out of Zion, as the Scripture saith."
+        },
+        {
+          "number": "10",
+          "text": "And they heard the teaching and did it before all men, and if affliction befell the apostles they helped them and endured scourging and chains and all loss for the faith in Christ, and rejoiced in all that befell them, and increased in going to the faith in our Lord Christ."
+        },
+        {
+          "number": "11",
+          "text": "And after the apostles went out into the world, they became chiefs of the holy Church and commanded and taught men all that they received from the apostles. And before their death they commanded their disciples after them."
+        },
+        {
+          "number": "12",
+          "text": "And Paul the Scythian proclaimed, and James wrote in Jerusalem, and Simon Peter in the city of Rome, and John in Ephesus, and Mark in Alexandria, and Andrew in Phrygia, and Luke in Macedonia, and Judah and Thomas from the land of India, to the chiefs and the faithful in all the world, that they receive his books and his letters and read them in all the churches of God, as the account of the apostles which Luke wrote is read, that they may know that the apostles and prophets and the books of the old and of the new agree with one another."
+        },
+        {
+          "number": "13",
+          "text": "And they called to one righteousness and one word, all one Spirit, who is the Holy Spirit from one God, whom we all worship. And the apostles were sent and preached in him and called to him all the far countries from them."
+        },
+        {
+          "number": "14",
+          "text": "And all that the apostles received from our Lord Jesus Christ, and the apostles taught, they received and believed in him in all cities and country and as far as the ends of all the world, God's power helping them and strengthening them, and his word did not lie, which saith: I am with you until the end of the world."
+        },
+        {
+          "number": "15",
+          "text": "And with this they strove in struggle with the Jews by the books of the prophets, and struggled with the idolaters by the awesome miracle which they did in the name of our Lord Jesus Christ. And all the nations of other cities received what they were called to, the faith in Christ, without compulsion."
+        },
+        {
+          "number": "16",
+          "text": "And when affliction befell them for him, they said: This affliction that has befallen us intercedes for us, for we also angered him who created us."
+        },
+        {
+          "number": "17",
+          "text": "And some of them were crucified, and some were killed by the sword, enduring, and some had their goods plundered in struggle many times, and some were removed from their goods and children and house, and while they were in judgment and they tormented them, they endured willingly until they died for the faith in Christ."
+        },
+        {
+          "number": "18",
+          "text": "And they multiplied and increased, and their preaching and their calling did not diminish until it spread to the four corners of the world."
+        },
+        {
+          "number": "19",
+          "text": "And the apostles did not ordain all this when they began to proclaim and call to the faith, but strove that they receive all from error and rebellion and idol worship into righteousness and faith, and commanded them concerning eating what was sacrificed to gods, and carrion, and blood, and what was sacrificed to another god."
+        },
+        {
+          "number": "20",
+          "text": "And when those who believed in Christ multiplied, and preachers and proclaimers became from them, and it was desired that they make a command and ordinance to straighten the law and complete the work, the apostles then gave them this canon, which is called in the Greek tongue Abtilisat, in which Christ's apostles, the good and righteous and pure leaders, agreed, and commanded in it that they do it. And judgment is due to him who transgresses it, and we also follow their footsteps."
+        }
+      ]
+    }
+  ]
+}

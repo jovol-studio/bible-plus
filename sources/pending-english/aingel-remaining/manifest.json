@@ -1,0 +1,1266 @@
+{
+  "retrieved": "2026-12-28",
+  "note": "Text HTML only; no linked scripts, music, recordings or assets fetched. Modern working translations require review; see per-book rights and provenance.",
+  "files": [
+    {
+      "file": "did/1.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/1.html",
+      "sha256": "551e87a78ee77beb49acd3cf3928edf96441eba27f4c24434d35c0dd1e090333",
+      "bytes": 12147
+    },
+    {
+      "file": "did/10.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/10.html",
+      "sha256": "e63ce074f45749bce24e90759d4054758cc6cfa8fc480a2c1a9b10ce1eb18002",
+      "bytes": 19407
+    },
+    {
+      "file": "did/11.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/11.html",
+      "sha256": "258c747efae571b955d8228d9908e1d6875404a6362c3c4045f0d90ac7327b39",
+      "bytes": 3880
+    },
+    {
+      "file": "did/12.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/12.html",
+      "sha256": "303d1430155b85ef1c343d83e03febf82de3348c88517649d77371e46f964a7e",
+      "bytes": 19073
+    },
+    {
+      "file": "did/13.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/13.html",
+      "sha256": "1e5f30a501cf18cdc9e22f852075ddeba31968622b562f85616ae7504e0ffe55",
+      "bytes": 5539
+    },
+    {
+      "file": "did/14.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/14.html",
+      "sha256": "f70dd8f02c81ffc014cc0f1811bf02deab9b40c30a5da9a1814107c737fcd56a",
+      "bytes": 12754
+    },
+    {
+      "file": "did/15.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/15.html",
+      "sha256": "aecce7d49ea38fedad64c2a9fdf49bd8c2f7b498eb040adca6eb3b5ed8665942",
+      "bytes": 3453
+    },
+    {
+      "file": "did/16.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/16.html",
+      "sha256": "043234a56fc67e26c6879967530707afa3e0a9f7a7b49e1dc507583d3867376a",
+      "bytes": 3312
+    },
+    {
+      "file": "did/17.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/17.html",
+      "sha256": "ab77c0014c1633637262211a718011e67d2bb457d171601e3e3ad859471abdee",
+      "bytes": 12354
+    },
+    {
+      "file": "did/18.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/18.html",
+      "sha256": "4c0b62b793f5e3fbb4248f1beac1916236330162335bfac1cbec57886ea8e20d",
+      "bytes": 2897
+    },
+    {
+      "file": "did/19.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/19.html",
+      "sha256": "8293782c3fd98e428fa4359b5693e4af7c4fb38489ff095029f25ee14ec26eaf",
+      "bytes": 3691
+    },
+    {
+      "file": "did/2.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/2.html",
+      "sha256": "35409018e7291bf3b818e8824f3ff534c5724003c05b09dc7c865842731f8b8a",
+      "bytes": 6644
+    },
+    {
+      "file": "did/20.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/20.html",
+      "sha256": "b51941c678ac0399a1f1b57fda7f183d9636c6546aaa42a0ea47c78a41264066",
+      "bytes": 3440
+    },
+    {
+      "file": "did/21.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/21.html",
+      "sha256": "723c08e81ac800296fe4fdd9de7650179c45de5c7b350cc7e2534a83f69489c7",
+      "bytes": 8146
+    },
+    {
+      "file": "did/22.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/22.html",
+      "sha256": "ca7b3c72274e618ac71fa6349a8af733511aa5b7d92ce7240b2134796077e3c3",
+      "bytes": 3614
+    },
+    {
+      "file": "did/23.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/23.html",
+      "sha256": "2c75081cc5d8c93d6ca581dfa9543dda858026113ea7d2e44e0e7ab166362d1b",
+      "bytes": 3232
+    },
+    {
+      "file": "did/24.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/24.html",
+      "sha256": "97a38e3dfab0b687f896607b5fb2b3d46203745e1e414fb5f67f8ebf107042e1",
+      "bytes": 2873
+    },
+    {
+      "file": "did/25.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/25.html",
+      "sha256": "ba52b88854e71da34816d45f310d26cf5a260e2ab60cffa49abe3a6810dfc38e",
+      "bytes": 25512
+    },
+    {
+      "file": "did/26.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/26.html",
+      "sha256": "f80b8962d3324560e4e5f2884467f8b8bd5f6eb35c928f4c1d7a07777ae97caf",
+      "bytes": 3218
+    },
+    {
+      "file": "did/27.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/27.html",
+      "sha256": "ee1068ea452254d32417cfc74b4453ea14e2e733a39c84f76d3ed408b379b404",
+      "bytes": 2834
+    },
+    {
+      "file": "did/28.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/28.html",
+      "sha256": "f0974fd55f610a8a15f5dba7bde04670e98a58f5519f7c34a757a1b80ae061f2",
+      "bytes": 5556
+    },
+    {
+      "file": "did/29.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/29.html",
+      "sha256": "85d3a15c08429e467d8545b42ddf682c6eae7c97372c09801e6f044633873247",
+      "bytes": 16153
+    },
+    {
+      "file": "did/3.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/3.html",
+      "sha256": "bde6894481da3356923b637e92580d50bb40826f97ec9ffe823d24e47ceab1e8",
+      "bytes": 7397
+    },
+    {
+      "file": "did/30.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/30.html",
+      "sha256": "973a40e0d367ba3f3349b4395725082a69b341dd7a9225c9a6eab53d053d54ba",
+      "bytes": 12074
+    },
+    {
+      "file": "did/31.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/31.html",
+      "sha256": "19b7eb1d3e2503ff8cef08cb56c884d87ed2de11216d18c4a68d65aa0956e2c5",
+      "bytes": 11245
+    },
+    {
+      "file": "did/32.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/32.html",
+      "sha256": "106d2c72f7bab07faed367d8d000a2d585bec10b92e897e5936f59a9d460c8f2",
+      "bytes": 10136
+    },
+    {
+      "file": "did/33.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/33.html",
+      "sha256": "03a680ec441b76fe9d0fd7049d7f6b49c4f5309c05ed70b9d2c0070632b3cbee",
+      "bytes": 40198
+    },
+    {
+      "file": "did/34.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/34.html",
+      "sha256": "d8a22aa3b6691e48d5b8c06d7c15befdb93688358b2ee55b266fa3ad072b1972",
+      "bytes": 5362
+    },
+    {
+      "file": "did/35.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/35.html",
+      "sha256": "acd1f63e3bd94408e932470de5dd5cfcc8c98c1f1e9a16474b7cada5df20c918",
+      "bytes": 9522
+    },
+    {
+      "file": "did/36.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/36.html",
+      "sha256": "4d98991963f37dd1b60cc681a20bc54d063398a908fa16bf94e1347fad7c7b75",
+      "bytes": 9116
+    },
+    {
+      "file": "did/37.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/37.html",
+      "sha256": "c60bf5abe40d54186ddc0f564f9eb58ac48643f6e92c84632e2d69ef70f77964",
+      "bytes": 5348
+    },
+    {
+      "file": "did/38.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/38.html",
+      "sha256": "5e292709bb47fd40dca5f4cf40d95a7efd85df69565e49a8b3272b2d76369905",
+      "bytes": 9922
+    },
+    {
+      "file": "did/39.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/39.html",
+      "sha256": "53e2b69b89c1d48aeaf52e368f9c166943d08905abbc265443424565425e4fe3",
+      "bytes": 7286
+    },
+    {
+      "file": "did/4.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/4.html",
+      "sha256": "e7a48b66b8f65aab4a227bec5aab8da0a79e78f2bc12ae0408fe324988e65084",
+      "bytes": 23143
+    },
+    {
+      "file": "did/40.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/40.html",
+      "sha256": "4dff86d19f9172d9db959743f1dae27cfeef22c78c9b8e1256d82e90519514f2",
+      "bytes": 3674
+    },
+    {
+      "file": "did/41.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/41.html",
+      "sha256": "c85ec49493b91f1537cb16c275328e5d32e8fb84d9d2b8e7afea76a7f54ea072",
+      "bytes": 2798
+    },
+    {
+      "file": "did/42.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/42.html",
+      "sha256": "f4e970cef79154b1675248e217d16f74e9e6f33b82d17100b720c155f6a54a3e",
+      "bytes": 2538
+    },
+    {
+      "file": "did/43.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/43.html",
+      "sha256": "0ff5e269e54ee395d90e5f73af9c1942f14aa681a4fd0df39e4b5642cc84f1c7",
+      "bytes": 4155
+    },
+    {
+      "file": "did/5.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/5.html",
+      "sha256": "0a3babd5e36bdf6b26d81b8d0e45780c4911b567431597e46ef4e5666df8295d",
+      "bytes": 5417
+    },
+    {
+      "file": "did/6.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/6.html",
+      "sha256": "98e670107a9b4eab49edf2037f80ac1288f2eaeb2b63cc8412b795d8e2ed0a33",
+      "bytes": 19300
+    },
+    {
+      "file": "did/7.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/7.html",
+      "sha256": "df5db0483e1d6caae6d9bf2873a57215ec696ff119a52e912c6b0c362293a8b3",
+      "bytes": 19919
+    },
+    {
+      "file": "did/8.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/8.html",
+      "sha256": "faeacce0afa8388564c3004e6856ff31ca44037cdcc707d807c2086ec0a8cab7",
+      "bytes": 8588
+    },
+    {
+      "file": "did/9.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/9.html",
+      "sha256": "9e70caff6e060ae938717469bac31e8037b11ee4764c7c99cfd863a559d9a3a8",
+      "bytes": 12179
+    },
+    {
+      "file": "gess/1.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/1.html",
+      "sha256": "f1cb6a28de5ae3c908166186d6faac819c2f191b3e3bd7cb9e36ecede5ed9ed2",
+      "bytes": 2464
+    },
+    {
+      "file": "gess/10.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/10.html",
+      "sha256": "527c2188953d76ee454c24587bb344ea1b0055237034d1a8d99ce64e6e8b2812",
+      "bytes": 2278
+    },
+    {
+      "file": "gess/11.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/11.html",
+      "sha256": "a88deb4ee904e14126f3cf723cabe98ecdc663de9446730bcca8bf7ed04b311e",
+      "bytes": 2343
+    },
+    {
+      "file": "gess/12.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/12.html",
+      "sha256": "f8a9181d192b4cdd88b35bc0b56dd30bd47897940a616afaa8015150f3ca7a97",
+      "bytes": 2551
+    },
+    {
+      "file": "gess/13.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/13.html",
+      "sha256": "66ba40f4398ca01064aa812eba0fcc349adb8031ac178ce445cc04233fe09be8",
+      "bytes": 2614
+    },
+    {
+      "file": "gess/14.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/14.html",
+      "sha256": "f809da0b944569de0f4d76e33e3187bd07224b29eb3e2f8295f988fbbfe800bc",
+      "bytes": 1963
+    },
+    {
+      "file": "gess/15.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/15.html",
+      "sha256": "c19ba9415818a6416f7b0d029e159675c40478b2ff52b638b6587c405364d5cd",
+      "bytes": 2589
+    },
+    {
+      "file": "gess/16.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/16.html",
+      "sha256": "3f31044d6d2747152c2fa6e59b7f3968e4f6db449ebe2238aa6be08b00c970d1",
+      "bytes": 2225
+    },
+    {
+      "file": "gess/17.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/17.html",
+      "sha256": "1993607ac12fbcf7e4e46e707ecd025c018f1cf42ba4ecf790c8461bed4213f4",
+      "bytes": 2301
+    },
+    {
+      "file": "gess/18.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/18.html",
+      "sha256": "61d21a23a388b3f7afb96d0fb8b8da13a6c96cc832e1fc0d3b7f6feacd747d5d",
+      "bytes": 2475
+    },
+    {
+      "file": "gess/19.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/19.html",
+      "sha256": "c92e6f69c6254da6adfaaa6ba53f8931cb7d803c94c43e075e2cb75fdb79f321",
+      "bytes": 2251
+    },
+    {
+      "file": "gess/2.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/2.html",
+      "sha256": "ed642cf15bb4666094b70e42d7a172f10a1073c22d7f316001c36c48333785d1",
+      "bytes": 2807
+    },
+    {
+      "file": "gess/20.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/20.html",
+      "sha256": "6995cc62ca842ee25e7db2855516df19563180d59affca7e0fcd39c38c6bee4d",
+      "bytes": 2332
+    },
+    {
+      "file": "gess/21.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/21.html",
+      "sha256": "7fc32d6af161aa7992d649534fb088c7121abb374b3c45a23381353064c611c1",
+      "bytes": 2177
+    },
+    {
+      "file": "gess/22.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/22.html",
+      "sha256": "b4a565d005f8667c8ebd1edf73e3dd9b1e1332d130c4c2e79e6d47b61d35461f",
+      "bytes": 2522
+    },
+    {
+      "file": "gess/23.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/23.html",
+      "sha256": "c34c945aad3db228230bbd0200d99616415ba9bfff5246e9a1a56199320f927f",
+      "bytes": 2164
+    },
+    {
+      "file": "gess/24.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/24.html",
+      "sha256": "35dcb6a040544d207f56c01400eb8c5dd2c43ba6d4c2a5cb957e43653552348f",
+      "bytes": 2301
+    },
+    {
+      "file": "gess/25.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/25.html",
+      "sha256": "c3eba4954290327abd0f9d6787f6d58592a26d0aa795080af8058587d59ba1f8",
+      "bytes": 2934
+    },
+    {
+      "file": "gess/26.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/26.html",
+      "sha256": "37cb210e0a8a5a026971e528a1e16731bdf1c8879015faa44165fff93e5d8ac8",
+      "bytes": 2423
+    },
+    {
+      "file": "gess/27.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/27.html",
+      "sha256": "d7c2a7cc731eeb7231d7ead043417cf18bc7ff7d385b717b81e52ad4815df5a5",
+      "bytes": 2253
+    },
+    {
+      "file": "gess/28.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/28.html",
+      "sha256": "d45b7ca0b5c86dfc2694504fc2e9fb066a635c8d4bf36c8062f3eb1faa1137df",
+      "bytes": 2375
+    },
+    {
+      "file": "gess/29.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/29.html",
+      "sha256": "b2f79a29984f0c8ae26038052dd131825616b53db2af6711a5eb2684d608c7ac",
+      "bytes": 2204
+    },
+    {
+      "file": "gess/3.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/3.html",
+      "sha256": "6ef826ebb8be2b7762288a6e26ec6567fbec328ddcd6c0b8fe32add417b21538",
+      "bytes": 2197
+    },
+    {
+      "file": "gess/30.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/30.html",
+      "sha256": "b0ee46b5a0574d48aa8358db1204454c7d29c2708e06ea6aecec329d7c2b0979",
+      "bytes": 2049
+    },
+    {
+      "file": "gess/31.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/31.html",
+      "sha256": "516d870fb78f928f8e0bee0450c8a00b52b7102dfbb830421a23caab0eebc442",
+      "bytes": 2871
+    },
+    {
+      "file": "gess/32.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/32.html",
+      "sha256": "75a1e7eb747c67cb0b900aac87cc8ceb7fdd983212d8db53715cedeb088012a4",
+      "bytes": 2489
+    },
+    {
+      "file": "gess/33.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/33.html",
+      "sha256": "55477942ab08aa8900981a9f073c4ed0a4ae991331c2d9e2778acaadc0a31fd1",
+      "bytes": 2163
+    },
+    {
+      "file": "gess/34.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/34.html",
+      "sha256": "c00d20935febfeed4442519ba7812ff4e453a0bf7fc715eace365a402c95ab02",
+      "bytes": 2474
+    },
+    {
+      "file": "gess/35.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/35.html",
+      "sha256": "48aa41e5f3285d4a363c2d0bf4a9c5ac6f820afa3f76109a7d0e3e886e81c589",
+      "bytes": 2253
+    },
+    {
+      "file": "gess/36.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/36.html",
+      "sha256": "8c3bf6183d2aced00846ca52de780ff2bb44e3e58fa16a6533505e3e78baa0b3",
+      "bytes": 2141
+    },
+    {
+      "file": "gess/37.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/37.html",
+      "sha256": "459e1624c6abb65aa7fcf006b3e331755df9012e7746e176d126d506dccab748",
+      "bytes": 2584
+    },
+    {
+      "file": "gess/38.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/38.html",
+      "sha256": "6f22ba2e0084e86cb1637c28f97c9f47f23d378ff0b70be1cf31599388a7553e",
+      "bytes": 2211
+    },
+    {
+      "file": "gess/39.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/39.html",
+      "sha256": "af7cf6d51dba5896e2c89dfd1d6419633aeb9565c1b330c02f4071adb9c5b970",
+      "bytes": 2211
+    },
+    {
+      "file": "gess/4.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/4.html",
+      "sha256": "3166d443a7fe649de1e3ecf42749b153b9b081be7751935a3e82113e035dce8d",
+      "bytes": 2153
+    },
+    {
+      "file": "gess/40.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/40.html",
+      "sha256": "7c2ff60a1a71d8f2883ff31e4671a2945d1601f463e01e01a86abdfb99075d1e",
+      "bytes": 2111
+    },
+    {
+      "file": "gess/41.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/41.html",
+      "sha256": "27ab08a93f8dac32a78cdb6134e422fb736e829d36043a258a0de79c8ad7bcec",
+      "bytes": 2193
+    },
+    {
+      "file": "gess/42.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/42.html",
+      "sha256": "c7b10e3288beb448774a4ddd880ff5589cede0261e2eeae7b44370360ed6053b",
+      "bytes": 2372
+    },
+    {
+      "file": "gess/43.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/43.html",
+      "sha256": "cf48ef6357a0bf4d2cfe162916b03333e9f6cf5acd416d67be5ec87b345576f2",
+      "bytes": 2256
+    },
+    {
+      "file": "gess/44.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/44.html",
+      "sha256": "a8c72a1e780d01fa82707bea9a69a71e3805d7d1d15e1e69fe321f902cee176d",
+      "bytes": 2076
+    },
+    {
+      "file": "gess/45.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/45.html",
+      "sha256": "71e415d1ccfd790943e1b3691bfbc307a45986690b80ad2ffeadb3265dbb2b02",
+      "bytes": 2086
+    },
+    {
+      "file": "gess/46.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/46.html",
+      "sha256": "d6972cf24f40dea81db887889c3b1c1923244e51eca1c8e3bb55557c9f13a162",
+      "bytes": 2498
+    },
+    {
+      "file": "gess/47.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/47.html",
+      "sha256": "e03d8679313160b2bd7616a3af814b8557ad7d3e8f682e165bb12ec493e31212",
+      "bytes": 2319
+    },
+    {
+      "file": "gess/48.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/48.html",
+      "sha256": "e118302a2a7d4e675f1ea7ca27b81ade1f5600ebfb341225e3990c4d8b91d01f",
+      "bytes": 2328
+    },
+    {
+      "file": "gess/49.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/49.html",
+      "sha256": "54fc5291d7321fcdda1bc2a26cacb0603a17bd453eeff79af13655ad078b797b",
+      "bytes": 2325
+    },
+    {
+      "file": "gess/5.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/5.html",
+      "sha256": "0d4767b724696d835c5bee127700bc454bcc0b397dcac99b9b010f7e8ee07689",
+      "bytes": 2099
+    },
+    {
+      "file": "gess/50.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/50.html",
+      "sha256": "c8e7c349a875b171c88acde22ea0d422dbb1ae59f21a56e166b64802a3c4c2d6",
+      "bytes": 2454
+    },
+    {
+      "file": "gess/51.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/51.html",
+      "sha256": "e35166630ee046b16a34f6c3e62c3ad3bf6f58ba0b8eab938a50401d514a9861",
+      "bytes": 2808
+    },
+    {
+      "file": "gess/52.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/52.html",
+      "sha256": "27a92bdf10a5515553d9aeca0f84a6e21ebf6d5f9c7436638588778c2399eb24",
+      "bytes": 3474
+    },
+    {
+      "file": "gess/53.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/53.html",
+      "sha256": "570d210bdf65f91638b548a67f35a7763698e291ce6357719d298e41f8cf9acd",
+      "bytes": 3046
+    },
+    {
+      "file": "gess/54.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/54.html",
+      "sha256": "3f2949cd3b77a27e343dd7f25bae37eeb17b8bc3e3779fb8782d643e4c5f0ba7",
+      "bytes": 2439
+    },
+    {
+      "file": "gess/55.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/55.html",
+      "sha256": "06372291e1a29737d83c73c197e27a98a2cb9ae2f3cecd2d4c2ec81c732bef35",
+      "bytes": 2191
+    },
+    {
+      "file": "gess/56.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/56.html",
+      "sha256": "1173d8878ac4944f2674a8ccd4deca76226548e0a02668d844b1c344b83e8dd0",
+      "bytes": 2877
+    },
+    {
+      "file": "gess/57.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/57.html",
+      "sha256": "71491a441341ecb0797ad57c89bad3d406f35cf200273437cc7b067bd132410b",
+      "bytes": 3118
+    },
+    {
+      "file": "gess/6.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/6.html",
+      "sha256": "0f3c605301eb04a78fbd2ecc7de280ddbc75216932c2a2a4b9631f4ced65963d",
+      "bytes": 2366
+    },
+    {
+      "file": "gess/7.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/7.html",
+      "sha256": "6cb2aea646cdf5a745e27a252bc18d41a98755cba6fe1c61c9174cc88213531e",
+      "bytes": 2208
+    },
+    {
+      "file": "gess/8.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/8.html",
+      "sha256": "81a67a7ec23f94c95acaa232750dc746752185d6ea4e85ffdcde8cf7908e03e9",
+      "bytes": 2019
+    },
+    {
+      "file": "gess/9.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/9.html",
+      "sha256": "c2120c3fd77d55f9251e849f621f265d429dcd210f5b4a8324e8e58038c2ae1e",
+      "bytes": 2088
+    },
+    {
+      "file": "permission.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/",
+      "sha256": "3bab1e28134875d48e8521fa0035604e7c05dec1acf67d21e8e7a22db032e6bc",
+      "bytes": 1371129
+    },
+    {
+      "file": "qal/1.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/1.html",
+      "sha256": "5e96fde31525ec7b8ef6d57ae87e1a8325519bedafeb70ab752a1e360c80c9c5",
+      "bytes": 5272
+    },
+    {
+      "file": "qal/10.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/10.html",
+      "sha256": "0861181f341fc742e6cf8cd2be54a87035f4c0e194a1cf6789778226954deb61",
+      "bytes": 4700
+    },
+    {
+      "file": "qal/11.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/11.html",
+      "sha256": "07946695ba69c404fee2ca83a6370130e6ac85baee047896cccf4ef8e6651a76",
+      "bytes": 4493
+    },
+    {
+      "file": "qal/12.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/12.html",
+      "sha256": "efec49f2842241596624016b755e629d2b16269145d8ed679796e3decab5dbbb",
+      "bytes": 5968
+    },
+    {
+      "file": "qal/13.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/13.html",
+      "sha256": "154d5aa9cd6dd6d24dd8997e825e96a2340550e9db14cbd67ec4bd25ee89f228",
+      "bytes": 4265
+    },
+    {
+      "file": "qal/14.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/14.html",
+      "sha256": "1a163e310df30e3479750bdf6b16256d6d56b48e8e6e6a6a85bc31fbabb8986a",
+      "bytes": 6164
+    },
+    {
+      "file": "qal/15.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/15.html",
+      "sha256": "4e59583aaf031be4066bd0f01b47ed9b85f49a538cc6b86a6556c9966c09522f",
+      "bytes": 4962
+    },
+    {
+      "file": "qal/16.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/16.html",
+      "sha256": "6d11abc39bd3d6a2dcb70934f5ee17336321b4f6137e6f6c0cd10305a78d5fd0",
+      "bytes": 7062
+    },
+    {
+      "file": "qal/17.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/17.html",
+      "sha256": "c3415cfda65b8417ede0e004ff1096fe3ef43b08999fd23ff7ef1f34dc230bbf",
+      "bytes": 3826
+    },
+    {
+      "file": "qal/18.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/18.html",
+      "sha256": "77f486703c3e83d6c7b19ac043cff5ecf1447444eda1c60814daf130d6f90fa7",
+      "bytes": 3869
+    },
+    {
+      "file": "qal/19.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/19.html",
+      "sha256": "7a4910846224f17d5c00828a7380ba24836d738c1609b2c956ab42f1b9f648c1",
+      "bytes": 5386
+    },
+    {
+      "file": "qal/2.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/2.html",
+      "sha256": "b886f6b78f1b6c34b6937b980fc28bc71da90a77ba83e46fa02d2f2dda6d0ff5",
+      "bytes": 6202
+    },
+    {
+      "file": "qal/20.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/20.html",
+      "sha256": "0c850b7a1c1cb20d2d5301d04e8b681bd9f2291c811137087afe02e5c64c13ee",
+      "bytes": 5296
+    },
+    {
+      "file": "qal/21.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/21.html",
+      "sha256": "faf02d6370bb88c9b14309501bb9641e0a06fb68df953a3858980b8d5f7b13be",
+      "bytes": 8768
+    },
+    {
+      "file": "qal/22.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/22.html",
+      "sha256": "b7f56056cde3415c34433612928e33925c7c7b020a8115fb7e1f0b5252ba09f3",
+      "bytes": 8426
+    },
+    {
+      "file": "qal/23.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/23.html",
+      "sha256": "f3e21552f287cdcfc08a65b466a2f97a25c76f3e739b433023ed445206cd8adc",
+      "bytes": 8204
+    },
+    {
+      "file": "qal/24.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/24.html",
+      "sha256": "d0b5d5a10a0047604132cf125dda2476953efb4aea35b77bce3edace3e2b28e8",
+      "bytes": 9651
+    },
+    {
+      "file": "qal/25.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/25.html",
+      "sha256": "8fadecba9abbe81222c150b2e98bc58e5d0645b93b939146d4e84b87f8d9a53d",
+      "bytes": 8130
+    },
+    {
+      "file": "qal/26.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/26.html",
+      "sha256": "834f9f655dc56b07bcc19f45a154c3809b8548b9a4a1ba40f8746691323940cd",
+      "bytes": 13823
+    },
+    {
+      "file": "qal/27.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/27.html",
+      "sha256": "7a64d9629ee0fe56b989854145e40af99c09273d879667e3286e46da41d39086",
+      "bytes": 3614
+    },
+    {
+      "file": "qal/28.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/28.html",
+      "sha256": "5f1911e6846d7bb44568fcf4c5a0e44626096830cec69a6c974ca3398bfa84ba",
+      "bytes": 6007
+    },
+    {
+      "file": "qal/29.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/29.html",
+      "sha256": "0112d2f677b202b13b9f9dbd1bd93b9414e527d9117bd49d920fb94c410bd447",
+      "bytes": 2605
+    },
+    {
+      "file": "qal/3.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/3.html",
+      "sha256": "c909144842f3150e3eb0ed2a57431fb55f15fc68b6ccae5ab08663083129bee8",
+      "bytes": 7518
+    },
+    {
+      "file": "qal/30.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/30.html",
+      "sha256": "883431a9596cd15dbba7cdd5489118beaece7bdb8a9941a99826bc9fed723a65",
+      "bytes": 5209
+    },
+    {
+      "file": "qal/31.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/31.html",
+      "sha256": "ff84a10c700d4b8d9d1f148f31b7cc641965da80be753d497c73774f1f30dd16",
+      "bytes": 4625
+    },
+    {
+      "file": "qal/32.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/32.html",
+      "sha256": "9459bdabf5c0b917890b54d7dae0e954ade48a09b10137389f9c38bc7cc25445",
+      "bytes": 10791
+    },
+    {
+      "file": "qal/33.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/33.html",
+      "sha256": "5806d05ddebb5c6a3c2928bf1abfa7aec8863e73eecc03f5a17374fa80ef3a48",
+      "bytes": 27253
+    },
+    {
+      "file": "qal/34.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/34.html",
+      "sha256": "15d9496caa0f29703f7948478d640a9e6ddc3233e9d548206b178719865db43e",
+      "bytes": 5417
+    },
+    {
+      "file": "qal/35.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/35.html",
+      "sha256": "c17b81c6879c4e40ecfb33bb71d7de7ee394b088f191c180f64c80b4359f768a",
+      "bytes": 3109
+    },
+    {
+      "file": "qal/36.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/36.html",
+      "sha256": "fe1737e1bd601c5964dd5175608693b62074282a0ff92d430a9afb9687ab1b5d",
+      "bytes": 4734
+    },
+    {
+      "file": "qal/37.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/37.html",
+      "sha256": "01435312b9eff074b7b8f69119c3e4d7ae41ab350db490193581ee770401b488",
+      "bytes": 4076
+    },
+    {
+      "file": "qal/38.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/38.html",
+      "sha256": "4c418339e4a8a3351af8ea6f8d7e86f4648b3563dafb16c4983a2e58aff268d4",
+      "bytes": 9591
+    },
+    {
+      "file": "qal/39.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/39.html",
+      "sha256": "bee14f54619c915341b80a81bbe507b2440beed478c6a497279b4cb6864a230b",
+      "bytes": 14065
+    },
+    {
+      "file": "qal/4.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/4.html",
+      "sha256": "a86bbb658273cd55415a406a93e06723218876623fb3c3321f8b147692440b10",
+      "bytes": 6276
+    },
+    {
+      "file": "qal/40.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/40.html",
+      "sha256": "1563c842be1f8d50056e05ca148a10d0b5915654cd94e041520f370f071e30b4",
+      "bytes": 10508
+    },
+    {
+      "file": "qal/41.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/41.html",
+      "sha256": "4c400549884337aebbf91c4b7cd52756a57d8fcce2cc695daf803f4202bbd94e",
+      "bytes": 11574
+    },
+    {
+      "file": "qal/42.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/42.html",
+      "sha256": "4c8a17cb17a3b3cdd7af7abebf084ac73230d8c31b2a6f016c9f42d9a4927a2e",
+      "bytes": 8373
+    },
+    {
+      "file": "qal/43.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/43.html",
+      "sha256": "22fd4c28086e2fed64eaaf1be9a5ac513dcbb0ab2565b44ca8ed5e2a5b1f3e24",
+      "bytes": 35539
+    },
+    {
+      "file": "qal/44.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/44.html",
+      "sha256": "65d3c72f2bf9912201cfc821344c0afb2b7d7fb8da1df487e348b090afcddf9f",
+      "bytes": 9320
+    },
+    {
+      "file": "qal/45.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/45.html",
+      "sha256": "81044d982fb1900e2020ab4400c52a2aa6614ea4595d59bd266dc38c6dba3738",
+      "bytes": 9191
+    },
+    {
+      "file": "qal/46.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/46.html",
+      "sha256": "ad2d9798276aa3a6f0ea7fb7e06a3b9c961e56f61b3d725b961519dff5325336",
+      "bytes": 6957
+    },
+    {
+      "file": "qal/47.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/47.html",
+      "sha256": "94ee0ed2a0a2b6e3f6018a2480d9355480746bc1f439702147302198ce2eaba5",
+      "bytes": 10183
+    },
+    {
+      "file": "qal/48.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/48.html",
+      "sha256": "7d18fed464099ffa6647f7385a9b1346888d2ffad24a3ee889394f7b785a4fda",
+      "bytes": 9987
+    },
+    {
+      "file": "qal/49.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/49.html",
+      "sha256": "0f2859d89e83b98d5abefa84cbb02b3cd76d156ace3b55169457e6d97a20b104",
+      "bytes": 9633
+    },
+    {
+      "file": "qal/5.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/5.html",
+      "sha256": "6e735c41f4702539c9b6c4889763be8bcb1a529f8c7cce4a983db9f83fafc26b",
+      "bytes": 3621
+    },
+    {
+      "file": "qal/50.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/50.html",
+      "sha256": "9d4c4b926e4280bf8615cd0e8a38aacdee96f6cb8dc922c18b3dd3e0a4fe2cc3",
+      "bytes": 9489
+    },
+    {
+      "file": "qal/51.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/51.html",
+      "sha256": "793ef8cd4718a436aa6c2d1c2a58a15a091dd87b5f47521ba5b637b2c4614843",
+      "bytes": 7761
+    },
+    {
+      "file": "qal/52.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/52.html",
+      "sha256": "54a3b4ebf83b5c75d32425a82f8aa326d547ccfe531b2c044c55eb171d40e118",
+      "bytes": 5568
+    },
+    {
+      "file": "qal/53.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/53.html",
+      "sha256": "31b2941a5cb503b441f53c348f274f0de473b73ee7a32a0e7f375474b2264ec5",
+      "bytes": 10707
+    },
+    {
+      "file": "qal/54.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/54.html",
+      "sha256": "9c5371bb51985b47e3e15926912a06331b4f8dafa85e9315d3991efd321ad73b",
+      "bytes": 10729
+    },
+    {
+      "file": "qal/55.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/55.html",
+      "sha256": "513ecd9ba00741c5da311be71cf0d4095e08d0e486389e7a5a099ecb003c8642",
+      "bytes": 7157
+    },
+    {
+      "file": "qal/56.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/56.html",
+      "sha256": "0b6776add0f9fab1f46fab818a320d0a9d7a09d077fd95381a9f022e9f5cb7ba",
+      "bytes": 7818
+    },
+    {
+      "file": "qal/57.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/57.html",
+      "sha256": "bc689ef5253198c9af5fc5a110f01012006b3da29392a5f0003ed6d4ce824e75",
+      "bytes": 7657
+    },
+    {
+      "file": "qal/58.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/58.html",
+      "sha256": "d41d043897b27bbefea15d90f2e6ebd448eed424f467221c601e40d630c389a8",
+      "bytes": 7607
+    },
+    {
+      "file": "qal/59.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/59.html",
+      "sha256": "281daa10bb6aaeff8395d045f5cc4fda7d58b5205aa0f5ed488b75877090aed1",
+      "bytes": 7567
+    },
+    {
+      "file": "qal/6.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/6.html",
+      "sha256": "615e51b5eb1cf6ce4a78a09b8b532a92d8e1fb12da9ae409d680541c28bdf7f1",
+      "bytes": 5002
+    },
+    {
+      "file": "qal/60.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/60.html",
+      "sha256": "b5e067e08a60d8bad71443066295c5feaa26893b758bf87e1f1c68d0ba205102",
+      "bytes": 7082
+    },
+    {
+      "file": "qal/61.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/61.html",
+      "sha256": "6752437dde0a2ef4df95f73103b8091e0a8700e8f2df6f6bbbe327680349fa51",
+      "bytes": 7054
+    },
+    {
+      "file": "qal/62.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/62.html",
+      "sha256": "45d87349162cb8ed351edfcea50039bfba5c14a14183f087d360108b243e05bb",
+      "bytes": 7332
+    },
+    {
+      "file": "qal/63.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/63.html",
+      "sha256": "11844aa3ef2e9801713bdee781763d05189b4c9c3184c074c6577775091eb1ce",
+      "bytes": 11888
+    },
+    {
+      "file": "qal/64.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/64.html",
+      "sha256": "df18dbf559a3de9bd7d58a55fca4e929c1b21bb64f8e624fce275352b423625d",
+      "bytes": 11340
+    },
+    {
+      "file": "qal/65.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/65.html",
+      "sha256": "79c5743ae76aa4a15b4d0396ec8ef10d5a2b4c541c818ac673fba6614c70a93a",
+      "bytes": 6565
+    },
+    {
+      "file": "qal/66.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/66.html",
+      "sha256": "6f82ebe7e01d57efe20ac120db11912f8ea6bfb65e3aff76e9f3e564e1563961",
+      "bytes": 7949
+    },
+    {
+      "file": "qal/67.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/67.html",
+      "sha256": "dea4b9e37c138995afe22ff715e0d17192e7f035cc024cda326e692479c58286",
+      "bytes": 5008
+    },
+    {
+      "file": "qal/68.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/68.html",
+      "sha256": "cf0f6bb92311878670f1f33a847f698e90520ebe7bdcfa52b225c0343fc3b6d9",
+      "bytes": 5012
+    },
+    {
+      "file": "qal/69.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/69.html",
+      "sha256": "4b3d165a5c26f5892201ae98e75fdaf859dd272679cb032e22b260db708f174d",
+      "bytes": 6809
+    },
+    {
+      "file": "qal/7.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/7.html",
+      "sha256": "a97994a09e9015042c52fe1879e07c8bb38bd2885640b1b363db3f186fae5017",
+      "bytes": 9953
+    },
+    {
+      "file": "qal/70.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/70.html",
+      "sha256": "1348883136dc40e86716ec0b1dfc1718767665b41068c474641e50e55af9afe9",
+      "bytes": 6745
+    },
+    {
+      "file": "qal/71.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/71.html",
+      "sha256": "210ce9bc8bd772ac316c9f47cb5471f0b5b7825d64715d1abb727fb1514a1010",
+      "bytes": 9592
+    },
+    {
+      "file": "qal/72.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/72.html",
+      "sha256": "06ac44e10955fc73ddd982a3f4551b6bb0ccc8f216c8a1137afe8d5cdcb29bfa",
+      "bytes": 9982
+    },
+    {
+      "file": "qal/73.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/73.html",
+      "sha256": "211a622b11863a444eca28d05b9dc184a16ff3921016a4170911171611a84521",
+      "bytes": 5383
+    },
+    {
+      "file": "qal/74.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/74.html",
+      "sha256": "85012cf930a9cb82836a0e4eba06727eeb8cb776a0c5ba11f8d5afc6ab2858f5",
+      "bytes": 5047
+    },
+    {
+      "file": "qal/75.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/75.html",
+      "sha256": "fc040e228bda30df22b644d4ba15a2a13acc72c8660df54b3f5896702b62ecd3",
+      "bytes": 7216
+    },
+    {
+      "file": "qal/76.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/76.html",
+      "sha256": "09be9d18e51044de59103ded2e24fdf543fcb186edcc2013e946349d1b33b2f6",
+      "bytes": 5779
+    },
+    {
+      "file": "qal/77.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/77.html",
+      "sha256": "f9bd921f19adc7adf6fe0cd7acde1d3bf173a64da0f9d723f8d41166213a9185",
+      "bytes": 6029
+    },
+    {
+      "file": "qal/78.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/78.html",
+      "sha256": "bd81969f80ddc256b8ebaec965dd3be93f44e837b00c5c36cef92a503b5f11a9",
+      "bytes": 5709
+    },
+    {
+      "file": "qal/79.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/79.html",
+      "sha256": "7aaaa06ad0eb0d40bf41c518765a518576e688fe03831a64475b39217e6859ce",
+      "bytes": 5953
+    },
+    {
+      "file": "qal/8.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/8.html",
+      "sha256": "39fc27106876b52a0818b7ef1315180264725d776ef14ebe9a4569b92ae6d865",
+      "bytes": 3227
+    },
+    {
+      "file": "qal/80.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/80.html",
+      "sha256": "b2399527bc6acf8a6b7b60518e9d14e7aa693e4bf79d5df772141e5891fdaf2b",
+      "bytes": 6417
+    },
+    {
+      "file": "qal/81.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/81.html",
+      "sha256": "80dcc365355ff87b258a8012c8d7472b95b2e80b58a48fb43fc1d1349d159a67",
+      "bytes": 3706
+    },
+    {
+      "file": "qal/82.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/82.html",
+      "sha256": "7a16627ca8a63d9b814a4f811e8913b9674ca8d568f7fc5a119e03f5168f6e60",
+      "bytes": 7336
+    },
+    {
+      "file": "qal/83.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/83.html",
+      "sha256": "dd75b656258c14534060ea59964fe94d8410389f993ee79bf886df09f61fb60e",
+      "bytes": 15563
+    },
+    {
+      "file": "qal/84.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/84.html",
+      "sha256": "cba53201c7720881fb02d0420dc18a1c16c26c5c6e49ffeb09e668916468f426",
+      "bytes": 12067
+    },
+    {
+      "file": "qal/85.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/85.html",
+      "sha256": "7bba316bd50b641d7fa5234563240409bfbe573c60c1131695efe263eb9437c6",
+      "bytes": 7427
+    },
+    {
+      "file": "qal/86.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/86.html",
+      "sha256": "d5c43ceaec74703aadba34338f6275739859dad4049c7bda38720ce8f5d50e11",
+      "bytes": 4817
+    },
+    {
+      "file": "qal/87.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/87.html",
+      "sha256": "7d2cdfd93dbea1e5b110a66424b267b4c5ed5357ce97a60305934cbb1f5c8e29",
+      "bytes": 6283
+    },
+    {
+      "file": "qal/88.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/88.html",
+      "sha256": "ccd10c2ccb9ade8304c3d37c32d5b236879856529fb65e701ad2fc25422e7ff2",
+      "bytes": 5496
+    },
+    {
+      "file": "qal/89.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/89.html",
+      "sha256": "2969ab4979259f4089f313aadd9e9df8f9ab4ca30f8e34ba303971150326fd49",
+      "bytes": 5260
+    },
+    {
+      "file": "qal/9.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/9.html",
+      "sha256": "dbe1078278c47c63c3e5a5a9b7f9d7af732c08c8cae0147ebc99a7c07e201322",
+      "bytes": 5598
+    },
+    {
+      "file": "qal/90.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/90.html",
+      "sha256": "49dbae0aa25c8a0940ee977cf2741135e445e1ab5c6b360b33bfae5a72741756",
+      "bytes": 5531
+    },
+    {
+      "file": "qal/91.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/91.html",
+      "sha256": "7d3eb99d831ff75b0f361c3d4cd66accca2f142e10f6c4c2bc94cb3eb3ad7b78",
+      "bytes": 5381
+    },
+    {
+      "file": "qal/92.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/92.html",
+      "sha256": "05f3f4a962a68f841346fdcf63422065cbe38c8c8c04f960ab5e89df92553c9f",
+      "bytes": 5271
+    },
+    {
+      "file": "qal/93.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/93.html",
+      "sha256": "0dd9c630ea14bdd57d1b24a56e3390a93c46c0122c553cf80f0212869e6a161f",
+      "bytes": 5577
+    },
+    {
+      "file": "qal/94.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/94.html",
+      "sha256": "59c416b32467ce87bc127163963c95ef90c5bda339ba5e26ab137973492a3e3f",
+      "bytes": 6580
+    },
+    {
+      "file": "sinodos/38.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/38.html",
+      "sha256": "5afb4cee825a0b4cca651069c1fa2d8c2416971ee2768f3beeb44378a970645c",
+      "bytes": 8011
+    },
+    {
+      "file": "sinodos/39.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/39.html",
+      "sha256": "068cb0618036faf39bc94106274f77d74fef6c1907887cee939c9991c4f3c932",
+      "bytes": 4792
+    },
+    {
+      "file": "sinodos/40.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/40.html",
+      "sha256": "f1599714deb7b0cf8fb19626f427d1968bebfa5f93c90be7f9e49af224671069",
+      "bytes": 5581
+    },
+    {
+      "file": "sinodos/41.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/41.html",
+      "sha256": "0a5a8c166e1369675120af0221b66a12bb3c1f4007d04de6864236e364df7fc7",
+      "bytes": 6691
+    },
+    {
+      "file": "sinodos/42.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/42.html",
+      "sha256": "8c341a3399a34addfb30dbaed6c5974ef93503a1ad50bad87352ad9f42a9ec4d",
+      "bytes": 8839
+    },
+    {
+      "file": "sinodos/43.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/43.html",
+      "sha256": "ceb2a3830ce10cc764a02c5635804d00e5fc6c213f267dfaa8b5707a02c0b4ad",
+      "bytes": 7878
+    },
+    {
+      "file": "sinodos/44.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/44.html",
+      "sha256": "1f3d3986cb364537f247e2fe2eb34d089d65078e741a1761299c906054084623",
+      "bytes": 6367
+    },
+    {
+      "file": "sinodos/45.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/45.html",
+      "sha256": "cc3c266b64b54aa1b9bb52f450bdab27374f0eafb90903d15ccfa60b6f6c90b7",
+      "bytes": 9104
+    },
+    {
+      "file": "sinodos/46.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/46.html",
+      "sha256": "8a2a0bfc10416d2bd468e141ba0f8ee99fd53502a7ee6567f670a865b6f059ce",
+      "bytes": 8560
+    },
+    {
+      "file": "sinodos/47.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/47.html",
+      "sha256": "bf8cc32f36dd926193b2c30f449edc37bf9ced7d5b3bb9da6072ce8aaae6a773",
+      "bytes": 6140
+    },
+    {
+      "file": "sinodos/48.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/48.html",
+      "sha256": "74fa1b1942b6cd54154501fd3cf89ce99ec27c56745215cfd3d92979d78b7013",
+      "bytes": 6611
+    },
+    {
+      "file": "sinodos/49.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/49.html",
+      "sha256": "4a2daed4edb7393037e966e1ba347c3f241a3e149e83fcacd5fec8356111218e",
+      "bytes": 9910
+    },
+    {
+      "file": "sources.html",
+      "url": "https://ucbf-aether.github.io/aingel-chronicles-/sources/",
+      "sha256": "c13141b1bc5705e5ec1e3d12baf0ea097d3b5d3ce71e88a5bcb97e3e541b145e",
+      "bytes": 100233
+    },
+    {
+      "file": "verses-across-LICENSES.md",
+      "url": "https://raw.githubusercontent.com/sknapp1991/snoopwiggy/feb126dd5de51eb58c0e56bf28d26c9e460668a5/LICENSES.md",
+      "sha256": "3ca5564ebc912313af535530805224ad5fcfd02ee63f05d9c2111ad367bb3604",
+      "bytes": 145467
+    },
+    {
+      "file": "verses-across-about.html",
+      "url": "https://versesacross.com/about",
+      "sha256": "dcda51e9e960d1fda759230643dc66276d18eb476921a517d602f561e6da0d78",
+      "bytes": 91448
+    }
+  ]
+}
