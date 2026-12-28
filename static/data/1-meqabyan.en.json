@@ -1,0 +1,3277 @@
+{
+  "id": "1-meqabyan",
+  "title": {
+    "en": "1 Meqabyan",
+    "zh-Hant": "埃塞俄比亞馬加比一書"
+  },
+  "language": "en",
+  "source": {
+    "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/",
+    "credit": "The Biblical Record, 1 Meqabyan, AI-assisted English working translation from the Beta maṣāḥǝft Geʽez text; CC BY-SA 4.0.",
+    "translationNote": "第三方 AI 輔助英文工作譯稿，未經學者審校；不是 BSB 譯本，網址中的 bsb 僅為來源網站其他書卷的版本選項。來源稱章節沿用阿姆哈拉語 81 卷聖經，並從上下文修復數碼化損壞的數字。Bible+ 未重新翻譯或補寫缺文。",
+    "editionNote": "已匯入此工作譯稿全部 36 章；英文待審校，中文後補。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。",
+    "sourceMissingTextReferences": [
+      "2:2",
+      "2:27",
+      "3:28",
+      "3:31",
+      "4:5",
+      "4:8",
+      "4:26",
+      "8:24",
+      "25:18",
+      "28:34",
+      "30:11"
+    ],
+    "sourceIncomplete": true,
+    "retrieved": "2026-12-28",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsNotice": "英文文本依 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）使用；須保留來源署名及授權，改作依同一授權分享。非公版，亦不適用專案程式碼的 AGPL 授權。Bible+ 的改動僅為擷取正文、移除 HTML／Wiki 標記、合併空白及轉為章節 JSON。",
+    "navigationNote": "章節號沿用所選來源版本，不宣稱所有埃塞俄比亞版本編號相同。保留缺文標記及跳號。",
+    "importComplete": true,
+    "reviewPending": true,
+    "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "Chapter 1",
+      "verses": [
+        {
+          "number": "1",
+          "text": "There was a man whose name was Tsirutsaydan, a lover of evil, who boasted in the great number of his horses and in the strength of the troops under his hand."
+        },
+        {
+          "number": "2",
+          "text": "And he had many idol gods, which he bowed down to and worshiped, and to which he sacrificed day and night."
+        },
+        {
+          "number": "3",
+          "text": "And in the folly of his heart it seemed to him that they were the ones who gave him strength and might."
+        },
+        {
+          "number": "4",
+          "text": "And he thought in his heart that they gave him authority over all his kingdom."
+        },
+        {
+          "number": "5",
+          "text": "And moreover it seemed to him that they gave him power in war as well, and in all that he desired."
+        },
+        {
+          "number": "6",
+          "text": "And he himself sacrificed day and night."
+        },
+        {
+          "number": "7",
+          "text": "And he appointed over them ministers of the gods."
+        },
+        {
+          "number": "8",
+          "text": "And these pretended, and told him that his gods were eating day and night, while they themselves ate of that unclean sacrifice."
+        },
+        {
+          "number": "9",
+          "text": "And moreover they compelled others to sacrifice and eat as they did; and again they themselves sacrificed, and compelled others to sacrifice in the same way."
+        },
+        {
+          "number": "10",
+          "text": "But he trusted in his idol, which has no profit."
+        },
+        {
+          "number": "11",
+          "text": "And it seemed to him that they had created him, and that they fed him and made him king, in the blindness of his heart and the poverty of his understanding. For Satan had blinded his heart, so that neither he nor those who were his should know the God who created him and made him and established him from nonexistence, so that he would go with him into punishment, and they would be punished with him forever, together with those whom he called gods, though they were not gods."
+        },
+        {
+          "number": "12",
+          "text": "And it is fitting to call them dead, for when have they ever been alive?"
+        },
+        {
+          "number": "13",
+          "text": "And as for those who trust in them, the children of men whose hearts are ashes—for the spirit of Satan that leads them astray enters there, into their idol, and speaks to them according to the desire of their heart, and appears to them as they wish."
+        },
+        {
+          "number": "14",
+          "text": "And when they see that he has fulfilled for them what they had in mind, they marvel, and they in turn do his will, even to slaughtering their sons and their daughters who came forth from their wombs; and they shed innocent blood, the blood of their sons and their daughters."
+        },
+        {
+          "number": "15",
+          "text": "And it does not dismay them, for Satan has made it sweet to them according to their desire for evil, so as to bring them down with him into his own punishment, into Gehenna, from which there is no way out forever and ever."
+        },
+        {
+          "number": "16",
+          "text": "Now that Tsirutsaydan was proud, and he had gods, fifty in the likeness of men and twenty in the likeness of women."
+        },
+        {
+          "number": "17",
+          "text": "And he boasted in those gods of his, which have no profit, and he honored them greatly and sacrificed to them evening and morning."
+        },
+        {
+          "number": "18",
+          "text": "And he compelled people to sacrifice, and he himself ate of that unclean sacrifice, and he compelled others to eat; and all the more he devised evil."
+        },
+        {
+          "number": "19",
+          "text": "And he made for his gods five houses of molten images, of bronze and of iron and of lead."
+        },
+        {
+          "number": "20",
+          "text": "And he adorned them with gold and silver, and he made curtains and tents all around his house."
+        },
+        {
+          "number": "21",
+          "text": "And he appointed keepers there, and he sacrificed to them fattened beasts of each kind, forty, which he offered continually as sacrifice to his gods."
+        },
+        {
+          "number": "22",
+          "text": "As for him, it seemed to him that his gods were eating; and there were fifty jars of wine, and fifty silver dishes of fine flour prepared with oil."
+        },
+        {
+          "number": "23",
+          "text": "And he said to his ministers, “Take and give my gods to eat of my slaughtered offerings, and let them drink from all my wine jars; and if it is not enough for them, I will add more for them.”"
+        },
+        {
+          "number": "24",
+          "text": "And he compelled everyone to eat and drink of that unclean sacrifice."
+        },
+        {
+          "number": "25",
+          "text": "And in the wickedness of his cunning he sent out his soldiers to spy through all his kingdom, to find out and learn whether there was anyone who did not sacrifice and did not bow down to them, so that they might bring him and punish him before him with sword and with fire, plunder his goods, burn his house with fire, and take away all that he had."
+        },
+        {
+          "number": "26",
+          "text": "“And to such a one I will show torment and punishment, if he refuses to worship and to sacrifice to my gods; for they are great and good, and in their goodness they made us."
+        },
+        {
+          "number": "27",
+          "text": "And they created the heavens and the earth and the great sea, the sun and the moon and the stars, the winds and the rains, and everything that moves, for our food and for our satisfaction."
+        },
+        {
+          "number": "28",
+          "text": "But those who do not worship them will be punished with suffering and with distress, and they will show them no mercy.”"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "Chapter 2",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And there was a man of the people of Benjamin whose name was Maqabyos."
+        },
+        {
+          "number": "2",
+          "text": "And he had ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "3",
+          "text": "And they found them and said to them, “Will you not bow down, and will you not sacrifice, to the gods of King Tsirutsaydan, as he has commanded?"
+        },
+        {
+          "number": "4",
+          "text": "But if you refuse, we will seize you and take you to the king, and we will destroy all your property, as the king has commanded.”"
+        },
+        {
+          "number": "5",
+          "text": "And these handsome young men answered and said to him, “As for us, there is one to whom we bow down: the God of our fathers, Creator of the heavens and the earth and the sea and all that is in it, Creator of the sun and the moon and the stars and the clouds. He is the true God, whom we worship and in whom we believe.”"
+        },
+        {
+          "number": "6",
+          "text": "Now these attendants of the king were four commanders, and each had fifty soldiers who carried their weapons."
+        },
+        {
+          "number": "7",
+          "text": "And when they sought to seize these holy men, they escaped from their hands, and no one harmed them; and they went away carrying their weapons, for they were exceedingly strong and mighty young men."
+        },
+        {
+          "number": "8",
+          "text": "And among them was one who would kill a bear by strangling it; he would strangle it at once, like a chicken."
+        },
+        {
+          "number": "9",
+          "text": "And among them was one who would kill a lion with a single blow of a stone, or by hurling a stick, at one stroke."
+        },
+        {
+          "number": "10",
+          "text": "And among them was one who in battle would kill a hundred at one time with a single sword. And so their name and their hunting were renowned in all the land of Moab and of the Chaldeans."
+        },
+        {
+          "number": "11",
+          "text": "And they were strong in might, and they had beauty and grace and fair speech."
+        },
+        {
+          "number": "12",
+          "text": "And besides, the beauty of their appearance was marvelous; but what surpassed everything was the beauty of their hearts, because they worshiped the Lord and did not fear death."
+        },
+        {
+          "number": "13",
+          "text": "And when they had frightened the soldiers, no one was able to seize them; and they, being strong, escaped to a high mountain."
+        },
+        {
+          "number": "14",
+          "text": "And the soldiers returned to the city and shut the gates of the city, and they threatened the people, saying, “If you do not bring these men, the Maccabees, we will burn your city with fire, and we will send word to the king and destroy your city.”"
+        },
+        {
+          "number": "15",
+          "text": "At that time the people of the city came out, poor and rich, men and women, widows and orphans, and all cried out together; and they lifted their eyes to the mountain and cried out to them, saying, “Do not destroy us and our city!”"
+        },
+        {
+          "number": "16",
+          "text": "Then they wept together, and they were afraid before the Lord."
+        },
+        {
+          "number": "17",
+          "text": "And they turned their faces toward the east and prayed to the Lord, spreading out their hands together, and said, “Shall we refuse them, O Lord, these transgressors of your law and your commandment?"
+        },
+        {
+          "number": "18",
+          "text": "As for us, we do not wish to listen to the word of that wicked one, who does not trust in your law but in gold and silver, in wood and stone, the work of human hands."
+        },
+        {
+          "number": "19",
+          "text": "And he regards himself as though these had created him, while you are his Creator, you who kill and make alive. But he is a shedder of human blood and an eater of human flesh."
+        },
+        {
+          "number": "20",
+          "text": "And we do not wish to see the face of that wicked one or to listen to his word."
+        },
+        {
+          "number": "21",
+          "text": "Yet if you command us, we will go to him and hand ourselves over to death for your sake; but we will not listen to the word of that wicked one when he says, ‘Sacrifice to my gods.’"
+        },
+        {
+          "number": "22",
+          "text": "And we, O Lord, have trusted in you with all our heart, God of our fathers who did your will and walked in your law, God of Abraham, Isaac, and Jacob, you who test the heart and the mind."
+        },
+        {
+          "number": "23",
+          "text": "You discern the righteous and the sinner, and you search what is in the human heart; nothing is hidden from you, and what is secret is laid open before you."
+        },
+        {
+          "number": "24",
+          "text": "And we have no other God besides you."
+        },
+        {
+          "number": "25",
+          "text": "But be for us strength and might and a refuge in this work in which we serve you, so that we may give up our lives to death for the sake of your holy name."
+        },
+        {
+          "number": "26",
+          "text": "And when Israel entered the land of Egypt, you heard the prayer of Jacob; and now we beseech you, O holy God.”"
+        },
+        {
+          "number": "27",
+          "text": "And when they appeared to them ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "28",
+          "text": "And the beauty of their appearance became exceedingly great; they shone more than the sun and were more beautiful than before."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "Chapter 3",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And a voice came from heaven, saying, “Abya, Sila, and Fantos, servants of the Lord Most High: as you have seen these who died and rose before you, so you also are to rise after your death, and your faces will shine in the kingdom of heaven.”"
+        },
+        {
+          "number": "2",
+          "text": "And they went with those men, and they became martyrs there."
+        },
+        {
+          "number": "3",
+          "text": "Then they prayed and gave thanks and bowed down to the Lord, and neither death nor the king's punishment frightened them."
+        },
+        {
+          "number": "4",
+          "text": "And they went to those attendants and did not frighten them, but were like sheep without guile. And when they reached them, they seized them and beat them, bound them and flogged them, and brought them to the king and stood them before him."
+        },
+        {
+          "number": "5",
+          "text": "And the king answered and said to them, “You rebels, how is it that you do not sacrifice and do not bow down to my gods?”"
+        },
+        {
+          "number": "6",
+          "text": "And they answered him, those holy and blessed, chosen and joyful brothers, Abya, Sila, and Fantos, precious as a pearl of wondrous price, as though with one mouth."
+        },
+        {
+          "number": "7",
+          "text": "And they said to that pestilent king, “As for us, we will not sacrifice or bow down to unclean gods that have neither heart nor understanding."
+        },
+        {
+          "number": "8",
+          "text": "And moreover, not to gold and silver, wood and stone, the work of the hands of mankind, the work of human hands, which have no soul or heart or understanding, which do no good to one who does them good and do no harm to one who does them harm.”"
+        },
+        {
+          "number": "9",
+          "text": "And the king answered them and said, “Why do you act like this and revile my honored gods? For they too know who wrongs them and reviles them.”"
+        },
+        {
+          "number": "10",
+          "text": "And they answered and said to him, “As for us, we revile them and do not honor them, for to us they are not anything at all.”"
+        },
+        {
+          "number": "11",
+          "text": "And the king answered and said to them, “According to the wickedness of your deeds I will punish you, and I will destroy the beauty of your appearance with great affliction, with scourging, and with fire."
+        },
+        {
+          "number": "12",
+          "text": "And now tell me whether you will sacrifice to my gods or not; or else I will raise against you the scourge of whip and rope, and the sword.”"
+        },
+        {
+          "number": "13",
+          "text": "And they answered and said to him, “As for us, we will not bow down or sacrifice to unclean gods.” And the king commanded that they beat them with thick rods, and after that with whips, and after that tear them open until their inner organs could be seen."
+        },
+        {
+          "number": "14",
+          "text": "And then they bound them and put them in the prison that was in the house of confinement, until he should consider how he would kill them and punish them."
+        },
+        {
+          "number": "15",
+          "text": "And they took them into the prison and bound them with heavy bonds, without mercy; and they remained in the prison three days and three nights."
+        },
+        {
+          "number": "16",
+          "text": "And after three days the king commanded that a herald go around, so that the nobles and counselors and officials and the great men of the city should assemble."
+        },
+        {
+          "number": "17",
+          "text": "And when King Tsirutsaydan was seated in the court, he commanded that they bring those blessed ones, Abya, Sila, and Fantos; and they stood before him, bound and wounded."
+        },
+        {
+          "number": "18",
+          "text": "And the king said to them, “Have you become any better, staying here these three days? Or are you still in your former wickedness?”"
+        },
+        {
+          "number": "19",
+          "text": "And the blessed soldiers of the Lord answered and said to him, “As for us, we are steadfast, and we will not say yes to the blasphemy that you utter, full of evil and uncleanness.”"
+        },
+        {
+          "number": "20",
+          "text": "And that evildoer was enraged, and he commanded that they hang them up and open their wounds afresh; and their blood flowed upon the ground."
+        },
+        {
+          "number": "21",
+          "text": "And again he commanded that they burn them with torches of brushwood and scorch their flesh; and they did so. And the blessed ones said to him, “Go on, you godless one! The more you increase our punishment, the more our reward increases.”"
+        },
+        {
+          "number": "22",
+          "text": "And again he commanded that they bring fierce wild beasts, a leopard, a bear, and a lion, to let them loose on them while the beasts had not eaten their food, so that they might devour them at once, bones and all."
+        },
+        {
+          "number": "23",
+          "text": "And he commanded the keepers of the beasts to let them loose on them, and they did as they were commanded. And they bound the holy martyrs with their hands behind them, and further bound them to stakes that they had fixed in the ground."
+        },
+        {
+          "number": "24",
+          "text": "And the beasts sprang at them, roaring; but when they reached the martyrs, they bowed down to them and paid them homage."
+        },
+        {
+          "number": "25",
+          "text": "And they turned back on their keepers, roaring, and terrified the keepers and drove them until they brought them before the face of the king."
+        },
+        {
+          "number": "26",
+          "text": "And there they killed seventy-five persons of the host of the wicked."
+        },
+        {
+          "number": "27",
+          "text": "And many were crushed as they pressed one upon another in fear, so that the king himself left his throne and fled. And with difficulty they caught the beasts and took them back to their dens."
+        },
+        {
+          "number": "28",
+          "text": "And there came ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "29",
+          "text": "And the martyrs answered and said to their brothers, “It is not right for us to flee after we have taken our stand to bear witness. But if you are afraid, go and flee yourselves.”"
+        },
+        {
+          "number": "30",
+          "text": "And those younger brothers of theirs said, “We too will stand with you before the king, and if you die, we too will die with you.”"
+        },
+        {
+          "number": "31",
+          "text": "And then the king saw from the roof of his royal palace that those blessed ones had been set free and were standing ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "32",
+          "text": "And the king commanded that they seize the five brothers and throw them into prison until he should consider how to punish them. And they threw them into prison and bound them with heavy bonds in a hollowed-out log, without mercy."
+        },
+        {
+          "number": "33",
+          "text": "And King Tsirutsaydan said, “These young men, these deceivers, have worn me out. How stubborn are the hearts of these men! As great as the strength of their might, so great is the wickedness of their deeds; and when I say they will mend their ways, they make their hearts more wicked."
+        },
+        {
+          "number": "34",
+          "text": "And I will repay them according to the wickedness of their deeds: I will burn their bodies with fire so that they become ashes and are consumed, and there I will scatter the burnt remains of their bodies like dust upon a great mountain, so that the wind may carry them away.”"
+        },
+        {
+          "number": "35",
+          "text": "And after he had said this he waited three days, and he commanded that they bring the holy ones. And when these holy ones had been brought near, he commanded that they kindle a fire in a furnace, in a great pit, and put into it things contrived for heating cauldrons and for making the fire seethe: pitch and papyrus, fat and gum, aflatis and sulphur."
+        },
+        {
+          "number": "36",
+          "text": "And when the furnace was blazing, his servants went to the king, saying, “We have done what you commanded us; send the men who are to be thrown in.”"
+        },
+        {
+          "number": "37",
+          "text": "And he commanded that they take them and carry them into the furnace of fire, and they did as the king had commanded them. And when the blessed ones had entered into it, they gave up their souls to the Lord."
+        },
+        {
+          "number": "38",
+          "text": "And angels received them while those who had thrown them in looked on, and they carried their souls to the bosom of Abraham, Isaac, and Jacob, into the Garden of joy."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "Chapter 4",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when that evildoer saw that they had died, he commanded that they burn their bodies with fire until they became like dust, and scatter them to the wind; but he could not burn the hair of the heads of their corpses. And they brought them out of the pit."
+        },
+        {
+          "number": "2",
+          "text": "And again they kindled fire over them from morning until evening, and it did not touch them. And again he said, “Come, let us throw their bodies into the sea.”"
+        },
+        {
+          "number": "3",
+          "text": "And they did as the king had commanded them and threw them into the sea; but the sea did not swallow them, even though they had put on them heavy irons and great stones and a donkey's millstone. They did not sink into the sea but floated on the surface of the deep, for the Spirit of the Lord was upon them; and he failed against them in every scheme he contrived with his cunning."
+        },
+        {
+          "number": "4",
+          "text": "And he said, “These bodies of theirs have wearied me more than their lives did. What shall I do? I will throw their bodies to the wild beasts so that they may devour them.”"
+        },
+        {
+          "number": "5",
+          "text": "And they did so; but the wild beasts and the birds did not touch their bodies. And their bodies lay there fourteen days, while eagles and birds shaded them with their wings from the heat of the sun, and the bodies of ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "6",
+          "text": "And when they saw them, their bodies shone like the rays of the sun, and the angels surrounded their bodies like a tent of light."
+        },
+        {
+          "number": "7",
+          "text": "And he took counsel and could find nothing to do; and then he dug the ground and buried the bodies of the five martyrs."
+        },
+        {
+          "number": "8",
+          "text": "And they appeared by night to that godless king ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "9",
+          "text": "And when he awoke he was afraid, and he wanted to flee from corner to corner of the house; for it seemed to him that they had entered his house with evil intent and had risen against him. And his knees trembled, and he was afraid, for it seemed to him that they would kill him."
+        },
+        {
+          "number": "10",
+          "text": "And because of this he said, “What do you want, my lords? And what shall I do for you?”"
+        },
+        {
+          "number": "11",
+          "text": "And they answered and said to him, “Are we not the ones whom you killed and burned, and whom you commanded to be thrown into the sea? But you failed, for the Lord preserved our bodies, because we trusted in him. Glory be to the Lord! For whoever trusts in him does not perish, and we who trusted in him have not been put to shame.”"
+        },
+        {
+          "number": "12",
+          "text": "And he said to them, “What reward shall I give you in return for the evil I have done to you? For I did not know that this punishment would overtake me like this."
+        },
+        {
+          "number": "13",
+          "text": "And now determine for me how great a reward I should give you, so that you will not take my life in death nor bring me down alive into Sheol."
+        },
+        {
+          "number": "14",
+          "text": "For I have wronged you. Forgive me this offense of mine, for the law of your father is mercy.”"
+        },
+        {
+          "number": "15",
+          "text": "And the blessed martyrs answered and said to him, “As for us, we will not repay you evil for what you have done to us. There is the Lord our God, who will repay you, for retribution belongs to the Lord."
+        },
+        {
+          "number": "16",
+          "text": "But we have appeared to you as living ones because of the blindness of your heart and the lack of your understanding. As for us, while you thought that you had killed us, you prepared life for us."
+        },
+        {
+          "number": "17",
+          "text": "But you and your gods will go down into the punishment of flaming fire, where there is no way out forever."
+        },
+        {
+          "number": "18",
+          "text": "Woe to you, you and your gods, whom you worship and to whom you bow down, having forsaken bowing down to the Lord who created you, though you are spittle and do not know where you came from! Are you not passing smoke, you who appear today and tomorrow pass away?”"
+        },
+        {
+          "number": "19",
+          "text": "And the king answered and said to them, “What do you command me, so that I may do all that you wish?”"
+        },
+        {
+          "number": "20",
+          "text": "And they said to him, “It is not for our own sake that we instruct you, but for your own sake, so that you may not enter into the punishment of flaming fire."
+        },
+        {
+          "number": "21",
+          "text": "For these gods of yours are gold and silver, wood and stone, the work of human hands, which have no soul or heart or understanding."
+        },
+        {
+          "number": "22",
+          "text": "For they neither kill nor make alive; they do neither good nor harm; they neither humble nor honor; they neither make poor nor make rich; they neither uproot nor plant."
+        },
+        {
+          "number": "23",
+          "text": "Rather, they lead you astray through the spirit of demons, who do not wish a single human being to be saved, and above all people like you, blind of heart, who imagine that they created you, when it is you yourselves who made them."
+        },
+        {
+          "number": "24",
+          "text": "For spirits of demons and of satans gather there and answer you as you wish, so that they may drown you in the sea of fire."
+        },
+        {
+          "number": "25",
+          "text": "But you, forsake this error and worship the Lord our God; and let this be our reward in exchange for our death, that we may gain profit for our souls.”"
+        },
+        {
+          "number": "26",
+          "text": "And he was dismayed and astonished, amazed and afraid, for drawn were the swords of ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "27",
+          "text": "And he said, “Now I know that the dead who have become ashes truly rise; and as for me, I came within a little of being killed.”"
+        },
+        {
+          "number": "28",
+          "text": "And then they vanished from the sight of that king. And from that day that Tsirutsaydan, proud and arrogant as he was, ceased from burning their bodies."
+        },
+        {
+          "number": "29",
+          "text": "And he took delight in the error of his heart and in his gods, for they had led him astray for many days. And it was not he alone who went astray; but he led astray many who were like him, until they forsook following the one who created them."
+        },
+        {
+          "number": "30",
+          "text": "And they sacrificed their sons and their daughters to demons, and they did the will of their heart, fornication and lewdness, which their father Satan had taught them, so as to work disorder and lewdness in which the Lord takes no pleasure."
+        },
+        {
+          "number": "31",
+          "text": "And they married their mothers, and defiled their sisters and their kinswomen, and did all that is like this filthy deed; and they defiled their souls and refused to turn back, for Satan had hardened the hearts of those perverse ones."
+        },
+        {
+          "number": "32",
+          "text": "And that Tsirutsaydan was proud and arrogant, one who did not know his Creator and boasted in his gods."
+        },
+        {
+          "number": "33",
+          "text": "How is it that the Lord gives a kingdom to those who do not know him? And he said, “It is because he tests them, to see whether they will turn and come back to him.”"
+        },
+        {
+          "number": "34",
+          "text": "And if they turn and come back to him, he loves them and preserves their kingdom; but if they refuse, he punishes them with the trembling of Gehenna forever."
+        },
+        {
+          "number": "35",
+          "text": "A king, according to the greatness of his kingdom, should fear the Lord God; and a ruler, according to the greatness of his rule, should submit rightly to his Creator."
+        },
+        {
+          "number": "36",
+          "text": "And elders and great men, nobles and officials, according to the greatness of their honor, should obey their Creator."
+        },
+        {
+          "number": "37",
+          "text": "For he created all creation, he, the Lord of the heavens and the earth, who makes poor and makes rich, who humbles and exalts; for there is no other God besides him in heaven above or on earth beneath."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Chapter 5",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Raaytawi exalted himself, and with a single gnat the Lord caused his belly to swell from his feet to his head; and by that little gnat he died."
+        },
+        {
+          "number": "2",
+          "text": "And again Nimrod exalted himself, who because of his great strength had a bed of iron made; and him too the Lord destroyed."
+        },
+        {
+          "number": "3",
+          "text": "And again Nebuchadnezzar exalted himself and said, “There is no other king besides me, and it is I who make the sun rise upon the earth.” Out of the greatness of his pride he spoke thus."
+        },
+        {
+          "number": "4",
+          "text": "And the Lord drove him out from among men for seven years, and the Lord made his portion with the wild beasts and the birds of the sky, until he knew that it was the Lord who had created him."
+        },
+        {
+          "number": "5",
+          "text": "And when he acknowledged him, he brought him back again into his kingdom. Who has defied him and exalted himself against the Lord his Creator, and has not become dust?"
+        },
+        {
+          "number": "6",
+          "text": "And who has transgressed his law and his ordinance, and whom has the earth not swallowed?"
+        },
+        {
+          "number": "7",
+          "text": "And you too, Tsirutsaydan, wish to exalt yourself, even against your Creator; and you too are bound, like them, to be cast down by him because of your pride and brought down into the dust of death,"
+        },
+        {
+          "number": "8",
+          "text": "and further into Sheol, the edge of darkness, where there is weeping and gnashing of teeth, beneath the lowest depths, into the great and deep pit, from which there is no way out forever."
+        },
+        {
+          "number": "9",
+          "text": "You indeed are a man, and dust, who will die tomorrow like the proud kings who were like you, who have left the life of this world."
+        },
+        {
+          "number": "10",
+          "text": "As for us, we say: you are a man and not the Lord; for the Lord is the Creator of the heavens and the earth, and your Creator."
+        },
+        {
+          "number": "11",
+          "text": "And he brings down the proud and lifts up the lowly; he gives strength to the weak, and he gives weakness to the strong."
+        },
+        {
+          "number": "12",
+          "text": "And he gives death to the living, and he raises the dead who have lain down in the grave and become ashes."
+        },
+        {
+          "number": "13",
+          "text": "And he sets the slaves free from the slavery of sin into life."
+        },
+        {
+          "number": "14",
+          "text": "O King Tsirutsaydan, why do you boast in your unclean gods, which have no profit?"
+        },
+        {
+          "number": "15",
+          "text": "The Lord made the heavens and founded the earth; he created the great sea; he established the sun and the moon; he ordained the seasons and the years."
+        },
+        {
+          "number": "16",
+          "text": "And man goes out to his work; he labors all day and toils until evening. And the stars of the heavens are fixed by his word."
+        },
+        {
+          "number": "17",
+          "text": "And he counts them all, each by its name, and nothing comes to be that the Lord does not know."
+        },
+        {
+          "number": "18",
+          "text": "And the angels of heaven too: it is he who commanded them to serve him and to praise his holy name; and angels are sent forth to all, for the sake of those who will inherit life."
+        },
+        {
+          "number": "19",
+          "text": "The angel Raphael was sent to Tobit, and he saved Tobias in the land of Raguel."
+        },
+        {
+          "number": "20",
+          "text": "And an angel was sent to Gideon to make known to him how he should destroy the Philistines; and an angel was sent to Moses the prophet when he brought Israel across the Red Sea."
+        },
+        {
+          "number": "21",
+          "text": "For it says: The Lord alone led them, and there was no foreign god with them."
+        },
+        {
+          "number": "22",
+          "text": "And he brought them up onto the strength of the land."
+        },
+        {
+          "number": "23",
+          "text": "And he fed them the produce of the fields, and nursed them with honey from the rock, for he loved them exceedingly."
+        },
+        {
+          "number": "24",
+          "text": "And you too he made king over his people, and he gave you authority over four kingdoms, so that you might keep the people and shepherd them with justice, and do the will of the one who created you."
+        },
+        {
+          "number": "25",
+          "text": "And he greatly exalted you as king, so that you might love the Lord your God; for he raised you above all and made you king."
+        },
+        {
+          "number": "26",
+          "text": "And it is right that you love the Lord your God greatly, as he loved you and entrusted you with all his flock. And you, do the will of the Lord, so that your days may be long upon the earth, and that he may be with you,"
+        },
+        {
+          "number": "27",
+          "text": "and stand by you against all your enemies, and seat you over all upon your throne, and spread the shade of his wings over your head."
+        },
+        {
+          "number": "28",
+          "text": "If indeed you understood: the Lord chose you as he chose Saul from among the children of Israel and made him king over Israel his people while he was tending his father's donkeys; and he sat upon a throne with Samuel the prophet."
+        },
+        {
+          "number": "29",
+          "text": "And he gave him a greater portion than his brothers, and said to him, “See, from now on the Lord has made you king over his people; keep his people."
+        },
+        {
+          "number": "30",
+          "text": "Govern those who do good with good, and those who do evil with evil, for the Lord has set you over them to kill and to make alive,"
+        },
+        {
+          "number": "31",
+          "text": "that you may repay with good those who do good, and repay with evil those who do evil; for the Lord has set you over all that you desire, so that you may do his will, whether by chastising or by giving life.”"
+        },
+        {
+          "number": "32",
+          "text": "And you too, do the will of the Lord at all times and at every hour, so that he may do your will in all that you have in mind and in all that you ask, as you humble yourself before him; for you too are his servant, the servant of him who rules all things, who is on high."
+        },
+        {
+          "number": "33",
+          "text": "There is none who rules over him, but he rules over all."
+        },
+        {
+          "number": "34",
+          "text": "There is none who appoints him, but he appoints all."
+        },
+        {
+          "number": "35",
+          "text": "There is none who deposes him, but he deposes all."
+        },
+        {
+          "number": "36",
+          "text": "There is none who sets him free, but he sets all free."
+        },
+        {
+          "number": "37",
+          "text": "There is none who compels him, but he compels all; and there is none who escapes from his hand, for judgment over heaven and earth rests with him. And nothing is hidden before his eyes, but all is laid bare before him."
+        },
+        {
+          "number": "38",
+          "text": "He sees all, but there is none who sees him. He hears the prayer of the one who prays to him and accepts his prayer, for he created man in his image and in his likeness."
+        },
+        {
+          "number": "39",
+          "text": "And he feeds all from his treasury, which never fails; for he is a king who abides forever."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "Chapter 6",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And the kings wrote of him what is right, what is right indeed, for in righteousness he enthrones the kings who do his will."
+        },
+        {
+          "number": "2",
+          "text": "And he makes their dwelling shine with a light beyond description, where Abraham, Isaac and Jacob are, and David and Solomon and Ezekiel, and all the good kings whose dwelling is bright, because they did the will of the Lord."
+        },
+        {
+          "number": "3",
+          "text": "And it is not like a hall that is on earth, but a hall that is in heaven, exceedingly bright, with a pure pavement in colors of gold and silver and jacinth."
+        },
+        {
+          "number": "4",
+          "text": "It surpasses the thought of men, and its appearance is exceedingly bright: the hall of the kingdom of heaven, bright with topaz and emerald, with talma and warawra,"
+        },
+        {
+          "number": "5",
+          "text": "and with every precious stone that surpasses the thought of men. It is a hall of the kingdom, exceedingly bright, which the Craftsman himself made as he knows how, the hall of the kingdom of heaven. And its pavement is pure, in colors of gold and silver and jacinth, of green stone and yellow stone, and in colors of jacinth and fine silk."
+        },
+        {
+          "number": "6",
+          "text": "And so it is exceedingly fine and beautiful, pure and bright."
+        },
+        {
+          "number": "7",
+          "text": "It is roofed with righteousness and with justice, and built with compassion and with mercy."
+        },
+        {
+          "number": "8",
+          "text": "And there is water of life that flows, exceedingly clear, like the sun, and a tent of light, encircled with the spices of Hermon."
+        },
+        {
+          "number": "9",
+          "text": "And all around his house it is planted with the sweet fruits of Paradise, each with its own appearance and its own fragrance, and with vineyards and olive groves and oil, exceedingly fine, and the fragrance of its fruit is sweet."
+        },
+        {
+          "number": "10",
+          "text": "And if a man of flesh were to enter there, at the sweetness of the fragrance of its fruit his soul would go out of him for the greatness of the joy that is there."
+        },
+        {
+          "number": "11",
+          "text": "And there the good kings who did the will of the Lord rejoice; their deeds and their station are known, in the station of life forever in the kingdom of heaven."
+        },
+        {
+          "number": "12",
+          "text": "And he showed that as it is in heaven, so it is also on earth: according to the greatness of their kingdom on earth, and as people honor them and bow down to them, so also in heaven they will be honored and exalted and will rejoice, if they did good in their lifetime upon the earth."
+        },
+        {
+          "number": "13",
+          "text": "But those who are harsh in their kingdom and in the dominion which the Lord gave them, who do not judge with righteousness and justice, and do not save the oppressed, the stranger and the orphan, because they disregarded the voice of the poor and the needy,"
+        },
+        {
+          "number": "14",
+          "text": "and who do not save the poor and the needy from the hand of him who robs them, and do not satisfy the hungry from their own food, and do not give drink to the thirsty from their own drink, and have not turned their ears to the cry of the sons of men,"
+        },
+        {
+          "number": "15",
+          "text": "they too will be taken to the dwelling of Sheol, the uttermost darkness; and as great as their glory was, so great will their disgrace and their misery be, when that great day which the Lord has made, and his wrath, overtakes them, as David said in the psalm: “O Lord, do not punish me in your wrath, and do not rebuke me in your chastisement.”"
+        },
+        {
+          "number": "16",
+          "text": "So it will be with those who did not keep your law while they were kings and rulers, and while they held sway over the world upon the earth."
+        },
+        {
+          "number": "17",
+          "text": "But in heaven there is the One who holds all things; the souls of all are in his hand, and the life of all is in his mouth. He gives honor to those who honor him and loves those who love him, for he rules over all and governs all."
+        },
+        {
+          "number": "18",
+          "text": "And he tests the heart and the mind, for he is the King of heaven and earth, who grants his prayer to the one who prays to him with a pure heart."
+        },
+        {
+          "number": "19",
+          "text": "And he brings to nothing the pride of the mighty who do evil to widows and to orphans."
+        },
+        {
+          "number": "20",
+          "text": "It was not by your own strength that you took this kingdom, and it was not by your own ability that you sat upon this throne; but he himself, by his own will, set you on the throne of the kingdom, to test you whether you are able to rule his people, as with Saul in those days, who ruled his people and disregarded the word of the Lord and the word of Samuel the prophet, and did not kill the king of Amalek and his people."
+        },
+        {
+          "number": "21",
+          "text": "For the Lord said to Samuel the prophet, “Go, say to Saul, ‘Go and make war on the land of Amalek, and kill all their kings and their inhabitants, from man to beast, for they have provoked me to anger by transgressing the law, by worshiping gods and bowing down to idols, by their shrines, and by every unclean deed that has no profit.’”"
+        },
+        {
+          "number": "22",
+          "text": "And so, because they had provoked the Lord to anger, he sent him to kill them."
+        },
+        {
+          "number": "23",
+          "text": "But he spared their king, and many cattle, and women and virgins, and the handsome among the young men. And because of this the Lord said to Samuel the prophet, “Because he has rebelled against my word and has not listened to my commandment, go, tear away his kingdom,"
+        },
+        {
+          "number": "24",
+          "text": "and anoint David the son of Jesse to reign in his place over Israel."
+        },
+        {
+          "number": "25",
+          "text": "But as for him, give a demon power over him to choke him."
+        },
+        {
+          "number": "26",
+          "text": "For I gave him the kingdom that he might do my will, and when he refused to do my will, I deposed him from his purity. But you, go and tell him, and say to him, ‘Is this how you treat with contempt the Lord, who made you king over his people Israel and set you on the throne of his kingdom?"
+        },
+        {
+          "number": "27",
+          "text": "But you have not known how great an honor and greatness he has given you.’”"
+        },
+        {
+          "number": "28",
+          "text": "And Samuel the prophet went to Saul the king and came in to him while he was at the table, with Agag king of Amalek at his left."
+        },
+        {
+          "number": "29",
+          "text": "And he said to him, “Why have you utterly disregarded the Lord, who commanded you to kill man and beast?”"
+        },
+        {
+          "number": "30",
+          "text": "And at once the king was afraid and rose from his seat and took hold of Samuel’s garment; and Samuel refused to turn back, and Samuel’s garment was torn."
+        },
+        {
+          "number": "31",
+          "text": "And Samuel said to Saul, “The Lord has torn away your kingdom.”"
+        },
+        {
+          "number": "32",
+          "text": "And again Saul said to Samuel, “Honor me before the people, and make atonement for me before the Lord, that he may have mercy on me.” But Samuel refused to change his word, for he feared the word of the Lord his Creator and did not fear a mortal king."
+        },
+        {
+          "number": "33",
+          "text": "And because of this he stabbed Agag king of Amalek while food was still in his mouth."
+        },
+        {
+          "number": "34",
+          "text": "And as for that wicked man who rebelled against the word of the Lord, an unclean spirit seized him and struck his head; for the Lord is not abashed before a king who has done iniquity, for he is the King of kings, who commands all."
+        },
+        {
+          "number": "35",
+          "text": "And as for him, there is no one who commands him, for he is the Lord of all creation, who abolishes all the authority of kings and rulers who do not fear him."
+        },
+        {
+          "number": "36",
+          "text": "And from Saul too he removed the kingdom, from him and from his son, as he said, “The house of David goes on to be exalted, and the house of Saul goes on to be brought low.”"
+        },
+        {
+          "number": "37",
+          "text": "And the Lord took vengeance on the seed of the house of Saul, because he had provoked him to anger and had not destroyed those who rebelled against him and provoked him by their evil deeds; for whoever does not take vengeance on the enemy of the Lord is himself an enemy of the Lord."
+        },
+        {
+          "number": "38",
+          "text": "And whoever does not take vengeance on the sinner, while he is able to take vengeance and has the authority, is himself truly an enemy of the Lord, whoever does not take vengeance on one who is without the law of the Lord."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "Chapter 7",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Whether you are a king or whether you are a ruler, what are you? Is it not the Lord who created you,"
+        },
+        {
+          "number": "2",
+          "text": "and brought you from where you were not, that you might do his will and walk in his commandment and fear his judgment? As you are angry with your servants and have authority over them, so for you too there is One who is angry with you and has authority over you."
+        },
+        {
+          "number": "3",
+          "text": "As you strike without mercy those who commit offenses, so for you too there is the Lord, who will strike you and cast you into judgment, where there is no way out forever."
+        },
+        {
+          "number": "4",
+          "text": "And as you flog the one who has not submitted to you and has not brought you a gift, why do you not bring a gift to the Lord?"
+        },
+        {
+          "number": "5",
+          "text": "And as you desire that people fear you, why do you not fear the Lord your God? For it is he who created you and made you king over all his works, that you might shepherd his people and his flock in righteousness."
+        },
+        {
+          "number": "6",
+          "text": "And do not show partiality to great or small, but judge with righteousness and justice, as the Lord has appointed you. Whom do you fear besides him? Keep his ways and his commandment."
+        },
+        {
+          "number": "7",
+          "text": "And do not turn aside to the right or to the left, as Moses commanded the children of Israel, saying to them, “I have set before you fire and water; put out your hand to whichever you wish.”"
+        },
+        {
+          "number": "8",
+          "text": "And hear the word that I set before you, that you may hear his word and do his commandment, and so that you do not say, “It is across the river; who will bring it to me, that I may see it and hear his word and do the commandment of the Lord?”"
+        },
+        {
+          "number": "9",
+          "text": "And if again you say, “Who will go up to heaven for me and bring down to me that word of the Lord, that I may hear it and do it?”, he says, “Behold, the word is near you, in your mouth; and behold, it is in your hand.”"
+        },
+        {
+          "number": "10",
+          "text": "And if you have not listened to the Scripture, you have not listened to the Lord your God; and if you have not kept his word, you have not loved him or done his commandment."
+        },
+        {
+          "number": "11",
+          "text": "And you will have to enter everlasting judgment, since you did not love his commandment and did not do the will of him who made you great and honored you above all your people, that you might shepherd them in your righteousness."
+        },
+        {
+          "number": "12",
+          "text": "And he set you on high, as head over all his people, that you might remember the name of your God who created you and granted you to rule the people with righteousness and justice."
+        },
+        {
+          "number": "13",
+          "text": "And among those who wrong you, there are some you discipline and some you instruct, as you remember the way of the Lord, make your thoughts upright and judge with justice."
+        },
+        {
+          "number": "14",
+          "text": "And when they dispute before you, do not show partiality, and do not take a bribe from a man to acquit him, or to wrong an innocent man; for the whole earth is yours."
+        },
+        {
+          "number": "15",
+          "text": "And if you do his will, he will lengthen your days."
+        },
+        {
+          "number": "16",
+          "text": "Remember that you will rise from the dead and stand before his face and be examined concerning all that you have done, whether evil or good."
+        },
+        {
+          "number": "17",
+          "text": "And if you have done good, you will dwell in the dwelling of the good kings, in the houses of light; but if you have done evil, you will dwell in the dwelling of the evil kings."
+        },
+        {
+          "number": "18",
+          "text": "And the Lord is not abashed before the authority of your glory. But you, when you see the greatness of your majesty and the adornment of your warriors and your weapons of war hung up, and when you look upon your horses and the troops under your hand, and those who blow the horn and play the harp before you,"
+        },
+        {
+          "number": "19",
+          "text": "you, when you see all this, lift up your mind and stiffen your neck, and do not remember him who gave you all this glory. Is it not so, that when he says to you, ‘Let it go,’ you too will let it go?"
+        },
+        {
+          "number": "20",
+          "text": "And he will give your glory to another, because you utterly disregarded the office with which he entrusted you."
+        },
+        {
+          "number": "21",
+          "text": "And there too he will search you out and call you to account and judge you; for death will come upon you suddenly, and at the resurrection there will be judgment, and the deeds of men will be examined."
+        },
+        {
+          "number": "22",
+          "text": "And for the kings of the earth there is none who will honor them, and from the rulers of the earth too the crown of their boasting will fall; for rich and poor will stand together at the judgment and the verdict, for he is a just Judge."
+        },
+        {
+          "number": "23",
+          "text": "The judgment is ready, and the soul trembles, and the books are opened, and the deeds of men appear, and nothing is hidden,"
+        },
+        {
+          "number": "24",
+          "text": "on the day of the resurrection of the dead; for the earth will give back the deposit entrusted to her, just as a woman cannot close her womb once she has come to the time of birth and what is in her belly is near to coming forth."
+        },
+        {
+          "number": "25",
+          "text": "Or can the clouds hold back the rain, so as not to carry it where the Lord commanded them, so that it does not come down? So too it is not possible that the dead should not rise once the time of the resurrection has come; for the word of the Lord brought all things from nothing, and the word of the Lord brought all things down into the place beneath."
+        },
+        {
+          "number": "26",
+          "text": "And again the word of the Lord will bring all things out from the place beneath, as Moses said, “It is not by bread alone that man lives, but by every word that comes out of the mouth of the Lord.”"
+        },
+        {
+          "number": "27",
+          "text": "Behold, it is known that by the word of the Lord the dead will live."
+        },
+        {
+          "number": "28",
+          "text": "And again he said in Deuteronomy, concerning those who are kings and rulers and those who do as they please: “On the day of judgment I will take vengeance on them, at the time when their foot slips, for the day of their reckoning has drawn near.”"
+        },
+        {
+          "number": "29",
+          "text": "And again the Lord said to those who do not know the judgment of the Lord, “Know, know that I am he, the Lord; I kill and I make alive."
+        },
+        {
+          "number": "30",
+          "text": "I strike and I have mercy; I bring down to Sheol and I bring up again to heaven; and there is none who can escape from my hand.”"
+        },
+        {
+          "number": "31",
+          "text": "Thus said the Lord concerning the kings and rulers who did not keep his commandment: “Keep my law and my ordinance, that you may enter my everlasting kingdom; for the kingdom that is on earth is passing away, and it departs from morning to evening.”"
+        },
+        {
+          "number": "32",
+          "text": "For the cup of the Lord is for honor and for disgrace: this one he humbles, and that one he honors."
+        },
+        {
+          "number": "33",
+          "text": "Whoever does not do his will he removes, and whoever does his will he appoints."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "Chapter 8",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And concerning the resurrection of the dead also, hear, and I will tell you: people plant trees, and they put forth branches and the tendrils of the vine, and they bear produce from it; for the Lord brings forth the fruit from nothing."
+        },
+        {
+          "number": "2",
+          "text": "See, the tree that you planted is small, and yet it comes up with branches and leaves and fruit."
+        },
+        {
+          "number": "3",
+          "text": "And the Lord gives suck to its roots from two breasts, from water and from earth."
+        },
+        {
+          "number": "4",
+          "text": "And as for its stems, he nourishes them from the wind and from the sun; the root gives water to the leaves, and the earth gives firmness to the trees."
+        },
+        {
+          "number": "5",
+          "text": "And the Spirit of the Lord gives fruit in their midst. So too is the resurrection of the dead."
+        },
+        {
+          "number": "6",
+          "text": "And he said, “Gather the souls from the four winds, from water and from earth and from the sun and from the wind”; for each part went to its own once the soul had gone out of the flesh."
+        },
+        {
+          "number": "7",
+          "text": "The earth remained with its own and became dust, and the water remained with its own and became dew."
+        },
+        {
+          "number": "8",
+          "text": "And the wind remained with its own and became wind, and the fire remained with its own and became the heat of the sun."
+        },
+        {
+          "number": "9",
+          "text": "And the spirit, which is the Lord’s, returned into the hand of its Creator, and he sets it where he wills, so that he may bring it back when he wills."
+        },
+        {
+          "number": "10",
+          "text": "And he keeps the souls of the righteous secure in the houses of light, but the souls of sinners he shuts up in the houses of darkness, until the time he wills to bring them out."
+        },
+        {
+          "number": "11",
+          "text": "And he said to Ezekiel the prophet, “Call from the four winds, that they may gather and become one spirit.”"
+        },
+        {
+          "number": "12",
+          "text": "And when he spoke thus, with one word they gathered from the four winds."
+        },
+        {
+          "number": "13",
+          "text": "And the water brought dew, and again the sun brought heat."
+        },
+        {
+          "number": "14",
+          "text": "And again the earth brought dust, and the wind brought breath."
+        },
+        {
+          "number": "15",
+          "text": "And the Lord brought the soul from its dwelling, from where he had shut it up; and at one word they were gathered, and the resurrection took place."
+        },
+        {
+          "number": "16",
+          "text": "And again I will show you a likeness that is with you: evening comes and you sleep, and morning comes and you rise. But you, when you sleep, are a dead man,"
+        },
+        {
+          "number": "17",
+          "text": "and when you wake, it is a likeness of the resurrection. And the night is a likeness of this world, which is wholly darkness, and the whole world sleeps in it, because the darkness of night has covered them."
+        },
+        {
+          "number": "18",
+          "text": "And the dawning of the morning is a likeness of the resurrection of the dead, by which the darkness is removed and there is light in all the world, and man rises and goes out to his work."
+        },
+        {
+          "number": "19",
+          "text": "And so is this renewal of the world and the resurrection of the dead; for this world is passing away, like this night."
+        },
+        {
+          "number": "20",
+          "text": "And when the sun comes and shines, it is a likeness of this world, as David said, “And in the sun he set his tabernacle.”"
+        },
+        {
+          "number": "21",
+          "text": "And when he comes in the new world, just as the sun now shines, so when the Lord himself comes upon it, he will shine in the new world; for it says, “A sun that does not set and a lamp that is not quenched: the Lord himself is its light.”"
+        },
+        {
+          "number": "22",
+          "text": "And again, he will raise the dead in the twinkling of an eye. And again I will bring you a likeness from your food, which you sow and by which you live: whether a grain of wheat, or a grain of barley, or a grain of lentil, or any produce of man that he sows in all the earth, if it does not die, nothing comes to life."
+        },
+        {
+          "number": "23",
+          "text": "And when it dies, its flesh is consumed by the soil together with its husk, as with the flesh of man that you see."
+        },
+        {
+          "number": "24",
+          "text": "And when its flesh has been consumed by the earth, it sprouts to the measure of ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "25",
+          "text": "See, it too cannot live if it does not die; but when it has sprouted, it brings forth an abundant crop."
+        },
+        {
+          "number": "26",
+          "text": "And from the Lord fruit is given to that crop which has grown, and he clothes it with flesh and with a skin, its husk."
+        },
+        {
+          "number": "27",
+          "text": "And the leaves and the stalks, the straw and the husks are not counted to you; but see how greatly the grain of what you sowed has increased."
+        },
+        {
+          "number": "28",
+          "text": "Do not be foolish; see your seed, how greatly it has increased. So too consider the resurrection of the dead, and how they will be repaid according to their deeds."
+        },
+        {
+          "number": "29",
+          "text": "And again, hear, and I will tell you how a seed does not change into another seed: if you sow wheat, do you reap barley? And if you sow cumin, do you reap flax?"
+        },
+        {
+          "number": "30",
+          "text": "And among the trees too, if you plant a fig, does it sprout as an almond? And if you plant a walnut, does it sprout for you as a vine?"
+        },
+        {
+          "number": "31",
+          "text": "And if you plant a sweet fruit, does it sprout bitter? And if you plant a bitter tree, can it become sweet?"
+        },
+        {
+          "number": "32",
+          "text": "So too, if a sinner dies, can he become righteous at the resurrection? And if a righteous man dies, can he become a sinner at the resurrection? No, each is repaid according to his deeds; according to the fruit of his work and according to the work of his hands he is repaid; and no one is condemned for the sin of another."
+        },
+        {
+          "number": "33",
+          "text": "The cedar of Lebanon is planted and puts forth long and great branches; but if the dew of Hermon does not rain upon it, its leaves do not flourish, but it dries up and sheds them."
+        },
+        {
+          "number": "34",
+          "text": "And the pine too is torn up from its roots if the rain of the rainy season does not come down upon it."
+        },
+        {
+          "number": "35",
+          "text": "And so, if the dew of life does not come down upon them from the Lord, the dead will not rise."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "Chapter 9",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The valleys of Gilboa and the mountains of Lebanon, if the rain of mercy does not come down upon them from the Lord, do not make grass grow for cattle and for wild beasts."
+        },
+        {
+          "number": "2",
+          "text": "And the mountains of Gilead and the valleys of Elam do not give green pasture to the goats and the sheep that graze, nor to the beasts of the wilderness, the ibex and the oryx and the deer."
+        },
+        {
+          "number": "3",
+          "text": "And so too the apostates and the heretics, who long ago made apostasy and error their own: if the dew of mercy does not come down upon them from the Lord, the dead will not rise; and the sorcerers and the idol-worshipers, Cyprus and Dimaso, the slanderers,"
+        },
+        {
+          "number": "4",
+          "text": "and those who practice divination and sorcery, and those who kill one another,"
+        },
+        {
+          "number": "5",
+          "text": "and those who commit fornication unlawfully, and the Athenians and the Medes, who trust in their idols and sing to them and play to them on drum and lyre and harp,"
+        },
+        {
+          "number": "6",
+          "text": "and who rave with their idols and commit fornication with the work of their hands, who cannot save themselves: these are the ones who will be condemned on the day of judgment, at the resurrection."
+        },
+        {
+          "number": "7",
+          "text": "O fool, you of evil mind, do you think that the dead will not rise?"
+        },
+        {
+          "number": "8",
+          "text": "Do not think so; for you will not remain asleep there when the horn is blown at the resurrection of the dead by the mouth of Michael the archangel."
+        },
+        {
+          "number": "9",
+          "text": "The mountains and the hills will be brought low; the rivers and the depths will be made level, and they will become a straight road."
+        },
+        {
+          "number": "10",
+          "text": "And there will be a resurrection for all flesh."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "Chapter 10",
+      "verses": [
+        {
+          "number": "1",
+          "text": "But if it is not so, why did the fathers of old, from Adam, and Abel and Seth and Noah and Shem and Abraham and Isaac and Jacob and Joseph and Moses and Aaron, not wish to be buried anywhere but in the tomb of their fathers?"
+        },
+        {
+          "number": "2",
+          "text": "Was it not so that they might rise together with their kin at the resurrection, and that their bones might not be counted with the bones of the wicked, the idol-worshipers and the pagans?"
+        },
+        {
+          "number": "3",
+          "text": "And you, do not lead your mind astray, saying, “How will the dead rise after they have died, those who are cast by tens of thousands into one tomb, and whose bones have decayed?”"
+        },
+        {
+          "number": "4",
+          "text": "And when you look into the tomb, not even a handful of dust is found; and in the folly of your heart you say this: “How will the bones of the dead rise?”"
+        },
+        {
+          "number": "5",
+          "text": "Do you say that what you have sown will not sprout? Indeed, what you have sown does sprout."
+        },
+        {
+          "number": "6",
+          "text": "And so too with the Lord, who sowed the souls: they will rise quickly, and he will not delay raising them by his life-giving word; for it was he who brought man from not being into true being."
+        },
+        {
+          "number": "7",
+          "text": "And again he returns him from being into death, and again from death he returns him into being."
+        },
+        {
+          "number": "8",
+          "text": "The Lord is indeed able to give life and to raise up."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "Chapter 11",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Armon and her walls have fallen; and those who worship idols in Zebulun and Edom will be brought low then, for the Lord has repaid them according to their evil and according to the work of their hands. Tyre and Sidon will weep, for he who will take vengeance on them has drawn near, because of their evil and their idols, which they made from their youth and did not forsake until their old age."
+        },
+        {
+          "number": "2",
+          "text": "And for this reason the Lord will take vengeance on them, because they practiced lewdness and impurity and fornication and idolatry; and the daughters of Judah too will be put to shame, for they did not stand firm in the commandment of the Lord their Creator."
+        },
+        {
+          "number": "3",
+          "text": "So too at the resurrection of the dead the disgrace of Jerusalem will be revealed, for she did not walk in the law and the judgment of the Lord, but walked in self-indulgence and in killing the righteous."
+        },
+        {
+          "number": "4",
+          "text": "On that day the Lord will search her out with the lamp of his wisdom, and will take vengeance on her for all the evil that she did in the days of her childhood and did not forsake in the days of her youth until her old age."
+        },
+        {
+          "number": "5",
+          "text": "And she has gone into the grave and become dust, like her fathers of old, who walked in their own ways and refused the commandment of the Lord, so that he will take vengeance on them at the resurrection."
+        },
+        {
+          "number": "6",
+          "text": "For Moses said concerning them, “For like the vineyard of Sodom is their vineyard,"
+        },
+        {
+          "number": "7",
+          "text": "and their vine-branches are from Gomorrah; their clusters are clusters of gall, and their fruit is bitter."
+        },
+        {
+          "number": "8",
+          "text": "The venom of serpents is their wine, the venom of asps that kills.”"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "Chapter 12",
+      "verses": [
+        {
+          "number": "1",
+          "text": "This is your disgrace, daughter of Jerusalem, which was written by the prophet; for as were the deeds and the transgression of the people of Sodom and Gomorrah, so are your deeds and your transgression, daughter of Jerusalem."
+        },
+        {
+          "number": "2",
+          "text": "And as it was with Sodom and Gomorrah, so is your disgrace: their vineyard was planted in fornication and in pride."
+        },
+        {
+          "number": "3",
+          "text": "And there did not rain upon them the rain of humility and mercy, but only the rain of pride and fornication, by which their vineyard takes root, nothing but iniquity and wrongdoing and extortion, the shedding of blood, and the forgetting of the name of the Lord their God."
+        },
+        {
+          "number": "4",
+          "text": "And they did not know their Creator, but only their idols and their evil deeds; and they delighted in the work of their hands, and practiced lewdness with beasts and with males."
+        },
+        {
+          "number": "5",
+          "text": "And they did not know the Lord by their deeds, for their eyes were blinded so that they would not see, and their ears were deafened so that they would not hear and would not do the will of the Lord and what pleases him. They are the vineyard of Sodom; they are the vine of Gomorrah, which do not bear sweet clusters."
+        },
+        {
+          "number": "6",
+          "text": "And when they press their grapes, it becomes a deadly poison; for from its beginning it was planted in a curse, and its sprouting came in a time of trial."
+        },
+        {
+          "number": "7",
+          "text": "And at no time is there any good in the branches of their vine, for their vineyard was watered with the dew of Sheol, and their branches grew strong in the scorching wind."
+        },
+        {
+          "number": "8",
+          "text": "And when it bore fruit and was pressed, it became corruption and a scourge; it hardens the hearts of those who drink it and makes them cold, far from the Lord,"
+        },
+        {
+          "number": "9",
+          "text": "and a dwelling for the devil, for they walk in his evil work. And the vine of Sodom begins to devour, and climbs up onto the mountains and onto the trees."
+        },
+        {
+          "number": "10",
+          "text": "And she overshadows the Baal that they worship round about, and sacrifices her sons and her daughters to demons who know neither evil nor good."
+        },
+        {
+          "number": "11",
+          "text": "And they shed innocent blood, and to carved images they pour out libations from the clusters of the vineyard of Sodom."
+        },
+        {
+          "number": "12",
+          "text": "And she worships and honors Dagon of the Philistines,"
+        },
+        {
+          "number": "13",
+          "text": "and sacrifices to him from her fatlings and from her flocks, that she may delight in their libations and in their madness, which the demons taught her, so that she would sacrifice to them and do their will, and so that she would not know her Creator, her Lord, who at all times feeds her and builds her up, from her childhood to the days of her youth, and further to the days of her old age and to the day of her death."
+        },
+        {
+          "number": "14",
+          "text": "And further, I will take vengeance at the resurrection, and her time will be forever, for she did not return to my law and did not walk in my commandment."
+        },
+        {
+          "number": "15",
+          "text": "Let her gods rise up, if they are truly gods; let them run with her into Gehenna and save her, when I am enraged against her in my wrath and have removed all her lovers who commit fornication with her."
+        },
+        {
+          "number": "16",
+          "text": "And I have made her despised in everything, according to the insult and disgrace she committed against my house and my holy things."
+        },
+        {
+          "number": "17",
+          "text": "And she offended my name, which was called upon her, while they called her, “Here is the people of the Lord, and the house of the Lord of Israel, and the dwelling of the name of the Most High, Jerusalem, the holy of holies, the city of the great King.”"
+        },
+        {
+          "number": "18",
+          "text": "And she boasts in me, as though she were my handmaid and I her Lord; yet she does not fear me and do my will as her Lord, but mocks me like a rebel."
+        },
+        {
+          "number": "19",
+          "text": "And she serves foreign gods, who do not feed her or raise her or clothe her, but have instead become a stumbling block to her, to lead her astray, so as to remove her far from me."
+        },
+        {
+          "number": "20",
+          "text": "And she sacrifices to them and eats their sacrifices; she pours out libations to them and drinks the wine of their libations; she burns incense to them and smells the fragrance of their incense; and they command her, and she obeys them."
+        },
+        {
+          "number": "21",
+          "text": "And further, she sacrifices her sons and her daughters, and rejoices in the work of her hands and in the labor of her lips, for she cries aloud to them out of love for them."
+        },
+        {
+          "number": "22",
+          "text": "Woe to her on the day of judgment, to her and to her gods whom she loves and embraces; and with them she will go down into Sheol, beneath the lowest depths, where its worm does not sleep and its fire is not quenched."
+        },
+        {
+          "number": "23",
+          "text": "Woe to you, wretched daughter of Jerusalem, for you have forsaken me who created you, and have worshiped foreign gods."
+        },
+        {
+          "number": "24",
+          "text": "And I too will repay you according to your deeds and take vengeance on you according to your insolence, for you have provoked me to anger and disregarded my word, and you did not make your deeds good."
+        },
+        {
+          "number": "25",
+          "text": "And I too will disregard you and will not hasten your salvation, for you have grieved my word and did not hold fast to my counsel, the covenant you made with me: that you would keep my commandment, and I would be with you and save you from all who are hostile to you, and that you would keep my commandment which I commanded you, and my ordinance."
+        },
+        {
+          "number": "26",
+          "text": "And you did not keep all this; and I too have disregarded you, and at the time of judgment I will take vengeance on you. Did I not create you? Yet you did not keep my word and my commandment; and I blessed you, that you might be mine."
+        },
+        {
+          "number": "27",
+          "text": "But you have estranged yourself from me, as Sodom and Gomorrah estranged themselves."
+        },
+        {
+          "number": "28",
+          "text": "And I destroyed them in my wrath; for you are from the root of Sodom and Gomorrah, whom I uprooted, and I blotted out their memory from the earth, so that they would not continue in their pleasures; for they provoked me, who created them, by going in to another man’s wife, and they committed fornication unlawfully with males and with beasts as with women."
+        },
+        {
+          "number": "29",
+          "text": "And there is no fear of the Lord before their eyes, from the least of them to the greatest. And not one rebukes another so that he might leave off doing it; rather, they are those who help them in every evil deed, and they are sated with all iniquity and wrongdoing, for their deeds are evil."
+        },
+        {
+          "number": "30",
+          "text": "And every evil deed is set in their thoughts, with pride and extortion and greed."
+        },
+        {
+          "number": "31",
+          "text": "And for this reason the Lord disregarded them and overturned their cities; and some of them he burned with fire down to their foundations; and not one of them was left, for they perished and were uprooted forever."
+        },
+        {
+          "number": "32",
+          "text": "And they wait for the day of judgment that is forever, the great day of judgment, for they are bound in sin; and I will not have mercy on them or pardon them, for they provoked me by the evil of their deeds."
+        },
+        {
+          "number": "33",
+          "text": "And I disregarded them; and so you too, wretched daughter of Jerusalem, will be bound like them on the day of judgment, for you will find no excuse when I seize you in my wrath; for all your deeds are wrongdoing and extortion and greed and fornication and the speaking of lies, and every way of error and stumbling, in which I take no pleasure."
+        },
+        {
+          "number": "34",
+          "text": "I made you for honor, but you made yourself for disgrace. I called you mine, but you gave yourself to a stranger."
+        },
+        {
+          "number": "35",
+          "text": "I betrothed you for holiness, but you became the devil’s; and I will take vengeance on you according to the evil of your deeds."
+        },
+        {
+          "number": "36",
+          "text": "And I will prolong an evil vengeance upon you, because in everything you did not listen to my word and did not keep my commandment which I commanded you on the day I loved you; for I am the Lord who created you. And I will be angry with all sinners who are like you, and repay them according to their evil on the day of judgment."
+        },
+        {
+          "number": "37",
+          "text": "And you too I will judge with them, for you did not keep my word, and you disregarded my judgment."
+        },
+        {
+          "number": "38",
+          "text": "O Sodom and Gomorrah, who have no fear of the Lord in your heart!"
+        },
+        {
+          "number": "39",
+          "text": "So too your sister, the daughter of Jerusalem, will be judged together with you in the fire of Gehenna, and all who did deeds like yours; for together you will go down to the Gehenna that is prepared, where there is no way out forever and ever."
+        },
+        {
+          "number": "40",
+          "text": "You and she, who did not keep my word and my commandment, will go down together into Sheol on the day of judgment, because you did not keep my word and my commandment."
+        },
+        {
+          "number": "41",
+          "text": "But as for those who kept my word and my commandment, the righteous will eat what the sinners stored up, and the good will divide the spoil that the wicked acquired, as the Lord commanded; the righteous and the good will rejoice and be glad."
+        },
+        {
+          "number": "42",
+          "text": "But the sinners and the wicked will weep and grieve because of all their offenses, in which they strayed from my commandment."
+        },
+        {
+          "number": "43",
+          "text": "And whoever keeps my word and walks in my commandment, he is the one who will eat of the blessing and be honored with me."
+        },
+        {
+          "number": "44",
+          "text": "And everyone who keeps my word and does my commandment will eat the blessing of the earth, and will enter and dwell where the good and upright kings enter."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "Chapter 13",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Tyre and Sidon, and all the regions of the land of Judah that now exalt themselves: woe to them when I seize them in my wrath, for they will be humbled and punished."
+        },
+        {
+          "number": "2",
+          "text": "For the Lord has said: From them will come forth one who is proud and arrogant, a son of perdition, an enemy of righteousness, who stiffens his neck and boasts and does not know his Creator; for I have made him an example of my wrath, so that I may show my power upon him, says the Lord who rules over all."
+        },
+        {
+          "number": "3",
+          "text": "This is Capernaum and Samaria and Galilee, Syria and Damascus, Cyprus and Achaia, and all the region of the Jordan: nations stiff of neck, who walk in their own ways, whom darkness and the shadow of death have covered. And they do not turn to the fear of the Lord, those whose hearts Sablyanos has covered, and they obey that proud one."
+        },
+        {
+          "number": "4",
+          "text": "Woe to them in that time, to those who obey the unclean ones and offer sacrifice in their name, for they deny the Lord who created them, and they become like beasts that have no understanding. For that wicked one, the son of perdition, sets up his image in every place, and he rejoices in the work of his hands and in the desire of his soul, and in all wickedness and extortion, injustice and deceit, and in all who practice fornication and extortion and falsehood."
+        },
+        {
+          "number": "5",
+          "text": "For it is known that in his days he will do this, for it has been reckoned by the Lord that he should do it."
+        },
+        {
+          "number": "6",
+          "text": "The sun will be darkened, and the moon will become blood, and the stars will fall from heaven, and every work will perish, by the sign that comes in the last days, to judge the earth and all that is in it according to the work of the hands of those who dwell in it."
+        },
+        {
+          "number": "7",
+          "text": "And death will bring the last enemy to nothing, for he exalted himself over the creation of the Lord and did as he pleased for a single hour."
+        },
+        {
+          "number": "8",
+          "text": "And after that he will have no authority, for I will take vengeance, says the Lord who rules over all."
+        },
+        {
+          "number": "9",
+          "text": "And he too will go down into the punishment and the judgment that is reserved for him, on the day he is seized in my wrath; for he drags all who are with him into perdition, into punishment and corruption. For it is I who bring out and who bring into the judgment of Gehenna."
+        },
+        {
+          "number": "10",
+          "text": "Let not the mighty boast in his might, for he gives strength and firmness to the weak, and again he gives weakness to the firm and the mighty."
+        },
+        {
+          "number": "11",
+          "text": "And the vengeance of widows and orphans will be repaid, for he is the ruler and the avenger of those who are oppressed at the hand of their oppressors."
+        },
+        {
+          "number": "12",
+          "text": "Woe to you who boast and stiffen your neck, and imagine that he will not seize you or take vengeance on you in my wrath; as it is said, “Why has the morning star that rises at dawn fallen from heaven?”"
+        },
+        {
+          "number": "13",
+          "text": "For he said in his pride and in his boasting, “I will set my throne above the heavens and the stars, and I will be like the Most High.”"
+        },
+        {
+          "number": "14",
+          "text": "This you dared in your pride, and you did not remember the Lord who created you and made you with his hands. Why did you exalt yourself, so that you will go down beneath the lowest depths through the stubbornness of your heart?"
+        },
+        {
+          "number": "15",
+          "text": "And through your pride you became lower than all the angels who were like you; for they praise their Creator in humility of spirit and do not depart from his commandment, because they know that he is the one who made them and created them; and they guarded their minds so as not to go beyond his commandment or transgress it."
+        },
+        {
+          "number": "16",
+          "text": "But you, in the pride of your heart, did evil, and you became more debased than your companions; for you are the keeper of all injustice and wickedness, deceit and extortion, in which sinners like you walk, and the ungodly who are of your own nature and who rebel as you did. And they walk in all your will and your command, as you teach them wickedness."
+        },
+        {
+          "number": "17",
+          "text": "Woe to you and to those whom you have led astray by your cunning! You will go down together into corruption."
+        },
+        {
+          "number": "18",
+          "text": "And you children of the Lord who have gone astray through that transgressor who leads astray, woe to you! Together you will go down into punishment forever, for you have gone astray like him, through what he and his demons taught you."
+        },
+        {
+          "number": "19",
+          "text": "And formerly, while Moses the servant of the Lord was still there, you provoked him to anger at Horeb, and at the Water of Strife, and at Mount Sinai, and at Amalek."
+        },
+        {
+          "number": "20",
+          "text": "And again, when you sent spies into the land of inheritance, and they said to you, “Its road is long, and their wall is strong and reaches up to heaven, and their strongholds are mighty, and men of valor dwell and live there,” when they told you this, you grew angry and rebelled against the word of the Lord, wanting to return to the land of Egypt, to your hard bondage."
+        },
+        {
+          "number": "21",
+          "text": "And you did not remember the Lord who saved you from your affliction, who did great things in Egypt and led you by the hand of his angel; so that the sun would not burn you, a cloud shaded you by day, and so that your feet would not stumble in the darkness, he gave you light by night with a pillar of fire."
+        },
+        {
+          "number": "22",
+          "text": "And when Pharaoh and his army terrified you, you wailed and cried out to Moses, and Moses cried out and wailed to the Lord; and by his angel he guarded you, so that you would not meet with the army of Pharaoh."
+        },
+        {
+          "number": "23",
+          "text": "But them he turned back with torment, for it says, “The Lord alone led them, and there was no foreign god with them.” And their enemies he covered in the sea at one stroke, and he did not leave one of them to escape."
+        },
+        {
+          "number": "24",
+          "text": "And Israel he brought across on foot through the midst of the sea, and no harm at all came upon them from the Egyptians; and he brought them to Mount Sinai, and there he fed them with manna for forty years."
+        },
+        {
+          "number": "25",
+          "text": "And they neglected the worship of the Lord, though he had done so much good for them, for they continually provoked the Lord to anger."
+        },
+        {
+          "number": "26",
+          "text": "In the book of the generations of the fathers it says, “The heart of the children of men is ashes, and all their works run into extortion and evil; and there is none among them who desires what is right, but only to gather wealth by injustice, and to swear falsely, and to wrong a neighbor, and theft and extortion."
+        },
+        {
+          "number": "27",
+          "text": "And all of them run to this evil all the days of their life.” And the children of Israel, transgressors of the commandments of the Lord, provoked the Lord greatly, from the first to the last."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "Chapter 14",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when the Lord punished the first people with the waters of the flood because of the sins of the children of Cain, he baptized the earth with the waters of the flood and washed it from all the defilement of the sin of the children of Cain."
+        },
+        {
+          "number": "2",
+          "text": "And he destroyed all the wrongdoers, for he said, “I regret that I made man.” And he destroyed all, and left none except eight souls. And after that he multiplied them, and they filled the earth and divided among themselves the inheritance of their father Adam."
+        },
+        {
+          "number": "3",
+          "text": "And Noah made a covenant with the Lord, that he would not destroy the earth again with the waters of a flood; and the children of Noah, that they would not eat what had died or what was carrion, and that they would not worship other gods besides the Lord their Creator; and he, that he would be their God, and that he would not destroy them all at once without cause, and that he would not withhold from them the rain of spring and autumn, and that he would give food in its seasons to man and beast: fruits and grass and plants; and they, that they would make their way of life good in all that the Lord loves."
+        },
+        {
+          "number": "4",
+          "text": "And after he had given them this ordinance, the children of Israel provoked the Lord by their evil. And they did not walk like their fathers Abraham, Isaac and Jacob, who did not transgress the commandment of the Lord their Creator."
+        },
+        {
+          "number": "5",
+          "text": "But those children of Israel were perverse in their deeds, from the least of them to the greatest, and did not keep the commandment of the Lord."
+        },
+        {
+          "number": "6",
+          "text": "Even their Levites and their rulers and their scribes, all of them transgress the commandment of the Lord."
+        },
+        {
+          "number": "7",
+          "text": "And they do not stand by the law and the ordinance of the Lord that Moses commanded them in the book of the law, saying, “Love the Lord your God with all your heart and with all your soul;"
+        },
+        {
+          "number": "8",
+          "text": "and love your neighbor as yourself; and do not worship other gods; and do not go to another man’s wife; and do not kill a person; and do not steal;"
+        },
+        {
+          "number": "9",
+          "text": "and do not bear false witness; and do not covet your neighbor’s goods, or anything that your brother has acquired, whether his donkey or his ox.”"
+        },
+        {
+          "number": "10",
+          "text": "But when he commanded them this, the wicked children of Israel turned to wickedness and deceit, injustice and extortion, going to another man’s wife, theft and falsehood and the worship of gods."
+        },
+        {
+          "number": "11",
+          "text": "And at Horeb too the children of Israel provoked the Lord by making a calf that grazes on grass, and they bowed down and said, “Here are our gods who brought us out of the land of Egypt.”"
+        },
+        {
+          "number": "12",
+          "text": "And they rejoiced in the work of their hands; they ate and drank and were full, and rose up to dance."
+        },
+        {
+          "number": "13",
+          "text": "Because of this Moses was angry and came down from Mount Sinai, for the Lord had said to him, “Your people whom you brought out of the land of Egypt, out of the house of bondage, have sinned and gone astray; they have made a molten calf and bowed down to the image.”"
+        },
+        {
+          "number": "14",
+          "text": "And Moses went down with Joshua his servant, being angry with the people. And when Joshua heard, he said, “Listen, I hear the sound of warriors in the camp of Israel.”"
+        },
+        {
+          "number": "15",
+          "text": "And Moses said to Joshua, “It is not the sound of warriors, but the sound of wine bubbling.” And he went down and smashed their image and ground it thoroughly until it became like dust, and he threw it into the spring from which the children of Israel drank, at the foot of the mountain."
+        },
+        {
+          "number": "16",
+          "text": "Then he commanded the Levites to kill one another because of the evil they had done before the Lord."
+        },
+        {
+          "number": "17",
+          "text": "And they did as he had commanded them, knowing that an affront to the Lord was a greater thing than the killing of themselves and the killing of their kinsmen and their fathers."
+        },
+        {
+          "number": "18",
+          "text": "And because of this Moses said to them, “You have appeased the Lord, who fed you and reared you and brought you out of the house of bondage, and caused you to inherit the inheritance he swore to your fathers, to give to them and to their seed after them.”"
+        },
+        {
+          "number": "19",
+          "text": "And even there they did not cease from provoking the Lord, for they run into all evil and wickedness."
+        },
+        {
+          "number": "20",
+          "text": "And they were not like their fathers Abraham, Isaac and Jacob, who pleased the Lord by the beauty of their conduct from their childhood to the days of their youth and their old age, so that he would give them what is on earth and what is in heaven, which he has prepared for those who love him: here, a land of inheritance that flows with milk and honey, and there, the Garden of joy that is prepared for the righteous, which eye has not seen and ear has not heard, which has not been conceived in the heart of man, which the Lord has prepared for those who love him, for Abraham and Isaac and Jacob, who pleased the Lord in their lifetime."
+        },
+        {
+          "number": "21",
+          "text": "But their children were faithless and evil, walking in the desire of their hearts, and they did not listen to the voice of the Lord, who fed them and reared them and kept them from their childhood."
+        },
+        {
+          "number": "22",
+          "text": "And they did not remember the Lord, who brought them out of the land of Egypt and saved them from the making of bricks and from the work of bitter bondage."
+        },
+        {
+          "number": "23",
+          "text": "But they provoked him greatly, and he in turn raised up against them the foreign peoples around them, and these rose up against them and made them serve, according to his will."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "Chapter 15",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And on that day the people of Midian rose up against them, and they raised up their armies to make war on Israel. And the name of their king was Akrandis; and early in the morning he gathered a great army from Syria and Cilicia and Damascus."
+        },
+        {
+          "number": "2",
+          "text": "And he encamped beyond the Jordan and sent messengers to Israel, saying, “Pay me tribute money; and if not, I have come to punish you, to plunder your goods, to take all your possessions and to carry off your children captive."
+        },
+        {
+          "number": "3",
+          "text": "And I will carry you away to a land that you do not know, and there I will make you gatherers of wood and drawers of water."
+        },
+        {
+          "number": "4",
+          "text": "And do not boast, saying, ‘We are the people of the Lord, and there is no one who can overcome us.’ Is it not the Lord who has sent me to destroy you and to plunder your goods? He has sent me to gather up all that is yours."
+        },
+        {
+          "number": "5",
+          "text": "Were there any whose gods saved them, among the other peoples whom I punished, whose goods and possessions I plundered, whom I killed, and whose offspring and children I carried off captive?"
+        },
+        {
+          "number": "6",
+          "text": "In the same way I will do to you also, if you do not pay me tribute as I have commanded you.” And he crossed the Jordan to plunder their goods and their cattle and to carry off their wives captive."
+        },
+        {
+          "number": "7",
+          "text": "Then the children of Israel wept before the Lord with bitter weeping, and they cried out and wailed, and they found no one to help them."
+        },
+        {
+          "number": "8",
+          "text": "And because of this the Lord gave strength to three brothers, and their names were these: Mabkyus and Maqabyos and Judah, who were handsome in appearance and strong in all their might."
+        },
+        {
+          "number": "9",
+          "text": "And when they heard the children of Israel weeping and lamenting, their hearts grieved them at the crying of all the children of Israel: widows and orphans, and their priests and their judges, and all the race of Israel, men and women and children, all of them weeping and putting ashes on their heads, and their nobles wearing sackcloth."
+        },
+        {
+          "number": "10",
+          "text": "But those brothers, good and handsome, agreed together to go and save them; and they took counsel and said to one another, “Let us go and give ourselves up to death for the sake of these.”"
+        },
+        {
+          "number": "11",
+          "text": "And they went, encouraging one another, with their swords at their sides and their spears in their hands; and they went prepared to fight the giant."
+        },
+        {
+          "number": "12",
+          "text": "And they arrived while he was at his meal, and Mabkyus pierced the giant and struck through his neck with a single blow while the food was still in his mouth; and Judah and Maqabyos struck down with the sword those who were on the right and on the left of their king."
+        },
+        {
+          "number": "13",
+          "text": "And when their king fell, they were routed and all fled, and their spears went into the hearts of their companions, and their bows were shattered, and they themselves were broken."
+        },
+        {
+          "number": "14",
+          "text": "But the brothers, good and handsome, were saved, and no evil at all befell them; and those evil men were cut down by one another, for the Lord turned the punishment back upon them."
+        },
+        {
+          "number": "15",
+          "text": "And they fell and died, and they threw away all that they had until they crossed the Jordan, and everything that belonged to them was left behind. And when the children of Israel saw that they had fled and gone off with their host, they took their spoil for themselves."
+        },
+        {
+          "number": "16",
+          "text": "And so the Lord saved the children of Israel by the hand of Mabkyus and his brothers."
+        },
+        {
+          "number": "17",
+          "text": "And for a few days the children of Israel lived pleasing the Lord."
+        },
+        {
+          "number": "18",
+          "text": "But after that the children of Israel turned back again to their evil and neglected to worship the Lord in purity."
+        },
+        {
+          "number": "19",
+          "text": "And he in turn provoked them by means of a people they did not know, who reaped the produce of their fields and destroyed their vineyards, and took their flocks and slaughtered their cattle before their eyes."
+        },
+        {
+          "number": "20",
+          "text": "And they were not able to save them, for they are a people who transgress the law, for they provoke the Lord continually, at all times."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "Chapter 16",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The people of Tyre and Sidon, and those who live on the shore of the sea and beyond the river Jordan, and Gilead and Karan, and the Canaanites and the Jebusites and the Girgashites, and Edom and the people of Amalek,"
+        },
+        {
+          "number": "2",
+          "text": "and all the nations in their countries and in their tribes, in their customs and in their regions, and in the languages of their lands: all of them exist as the Lord appointed them."
+        },
+        {
+          "number": "3",
+          "text": "And among them are some whose conduct is good and who know the Lord."
+        },
+        {
+          "number": "4",
+          "text": "And among them are some whose deeds are evil and who do not know the Lord who created them; and he subjected them, according to what they had done, by the hand of Ameneser king of Syria."
+        },
+        {
+          "number": "5",
+          "text": "For he takes the wealth of Damascus and divides the spoil of Samaria before the king of Egypt."
+        },
+        {
+          "number": "6",
+          "text": "The mountains of Gilead and the lowlands of Gelabuhe, and all Samaria, and Patos in the land of Judah, and those who live in the mountains of Arabia, and Media and Partus and Siwsigya and Cappadocia,"
+        },
+        {
+          "number": "7",
+          "text": "and those who live in their regions: a stiff-necked people who do not know the Lord and have not kept his commandment."
+        },
+        {
+          "number": "8",
+          "text": "And he will repay them according to the evil of their deeds and according to the work of their hands."
+        },
+        {
+          "number": "9",
+          "text": "For the region of Caesarea and the people of Gilead and Amalek join together to make war against the city of the Lord, which is full of righteousness, in which the Holy One of Israel is praised, the God of Israel, the God of hosts, who sits above the chariot of the cherubim; and a myriad of myriads of myriads stand before him, and myriads upon myriads, and they serve him in fear and trembling."
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "Chapter 17",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And the host of Edom and Amalek do not worship the Lord, in whose hand is the rule of heaven and earth, but tread down his sanctuary; for they are a rebellious people who do not walk in righteousness."
+        },
+        {
+          "number": "2",
+          "text": "And there is no fear of the Lord before their eyes, but only fornication and the shedding of blood, and the eating of what is sacrificed, and carrion and what has died, and everything like this; they are despised and defiled."
+        },
+        {
+          "number": "3",
+          "text": "They have neither faith nor salt, for they are haters of good; and they do not know the Lord, nor the way of peace, but only wickedness and extortion and every unclean deed, and tumult and dancing and play, as their father Sablyanos taught them."
+        },
+        {
+          "number": "4",
+          "text": "For he has made them his subjects, together with his demons, and he teaches them every evil deed that is his own: wickedness and extortion, and seizing another’s goods by injustice, and theft, and eating what has died and carrion, and fornication;"
+        },
+        {
+          "number": "5",
+          "text": "and everything like this: going to another man’s wife, and shedding blood, and eating what has died and what is sacrificed to idols, and killing a human being unjustly, and winking at one another, and envy and greed, and every evil deed in which the Lord takes no pleasure. And their enemy Sablyanos brings them this teaching, to remove them far from the way of the Lord, who holds the whole world."
+        },
+        {
+          "number": "6",
+          "text": "But the way of the Lord is humility and gentleness, love of one’s neighbor, and not provoking one’s brother, and mutual love, and peace with all people."
+        },
+        {
+          "number": "7",
+          "text": "And do not be those who show partiality to men, or robbers, or wrongdoers, or extortioners, or those who go to another man’s wife, or doers of evil and violence against their neighbor, or deceivers in injustice, who wrong their neighbors."
+        },
+        {
+          "number": "8",
+          "text": "And they wink at one another and shake their heads, and are cunning for evil, and practice divination to lead astray, so as to bring people down into the judgment of condemnation forever."
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "Chapter 18",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Remember that you are going to the Lord, and that everything is in his hand, and that you will stand before him with the deeds you have done, to be judged."
+        },
+        {
+          "number": "2",
+          "text": "For in the same way, long ago, the children of the giants were evil and proud, and there was none greater or mightier than they, in their stature and the greatness of their arm; and they did not set the Lord before them, and did not know that he was their Creator, who had brought them from nothing."
+        },
+        {
+          "number": "3",
+          "text": "And their fathers, while they were angels, gave praise with the angels in the heavens; and when their desire led them astray, they went down into the judgment of condemnation forever."
+        },
+        {
+          "number": "4",
+          "text": "And they took wives from the children of men; for the Lord had created human flesh for them, to make fools of them because of the pride of their hearts, and to test them whether they would keep his commandment and his law."
+        },
+        {
+          "number": "5",
+          "text": "But they did not keep his commandment, and he brought them down into the judgment of flaming fire with the devil their father; and because of them the days of man were shortened, for the Lord was angry with the angels who sinned like men."
+        },
+        {
+          "number": "6",
+          "text": "And they swept the children of men along with them and brought them down into Sheol in their own condemnation."
+        },
+        {
+          "number": "7",
+          "text": "At first the days of man were nine hundred years, but they were brought down to one hundred and twenty years; for the days of man were shortened because the angels went astray with the daughters of Cain."
+        },
+        {
+          "number": "8",
+          "text": "And the Lord said, “My spirit shall not remain with them, for they are flesh and blood.”"
+        },
+        {
+          "number": "9",
+          "text": "And because of this our days have been shortened; and moreover there are some who die while they are children, for our days have become fewer than those of our first fathers because of our transgression and our sin."
+        },
+        {
+          "number": "10",
+          "text": "But the days of our fathers were long, because they kept his commandment and did not provoke the Lord."
+        },
+        {
+          "number": "11",
+          "text": "And they admonished their daughters in order to instruct them, and they admonished their sons not to transgress the commandment of the Lord."
+        },
+        {
+          "number": "12",
+          "text": "And because of this their days were long in righteousness, since they did not transgress the commandment of the Lord, they and their sons and their daughters."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "Chapter 19",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when the children of Cain multiplied, they made harps and drums, lyres and pipes, and every kind of play and dancing."
+        },
+        {
+          "number": "2",
+          "text": "And moreover daughters were born to Cain, fair and beautiful, from the wife of righteous Abel, whom he had killed on her account, because she was beautiful; and after he had killed his brother he took her, and she became his."
+        },
+        {
+          "number": "3",
+          "text": "And he withdrew from his father, taking them into the valleys of Qefaz, toward the west; and the daughters of that beautiful woman were beautiful like their mother."
+        },
+        {
+          "number": "4",
+          "text": "And because of this angels came down to the children of Cain; and they did not wait a single hour, but took for themselves as wives those whom they chose."
+        },
+        {
+          "number": "5",
+          "text": "And because of this the Lord was angry with us and with them, for they swept us along together with them into error through their own error."
+        },
+        {
+          "number": "6",
+          "text": "And the devil too swept our father Adam and our mother Eve into his own error, deceiving them and saying to them, “You will be gods like the Lord your Creator.”"
+        },
+        {
+          "number": "7",
+          "text": "But they in their folly thought it was true, and they transgressed the commandment of their Creator, who had brought them from nothing into being, so that they would worship and praise his holy name."
+        },
+        {
+          "number": "8",
+          "text": "And as for those who made the gift of the Lord their own, he, their Lord, humbled them, and that proud one as well."
+        },
+        {
+          "number": "9",
+          "text": "As David said, “In the pride of the sinner the poor man is burned”; for through the pride of the devil Adam was condemned with a righteous judgment before the Lord his God."
+        },
+        {
+          "number": "10",
+          "text": "And likewise the angels who went astray with the daughters of Cain swept us along into their error; and because of this our days, which the Lord gave us, have become fewer than the days of our fathers."
+        },
+        {
+          "number": "11",
+          "text": "But they did good, and no evil came near them, for they set their hearts firmly on the Lord; and they taught their sons and their daughters not to turn aside from the commandment of the Lord, which they had taught them."
+        },
+        {
+          "number": "12",
+          "text": "But if they themselves had done good and had not told their children or taught them, nothing would have profited them."
+        },
+        {
+          "number": "13",
+          "text": "As David said, “And they did not hide it from their children, for another generation, and they told the praises of the Lord, his might and the wonders that he did,” as they themselves had understood, so that they might teach their children, that these might understand and do it, and that they might entrust to them the judgment of the Lord, and that they might keep his commandment like their fathers, who pleased the Lord by the beauty of their conduct."
+        },
+        {
+          "number": "14",
+          "text": "And they did not abandon the commandment that their fathers had entrusted to them in their childhood, the fear of the Lord and his judgment, just as they themselves had learned from their fathers."
+        },
+        {
+          "number": "15",
+          "text": "And their children too learned from their fathers to make their conduct good and to give glory to their Creator, for they kept his commandment and loved him."
+        },
+        {
+          "number": "16",
+          "text": "And he hears their prayer and does not disregard their petition, for he is merciful."
+        },
+        {
+          "number": "17",
+          "text": "And he turns back his wrath again and again, and does not kindle the whole of his punishment."
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "label": "Chapter 20",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Remember, our brothers, and do not forget what they told you before: that the Lord keeps the righteousness of those who do good."
+        },
+        {
+          "number": "2",
+          "text": "And their fruit will multiply on the earth, and their memory will be for good forever, and their seed will not lack grain on the earth."
+        },
+        {
+          "number": "3",
+          "text": "And he will save them from the hand of all their adversaries and their enemies who hate them, for on their account he contends for them, and he does not leave them in the hand of their enemy."
+        },
+        {
+          "number": "4",
+          "text": "And he will be a helper in the time of their distress to those who love his name, and he will take them into his keeping and forgive them all their sins."
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "Chapter 21",
+      "verses": [
+        {
+          "number": "1",
+          "text": "David trusted in the Lord, and he became his refuge, because he trusted in him; and he saved him from the hand of King Saul."
+        },
+        {
+          "number": "2",
+          "text": "And in the time of Absalom his son, and in the time of the Philistines, and in the time of the Amalekites and the Edomites, and in the time of Qarnewon, and from all these who rose against him, the Lord saved David, because he trusted in him and kept his law."
+        },
+        {
+          "number": "3",
+          "text": "But the evil kings who did not trust in him the Lord did not save, for they were defeated by the hand of their enemies; for victory comes from the Lord."
+        },
+        {
+          "number": "4",
+          "text": "Hezekiah trusted in the Lord, and he saved him from the hand of the proud Syrian."
+        },
+        {
+          "number": "5",
+          "text": "But Manasseh his son was defeated by the hand of his enemy, because he did not place his trust in the Lord. And those enemies who defeated Manasseh were not like him, but they bound him and carried him off to their country, because he did not place his trust in the Lord and did not fear the one who had honored him and lifted him up and made him great."
+        },
+        {
+          "number": "6",
+          "text": "And then he withheld from him the gift he had given him, because he did not make his way good before the Lord his God, so that he might prolong his days, and stand against his enemy for him, and be to him strength and might, before and behind."
+        },
+        {
+          "number": "7",
+          "text": "For trusting in the Lord is better than a great army, and better than trusting in horses and shield and bow."
+        },
+        {
+          "number": "8",
+          "text": "For whoever trusts in the Lord will live and be honored and be exalted greatly."
+        },
+        {
+          "number": "9",
+          "text": "But those who do not trust in the Lord, and trust in the abundance of their wealth, will be cast out of the grace that he gave them, for the Lord does not show partiality."
+        },
+        {
+          "number": "10",
+          "text": "But those who trust in him he keeps, and those who count him foolish he makes foolish; and he does not hasten to help them in the time of their distress, when their enemies rise against them, because they do not set their hearts resolutely on following the Lord and keeping the commandments of the Lord."
+        },
+        {
+          "number": "11",
+          "text": "But whoever sets his heart resolutely on following the Lord, and on following his commandments and keeping his law, to him he will be a refuge in the time of his distress."
+        },
+        {
+          "number": "12",
+          "text": "And he will make him rejoice in the slaying of his enemy, and in the plunder of the cattle of his foes, and in the captives from the land of his enemy, and in the rain of his rainy seasons, and in the fruit of his young crops, and in the bringing in of his heaps of grain, and in the fruits of his gardens,"
+        },
+        {
+          "number": "13",
+          "text": "and in what comes in spring and autumn, and grass and green herbs, and what comes in each of its seasons, so that your people who are under your hand may rejoice."
+        },
+        {
+          "number": "14",
+          "text": "And they will eat the labor of others, and be filled with goods taken from their enemies, and with livestock and cattle and sheep; and they will eat the labor of others, and they will take the children of their enemies captive."
+        },
+        {
+          "number": "15",
+          "text": "This the Lord does for the one who loves him; but the one who hates him he makes a prey for his enemy."
+        },
+        {
+          "number": "16",
+          "text": "And he binds his hands and his feet and hands him over into the hand of his enemy, and makes him a laughingstock to his enemies, and does not let him rejoice in the offspring of his house, because he has been a violator of the commandment of the Lord and a shedder of blood."
+        },
+        {
+          "number": "17",
+          "text": "And he will not stand in judgment; and he repays the fruit of their deeds to those who do evil, to the doers of evil, when he repays evil."
+        },
+        {
+          "number": "18",
+          "text": "But he was commanded by the Lord to repay good things to the doers of good and to keep them by his own hand."
+        },
+        {
+          "number": "19",
+          "text": "And he too was to keep the commandment, for he is a servant set over all that was created, to do good and to give them eternal life, so that they may praise the Lord who created them; and of all that he created there is none that transgresses his commandment except man alone."
+        },
+        {
+          "number": "20",
+          "text": "And all of them know him and keep themselves within his commandment and his ordinance, as the Lord commanded all who live, each in their own order."
+        },
+        {
+          "number": "21",
+          "text": "But man transgresses against him who made him king over all the wild beasts and the cattle, and over all the birds that the Lord created."
+        },
+        {
+          "number": "22",
+          "text": "Whether what is in the sea or what is on the dry land, all that the Lord created he handed over to our father Adam, to do with it as he pleased, and to eat them like the grass of the earth, and to rule them and make them work. Whether wild beasts or cattle, the Lord gave them to be subject to man. And men who were made to reign were to obey the Lord, who gave them honor and set them over all that he created, so that they would be loyal to him and obey him."
+        },
+        {
+          "number": "23",
+          "text": "But if they transgress his commandment, he strips them of the gift he gave them and hands it over to the one who does his will, for he is the ruler of heaven and earth."
+        },
+        {
+          "number": "24",
+          "text": "Whom he wishes he appoints, and whom he wishes he deposes; he kills and he gives life; he punishes and he has mercy."
+        },
+        {
+          "number": "25",
+          "text": "And there is no other like him, and there is none who can find fault with him, for he is Lord of all that he created; and there is no other god besides him, in heaven above or on earth below."
+        },
+        {
+          "number": "26",
+          "text": "He appoints and he deposes, he kills and he gives life, he punishes and he has mercy, he makes poor and he makes rich."
+        },
+        {
+          "number": "27",
+          "text": "And he accepts the petition of those who ask him; and those who do his will with a pure heart, he hears their prayer and does their will in all that they ask of him."
+        },
+        {
+          "number": "28",
+          "text": "And he puts under their command the small and the great, and all that is theirs in the mountains and the hills, in caves and forests, in the hollows of the earth, in the sea and on dry land."
+        },
+        {
+          "number": "29",
+          "text": "And all of it belongs to those who do the will of their God; and he does not let them lack his blessing, and he gives them the reward of their praise."
+        },
+        {
+          "number": "30",
+          "text": "In heaven too he will give them the honor that he prepared for their fathers, for Abraham and Isaac and Jacob, and for David and Hezekiah and Samuel, who did not transgress his commandment or the judgment of the Lord,"
+        },
+        {
+          "number": "31",
+          "text": "so that he may give them the inheritance he swore to their fathers Abraham and Isaac and Jacob, who pleased him from of old, and so that they may rejoice in his kingdom."
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "label": "Chapter 22",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Remember now the name of those who do what is good, and do not forget their deeds."
+        },
+        {
+          "number": "2",
+          "text": "And be zealous that your name may be like their name, so that you may rejoice with them in the heavens, in the dwelling of light that he has prepared for the good kings and rulers who did the will of the Lord."
+        },
+        {
+          "number": "3",
+          "text": "Again, know and understand the name of the evil kings and rulers: how they are condemned, and how people revile them after they have died,"
+        },
+        {
+          "number": "4",
+          "text": "and how in the heavens too they are condemned with the ungodly and the transgressors who did not do the will of the Lord; for though they saw and heard, they did not make their way good."
+        },
+        {
+          "number": "5",
+          "text": "As for you, do not walk in the way of the ungodly, with whom the Lord was angry because of the evil of their deeds; but be good and gentle and upright."
+        },
+        {
+          "number": "6",
+          "text": "Judge righteously; vindicate the widow and the orphan, and deliver them from the hand of the sinners who rob them."
+        },
+        {
+          "number": "7",
+          "text": "Stand by the orphan like a father, so that you may deliver him from the hand of the one who robs him; and be alarmed when the tears of the orphan are shed before you, so that you may not be alarmed in the sea of fire where the sinners who did not repent are condemned."
+        },
+        {
+          "number": "8",
+          "text": "Make your steps straight in the way of peace; seek peace and pursue it; for the eyes of the Lord are on his righteous ones, and his ears are turned to their prayer."
+        },
+        {
+          "number": "9",
+          "text": "But the face of the Lord is against those who do evil, to cut off their memory from the earth; and he will leave no one remaining who takes shelter in the mountains or behind walls."
+        },
+        {
+          "number": "10",
+          "text": "And I will not turn back my face until I have destroyed those who do not keep my word; for I the Lord am jealous, and I take vengeance on those who hate me and on those who do not keep my word."
+        },
+        {
+          "number": "11",
+          "text": "And I will honor those who honor me and keep my word."
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "label": "Chapter 23",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And do not walk in the way of Cain, who killed his brother, who had followed him in innocence, thinking that his brother loved him."
+        },
+        {
+          "number": "2",
+          "text": "He killed his brother out of jealousy over a woman; and so it is with those who practice wrongdoing, envy and treachery against their neighbors."
+        },
+        {
+          "number": "3",
+          "text": "They have walked in the way of Cain, and not in the way of gentle Abel; for Abel was gentle as a lamb, and his blood was like the blood of a pure lamb that they offered to the Lord with a pure heart. But those who walk in the way of gentle Abel love the Lord,"
+        },
+        {
+          "number": "4",
+          "text": "for they have become gentle like Abel; for the Lord loves all who walk in gentleness, like Abel the righteous and gentle."
+        },
+        {
+          "number": "5",
+          "text": "But the Lord disregards the wicked; their judgment lies in wait upon their necks, written upon their shoulders, and they will read it at the judgment before the angels and men and all creation."
+        },
+        {
+          "number": "6",
+          "text": "Then the transgressors and the evildoers who did not do the will of the Lord will be put to shame."
+        },
+        {
+          "number": "7",
+          "text": "And a terrifying word will be given to them, which says, \"Cast them into the judgment of burning fire, where there is no way out forever.\""
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "label": "Chapter 24",
+      "verses": [
+        {
+          "number": "1",
+          "text": "When Gideon trusted in the Lord, with a small army he defeated ten thousand, and myriads of troops without number, like locusts, the army of the uncircumcised."
+        },
+        {
+          "number": "2",
+          "text": "Do not trust in other gods, for there is no other god besides me, O kings and rulers."
+        },
+        {
+          "number": "3",
+          "text": "For I am the Lord your God, who brought you out of your mother's womb, and raised you, and fed you, and clothed you; why then do you make excuses and worship another god besides me?"
+        },
+        {
+          "number": "4",
+          "text": "All this I have done for you; and what have you given me? And what do I want from you except the salvation of your souls: that you walk in my law and in my ordinances and in my commandments, and that I in turn may give you the salvation of your souls?"
+        },
+        {
+          "number": "5",
+          "text": "The Lord Almighty has said: Save yourselves from idols and from sorcery and from soothsayers."
+        },
+        {
+          "number": "6",
+          "text": "For the punishment of the Lord is in store for them: it comes upon those who do this, and upon those who listen to them, and upon those who do their will, and upon those who befriend them, and upon those who walk by their command."
+        },
+        {
+          "number": "7",
+          "text": "For a people will rise up against you who do not know you and will not pity you, and they will eat the fruit of your labor, if you do not do the will of the Lord, who has acted on your behalf, as his prophets have spoken from Samuel the prophet onward; and Ezekiel also spoke, and Enoch, and Asaph spoke."
+        },
+        {
+          "number": "8",
+          "text": "And he said: Wicked men will come, changing their garments; and they have no other law among them except eating and drinking, and adorning themselves with gold and silver, and every wicked deed that does not please the Lord."
+        },
+        {
+          "number": "9",
+          "text": "They are ready to run to eating and drinking; as soon as they wake from their sleep, from morning until evening they run to evil deeds; for their feet there is no way of peace, but only misery and ruin are in their paths."
+        },
+        {
+          "number": "10",
+          "text": "They do not know the way of peace, and there is no fear of the Lord before their eyes. They are a crooked and wicked people who have neither salt nor faith; greedy, gluttons, drinkers and drunkards, and their sin is without law; given to carousing and the shedding of blood, to theft and treachery, and to seizing the goods of others by violence."
+        },
+        {
+          "number": "11",
+          "text": "They are accusers without law or justice, and there is no fear in their faces, for they do not fear the Lord who created them."
+        },
+        {
+          "number": "12",
+          "text": "They are not ashamed before the face of anyone who sees them, nor before the face of the gray-haired, nor before the face of the aged; as soon as they hear of the goods of the world they make them their own without having seen them with their eyes, and once they have seen them with their eyes, it seems to them that they have already swallowed them with their mouths; for there is no fear of the Lord before their eyes."
+        },
+        {
+          "number": "13",
+          "text": "Their rulers also devour what has been entrusted to them; what they say in the morning they do not repeat in the evening, for they are false, and there is no uprightness at all in their mouths."
+        },
+        {
+          "number": "14",
+          "text": "And their kings are troublers who run to evil, for they disregard the cries of the poor and the needy, and they do not rescue strangers from the hand of those who rob them."
+        },
+        {
+          "number": "15",
+          "text": "Therefore kings should not be withholders of justice, but should rescue the stranger and the oppressed."
+        },
+        {
+          "number": "16",
+          "text": "But they are extortioners and transgressors who drink blood; they do not spare the calf with its mother, nor the bird with its young, for their way is wicked; all that they see and hear they make their own."
+        },
+        {
+          "number": "17",
+          "text": "They have no mercy on the poor and the wretched, but love to gather for themselves; they seize the goods of others by violence, and all that they find they gather, to store it up in their houses and rejoice in it."
+        },
+        {
+          "number": "18",
+          "text": "Woe to their souls when the Lord seizes them in his wrath, because they did not make their conduct good in their lifetime! For they will perish quickly, like one that has gone out from its den, whose track is not found and which does not return to its home."
+        },
+        {
+          "number": "19",
+          "text": "Even so they will perish suddenly, all as one, when the Lord disregards them; they will come to an end in their time. For the Lord is not quick to destroy, but waits patiently to see whether they will turn to repentance."
+        },
+        {
+          "number": "20",
+          "text": "But if they do not turn to repentance, the Lord will destroy them like those of former times who were before them, who did not keep the commandment of the Lord in purity."
+        },
+        {
+          "number": "21",
+          "text": "They are eaters of human flesh and drinkers of blood, and at no time is there fear of the Lord in them; for they gird themselves with violence to run as soon as they rise from their beds, and they do not rest from doing wrong."
+        },
+        {
+          "number": "22",
+          "text": "They live for eating and drinking, and for running to evil and destruction, to ruin the souls of many on the earth."
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "label": "Chapter 25",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Woe to their souls when I seize them in my wrath, says the Lord Almighty; for their way is crooked, and all of them walk in the way of Satan the deceiver."
+        },
+        {
+          "number": "2",
+          "text": "They do not know the way of the Lord; they have turned it behind their backs and have shut their eyes to my law."
+        },
+        {
+          "number": "3",
+          "text": "And I will repay them according to the evil of their deeds; at the last, on the day of judgment, I will take vengeance on them as the evil of their deeds is written before me; and they will not escape from my hand, for I am the Lord who kills and makes alive, who chastises and also shows mercy."
+        },
+        {
+          "number": "4",
+          "text": "There is no one who escapes from my hand, neither beneath the earth nor above the heavens, nor in the sea and the depths of the waters; for I am the Lord from one end to the ends of the world, and the soul of everyone is in my hand."
+        },
+        {
+          "number": "5",
+          "text": "I command the serpent beneath the earth, the whale in the sea, the birds in the air, and the wild ass in the wilderness; from one end to the other, and to the ends of the world, it is mine."
+        },
+        {
+          "number": "6",
+          "text": "No one escapes from my hand in heaven above or on earth below, for it is I who work wonders and signs in my sight; and there is no one who says to me, \"Where are you going?\" or \"What are you doing?\""
+        },
+        {
+          "number": "7",
+          "text": "I command over the angels and their chiefs; every name that is named is mine; and all the birds of the sky, and the wild beasts of the field, and the cattle are mine."
+        },
+        {
+          "number": "8",
+          "text": "The south wind and the heat of the north will rise, and the Red Sea will roar because of the greatness of the majesty of him who will come to it in the last days."
+        },
+        {
+          "number": "9",
+          "text": "For he will judge the living and the dead, together with Noba and Sheba, Ethiopia and India, and all their regions and borders."
+        },
+        {
+          "number": "10",
+          "text": "He shepherds all in gentleness with the rod that is in his hand; he shepherds his sheep with the rod, for his rod is exalted above all rods."
+        },
+        {
+          "number": "11",
+          "text": "His horn is more glorious than all horns, and his kingdom is exalted above every kingdom; his authority holds the whole world; he is able to do all things, and nothing is impossible for him."
+        },
+        {
+          "number": "12",
+          "text": "He commands the clouds above, makes grass spring up for the cattle below, and gives fruit upon the crops."
+        },
+        {
+          "number": "13",
+          "text": "He feeds all as he wills, each according to its kind, its fruit and its food, all that he has created: the ant and the beetle beneath the earth, and the wild beasts and the cattle upon the earth. He grants the prayer of the one who prays, and he does not disregard the petition of widows and orphans."
+        },
+        {
+          "number": "14",
+          "text": "And above all he accepts the prayer of the pure who pray to him at all times; for the doings of the wicked are like a whirlwind, and the assembly of the evildoers is like the mist of a cloud."
+        },
+        {
+          "number": "15",
+          "text": "Their joy is like a bird in flight, and the beauty of their appearance, of gold and of silver, passes away upon the earth; their gold does not profit them, but it is the testing of the ungodly; and the wealth of their garments is eaten by the moth."
+        },
+        {
+          "number": "16",
+          "text": "The storehouses of grain and of wheat are consumed by the worm and the weevil; all passes away like yesterday, a day that has gone by. As a word that has gone out of the mouth does not return, so is the wealth of sinners; as a shadow that passes, so is the splendor of their life; and like a borrowed garment, so is the wealth of sinners before the Lord."
+        },
+        {
+          "number": "17",
+          "text": "But as for the righteous, if they become rich, the Lord does not disregard them; for they became rich while showing mercy to the poor, giving ear to the cause of the orphan and the needy, clothing the naked from their own garments, and not neglecting to give to the stranger and the needy from the goods of their house which the Lord gave them."
+        },
+        {
+          "number": "18",
+          "text": "They do not pervert the judgment of the faithful, nor keep back overnight the wage of the hired worker, nor do wrong in the reckoning of their months or in the measures of their scales; for the word of the Lord is true and glorious, like ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "label": "Chapter 26",
+      "verses": [
+        {
+          "number": "1",
+          "text": "But the poor, again, ponder upon their beds; and if the rich do not receive them, they become like a dry tree that has no moisture; and where there is no moisture the root does not sprout, and when there is no root the leaf does not sprout."
+        },
+        {
+          "number": "2",
+          "text": "And if the leaf does not sprout, it bears no fruit, for the leaf serves as an adornment for the fruit; and whoever has no fruit has no good deeds, for the head of a person is the fruit of righteousness."
+        },
+        {
+          "number": "3",
+          "text": "And if he does righteousness, he bears the fruit of uprightness; and the Lord rejoices in a person who does righteousness and uprightness."
+        },
+        {
+          "number": "4",
+          "text": "He grants the prayer of the one who prays and the labor of his lips, and he does not wrong the righteous on account of the righteousness he has done."
+        },
+        {
+          "number": "5",
+          "text": "Nor does he justify the sinner without repentance, because of the evil deeds he has done; for the Lord is righteous and loves righteousness, and in judgment he shows no partiality to the face of the rich or of the poor, for he is the ruler of heaven and earth, and the soul of everyone is in his hand."
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "label": "Chapter 27",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And he created the whole world out of nothing; he prepared and set in order the mountains and the hills, and established the earth upon the water, and so that it would not be shaken, he fenced it in with sand; for in the beginning the word of the Lord said, \"Let there be light.\""
+        },
+        {
+          "number": "2",
+          "text": "And there was light, while the world was darkness; and the Lord did his work, and prepared and established the world as was fitting and right; and he said, \"Let there be evening and darkness.\""
+        },
+        {
+          "number": "3",
+          "text": "And again the Lord said, \"Let there be light\"; and morning dawned, and there was light. And he raised the lower water up above the heaven."
+        },
+        {
+          "number": "4",
+          "text": "He spread it out like a curtain and supported it with the wind; and the lower water he made to dwell beneath the depths of the sea."
+        },
+        {
+          "number": "5",
+          "text": "He shut the bars of the sea with sand and made them firm by his spirit, so that they would not sink down below; and he made beasts and animals dwell in it, and great animals in it without number, those that are seen and those that are not seen."
+        },
+        {
+          "number": "6",
+          "text": "And on the third day the Lord made plants upon the dry land, and every grass, and trees each according to its kind, and fruits that bear fruit,"
+        },
+        {
+          "number": "7",
+          "text": "and the tree of life, which is good to look upon and sweet to eat, and grass and every green plant of the earth whose seed is in it. And he appointed food for all the cattle and the wild beasts and for the birds, and gave sustenance to all that he had created."
+        },
+        {
+          "number": "8",
+          "text": "And there was evening and there was morning. And on the fourth day the Lord said, \"Let there be light in the firmament of heaven\"; and the Lord made the sun and the moon and the stars, and set them in the firmament of heaven to give light upon the earth and to rule over it by day and by night."
+        },
+        {
+          "number": "9",
+          "text": "And from then on the sun and the moon and the stars took their turns, by day and by night."
+        },
+        {
+          "number": "10",
+          "text": "And on the fifth day the Lord created all the beasts and animals that live in the waters, and all the birds that fly up in the air, and everything visible and invisible; all this the Lord created."
+        },
+        {
+          "number": "11",
+          "text": "And on the sixth day he created all the wild beasts and the cattle and the worms; and having created and set in order everything, he created Adam in his image and in his likeness."
+        },
+        {
+          "number": "12",
+          "text": "And he gave over to him all the wild beasts and cattle that he had created, so that he might reign over them; and also all the cattle and wild beasts, and the fish and the whales that are in the sea,"
+        },
+        {
+          "number": "13",
+          "text": "and the sheep, and all the oxen that are on the earth, and the animals visible and invisible."
+        },
+        {
+          "number": "14",
+          "text": "And he appointed man, whom he had made in his image and in his likeness, and commanded him to eat, and to till the Garden, and to praise the Lord there,"
+        },
+        {
+          "number": "15",
+          "text": "and not to transgress the commandment of the Lord, and not to eat from the tree that gives knowledge of good and evil, the tree of death."
+        },
+        {
+          "number": "16",
+          "text": "For he had said, \"On the day that you eat of this tree, you shall surely die.\""
+        },
+        {
+          "number": "17",
+          "text": "And through the deceit of the serpent our mother Eve was led astray, and she ate of that tree and gave it to our father Adam."
+        },
+        {
+          "number": "18",
+          "text": "And he ate of that tree and brought death upon himself and upon his children."
+        },
+        {
+          "number": "19",
+          "text": "And the Lord was angry with our father Adam, because he had transgressed his commandment and eaten of that tree of which the Lord had commanded him not to eat; and he drove him out of the Garden and gave him this land of thorns and thistles, which he had cursed on his account when he transgressed his commandment, so that he might till it and eat the reward of his labor by the sweat of his face."
+        },
+        {
+          "number": "20",
+          "text": "And when the Lord brought him out into this land, Adam turned to grief and sorrow of heart; and he began to till the land and to eat by the sweat of his face, with toil and with labor."
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "label": "Chapter 28",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And afterward they lived on, and his children multiplied; and among them were those who praised the Lord and honored him and did not transgress his commandment."
+        },
+        {
+          "number": "2",
+          "text": "There were also prophets who prophesied what had been and what was to be; and among the children of sinners there were those who lied and did wrong. Cain, the firstborn of Adam, became wicked and killed his brother Abel."
+        },
+        {
+          "number": "3",
+          "text": "And the Lord was greatly angered against Cain because he had killed his brother Abel; and with the earth too the Lord was angry, because it had drunk his blood."
+        },
+        {
+          "number": "4",
+          "text": "And the Lord said to Cain, \"Where is your brother Abel?\" And Cain said in the pride of his heart, \"Am I the keeper of my brother Abel?\""
+        },
+        {
+          "number": "5",
+          "text": "Abel was righteous, but Cain became a sinner by killing his righteous brother Abel."
+        },
+        {
+          "number": "6",
+          "text": "And again righteous Seth was born; for Adam fathered thirty females and thirty males, and among them were good and evil."
+        },
+        {
+          "number": "7",
+          "text": "Among them were prophets and righteous ones, and among them were sinners and deceivers."
+        },
+        {
+          "number": "8",
+          "text": "And among them were good and blessed ones who did the will of their father Adam, and all that he had told his son Seth, from Adam until Noah the righteous, who kept the commandment of the Lord."
+        },
+        {
+          "number": "9",
+          "text": "And he too charged his children and told them the will of the Lord, that they should tell their children and hold fast to the will of the Lord, as their father Noah had told them, so that they would not neglect the commandment of the Lord."
+        },
+        {
+          "number": "10",
+          "text": "And they lived on, teaching their children who came after them."
+        },
+        {
+          "number": "11",
+          "text": "But Satan kept warring against those who said yes to him, and he spoke to them from within the idols, the image-idols at the graves of their fathers; and they did all that that teacher of evil commanded them."
+        },
+        {
+          "number": "12",
+          "text": "And they worshiped idols according to their custom, until Abraham the righteous came forth, who did the will of the Lord."
+        },
+        {
+          "number": "13",
+          "text": "And the Lord made a covenant with him in fire and in whirlwind, for he was the first of his kindred to walk in the way of righteousness."
+        },
+        {
+          "number": "14",
+          "text": "And the Lord swore to him that he would give him a land as an inheritance, to him and to his seed forever."
+        },
+        {
+          "number": "15",
+          "text": "Likewise he made a covenant with Isaac to give him the inheritance of his father Abraham; and with Jacob likewise he made a covenant to give him the inheritance of his father Isaac."
+        },
+        {
+          "number": "16",
+          "text": "And their seed after them, the children of Jacob, he made kings and priests from the twelve tribes of the people of Israel; and he blessed them and said to them, \"Increase and multiply greatly.\""
+        },
+        {
+          "number": "17",
+          "text": "And he gave them the inheritance of their fathers; yet they did not cease provoking the Lord, while he fed them and loved them in everything."
+        },
+        {
+          "number": "18",
+          "text": "Whenever he slew them, then they would seek him, and would turn and come early to the Lord; for the Lord loved them and had mercy on them,"
+        },
+        {
+          "number": "19",
+          "text": "not for their own sake, but for the sake of their fathers; for he is merciful and compassionate to all that he has created."
+        },
+        {
+          "number": "20",
+          "text": "He opens wide his right hand with blessing to satisfy the hungry soul; he opens his eye in mercy, to make grain abound for food."
+        },
+        {
+          "number": "21",
+          "text": "He gives food to the young ravens and to all who call upon him; and the children of Israel too he saves from the hand of their adversaries and their enemies, when they cry out to him."
+        },
+        {
+          "number": "22",
+          "text": "But again they would turn back to provoke him, and he would send against them the nations, their enemies round about them, and they would destroy them and kill them and take them captive."
+        },
+        {
+          "number": "23",
+          "text": "And again they would cry out to the Lord with lamentation and with tears, and he would send them help. There were times when he saved them by the hand of prophets,"
+        },
+        {
+          "number": "24",
+          "text": "and times when he saved them by the hand of judges. And when they provoked the Lord, their enemies subjugated them, plundered them and took them captive."
+        },
+        {
+          "number": "25",
+          "text": "And David arose and saved them from the hand of the Philistines; and again they provoked the Lord, and he sent against them those who oppressed them."
+        },
+        {
+          "number": "26",
+          "text": "And there was a time when he saved them by the hand of Jephthah; and again they forgot the Lord who had saved them, and he sent against them evil enemies who afflicted them, took them captive and plundered them; for the Lord repaid them."
+        },
+        {
+          "number": "27",
+          "text": "And again they cried out to him when they were oppressed, and he saved them by the hand of Gideon; and again they provoked the Lord by the work of their hands."
+        },
+        {
+          "number": "28",
+          "text": "And he in turn sent against them again those who afflicted them; and they turned back and wept and cried out to the Lord."
+        },
+        {
+          "number": "29",
+          "text": "And again he saved them by the hand of Samson, and they had rest for a little while; then they rose up to provoke the Lord with the evil they had done before."
+        },
+        {
+          "number": "30",
+          "text": "And he again sent against them others who oppressed them; and again they cried out and wept to the Lord, that he would send them help; and he saved them by the hand of Deborah and Barak."
+        },
+        {
+          "number": "31",
+          "text": "And again they lived a few days serving the Lord; then again they forgot him and provoked the Lord because of their former evil."
+        },
+        {
+          "number": "32",
+          "text": "And he sent against them others who oppressed them; and again he saved them by the hand of Judith. And again they remained for a little while, and then rose up to provoke the Lord with their evil as before."
+        },
+        {
+          "number": "33",
+          "text": "And he raised up against them nations to rule over them; and they lamented and cried out to the Lord, and he saved them by the hand of Mattathias and his sons, upon the corners of the house."
+        },
+        {
+          "number": "34",
+          "text": "For he cut off the head of the champion Akemelek, who had come to make war on the land of Judah; and when that champion died, his army scattered and fled, and the children of Israel killed them as far as the Jabbok, and they did not leave ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "35",
+          "text": "After this they had rest for a little while, and they rose up to provoke the Lord; and he sent against them nations to rule over them. And again they cried out and lamented to the Lord, but he disregarded their weeping and their lamentation, because they had provoked the Lord at all times and had forgotten his commandment."
+        },
+        {
+          "number": "36",
+          "text": "And they took them captive and carried them off to the land of the Chaldeans, together with their priests."
+        },
+        {
+          "number": "37",
+          "text": "And even there the children of Israel, the deceitful ones, did not cease provoking the Lord, committing abominations and making idols; and they mingled with the nations who had taken them captive."
+        },
+        {
+          "number": "38",
+          "text": "And there too the Lord was angry because of their evil, so as to destroy them all at once; and he put wrath into Artaxerxes, king of the Chaldeans, so that he might bring ten thousand denarii into the king's treasuries and condemn them on a day that was set, so that none of their seed would remain in the land of Persia, from India to Ethiopia."
+        },
+        {
+          "number": "39",
+          "text": "And so he made a letter by the authority of the king, and he gave him the seal that was in his hand, so that it might reach all the cities of Persia,"
+        },
+        {
+          "number": "40",
+          "text": "that they should kill them on one day, as the king had commanded them, the day on which he wished to root them out; and as for their plunder, the gold and the silver, he commanded them to bring it into the king's treasuries."
+        },
+        {
+          "number": "41",
+          "text": "On that day, when the children of Israel heard it, they cried out and wept and lamented to the Lord; and they told Mordecai, and Mordecai told Esther."
+        },
+        {
+          "number": "42",
+          "text": "And Esther said, \"Fast and pray, and cry out to the Lord, the God of Israel, all you congregation of the children of Israel, wherever you are.\""
+        },
+        {
+          "number": "43",
+          "text": "And Mordecai put on sackcloth and put ashes on his head; and wherever the children of Israel were, they fasted and prayed and repented."
+        },
+        {
+          "number": "44",
+          "text": "And Esther mourned greatly; though she was queen, she put on sackcloth, spread out ashes, and shaved her head, and did not anoint herself with perfume as the queens of Persia do; and she wept and cried out to the Lord from the depth of her heart, to the God of her fathers."
+        },
+        {
+          "number": "45",
+          "text": "Because of this the Lord gave her favor before Artaxerxes, king of Persia; and she made a great banquet for the God of her fathers."
+        },
+        {
+          "number": "46",
+          "text": "And the king and Haman came to the banquet that Esther had made; and there the Lord repaid Haman as he had wished to do to Mordecai, and they hanged him on a high tree."
+        },
+        {
+          "number": "47",
+          "text": "And a letter of the king was issued, that they should leave the Jews free in all their will wherever they were, and not enslave them, nor rob them, nor wrong them, nor take their property,"
+        },
+        {
+          "number": "48",
+          "text": "and not destroy their cities nor carry off their cattle, but love them and honor them wherever they were in all the land of Persia. For thus the Lord has mercy on Israel when they ask and cry out to him in repentance."
+        },
+        {
+          "number": "49",
+          "text": "And when they provoke him, he sends against them nations that oppress them; then they weep and lament and cry out, that he may send them their help and save them from the hand of those who afflict them."
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "label": "Chapter 29",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And when the Egyptians oppressed the children of Israel with hardship and with the making of bricks, and with all the labor they forced on them, and with clay-work without straw,"
+        },
+        {
+          "number": "2",
+          "text": "and set over them taskmasters of forced labor and made them serve, they cried out to the Lord that he would save them from all the brickmaking of the Egyptians."
+        },
+        {
+          "number": "3",
+          "text": "And at that time he sent them their help, Moses and Aaron, and they saved them from the labor of brickmaking; for the Lord sent them to bring his people out of the house of bondage of Pharaoh, king of Egypt, for in his pride he refused to let the people go, so that they might not serve and offer sacrifice to the Lord in the wilderness."
+        },
+        {
+          "number": "4",
+          "text": "For the Lord disregards the proud; and because of Pharaoh's pride the Lord drowned him with his army in the Red Sea."
+        },
+        {
+          "number": "5",
+          "text": "So too with those who disregard the word of the Lord while they are kings and rulers, and do not do good in all for which he appointed them and made them kings: that they should do his will, and give their wages to those who serve well, and honor his great name."
+        },
+        {
+          "number": "6",
+          "text": "But if they make my kingdom upright, I too will make their kingdom upright, says the Lord Almighty."
+        },
+        {
+          "number": "7",
+          "text": "Do good to me, and I too will do good to you; keep my commandment, and I too will keep your soul; walk in my commandment, and I too will walk according to your heart."
+        },
+        {
+          "number": "8",
+          "text": "Love me, and I too will love your life; take refuge in me, and I too will strengthen you."
+        },
+        {
+          "number": "9",
+          "text": "Trust in me, and I too will save you, says the Lord Almighty."
+        },
+        {
+          "number": "10",
+          "text": "Do not walk crookedly; draw near to me, and I will draw near to you; for I love straight paths, says the Lord Almighty. Cleanse your hands, you sinners and deceivers, and remove the evil of your hearts,"
+        },
+        {
+          "number": "11",
+          "text": "and I too will remove my wrath from you, and I will turn to you with compassion and with mercy."
+        },
+        {
+          "number": "12",
+          "text": "And I will remove far from you the enemies, the transgressors who do wrong, just as I saved David my servant from the many schemes of his enemies who encountered him: from the hand of Goliath the champion, from the hand of Saul who sought to kill him, and from the hand of Absalom his son, who wanted to take his kingdom."
+        },
+        {
+          "number": "13",
+          "text": "So too I will save those who do my will and keep my commandment and endure patiently in my law; and I will make them inherit glory and make them reign over all, so that they may rejoice both in this world and in the world to come."
+        },
+        {
+          "number": "14",
+          "text": "And they will be partakers with the blessed kings who pleased the Lord by the goodness of their lives, like Samuel, whom the Lord chose from his youth, while he was yet a child, for the goodness of his life."
+        },
+        {
+          "number": "15",
+          "text": "And he spoke to Samuel the prophet, whose deeds were good, so that he would tell Eli the aged priest, while he was ministering in the house of the Lord God."
+        },
+        {
+          "number": "16",
+          "text": "And when he had grown up ministering in the house of the Lord, he made him one who would appoint rulers over the people and anoint kings at the command of the Lord. And he entrusted the oil of kingship into his hand, when he had done the will of the Lord his God; for he was pleasing before him, so that he might set a king over the people, one whom the Lord had chosen from among the children of Israel."
+        },
+        {
+          "number": "17",
+          "text": "And while Saul was in the kingship, the Lord said to Samuel the prophet, \"Go, anoint David the son of Jesse, of the house of Judah, for I am pleased with him.\""
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "label": "Chapter 30",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And I hated the house of Saul, for he provoked me to anger because he transgressed my word."
+        },
+        {
+          "number": "2",
+          "text": "And I too turned my eyes away from him, and I will not again make a king from his house, for he did not keep my word."
+        },
+        {
+          "number": "3",
+          "text": "So too with those who do not keep my word and do not walk in my law and in my ordinances: I will withhold from them my gift and my kingdom, from their seed forever."
+        },
+        {
+          "number": "4",
+          "text": "And I regret it, so that I will not again make them great; rather, I will destroy them. For when I made them great, they did not make me great, and when I honored them, they did not honor me."
+        },
+        {
+          "number": "5",
+          "text": "And when I did good to them, they did not do good to me; and when I showed them mercy, they did not show me mercy."
+        },
+        {
+          "number": "6",
+          "text": "For I made them head over all, but they did not make me head over them; and when I honored them above all, they did not honor me, and they did not keep my commandment."
+        },
+        {
+          "number": "7",
+          "text": "And I too took away the gift that I had given them, and I will not give it back to them, as I swore in my wrath. Whoever honors me I will honor, and whoever loves me I will love; thus said the Lord Almighty."
+        },
+        {
+          "number": "8",
+          "text": "But those who do not honor me and have not kept my commandment I will cut off from my gift that I gave them."
+        },
+        {
+          "number": "9",
+          "text": "The Lord Almighty said: Whoever loves me I will love, and whoever magnifies me I will magnify."
+        },
+        {
+          "number": "10",
+          "text": "For I am the Lord who rules over all, and there is none who escapes from my hand, in heaven above or on earth below; for I am the Lord who kills and makes alive, who strikes and shows mercy."
+        },
+        {
+          "number": "11",
+          "text": "And greatness and glory are mine; whomever I love I will honor, and whomever I hate I will humble ... [The rest of this verse is missing from the Ge'ez text used here.]"
+        },
+        {
+          "number": "12",
+          "text": "And I am the one who shows mercy to those who love me and remember my name at all times; for the poor and for the rich I am the provider of food."
+        },
+        {
+          "number": "13",
+          "text": "And not for people only, but also for cattle, and for birds, and for wild beasts, and for the fish that are in the sea, and for serpents."
+        },
+        {
+          "number": "14",
+          "text": "And for whales, and for crocodiles, and for hyraxes, and for Behemoth, and for dragons."
+        },
+        {
+          "number": "15",
+          "text": "And everything that moves in the water and everything that flies up in the air, these too are mine."
+        },
+        {
+          "number": "16",
+          "text": "And I am the one who feeds, with what is fitting and with what is needed, all those who seek me."
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "label": "Chapter 31",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Kings are not appointed without my will, and the lowly do not become poor except by my command, and the mighty do not grow strong except by my will."
+        },
+        {
+          "number": "2",
+          "text": "And it was I who gave favor to David and wisdom to Solomon, and it was I who added years to Hezekiah."
+        },
+        {
+          "number": "3",
+          "text": "And it was I who shortened the days of Goliath, and it was I who gave strength to Samson, and again I weakened his strength."
+        },
+        {
+          "number": "4",
+          "text": "And I saved David my servant from the hand of Goliath the Raaytawi."
+        },
+        {
+          "number": "5",
+          "text": "And also from the hand of Saul the king, and also from the hand of another Raaytawi who opposed him, and from the hand of all who opposed him and were hostile to him; for he kept my commandment."
+        },
+        {
+          "number": "6",
+          "text": "And I loved him; and all who keep my commandment, kings and rulers, I too will love, and I will give them strength and victory over their enemies, for they too have made me glad."
+        },
+        {
+          "number": "7",
+          "text": "And further I will give them the land of inheritance which I swore to their fathers, a pure and bright land, so that they may inherit the land of their fathers."
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "label": "Chapter 32",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And you also, kings and rulers, hear my word and keep my commandment, said the Lord Almighty, as the children of Israel provoked me to anger and worshiped other gods, though I, the Lord, was their God, who kept them and saved them and raised them up from the time of their fathers, and fed them with all that they desired."
+        },
+        {
+          "number": "2",
+          "text": "And I brought them up onto the strength of the land, and I fed them the blessing of the land, and, as was fitting, vineyards that they had not planted, and olive oil, and wells of sweet water that they had not dug."
+        },
+        {
+          "number": "3",
+          "text": "And honeycombs, and the milk of sheep, with the finest of the wheat, and garments of finery, and everything that they needed."
+        },
+        {
+          "number": "4",
+          "text": "And there was nothing that they asked of me that I withheld from them."
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "label": "Chapter 33",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And moreover I fed them manna in the wilderness for bread, as David said, 'The children of men ate the bread of his angels.' And all this I did for them so that they would worship me in righteousness and uprightness."
+        },
+        {
+          "number": "2",
+          "text": "But they did not worship me, and I too disregarded them, said the Lord Almighty; and they provoked me to anger and walked in ways that were not mine."
+        },
+        {
+          "number": "3",
+          "text": "And I too will repay them according to their deeds, and according to the work of their hands I have disregarded them, because they neglected my worship and did not persevere in my ordinance and in my counsel; and I will bring them down into the condemnation of the judgment that is in heaven."
+        },
+        {
+          "number": "4",
+          "text": "And on earth also I will shorten their days, because they did not keep my commandment; and I too will be angry with them."
+        },
+        {
+          "number": "5",
+          "text": "And you also, O king, are you not a man who dies and perishes, who tomorrow will become worms and maggots and dust?"
+        },
+        {
+          "number": "6",
+          "text": "Yet now you boast and exalt yourself as one who will never die."
+        },
+        {
+          "number": "7",
+          "text": "As for you, you are a man who today appears alive and tomorrow is dead, said the Lord Almighty."
+        },
+        {
+          "number": "8",
+          "text": "But if you keep my word and my commandment, I will make you inherit the holy city with those who have done my will, honored kings, whose dwelling is bright and whose crowns are beautiful, and whose thrones are of gold and of silver; adorned are those who sit upon them."
+        },
+        {
+          "number": "9",
+          "text": "And you will rejoice in his city, the dwelling that is near for those who do good."
+        },
+        {
+          "number": "10",
+          "text": "But for those who do evil it is not fitting to enter that city, into which the honored kings enter."
+        },
+        {
+          "number": "11",
+          "text": "For they did not keep my word and my ordinance, said the Lord Almighty."
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "label": "Chapter 34",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The kingdom of Media will perish, but the kingdom of Rome will be exceedingly strong over the kingdom of Macedonia and the kingdom of Nineveh, and over the kingdom of Persia."
+        },
+        {
+          "number": "2",
+          "text": "And the kingdom of Ethiopia over the kingdom of Alexandria, and the kingdom of Moab over Amalek; for they will rise up."
+        },
+        {
+          "number": "3",
+          "text": "And brother will rise up against his brother, and the Lord will execute vengeance, as he spoke concerning them, so that they will destroy one another."
+        },
+        {
+          "number": "4",
+          "text": "And he said, 'Kingdom will rise against kingdom, and people against people, and country against country.'"
+        },
+        {
+          "number": "5",
+          "text": "And there will be strife, and there will be slaughter, and famine, and plague, and earthquake, and failure of the rainy season; for peace and love have been taken away, and the scourge of the Lord has come down upon it."
+        },
+        {
+          "number": "6",
+          "text": "And when the day of the Lord draws near, suddenly, like the lightning that appears from the east to the west,"
+        },
+        {
+          "number": "7",
+          "text": "then each one will be repaid according to his deeds, and according to the labor of his hands, and according to the fruit of his deeds; for the Lord himself said that he will take vengeance on them on the day of judgment and at the time when their foot slips, for the day of their reckoning has drawn near."
+        },
+        {
+          "number": "8",
+          "text": "On that day the Lord will destroy the evildoers who did not walk in his law, in eternal condemnation: the people of Judah, and Cyprus, and Samaria, and Damascus, and the people of Babylon."
+        },
+        {
+          "number": "9",
+          "text": "And also those who dwell in the islands of the west, India, and Noba, and Sheba, and Egypt, and Ethiopia, and all who dwell in them."
+        },
+        {
+          "number": "10",
+          "text": "Then they will know that I am the Lord who rules heaven and earth, and I am the one who gives honor and favor, and I am the one who kills and makes alive."
+        },
+        {
+          "number": "11",
+          "text": "And I am the one who makes the sun rise and sends it to its setting, and I am the one who brings good and evil."
+        },
+        {
+          "number": "12",
+          "text": "And I am the one who brings a people whom you do not know, who will eat the fruit of your labor and the herds of your cattle and your sheep."
+        },
+        {
+          "number": "13",
+          "text": "And they will strike down your children before you and take them captive, and you will not be able to save them; and they will eat up your sweat and your green growth, because you did not fear the commandment of the Lord that you heard, because the Spirit of the Lord was not mingled with you."
+        },
+        {
+          "number": "14",
+          "text": "But the one on whom the Spirit of the Lord dwells knows all things, as Nebuchadnezzar said to Daniel the prophet, 'For I see the Spirit of the Lord upon you.'"
+        },
+        {
+          "number": "15",
+          "text": "For whoever has the Spirit of the Lord knows all things; even what is hidden becomes plain to him. And nothing is hidden from the Spirit of the Lord, but it knows all things, both the hidden and the plain."
+        },
+        {
+          "number": "16",
+          "text": "For we are human beings who will die tomorrow, and our deeds done in secret, all that we have done, will be revealed."
+        },
+        {
+          "number": "17",
+          "text": "As gold and silver are tested in fire, so sinners will be tested on the last day, because they did not keep the commandment of the Lord."
+        },
+        {
+          "number": "18",
+          "text": "Then the deeds of all the children of Israel and of all the nations will be tested."
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "label": "Chapter 35",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Woe to you, mighty ones of Israel, for the Lord is angry with you, because you did not give right judgment to the orphan."
+        },
+        {
+          "number": "2",
+          "text": "Woe to you who go to the tavern morning and evening, and get drunk, and show partiality, and do not hear the cause of the orphan and the widows, and live in feasting and excess."
+        },
+        {
+          "number": "3",
+          "text": "Thus the Lord said to the mighty ones of Israel: Woe to you if you do not walk in my commandment, and do not keep my word, and do not love what I desire."
+        },
+        {
+          "number": "4",
+          "text": "And I will bring upon you scourge and ruin and suffering, and you will be consumed as by the worm and the moth, and your trace will not be found within your borders."
+        },
+        {
+          "number": "5",
+          "text": "And your land will become a desert, and everyone who saw it before will clap his hands and marvel over it, saying, 'Was not this the land that was full of blessing and of every good thing? Has the Lord made it like this because of the wickedness of those who dwell in it?'"
+        },
+        {
+          "number": "6",
+          "text": "Woe to her, for she made her heart proud and lifted up her head and stretched out her neck, until the Lord brought her low into the dust of the earth; and because of the pride of those who dwell in her she has become a desert, and thorns and thistles have sprung up on her."
+        },
+        {
+          "number": "7",
+          "text": "And she has become a waste of weeds and brushwood; she has become a thicket and a desert, and wild beasts dwell in her."
+        },
+        {
+          "number": "8",
+          "text": "And she has become a terror to those who pass through her, for the wrath of the Lord has fallen upon her, and she has drunk from the cup of his wrath because of the pride of her heart, through the wickedness of those who dwell in her."
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "label": "Chapter 36",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Do not boast, you Macedonians, and do not lift up your necks, you Amalekites; for the Lord is there, who will take vengeance on you."
+        },
+        {
+          "number": "2",
+          "text": "For you exalt yourselves up to heaven, and you will go down into Sheol."
+        },
+        {
+          "number": "3",
+          "text": "And when Israel first entered the land of Egypt, in the kingdom of the Medes and the Moabites, he said, 'Do not boast, for it does not befit you to taunt the Lord, that you should defy him.'"
+        },
+        {
+          "number": "4",
+          "text": "And you, son of a slave woman, Ishmaelite, why do you stretch out your neck toward what is not yours? Do you not remember that the Lord will judge you on the day of judgment, when he rises to judge the earth?"
+        },
+        {
+          "number": "5",
+          "text": "Then you will be repaid according to the work of your hands. Why do you lift up your heart and stretch out your neck? said the Lord Almighty."
+        },
+        {
+          "number": "6",
+          "text": "And I too will taunt you, as you taunted those who were not your own, even in the place where I sent you; for you do whatever you please, working evil."
+        },
+        {
+          "number": "7",
+          "text": "And so I too will do to you, said the Lord Almighty. But you, if you do good and love what I love, then I too will hear you in all that you ask of me."
+        },
+        {
+          "number": "8",
+          "text": "And I will do your will if you do my will, and I will oppose your enemy for you, and I will bless your work for you, and your seed and your children."
+        },
+        {
+          "number": "9",
+          "text": "And I will bless the herds of your cattle and your sheep, and I will bless all that you put your hand to, if you walk in my commandment and do what I love, said the Lord Almighty."
+        },
+        {
+          "number": "10",
+          "text": "But if you do not do my will and do not walk in my commandment and my judgments, all this judgment of mine that was spoken before will overtake you, and you will not be able to escape from my wrath that comes upon you at all times, because you did not persevere in my commandment and did not walk in my judgments."
+        },
+        {
+          "number": "11",
+          "text": "And you did not choose what I choose, and you neglected my praise and my worship, though it was I who created you when you did not exist."
+        },
+        {
+          "number": "12",
+          "text": "I gave you honor and glory among the people who are beneath you, so that you might do all that you wished: to kill and to keep alive, to build and to tear down, to honor and to humble, to raise up and to bring low; it was yours."
+        },
+        {
+          "number": "13",
+          "text": "If you do the will of the Lord and walk in his commandments, he will love you, so that you may rejoice with him in his kingdom and have a portion with those who inherited the holy city."
+        },
+        {
+          "number": "14",
+          "text": "For he said, 'If they persevere with me, I will give them honor and favor as an inheritance, and I will make them rejoice in my house of prayer, and they will be chosen and acceptable like a sacrificial offering,' said the Lord Almighty."
+        },
+        {
+          "number": "15",
+          "text": "Do not neglect doing good and the way of salvation, so that you may pass from death into life."
+        },
+        {
+          "number": "16",
+          "text": "But those who keep to doing good the Lord will take into his keeping in every good thing, so that they may be his servants, like Job, whom the Lord kept from all evil."
+        },
+        {
+          "number": "17",
+          "text": "And like Abraham, who saved them when he slew the kings. And as he saved Moses from the hand of Pharaoh, and from the hands of the Canaanites among whom Abraham lived, while they troubled his soul evening and morning, day and night, to bring him down to their idols."
+        },
+        {
+          "number": "18",
+          "text": "But he endured, refusing them, while they were dragging him toward their own carved images."
+        },
+        {
+          "number": "19",
+          "text": "And he went on refusing them and fearing the Lord who created him, for Abraham was the Lord's faithful one, who had trusted in him from his youth."
+        },
+        {
+          "number": "20",
+          "text": "And he did not fall short in his worship of the Lord until the time of his death, for he loved the Lord exceedingly; and he did not transgress his commandment until the day of his death, and he taught his children to keep the commandment of the Lord."
+        },
+        {
+          "number": "21",
+          "text": "And they too, as their father had done, did not transgress his commandment; the seed of Abraham, his servants, did not transgress the commandment of the Lord, Isaac and Jacob, concerning whom the Lord spoke, saying to his angels, 'I have a friend"
+        },
+        {
+          "number": "22",
+          "text": "on the earth: Abraham my beloved, and Isaac my servant, and Jacob, in whom my soul delighted, by whom I have been glorified,' said the Lord Almighty."
+        },
+        {
+          "number": "23",
+          "text": "And the children of Israel provoked him greatly and continually, while he bore with them and fed them manna in the wilderness."
+        },
+        {
+          "number": "24",
+          "text": "And their garments did not wear out, and their feet did not crack, for they were fed with manna, that is, the bread of knowledge."
+        },
+        {
+          "number": "25",
+          "text": "But their heart was always far from the Lord, and they had no hope of salvation, for from of old they were doers of evil."
+        },
+        {
+          "number": "26",
+          "text": "And they were not like their fathers Abraham, Isaac, and Jacob, who pleased the Lord by the goodness of their lives; but they became like a crooked bow, and they continually provoked him with their idols, on their hills and on their mountains, and they ate on the mountains and in the woods and in the caves."
+        },
+        {
+          "number": "27",
+          "text": "And they slaughtered and sacrificed and rejoiced in the work of their hands; and they ate what was slaughtered, and drank the wine of their libations, and danced and made merry with demons."
+        },
+        {
+          "number": "28",
+          "text": "And the demons made sweet to them all their dancing and their play, and all their drunkenness, and fornication beyond measure, and greed and extortion, in which the Lord takes no delight."
+        },
+        {
+          "number": "29",
+          "text": "And they sacrificed to the carved image of Canaan, and to Baal, and to Marya of Midian, and to the carved images of the Philistines, Dagon and Apollo, and to Artemis, and to Ratsyon."
+        },
+        {
+          "number": "30",
+          "text": "And to all the gods of the nations that were around them. They all worshiped as the nations did, by what they saw and by what they heard, and with all the play and dancing and shouting that the nations practice."
+        },
+        {
+          "number": "31",
+          "text": "And the people of Israel did likewise, they who said, 'We worship the Lord,' but did not keep his law and his commandment that Moses told them in the Law: that they should keep the commandments of the Lord and keep away from the worship of idols."
+        },
+        {
+          "number": "32",
+          "text": "And that they should not worship other gods besides the God of their fathers, who fed them the grain of the fields, and brought them up onto the strength of the land, and satisfied them with honey from the rock, and fed them manna."
+        },
+        {
+          "number": "33",
+          "text": "And he did not deny them what they longed for and what they desired, for he was their God, and he fed them with what they desired."
+        },
+        {
+          "number": "34",
+          "text": "But they did not cease to provoke the Lord; and whenever he made them glad, they forgot the Lord."
+        },
+        {
+          "number": "35",
+          "text": "And whenever he chastised them, they cried out to him, and he saved them from the distress that had come upon them; and again they rejoiced openly and lived for a long time."
+        },
+        {
+          "number": "36",
+          "text": "And then they would turn their hearts and go back to provoking the Lord as before; and he would raise up against them the nations that were around them, to kill them and to enslave them and to oppress them."
+        },
+        {
+          "number": "37",
+          "text": "And again they would turn back, and rise early, and cry out to the Lord their God."
+        },
+        {
+          "number": "38",
+          "text": "And he would have mercy on them, not for their own sake, but for the sake of their fathers, to whom he swore and with whom he established his covenant, with Abraham and Isaac and Jacob, who from of old pleased the Lord by the goodness of their lives."
+        },
+        {
+          "number": "39",
+          "text": "And those who loved him and kept his commandment he loved, so as to multiply their seed like the sand of the sea and like the stars of heaven."
+        },
+        {
+          "number": "40",
+          "text": "And 'like the sand of the sea,' which he said, means the souls of the sinners from among the children of Israel who will enter the sea of fire at the resurrection of the dead."
+        },
+        {
+          "number": "41",
+          "text": "But the souls of the righteous from the seed of the children of Israel are like the bright stars high in the heavens; for the Lord said to Abraham, 'Look at the sky by night and count the stars of heaven, if you are able to count them. So too your righteous seed will shine like the stars in the kingdom of heaven.'"
+        },
+        {
+          "number": "42",
+          "text": "And again he said to him, 'Look at the sea and at the bank of the river, and see what is in the sand, and count, if you are able to count them. So too will be your seed who go down into Sheol at the resurrection of the dead.'"
+        },
+        {
+          "number": "43",
+          "text": "And Abraham believed in the Lord, and for this reason it became righteousness for him; and his promise came to him on earth, and after his wife Sarah had grown old she obtained a son, Isaac."
+        },
+        {
+          "number": "44",
+          "text": "And further, in the heavens he will obtain the kingdom because of his faith; for he believed that the dead will rise, and that those who did good will go into eternal life,"
+        },
+        {
+          "number": "45",
+          "text": "and those who did evil into eternal condemnation, at the resurrection of the dead; and the righteous who did good will reign with him forever and ever."
+        },
+        {
+          "number": "46",
+          "text": "And those who did evil will be condemned forever and ever. Amen and amen."
+        }
+      ]
+    }
+  ]
+}

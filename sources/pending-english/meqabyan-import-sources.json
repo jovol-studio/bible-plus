@@ -1,0 +1,246 @@
+{
+  "checked": "2026-12-28",
+  "license": "CC BY-SA 4.0 for the three imported English translations; see book metadata.",
+  "files": [
+    {
+      "file": "meqabyan-biblical-record/1.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/1/",
+      "sha256": "852fc5fa26eba89b0857d3202cae0c598bfc34d25c48cc4abd451a406a5e3ef2",
+      "bytes": 29760
+    },
+    {
+      "file": "meqabyan-biblical-record/10.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/10/",
+      "sha256": "938718090a854d0baadebbc09238ca5206f6a040af6ded12d68bed02429275f3",
+      "bytes": 24069
+    },
+    {
+      "file": "meqabyan-biblical-record/11.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/11/",
+      "sha256": "c11defb161bf4d654d28493e53725f42c7538e4b8df1295c68bdf600ec969671",
+      "bytes": 24430
+    },
+    {
+      "file": "meqabyan-biblical-record/12.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/12/",
+      "sha256": "0503c58cf5ee19a54cc85dc8339629d837c80e4cb8c1df3805b81ad6393fcb78",
+      "bytes": 36120
+    },
+    {
+      "file": "meqabyan-biblical-record/13.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/13/",
+      "sha256": "aa485e552a40f8f39a31d79dc2ed9e06eddf0f3fae46ff9dec0a8ed193546397",
+      "bytes": 31604
+    },
+    {
+      "file": "meqabyan-biblical-record/14.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/14/",
+      "sha256": "636b1df8cfaf20b92cc1a535409ab3bc6bc1959ca5c5471ebd36a279fe60e36e",
+      "bytes": 30010
+    },
+    {
+      "file": "meqabyan-biblical-record/15.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/15/",
+      "sha256": "8fe5b5647b68add4e551b9d146decf812ae39356f17cbf037283799018d7bab6",
+      "bytes": 28207
+    },
+    {
+      "file": "meqabyan-biblical-record/16.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/16/",
+      "sha256": "0abeb77c61c52cd322c3c360e6c55c7fb4f037fefc9f2a8d678ee3b646bd6b87",
+      "bytes": 24580
+    },
+    {
+      "file": "meqabyan-biblical-record/17.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/17/",
+      "sha256": "2571c70c0b842ca3706d12f82034263ad7395e6257ac8e4e832f95175ac8bf48",
+      "bytes": 24777
+    },
+    {
+      "file": "meqabyan-biblical-record/18.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/18/",
+      "sha256": "8cfcbdc1eff6d05fc7c22b44705c7e1c0209a1c77b07fc283a6271c97e2d769a",
+      "bytes": 25543
+    },
+    {
+      "file": "meqabyan-biblical-record/19.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/19/",
+      "sha256": "8a3c5c8b6ff23763e8db70b1aab99d5e1ef9ecbcc3abfa7d7c23d06dbd52c87d",
+      "bytes": 27069
+    },
+    {
+      "file": "meqabyan-biblical-record/2.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/2/",
+      "sha256": "c27e238e104276f80d11e69d8441ab909766563d2ea6ca5d810c4a45b10dad71",
+      "bytes": 29617
+    },
+    {
+      "file": "meqabyan-biblical-record/20.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/20/",
+      "sha256": "a6a169cff68f20d10f09252990082a35a7fd23111be6d6360bad50f1a069b7ab",
+      "bytes": 22967
+    },
+    {
+      "file": "meqabyan-biblical-record/21.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/21/",
+      "sha256": "6535c7d138f71b48d9d020b2b80c7be02b80faedd7c5080669e7c83a90b3bd13",
+      "bytes": 31837
+    },
+    {
+      "file": "meqabyan-biblical-record/22.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/22/",
+      "sha256": "8ac00dea96d0486b07884c2b233a4e9165209ea64175e7e2185f035291eba6ba",
+      "bytes": 25025
+    },
+    {
+      "file": "meqabyan-biblical-record/23.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/23/",
+      "sha256": "c3168a30105c3e674623f6a3671d37efddafdcfa0bbc6390e0c26313b54a25ed",
+      "bytes": 23841
+    },
+    {
+      "file": "meqabyan-biblical-record/24.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/24/",
+      "sha256": "27e32380b93a56a662a4ec7aa79e662e332175ae684991cc475609ea3c134328",
+      "bytes": 29270
+    },
+    {
+      "file": "meqabyan-biblical-record/25.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/25/",
+      "sha256": "f89f1753f888731a3bfb2f18818f9644fd3cb6871686dd08017441033ef6925d",
+      "bytes": 28063
+    },
+    {
+      "file": "meqabyan-biblical-record/26.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/26/",
+      "sha256": "547a3a6ddbb050088dfcd76073f058e3ccc41caea6654b64a3f06a4ec1924ab7",
+      "bytes": 23527
+    },
+    {
+      "file": "meqabyan-biblical-record/27.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/27/",
+      "sha256": "0321b135e3bf90b025a897b48cb0e1a348617537ce1f7f13d56c5ecfc2166499",
+      "bytes": 28115
+    },
+    {
+      "file": "meqabyan-biblical-record/28.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/28/",
+      "sha256": "f38bca305a661c2d27fe5e5fe963ad0735ad79d029e13bc0cdddf53cb2b375e1",
+      "bytes": 36828
+    },
+    {
+      "file": "meqabyan-biblical-record/29.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/29/",
+      "sha256": "51734d3b6fc674cb1c61f610c8c583b745bba48e62efc4e093c6a224ff56ad95",
+      "bytes": 27328
+    },
+    {
+      "file": "meqabyan-biblical-record/3.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/3/",
+      "sha256": "429a3c388d86cedcfd1188118aa0c1ef371596dfae5d6b688c431beab891d32f",
+      "bytes": 33673
+    },
+    {
+      "file": "meqabyan-biblical-record/30.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/30/",
+      "sha256": "8c32614cedf34c53a6c1ca9eeccfbc2dcc5a46db2b0b2689686383a2868f5e2f",
+      "bytes": 26120
+    },
+    {
+      "file": "meqabyan-biblical-record/31.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/31/",
+      "sha256": "0e461f724a324fafa047f32d39cc2c31c91ea0e1202f23d6a6bceeec3a211128",
+      "bytes": 23734
+    },
+    {
+      "file": "meqabyan-biblical-record/32.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/32/",
+      "sha256": "951a2ae66c6ea03594581f6c7f3faa411dca45061451c5f05a791d5e7e098ade",
+      "bytes": 23100
+    },
+    {
+      "file": "meqabyan-biblical-record/33.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/33/",
+      "sha256": "1b104c422da989d5b1a3fdd83da06f4f3791ccf62c100f50c4b62aa21f417df7",
+      "bytes": 24848
+    },
+    {
+      "file": "meqabyan-biblical-record/34.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/34/",
+      "sha256": "773832465d4936dd8a8d3b02a3945e14b3eae5ec37466887e1683d9287c691ed",
+      "bytes": 27135
+    },
+    {
+      "file": "meqabyan-biblical-record/35.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/35/",
+      "sha256": "7cc10d5d24561eac6d4b5ba3e7cbe4d67edf26a07a0c96c6f4078b034a951805",
+      "bytes": 24409
+    },
+    {
+      "file": "meqabyan-biblical-record/36.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/36/",
+      "sha256": "637d2a8b370191a9db4c5bb481751cdf002d282ab79f3158fed7ce3cd206d1eb",
+      "bytes": 36224
+    },
+    {
+      "file": "meqabyan-biblical-record/4.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/4/",
+      "sha256": "7ad61a8a29787570071b0e1a6f76e189a87a5f59b1854d5ffe3338717bbe101a",
+      "bytes": 33389
+    },
+    {
+      "file": "meqabyan-biblical-record/5.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/5/",
+      "sha256": "7a4b290da174658932545d391d8693aed2b0ea475d62184cefe7ea716c5d3556",
+      "bytes": 32323
+    },
+    {
+      "file": "meqabyan-biblical-record/6.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/6/",
+      "sha256": "e345c76b4c68f99efdf8591956846af029c162f89dbb0bad1ed91adaa99459dd",
+      "bytes": 33927
+    },
+    {
+      "file": "meqabyan-biblical-record/7.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/7/",
+      "sha256": "7ab18c39344d47c4d227450818eff12f38df81a65ef96186f2f0971dbc12eb9c",
+      "bytes": 32187
+    },
+    {
+      "file": "meqabyan-biblical-record/8.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/8/",
+      "sha256": "2af4c780c8bb221e02d61bd161f05d3b0a58fa22360e4d07e5a0acb0636e3b11",
+      "bytes": 31557
+    },
+    {
+      "file": "meqabyan-biblical-record/9.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/9/",
+      "sha256": "4942d7cc3289014bfda4c79d65c4ea98cf1ed42e4e9b30356ce0e649424cb251",
+      "bytes": 24567
+    },
+    {
+      "file": "meqabyan-biblical-record/index.html",
+      "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/",
+      "sha256": "f495d4ae9b9a52affd26dd7d68a5a7124de3968cef417cb6c463fc80f3d2901e",
+      "bytes": 27424
+    },
+    {
+      "file": "2-meqabyan-wikisource-16044810.txt",
+      "url": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810&action=raw",
+      "sha256": "c3d955aeaf33fba949f4b571732545f8e1f969dcf50dfbcff75dd5bd1fd14c7d",
+      "bytes": 74706
+    },
+    {
+      "file": "3-meqabyan-wikisource-16044811.txt",
+      "url": "https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811&action=raw",
+      "sha256": "e02c79112c29d4da256ba86ee407a0fcf629339989438cfc8f49aa54e433b50a",
+      "bytes": 40820
+    },
+    {
+      "file": "meqabyan-deletion-discussion.html",
+      "url": "https://en.wikisource.org/wiki/Wikisource:Proposed_deletions",
+      "sha256": "d85e7ae2455d22b51866a64824f30b18f95592a55b859832055b3ba006aaa941",
+      "bytes": 1225775
+    }
+  ]
+}

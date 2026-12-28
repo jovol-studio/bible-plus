@@ -1,11 +1,11 @@
 # 待匯入英文來源（2026-12-25）
 
-依使用者要求先下載英文，中文後補。此目錄是原始來源保存區。《約翰密傳》已轉成英文閱讀資料，中文未完成；Harden 版已匯入開首五章；《巴錄四書》仍待版本核對。
+依使用者要求先下載英文，中文後補。此目錄是原始來源保存區。《約翰密傳》已轉成英文閱讀資料，中文未完成；Harden 版已匯入開首七章；《巴錄四書》仍待版本核對。
 
 | 檔案 | 內容與下一步 |
 | --- | --- |
 | apocryphon-of-john-zinner.json | Zinner／Mattison 公版《約翰密傳》；21 個來源編輯單元，保留四份抄本對照結構與缺文標記。已選取 Codex II 所在欄，匯入 21 單元、279 段英文；中文後補。 |
-| ethiopic-didascalia-harden-1920.txt | Harden 1920 年《教誨書》43 章完整版本的原始 OCR，包含前後附屬材料。開首五章已對照掃描校正，另設 1920 年版英文閱讀檔；其餘 38 章待補，與 Platt 1834 年版分開處理。 |
+| ethiopic-didascalia-harden-1920.txt | Harden 1920 年《教誨書》43 章完整版本的原始 OCR，包含前後附屬材料。開首七章已對照掃描校正，另設 1920 年版英文閱讀檔；其餘 36 章待補，與 Platt 1834 年版分開處理。 |
 | 4-baruch-kraft-1987.html | CATSS《巴錄四書》長、短版本英文參考資料。需核對埃塞俄比亞傳本，不能直接冒充該版本。完整保留來源頁首的非商業使用條件。 |
 
 `manifest.json` 記錄下載來源、版次、檔案大小、SHA-256 及使用條件。兩份 Other Gospels HTML 為來源／授權說明快照，不是正文；不下載或執行其外部程式。Zinner 公版計畫與頁面另列的 Davies 保留權利譯本須區分。
@@ -30,3 +30,17 @@
 - `issaverdens-1901.txt` 另含已匯入的《Concerning the Books of Solomon》Part I、II（頁 216–220），共 14 段英文；中文後補，見 manifest 的 additionalReaderEditions。
 
 - `issaverdens-1901.txt` 另已校對匯入《Concerning King Solomon》（正文頁 209–210），3 段英文，中文後補；見 manifest additionalReaderEditions。
+
+- `issaverdens-1901.txt` 另已匯入《A Short History of the Prophet Elias》（印刷頁 225–240），69 段英文；頁 241 起的 Jonah 篇未混入，中文後補。見 manifest additionalReaderEditions。
+
+## 2026-12-28 候選來源盤點
+
+- `1-meqabyan-wikisource.txt`：只含第 1–7 章，並非完整書卷；來源修訂 ID 未保存，已記錄檔案雜湊。
+- `2-meqabyan-wikisource-16044810.txt`：固定修訂 16044810，列有第 1–21 章。
+- 上述兩份與既存三書候選頁均有刪除提議，須核查原譯、貢獻者及授權。尚未匯入閱讀器，中文後補。詳情與下載 URL 見 manifest。
+
+## 馬加比三卷現已匯入（2026-12-28）
+
+以上候選來源紀錄保留歷史狀態。最新閱讀器採用：第一卷 `meqabyan-biblical-record/` 的 36 章 HTML；第二卷固定修訂 16044810；第三卷新增固定修訂 16044811 原始 Wiki 文本。全部章已匯入，共 67 章／1385 條目，三卷均英文待審校、中文後補。第一卷有 11 處節末缺文；第二卷有兩處跳號。第一卷原 Wikisource 7 章候選稿未匯入或混用。
+
+署名、CC BY-SA 4.0 授權與限制見 `SOURCES.md` 及各閱讀檔 source；每個來源檔 URL、大小與 SHA-256 見 `meqabyan-import-sources.json`。`meqabyan-deletion-discussion.html` 記錄 Wikisource 因未附原文掃描而提出刪除的討論。檔案僅作來源快照，不執行 HTML 內程式。匯入器：`scripts/import_meqabyan.py`。

@@ -317,7 +317,7 @@
     },
     {
       "book": "ethiopic-didascalia-harden-1920",
-      "englishSections": 5,
+      "englishSections": 7,
       "chineseSections": 0,
       "complete": false,
       "importComplete": false,
@@ -352,9 +352,7 @@
       "book": "questions-queen-solomon-armenian-1901",
       "englishSections": 1,
       "chineseSections": 0,
-      "complete": false,
-      "sourceIncomplete": true,
-      "sourceOmissions": 5
+      "complete": false
     },
     {
       "book": "books-of-solomon-armenian-issaverdens-1901",
@@ -365,6 +363,30 @@
     {
       "book": "king-solomon-armenian-issaverdens-1901",
       "englishSections": 1,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "short-history-elias-armenian-issaverdens-1901",
+      "englishSections": 1,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "1-meqabyan",
+      "englishSections": 36,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "2-meqabyan",
+      "englishSections": 21,
+      "chineseSections": 0,
+      "complete": false
+    },
+    {
+      "book": "3-meqabyan",
+      "englishSections": 10,
       "chineseSections": 0,
       "complete": false
     }

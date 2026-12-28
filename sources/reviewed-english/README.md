@@ -51,3 +51,9 @@
 - `books-of-solomon-armenian-issaverdens-1901.txt`：Issaverdens 1901 頁 216–220，原書兩部分、14 段英文全文；中文後補。依掃描核對並保留 I、II 部分，`scripts/import_books_of_solomon.py` 依雜湊重建。
 
 - `king-solomon-armenian-issaverdens-1901.txt`：Issaverdens 1901 頁 209–210 短篇全文，3 段英文，中文後補。依掃描核對，抄本介紹未併入正文；由 `scripts/import_king_solomon.py` 依雜湊重建。
+
+- `short-history-elias-armenian-issaverdens-1901.txt`：Issaverdens 1901 頁 225–240《先知以利亞小史》全文，69 段英文；中文後補。逐頁核對掃描，頁 241 的下一篇未混入；保留原版人名、用語及數字。`scripts/import_short_history_elias.py` 依雜湊重建。
+
+- `ethiopic-didascalia-harden-1920-VI.txt`：第 VI 章，印刷頁 27–37，PDF 零起算 54–64 的偶數雙頁掃描。從頁 27 章題至頁 37 第 VII 章題之前逐頁核對；按原版《使徒憲章》對照標記 [ii., 15.] 至 [ii., 21.] 分成 7 個閱讀段，非通行經文節號。排除頁眉、頁碼、腳註及上標註號，合併跨頁句；保留頁 32 省略號與原譯不尋常措辭，不按其他聖經補寫。原有前五章保持不變，中文後補；尚待獨立學術審校。
+
+- `ethiopic-didascalia-harden-1920-VII.txt`：第 VII 章，印刷頁 37–47，PDF 零起算 64–74 的偶數雙頁掃描。起於頁 37 章題，終於頁 47 第 VIII 章題之前；正文與長引文按內容分為 10 個閱讀段，非原書節號。保留 [ii., 22.] 至 [ii., 25.]、[made himself like an ass]、† from the land †、頁 46 方括號插文及原版引號位置；排除腳註、註號、頁眉及頁碼。保留 thou alone are、fifty shekels 等原版用語，合併斷行，統一引號與空白。前六章不變，中文後補；尚待獨立學術審校。

@@ -506,49 +506,65 @@
     {
       "book": "1-meqabyan",
       "name": "埃塞俄比亞馬加比一書",
-      "english": "not downloaded",
+      "english": "bundled; review pending",
       "chinese": "not translated",
-      "catalogOnly": true,
+      "catalogOnly": false,
       "canonScope": "狹義舊約",
-      "catalogNote": "狹義舊約。與現有希臘傳統《馬加比一書》不同。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "已匯入此工作譯稿全部 36 章；英文待審校，中文後補。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12"
+      "catalogUpdated": "2026-12-28",
+      "importComplete": true,
+      "reviewPending": true,
+      "englishNote": "已匯入此工作譯稿全部 36 章；英文待審校，中文後補。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。",
+      "englishUrl": "https://www.biblicalrecord.com/bsb/1-meqabyan/",
+      "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json"
     },
     {
       "book": "2-meqabyan",
       "name": "埃塞俄比亞馬加比二書",
-      "english": "not downloaded",
+      "english": "bundled; review pending",
       "chinese": "not translated",
-      "catalogOnly": true,
+      "catalogOnly": false,
       "canonScope": "狹義舊約",
-      "catalogNote": "狹義舊約。與現有希臘傳統《馬加比二書》不同；部分書目與第三書合計。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "已匯入此 Wikisource 社群譯本全部 21 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12"
+      "catalogUpdated": "2026-12-28",
+      "importComplete": true,
+      "reviewPending": true,
+      "englishNote": "已匯入此 Wikisource 社群譯本全部 21 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。",
+      "englishUrl": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810",
+      "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json"
     },
     {
       "book": "3-meqabyan",
       "name": "埃塞俄比亞馬加比三書",
-      "english": "not downloaded",
+      "english": "bundled; review pending",
       "chinese": "not translated",
-      "catalogOnly": true,
+      "catalogOnly": false,
       "canonScope": "狹義舊約",
-      "catalogNote": "狹義舊約。與現有希臘傳統《馬加比三書》不同；部分書目與第二書合計。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12",
-      "pendingEnglishSource": "sources/pending-english/manifest.json",
-      "pendingEnglishNote": "2026-12-26 已保存英文候選來源，尚未核定及匯入；中文後補。Wikisource 頁面有刪除提議，須先核查來源。"
+      "catalogUpdated": "2026-12-28",
+      "importComplete": true,
+      "reviewPending": true,
+      "englishNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
+      "englishUrl": "https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811",
+      "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json"
     },
     {
       "book": "4-baruch",
@@ -583,12 +599,12 @@
     },
     {
       "book": "sinodos-sirate-tsion",
-      "name": "錫安規章（Sinodos）",
+      "name": "教會規章文集（Sinodos）：錫安規章",
       "english": "not downloaded",
       "chinese": "not translated",
       "catalogOnly": true,
       "canonScope": "廣義新約增收",
-      "catalogNote": "廣義新約增收。Sinodos 教會規章集四部分之一。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "廣義新約增收。教會規章文集（Sinodos）四部分之一。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
@@ -598,12 +614,12 @@
     },
     {
       "book": "sinodos-tizaz",
-      "name": "誡命書（Sinodos）",
+      "name": "教會規章文集（Sinodos）：誡命書",
       "english": "bundled",
       "chinese": "not translated",
       "catalogOnly": false,
       "canonScope": "廣義新約增收",
-      "catalogNote": "Sinodos 四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。",
+      "catalogNote": "教會規章文集（Sinodos）四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
@@ -648,12 +664,12 @@
     },
     {
       "book": "sinodos-gitsew",
-      "name": "Gitsew（Sinodos）",
+      "name": "教會規章文集（Sinodos）：規章釋義（Gitsew，暫譯）",
       "english": "not downloaded",
       "chinese": "not translated",
       "catalogOnly": true,
       "canonScope": "廣義新約增收",
-      "catalogNote": "廣義新約增收。Sinodos 教會規章集四部分之一；中文名稱暫保留原名。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "廣義新約增收。教會規章文集（Sinodos）四部分之一；中文書名為編輯暫譯，保留原名以供辨識。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
@@ -663,12 +679,12 @@
     },
     {
       "book": "sinodos-abtilis",
-      "name": "Abtilis（Sinodos）",
+      "name": "教會規章文集（Sinodos）：教會法規（Abtilis，暫譯）",
       "english": "not downloaded",
       "chinese": "not translated",
       "catalogOnly": true,
       "canonScope": "廣義新約增收",
-      "catalogNote": "廣義新約增收。Sinodos 教會規章集四部分之一；中文名稱暫保留原名。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
+      "catalogNote": "廣義新約增收。教會規章文集（Sinodos）四部分之一；中文書名為編輯暫譯，保留原名以供辨識。 目前僅列入待補書目，未下載或收錄正文；書名為編輯用名稱。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
@@ -749,7 +765,7 @@
       "scanSha256": "8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
       "pendingEnglishSource": "sources/pending-english/manifest.json",
-      "pendingEnglishNote": "Harden 1920 年版已另設 ethiopic-didascalia-harden-1920，匯入第 I–V 章英文；不覆寫本版。"
+      "pendingEnglishNote": "Harden 1920 年版已另設 ethiopic-didascalia-harden-1920，匯入第 I–VII 章英文；不覆寫本版。"
     },
     {
       "book": "apocryphon-of-john",
@@ -774,15 +790,33 @@
       "catalogOnly": false,
       "importComplete": false,
       "englishUrl": "https://archive.org/details/cu31924096083336",
-      "englishNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–V 章（印刷頁 1–27）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
+      "englishNote": "部分收錄：1920 年版全書 43 章，本批僅匯入第 I–VII 章（印刷頁 1–47）。中文後補。此版本與既有 Platt 1834 年版分開保存，不能將兩版章號或中文譯稿直接對齊。已逐頁對照掃描，排除頁眉、頁碼、腳註及上標註號，修正 OCR；保留原文的 † 校勘標記、省略號、括注與不合現代慣用語的措辭，不補寫缺文。",
       "sourcePages": [
         1,
-        27
+        47
       ],
       "sourceSha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
       "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
-      "catalogUpdated": "2026-12-26"
+      "catalogUpdated": "2026-12-28",
+      "additionalReviewedTranscripts": [
+        {
+          "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt",
+          "sha256": "0fabeb7f375ec597e017d949a6942daae5450c7e80556ca71ae9b5340708b10a"
+        },
+        {
+          "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-V.txt",
+          "sha256": "ab8230be99151f6185aad92d6d626a198637fb4cc5770124ccc516972abac5fe"
+        },
+        {
+          "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-VI.txt",
+          "sha256": "ac9e2c97e7791f91547b02f70110336c4f2d92e3f6c993c7456a179badf41192"
+        },
+        {
+          "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-VII.txt",
+          "sha256": "c53a8fafc64844bcebbe71d87d501f1ab41b042669622dd1406ea0463c5e0544"
+        }
+      ]
     },
     {
       "book": "4-baruch-armenian-issaverdens-1901",
@@ -920,6 +954,39 @@
       "sourcePrintedPages": [
         209,
         210
+      ],
+      "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
+      "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+      "catalogUpdated": "2026-12-27"
+    },
+    {
+      "book": "short-history-elias-armenian-issaverdens-1901",
+      "name": "先知以利亞小史（亞美尼亞傳本，1901）",
+      "workId": "short-history-elias-armenian",
+      "english": "bundled",
+      "chinese": "not translated",
+      "catalogOnly": false,
+      "importComplete": true,
+      "canonScope": "亞美尼亞偽經參考文本；不計作埃塞俄比亞正教會待補書卷",
+      "englishUrl": "https://archive.org/details/cu31924091353445",
+      "englishNote": "亞美尼亞傳本 A Short History of the Prophet Elias 全文，印刷頁 225–240，共 1 個閱讀單元、69 個編輯段落。頁 225 是無印頁碼的開篇，正文到頁 240 結束；頁 241 起為另一篇 Jonah 文本，未混入。採歷史公版英譯，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。此作品不計作埃塞俄比亞正典待補書卷。",
+      "sourcePrintedPages": [
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",

@@ -21,29 +21,38 @@ let chapters = [], english = null, chinese = null, current = 0, selected = 0, re
 const activeBook = () => books.find(book => book.id === $('book').value);
 const option = (value, text) => { const el = document.createElement('option'); el.value = value; el.textContent = text; return el; };
 const categoryEnglish = {
-  '摩西五經': 'Pentateuch',
-  '歷史書': 'Historical Books',
-  '詩歌智慧書': 'Poetry and Wisdom',
-  '大先知書': 'Major Prophets',
-  '小先知書': 'Minor Prophets',
-  '福音書': 'Gospels',
-  '新約歷史書': 'New Testament History',
-  '保羅書信': 'Pauline Epistles',
-  '普通書信': 'General Epistles',
-  '天主教及東正教增收書卷': 'Catholic and Orthodox Additional Books',
+  '舊約正典：摩西五經': 'Old Testament: Pentateuch',
+  '舊約正典：歷史書': 'Old Testament: Historical Books',
+  '舊約正典：詩歌智慧書': 'Old Testament: Poetry and Wisdom',
+  '舊約正典：大先知書': 'Old Testament: Major Prophets',
+  '舊約正典：小先知書': 'Old Testament: Minor Prophets',
+  '新約正典：福音書': 'New Testament: Gospels',
+  '新約正典：歷史書': 'New Testament: History',
+  '新約正典：保羅書信': 'New Testament: Pauline Epistles',
+  '新約正典：希伯來書': 'New Testament: Hebrews',
+  '新約正典：普通書信': 'New Testament: General Epistles',
+  '新約正典：啟示文學': 'New Testament: Apocalypse',
+  '天主教增收書卷': 'Additional Catholic Books',
   '東正教增收書卷': 'Additional Orthodox Books',
-  '舊約次經': 'Old Testament Apocrypha',
-  '新約次經': 'New Testament Apocrypha',
-  '典外書卷 / 偽經': 'Extra-canonical Books / Pseudepigrapha',
-  '歷史參考書': 'Historical References',
-  '埃塞俄比亞正教會增收書卷': 'Additional Ethiopian Orthodox Books'
+  '埃塞俄比亞正教會增收書卷': 'Additional Ethiopian Orthodox Books',
+  '舊約次經／偽經': 'Old Testament Apocrypha / Pseudepigrapha',
+  '新約次經／偽經': 'New Testament Apocrypha / Pseudepigrapha',
+  '使徒教父文獻': 'Apostolic Fathers',
+  '典外書卷': 'Extra-canonical Books',
+  '歷史參考書': 'Historical References'
 };
-let group;
-for (const book of books) {
-  const groupLabel = `${book.category} · ${categoryEnglish[book.category]}`;
-  if (group?.label !== groupLabel) { group = document.createElement('optgroup'); group.label = groupLabel; $('book').append(group); }
-  const statuses = book.available === false ? ['尚未備妥'] : [book.partial && '部分收錄', book.chinesePending && '中文後補'].filter(Boolean);
-  group.append(option(book.id, `${book.name} · ${book.english}${statuses.length ? `（${statuses.join('；')}）` : ''}`));
+// Category definitions also specify the menu order. Gather books before rendering
+// so reference editions inserted elsewhere cannot create duplicate groups.
+for (const [category, englishLabel] of Object.entries(categoryEnglish)) {
+  const members = books.filter(book => book.category === category);
+  if (!members.length) continue;
+  const group = document.createElement('optgroup');
+  group.label = `${category} · ${englishLabel}`;
+  for (const book of members) {
+    const statuses = [book.available === false && (book.englishSourcePending ? '英文來源待核對' : '尚未備妥'), book.available !== false && book.partial && '部分收錄', book.sourceIncomplete && '底本有缺文', book.sourceNumberingGaps && '來源有跳號', book.englishReviewPending && '英文待審校', book.chinesePending && '中文後補'].filter(Boolean);
+    group.append(option(book.id, `${book.name} · ${book.english}${statuses.length ? `（${statuses.join('；')}）` : ''}`));
+  }
+  $('book').append(group);
 }
 async function fetchData(key, optional = false) {
   if (!cache.has(key)) {
@@ -210,7 +219,7 @@ function render() {
   syncVersionOptions(activeBook());
   const book = activeBook(), base = chapters[current], en = english?.chapters.find(c => c.id === base.id), zh = chinese?.chapters.find(c => c.id === base.id), mode = $('language').value;
   $('status').textContent = !en && mode !== 'zh-Hant' ? '英文尚未備妥；目前顯示中文。 English is unavailable; showing Chinese.' : !zh && mode !== 'en' ? '此章中文尚未備妥；目前顯示英文。 Chinese is unavailable for this chapter; showing English.' : '';
-  if (book.partial) $('status').textContent = [book.availabilityNote, $('status').textContent].filter(Boolean).join(' ');
+  if (book.partial || book.sourceIncomplete || book.englishReviewPending) $('status').textContent = [book.availabilityNote, $('status').textContent].filter(Boolean).join(' ');
   $('heading').textContent = `${book.name} · ${zh?.label || base.label}`;
   $('section').textContent = book.index !== undefined
     ? mode === 'both' && en ? `${$('version').selectedOptions[0].textContent} · WEB（英式英文）`

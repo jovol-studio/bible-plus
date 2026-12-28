@@ -309,7 +309,7 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 續批補入第 IV 章（印刷頁 12–24），新增 28 段英文，累計 52 段。第 IV 章校對稿另存 `sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt`，有獨立雜湊；保留原版 † Joash †、† their †、† when †、† Achan † 校勘標記，不以 Platt 版替換。
 
-全版共 43 章，現僅匯入五章；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
+全版共 43 章，現已匯入七章；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
 
 ## Sinodos《誡命書》Horner 1904 英文正文（2026-12-26）
 
@@ -354,3 +354,27 @@ Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the
 ### 所羅門王記：亞美尼亞短篇（Issaverdens 1901）
 
 Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*Concerning King Solomon*，正文印刷頁 209–210（[原版掃描](https://archive.org/details/cu31924091353445)；PDF 零起算頁 230 取右側、頁 232 取左側）。頁 204–207 是抄本與作品介紹，未混入正文。全文 3 段英文；跨頁續句合併，清理斷行與空白，正規化引號。歷史公版譯文，中文後補；AI 輔助掃描核對，尚待獨立學術審校。與同卷其他所羅門篇目分開。OCR 及掃描雜湊見閱讀檔；`python3 scripts/import_king_solomon.py --check` 可核對轉錄稿。
+
+### 先知以利亞小史：亞美尼亞傳本（Issaverdens 1901）
+
+Jacques Issaverdens, *The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus*（Venice, 1901），*A Short History of the Prophet Elias*，正文印刷頁 225–240（[原版掃描](https://archive.org/details/cu31924091353445)；PDF 零起算頁 246 右側為無印頁碼的開篇，頁 248–260 包含印刷頁 226–239，頁 262 左側為頁 240）。下一篇《約拿在尼尼微的講道》從頁 241 開始，沒有混入。
+
+完整英文匯入 69 個編輯段落，原文不分章節；合併跨頁續句，清理斷行與空白，正規化引號。保留 Elias、Ason、Soupakah、Jubaal 等人名與原版用語／數字差異，包括頁 230 印作 “But she aware” 的措辭，未據現代譯本改寫。歷史公版譯文，中文後補；AI 輔助逐頁對照，尚待獨立學術審校。此參考作品不計作埃塞俄比亞正典待補卷。
+
+OCR 與同卷其他篇目共用，來源、掃描及校對稿 SHA-256 記於閱讀檔。`python3 scripts/import_short_history_elias.py --check` 可重建並核對閱讀資料。
+
+Harden 1920 續補第 VI 章（印刷頁 27–37），按原版 [ii., 15.] 至 [ii., 21.] 分成 7 個閱讀段，累計 6 章、66 段英文。逐頁核對 PDF 零起算 54、56、58、60、62、64；排除腳註，保留原版省略號及不尋常措辭（如 hath committeth）。第 VII–XLIII 章待補，中文後補；尚待獨立學術審校。
+
+Harden 1920 續補第 VII 章（印刷頁 37–47），新增 10 個編輯閱讀段，累計 7 章、76 段英文。已核對 PDF 零起算 64–74 的偶數雙頁掃描；保留 [made himself like an ass]、† from the land † 及頁 46 方括號插文，亦保留 fifty shekels 等原版措辭，不以其他譯本校改。第 VIII–XLIII 章待補，中文後補；尚待獨立學術審校。
+
+## 埃塞俄比亞馬加比一、二、三書：英文工作／社群譯本
+
+2026-12-28：三卷採 **CC BY-SA 4.0** 授權，非公版；各自來源授權獨立於程式碼 AGPL。三卷所選快照全部章均已匯入，中文後補、英文待審校；不以匯入完成表示底本完整或翻譯已核定。
+
+- **1 Meqabyan**：[The Biblical Record](https://www.biblicalrecord.com/bsb/1-meqabyan/)，AI 輔助工作譯稿，36 章、756 條目。來源署名其 Geʽez 底本為 Universität Hamburg 的 Beta maṣāḥǝft。來源聲明未經學者審校，章節沿用阿姆哈拉語 81 卷聖經；曾按上下文修復數碼化損壞的數字。保留 2:2、2:27、3:28、3:31、4:5、4:8、4:26、8:24、25:18、28:34、30:11 共 11 處節末缺文提示。網址 bsb 不表示本卷是 Berean Standard Bible 的翻譯。未混入先前 Wikisource 第一卷 7 章候選稿。
+- **2 Meqabyan**：[Wikisource contributors，固定修訂 16044810](https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810)，21 章、421 條目。[貢獻者歷史](https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&action=history)。來源沒有 16:9、21:9，保留跳號；不能斷言缺文還是編號問題。
+- **3 Meqabyan**：[Wikisource contributors，固定修訂 16044811](https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811)，10 章、208 條目。[貢獻者歷史](https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&action=history)。
+
+Wikisource [刪除提議](https://en.wikisource.org/wiki/Wikisource:Proposed_deletions#Post-2013_Bible_translations_with_no_scan_on_the_appropriate_language_Wikisource)的理由是未提供適當語言 Wikisource 的原文掃描；此核查不等於逐節審校或證明作者歸屬。保存討論快照，三卷仍明示待審校。
+
+改動限於擷取正文、移除 HTML／Wiki 標記、合併空白、轉成閱讀 JSON。保留原用字、括注、省略與節號，不擅自補文。改作及本批擷取文本依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 分享，須保留各來源署名及授權。來源 HTML、固定版 Wiki 原文及 SHA-256 見 `sources/pending-english/meqabyan-import-sources.json`；可用 `python3 scripts/import_meqabyan.py --check` 重建核對。

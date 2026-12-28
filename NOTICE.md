@@ -89,3 +89,9 @@ text edition or content licence. Rights information reviewed 2026-10-26.
 
 The software is supplied without warranty, to the extent permitted by law,
 as provided in Sections 15 and 16 of the AGPL-3.0 license.
+
+### Meqabyan English translations
+
+`static/data/1-meqabyan.en.json`: The Biblical Record, AI-assisted English working translation, [source](https://www.biblicalrecord.com/bsb/1-meqabyan/).
+`static/data/2-meqabyan.en.json` and `3-meqabyan.en.json`: Wikisource contributors, revisions 16044810 and 16044811; attribution and contributor-history links are in each file's `source` metadata and SOURCES.md.
+These texts are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), not the application's AGPL license. Bible+ extracts the text, normalizes whitespace and converts it to chapter/verse JSON; these adaptations are shared under CC BY-SA 4.0. Preserve credit, source and license links, and the stated source gaps and review limitations.

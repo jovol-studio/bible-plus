@@ -1,6 +1,6 @@
 {
   "downloaded": "2026-12-25",
-  "stage": "John, Horner Te’ezaz and first Armenian Baruch recension English imported; Harden I–V partially imported; Chinese deferred; Ethiopian Baruch and 3 Meqabyan pending review; James 1920 Pashur prophecy quotation imported in English, Chinese deferred; Armenian History of Moses English complete, Chinese deferred; Armenian Queen and Solomon Questions imported with five source omissions preserved; Chinese deferred; Armenian Books of Solomon Parts I–II English complete, Chinese deferred; Armenian Concerning King Solomon short text imported, Chinese deferred",
+  "stage": "John, Horner Te’ezaz and first Armenian Baruch recension English imported; Harden I–VII partially imported; Chinese deferred; Ethiopian Baruch pending review; all three Meqabyan English snapshots imported (36/21/10 chapters), translation review and Chinese pending; James 1920 Pashur prophecy quotation imported in English, Chinese deferred; Armenian History of Moses English complete, Chinese deferred; Armenian Queen and Solomon Questions imported with five source omissions preserved; Chinese deferred; Armenian Books of Solomon Parts I–II English complete, Chinese deferred; Armenian Concerning King Solomon short text imported, Chinese deferred; Armenian Short History of Elias English complete, Chinese deferred",
   "sources": [
     {
       "book": "apocryphon-of-john",
@@ -30,9 +30,11 @@
         "II",
         "III",
         "IV",
-        "V"
+        "V",
+        "VI",
+        "VII"
       ],
-      "reviewed": "2026-12-26"
+      "reviewed": "2026-12-28"
     },
     {
       "book": "4-baruch",
@@ -221,6 +223,30 @@
           ],
           "editionNote": "亞美尼亞傳本《Concerning King Solomon》印刷頁 209–210 全文，3 個編輯閱讀段落。印刷頁 204–207 是版本與抄本介紹，沒有混入正文。與《所羅門書卷記》及《女王與所羅門問答》分別列出；不計作埃塞俄比亞正教會待補書卷。英文已齊，中文後補。AI 輔助逐頁對照掃描，尚待獨立學術審校。",
           "reviewed": "2026-12-27"
+        },
+        {
+          "editionId": "short-history-elias-armenian-issaverdens-1901",
+          "readerFile": "static/data/short-history-elias-armenian-issaverdens-1901.en.json",
+          "sourcePrintedPages": [
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240
+          ],
+          "editionNote": "亞美尼亞傳本 A Short History of the Prophet Elias 全文，印刷頁 225–240，共 1 個閱讀單元、69 個編輯段落。頁 225 是無印頁碼的開篇，正文到頁 240 結束；頁 241 起為另一篇 Jonah 文本，未混入。採歷史公版英譯，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。此作品不計作埃塞俄比亞正典待補書卷。",
+          "reviewed": "2026-12-27"
         }
       ]
     },
@@ -238,6 +264,32 @@
       "editionNote": "短篇附錄參考文本：僅收錄 James 1920 頁 62 引出的 A Prophecy of Jeremiah 全段；James 指出它在埃塞俄比亞傳統中通常附於《耶利米書》，並引 Dillmann 的 Chrestomathia Æthiopica 頁 viii。這是歷史英譯參考，不是《耶利米書》20 章或《巴錄四書》，也不是所有失傳耶利米文獻的完整重建。此引文英文已齊，中文後補；Geʽez 原文、抄本異文與現行正典編排仍待核對。AI 輔助對照掃描，尚待獨立學術審校。",
       "readerFile": "static/data/prophecy-of-jeremiah-to-pashur-james-1920.en.json",
       "reviewed": "2026-12-26"
+    },
+    {
+      "book": "1-meqabyan",
+      "file": "1-meqabyan-wikisource.txt",
+      "url": "https://en.wikisource.org/w/index.php?title=Translation:1_Meqabyan&action=raw",
+      "downloaded": "2026-12-28",
+      "bytes": 41694,
+      "sha256": "a810e5df88b8cf00180975c9b7f07b4c482226fd110f2fb9151624cf7dd9ea8f",
+      "observedChapters": 7,
+      "reviewStatus": "unverified candidate; deletion proposal present",
+      "rightsNote": "Wikisource 候選原始文字；貢獻者、原譯來源及適用授權待核對，不可把網站一般授權當作原譯授權證明。",
+      "editionNote": "僅含第 1–7 章，不是全書；下載時未記錄修訂 ID，保留此檔案雜湊。",
+      "readerImported": false
+    },
+    {
+      "book": "2-meqabyan",
+      "file": "2-meqabyan-wikisource-16044810.txt",
+      "url": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810&action=raw",
+      "downloaded": "2026-12-28",
+      "bytes": 74706,
+      "sha256": "c3d955aeaf33fba949f4b571732545f8e1f969dcf50dfbcff75dd5bd1fd14c7d",
+      "observedChapters": 21,
+      "reviewStatus": "unverified candidate; deletion proposal present",
+      "rightsNote": "Wikisource 候選原始文字；貢獻者、原譯來源及適用授權待核對，不可把網站一般授權當作原譯授權證明。",
+      "editionNote": "固定修訂 16044810，列有第 1–21 章；底本及完整性未核定。",
+      "readerImported": false
     }
   ],
   "evidenceFiles": [
@@ -249,5 +301,25 @@
       "file": "othergospels-about.html",
       "sha256": "137c8e47df33092a9cac1ffdbf09a8d9e8e61cf7b22080cea7650a95293d3254"
     }
-  ]
+  ],
+  "meqabyanReaderImport": {
+    "date": "2026-12-28",
+    "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json",
+    "books": [
+      "1-meqabyan",
+      "2-meqabyan",
+      "3-meqabyan"
+    ],
+    "chapters": [
+      36,
+      21,
+      10
+    ],
+    "entries": [
+      756,
+      421,
+      208
+    ],
+    "status": "All chapters of the selected English snapshots imported; English review and Chinese pending. 1 Meqabyan has 11 marked source gaps; 2 Meqabyan skips 16:9 and 21:9. Earlier download notes describe the acquisition state at that time."
+  }
 }
