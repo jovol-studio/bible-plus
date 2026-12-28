@@ -291,7 +291,7 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 續批補入第 III 節（印刷頁 16–34），新增 51 段中英對照，累計 4 個閱讀單元、91 段；首批 40 段及定位保持不變。新增英文依同一掃描核對；Ozias 的名稱與年齡、「imagination of the House of Israel」等措辭照底本保留。印刷頁 23 末尾「Remove from yourselves all evil」沒有句末標點，英文照錄；不自行補字。
 
-本書標示「部分收錄」。第 IV–XXII 節（頁 34–131）尚待匯入及翻譯；Platt 序言第 ix 頁說明其抄本末尾缺損，故完成此版也不等於完整收錄埃塞俄比亞《教誨書》。`import-manifest.json` 另外列出導言及 22 節的預期定位；`--require-complete` 目前會因其餘章節尚未匯入而失敗。
+本版現已匯入全部現存英文，第 IV–XXII 節（頁 34–131）的 OCR 校對及中文仍待補；Platt 序言第 ix 頁說明其抄本末尾缺損，故完成此版也不等於完整收錄埃塞俄比亞《教誨書》。`import-manifest.json` 另外列出導言及 22 節的預期定位；`--require-complete` 仍會因中文未齊而失敗。
 
 ### 約翰密傳：英文先行（2026-12-25）
 
@@ -309,7 +309,7 @@ Added concise Traditional Chinese `shortSection` labels for 689 sections across 
 
 續批補入第 IV 章（印刷頁 12–24），新增 28 段英文，累計 52 段。第 IV 章校對稿另存 `sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt`，有獨立雜湊；保留原版 † Joash †、† their †、† when †、† Achan † 校勘標記，不以 Platt 版替換。
 
-全版共 43 章，現已匯入七章；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
+全版共 43 章，現已匯入全部章節（VIII–XLIII 轉錄待校對）；與 Platt 1834 年殘本使用不同閱讀 ID，保留既有譯文與定位。Harden 第 I 章包括本書正文導言，不可按章號直接套用 Platt 版中文。中文依使用者指示後補。
 
 ## Sinodos《誡命書》Horner 1904 英文正文（2026-12-26）
 
@@ -406,4 +406,16 @@ Sinodos 的兩份新譯保留 Cory Brent / Aingel Chronicles 與 Beta maṣāḥ
 
 僅擷取文字正文、段號及章內未編號說明；HTML 標記去除、空白合併，措辭及疑讀不補寫。Qalementos 94 原號為 1–7 後重啟 1–3；後三項是抄寫跋語，以 8–10 供閱讀定位，原號存 `sourceNumber`，章首顯示說明。來源 44–94 的編輯警語以章首說明保留，不計經文條目或疑讀總數。
 
-`aingel-remaining/manifest.json` 記錄 206 個閱讀頁與四份來源／授權檔的 URL、大小、SHA-256。`scripts/import_remaining_ethiopic.py --check` 及 Harden 原匯入器的 `--check` 可重建核對。既有 Platt 1834 版及其中文不變，該參考版 IV–XXII 仍待補。
+`aingel-remaining/manifest.json` 記錄 206 個閱讀頁與四份來源／授權檔的 URL、大小、SHA-256。`scripts/import_remaining_ethiopic.py --check` 及 Harden 原匯入器的 `--check` 可重建核對。既有 Platt 1834 版前 91 段中英對照不變，IV–XXII 現已另由 Platt 原掃描匯入英文，OCR 校對及中文待補。
+
+### Platt IV–XXII 英文 OCR（2026-12-28）
+
+沿用 `ethiopicdidascal00platrich` 同一掃描（SHA-256 `8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf`），擷取印刷頁 34–131 英文區域，排除上半部 Geʽez OCR 及頁碼／印張記號。原始 IA 文字另存 `sources/pending-english/ethiopic-didascalia-platt-1834.txt`，與原匯入器的固定雜湊相同。英文區域快照、頁索引及來源雜湊見 `sources/pending-english/platt-1834/manifest.json`。
+
+已目視核對 19 個節標題及分界，修正標題 OCR；正文保持待校對，僅合併空白與排版斷字、保留 lexical hyphens（peace-makers、judgment-seat）。新增 113 個閱讀條目按頁及節界分段；跨頁斷字合併並記錄相關頁碼，不代表原書有這些節號。末頁最後一句省略點在 OCR 遺失，按掃描恢復，統一為 `…`，沒有補寫結尾。
+
+98 頁英文區域與原始 IA OCR 的字母序列完全相符（忽略空白、標點），這只證明擷取一致，不證明 OCR 準確。`python3 scripts/import_ethiopic_didascalia.py --check` 可驗證完整英文及原有 91 段中文；新增部分仍標「英文待審校；中文後補」。
+
+Platt 後續校對：XIII、XIV、XVII、XIX、XXI、XXII 六節的 12 個閱讀片段已逐段對照同一掃描，修正 18 處 OCR 字詞、大小寫及標點；記錄在 `sources/reviewed-english/platt-1834-short-sections.json`，含原文雜湊與校正全文。原始 OCR 快照不變。其餘新增 13 節仍待校對，所有中文後補；這是 AI 輔助掃描校對，仍待獨立學術審校。
+
+Platt 第二批續校：IX、XI、XV、XVI、XVIII 已核對，連同首批共 11 節、27 個閱讀片段，尚餘 IV–VIII、X、XII、XX 八節待校對。已恢復頁 120 原印六個星號缺文標記並移除頁 89 的印張記號 N；保留原印 dose、atisfy。另修正首批頁 116 Institution 的大小寫及頁 125 Amen 前標點。最新校對檔共 41 項有效修改，來源雜湊同步更新；原始 OCR、閱讀定位及中文正文不變。

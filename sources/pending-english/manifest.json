@@ -388,5 +388,30 @@
         "chinesePending": true
       }
     ]
+  },
+  "platt1834EnglishImport": {
+    "date": "2026-12-28",
+    "book": "ethiopic-didascalia",
+    "manifest": "sources/pending-english/platt-1834/manifest.json",
+    "readingUnits": 23,
+    "entries": 204,
+    "addedEntries": 113,
+    "englishReviewPendingSections": "IV–VIII、X、XII、XX",
+    "chinesePendingSections": "IV–XXII",
+    "sourceIncomplete": true,
+    "scanCheckedAdditionalSections": [
+      "IX",
+      "XI",
+      "XIII",
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII",
+      "XVIII",
+      "XIX",
+      "XXI",
+      "XXII"
+    ],
+    "reviewTranscript": "sources/reviewed-english/platt-1834-short-sections.json"
   }
 }

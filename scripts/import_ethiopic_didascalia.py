@@ -1,8 +1,7 @@
-"""Import the verified portions of Platt (1834), pp. 1–34.
+"""Import all extant Platt (1834), pp. 1–131, preserving reviewed I–III.
 
-Supply the Internet Archive ethiopicdidascal00platrich_djvu.txt file.
-This imports the work's introduction and Sections I–III, not the whole book.
-The remaining sections must be transcribed and checked against this same scan.
+Pinned IA OCR reconstructs the original 91 bilingual paragraphs. The extension
+adds IV–XXII from English page regions; its body OCR review and Chinese are pending.
 """
 import argparse
 import hashlib
@@ -95,7 +94,7 @@ def build(raw):
             'sourcePages': [[1,7],[8,12],[12,15],[16,34]][idx],
             'verses': [{'number':str(n),'text':p} for n,p in enumerate(paragraphs,1)],
         })
-    return {
+    data = {
         'id': SLUG,
         'title': {'en':'Ethiopic Didascalia','zh-Hant':'教誨書（埃塞俄比亞傳統）'},
         'language': 'en',
@@ -119,23 +118,28 @@ def build(raw):
         },
         'chapters': chapters,
     }
+    from extend_platt_1834 import extend
+    return extend(data)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source', type=Path, required=True)
+    parser.add_argument('--source', type=Path, default=ROOT/'sources/pending-english/ethiopic-didascalia-platt-1834.txt')
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     data = build(args.source.read_bytes())
     translations = json.loads((ROOT/'scripts'/f'{SLUG}.zh-Hant.json').read_text())
-    assert set(translations) == {c['id'] for c in data['chapters']}
+    assert set(translations) == {'introduction','1','2','3'}
     chinese = json.loads(json.dumps(data))
     chinese['language'] = 'zh-Hant'
+    chinese['chapters'] = [c for c in chinese['chapters'] if c['id'] in translations]
     chinese['source'].update({
         'credit': 'Bible+ 正體中文 AI 翻譯初稿，依 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯製作。',
         'translationNote': '逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。第 III 節的 Ozias 名稱、七歲與第八年的記載，以及「以色列家所想像之物」（imagination）均依底本保留，不按常見聖經譯文改寫。',
         'rightsNotice': '中文為 Bible+ 根據 1834 年公版英譯製作的 AI 翻譯初稿；不是現代出版中文譯本。本專案未為此譯稿另訂內容授權，程式碼 AGPL 授權不自動適用於經文。',
         'translationUpdated': '2026-12-25',
+        'editionNote': '中文仍僅有正文導言及 I–III 節，共 91 段待審校 AI 初稿，文字與定位未改動。英文現已匯入本版全部現存 I–XXII 節；IV–XXII 中文後補。原抄本末尾缺損，不補寫缺文。',
+        'translatedChapterIds': ['introduction','1','2','3'],
     })
     for idx,c in enumerate(chinese['chapters']):
         c['label'] = ['正文導言','第 I 節','第 II 節','第 III 節'][idx]
@@ -151,7 +155,7 @@ def main():
             assert json.loads(target.read_text()) == item, f'{target.name} differs from the verified import'
         else:
             target.write_text(json.dumps(item,ensure_ascii=False,indent=2)+'\n')
-    print(f'{SLUG}: introduction and Sections I–III; {sum(len(c["verses"]) for c in data["chapters"])} reading paragraphs; whole-book import incomplete.')
+    print(f'{SLUG}: introduction and Sections I–XXII; {sum(len(c["verses"]) for c in data["chapters"])} reading entries; IV–XXII OCR review and Chinese pending.')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,39 @@
+{
+  "retrieved": "2026-12-28",
+  "scanUrl": "https://archive.org/download/ethiopicdidascal00platrich/ethiopicdidascal00platrich.pdf",
+  "scanSha256": "8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf",
+  "ocrUrl": "https://archive.org/download/ethiopicdidascal00platrich/ethiopicdidascal00platrich_djvu.txt",
+  "ocrSha256": "8a03aefd556e34108aed2dadc676a30252bba0880b921d23df0f4fa59a6aaf13",
+  "englishRegionsFile": "sources/pending-english/platt-1834/english-pages-34-131.json",
+  "englishRegionsSha256": "821dc68c83bbab70f8d6d1b5e35807d792fbb3d772b104b620e083bdbd94f9bd",
+  "printedPages": [
+    34,
+    131
+  ],
+  "pdfPageIndices": [
+    59,
+    156
+  ],
+  "review": "English regions separated from Geʽez OCR; section headings and truncated ending visually checked. Full body OCR review remains pending. Original introduction and I–III unchanged.",
+  "rights": "Thomas Pell Platt, 1834 historical English translation; public domain. No modern translation used.",
+  "subsequentScanReview": {
+    "date": "2026-12-28",
+    "chapterIds": [
+      "9",
+      "11",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "21",
+      "22"
+    ],
+    "transcript": "sources/reviewed-english/platt-1834-short-sections.json",
+    "sha256": "b3dc5fa91be460b31532ab77a3605eafeb52de18a06149ba33031df8e32df5f8",
+    "corrections": 41,
+    "independentScholarlyReviewPending": true
+  }
+}

@@ -786,9 +786,12 @@ const books = [
     "english": "Ethiopic Didascalia",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "partial": true,
-    "availabilityNote": "部分收錄：1834 年版正文導言及第 I–III 節已有中英對照；第 IV–XXII 節尚待匯入及翻譯。中文為待審校 AI 初稿。 Partial text: introduction and Sections I–III only.",
-    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯，已收錄印刷頁 1–34；該版原抄本末尾缺損，並非完整傳本。"
+    "partial": false,
+    "availabilityNote": "已收錄 Platt 1834 年版全部現存英文：導言及 I–XXII，共 23 個閱讀單元、204 條目。新增部分已有 11 節對照掃描校對，其餘 8 節 OCR 待校對；英文仍待獨立審校，中文後補。原有 91 段中英對照保留；第 XVI 節及底本末尾缺文。",
+    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Platt 1834 年歷史英譯，已匯入印刷頁 1–131 的現存英文；第 XVI 節頁 120 的星號及末尾省略號均為原版缺文標記。新增部分已有 11 節掃描校對，另 8 節待校對；中文後補。",
+    "chinesePending": true,
+    "englishReviewPending": true,
+    "sourceIncomplete": true
   },
   {
     "id": "ethiopic-didascalia-harden-1920",

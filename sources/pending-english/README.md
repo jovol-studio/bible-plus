@@ -54,3 +54,13 @@
 `aingel-remaining/` 保存 Sinodos 38–49、Gessew 1–57、Qalementos 1–94、Didascalia 1–43 的文字 HTML（206 頁），另有來源目錄、轉載聲明及 Verses Across CC0 授權紀錄。未下載音樂、錄音、腳本或連結資產。逐檔 URL、SHA-256 及大小見同目錄 `manifest.json`。
 
 `python3 scripts/import_remaining_ethiopic.py --check` 核對四份新閱讀檔；`python3 scripts/import_ethiopic_didascalia_harden.py --check` 核對 Harden 全 43 章（前七章原校對稿保持不變）。HTML 第 94 章的重啟段號保留於 `sourceNumber`，末三段抄寫跋語另標 `sourcePart`。所有新譯／新增轉錄待審校，中文後補。
+
+## Platt 1834 年版英文續補
+
+`ethiopic-didascalia-platt-1834.txt` 保存與首批匯入相同 SHA-256 的 IA OCR。`platt-1834/english-pages-34-131.json` 保存同一 PDF 的 98 頁英文區域，節標題／分界與末尾截斷經掃描核對，正文仍待逐字校對。`platt-1834/manifest.json` 記錄來源及雜湊。
+
+閱讀器新增 IV–XXII 共 113 個按頁片段，全版 23 閱讀單元、204 條目；原有 91 段中英對照不變。`python3 scripts/import_ethiopic_didascalia.py --check` 可驗證。中文後補，底本缺尾保留。
+
+Platt 後續校對：XIII、XIV、XVII、XIX、XXI、XXII 六節的 12 個閱讀片段已逐段對照同一掃描，修正 18 處 OCR 字詞、大小寫及標點；記錄在 `sources/reviewed-english/platt-1834-short-sections.json`，含原文雜湊與校正全文。原始 OCR 快照不變。其餘新增 13 節仍待校對，所有中文後補；這是 AI 輔助掃描校對，仍待獨立學術審校。
+
+Platt 第二批續校：IX、XI、XV、XVI、XVIII 已核對，連同首批共 11 節、27 個閱讀片段，尚餘 IV–VIII、X、XII、XX 八節待校對。已恢復頁 120 原印六個星號缺文標記並移除頁 89 的印張記號 N；保留原印 dose、atisfy。另修正首批頁 116 Institution 的大小寫及頁 125 Amen 前標點。最新校對檔共 41 項有效修改，來源雜湊同步更新；原始 OCR、閱讀定位及中文正文不變。

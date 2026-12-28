@@ -787,7 +787,7 @@
     {
       "book": "ethiopic-didascalia",
       "name": "教誨書（埃塞俄比亞傳統）",
-      "english": "partially bundled",
+      "english": "all extant edition sections bundled; IV–XXII OCR review pending",
       "chinese": "partial AI translation draft",
       "catalogOnly": false,
       "canonScope": "廣義新約增收",
@@ -797,22 +797,55 @@
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
         "https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/"
       ],
-      "catalogUpdated": "2026-11-12",
-      "importComplete": false,
+      "catalogUpdated": "2026-12-28",
+      "importComplete": true,
       "englishUrl": "https://archive.org/details/ethiopicdidascal00platrich",
-      "englishNote": "部分收錄：已收錄 1834 年版正文導言及第 I–III 節（印刷頁 1–34），第 IV–XXII 節尚未匯入。本版原抄本末尾缺損，不能代表完整埃塞俄比亞《教誨書》。依 Internet Archive 同一掃描逐頁核對英文 OCR；不混用其他網站措辭不同的轉錄或掃描。原書引經與現代聖經譯文有差異，照底本保留。第 6 頁原印「hair o thy head」照錄，不默補字母。",
+      "englishNote": "已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文仍有 OCR 疑誤待逐頁校對。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。 本次續校：IX、XI、XIII–XIX、XXI–XXII 共 11 節（27 個閱讀片段）已對照掃描完成 AI 輔助校對，現保留 41 項修正；仍未經獨立學術審校。其餘新增 8 節（IV–VIII、X、XII、XX）待逐頁校對；全部新增節的中文後補。第 XVI 節頁 120 的六個星號是原版缺文標記，已補回，沒有補寫文字。",
       "chineseUrl": "https://archive.org/details/ethiopicdidascal00platrich",
-      "chineseNote": "正文導言及第 I–III 節已完成逐段正體中文 AI 初稿，共 4 個閱讀單元、91 段；未經獨立學術審校。第 IV–XXII 節尚待匯入及翻譯。",
+      "chineseNote": "正文導言及 I–III 原有 91 段中文 AI 初稿保持不變；IV–XXII 中文後補。",
       "translationUpdated": "2026-12-25",
       "sourcePages": [
         1,
-        34
+        131
       ],
       "sourceSha256": "8a03aefd556e34108aed2dadc676a30252bba0880b921d23df0f4fa59a6aaf13",
       "scanSha256": "8d7577a564a8ca96095f7cc3c6d6a085a64874e52615a50e0bddf8c0c1b72dbf",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
       "pendingEnglishSource": "sources/pending-english/manifest.json",
-      "pendingEnglishNote": "Harden 1920 年版已另設 ethiopic-didascalia-harden-1920，匯入第 I–VII 章英文；不覆寫本版。"
+      "pendingEnglishNote": "Harden 1920 年版已另設獨立閱讀項目並匯入 43 章；兩版不混接。",
+      "reviewPending": true,
+      "sourceIncomplete": true,
+      "englishRegionsManifest": "sources/pending-english/platt-1834/manifest.json",
+      "reviewedChapterIds": [
+        "introduction",
+        "1",
+        "2",
+        "3",
+        "9",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "21",
+        "22"
+      ],
+      "pendingReviewChapterIds": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "10",
+        "12",
+        "20"
+      ],
+      "additionalReviewedTranscript": "sources/reviewed-english/platt-1834-short-sections.json",
+      "additionalReviewedTranscriptSha256": "b3dc5fa91be460b31532ab77a3605eafeb52de18a06149ba33031df8e32df5f8",
+      "transcriptionReviewNote": "IX、XI、XIII–XIX、XXI–XXII 共 11 節（27 個閱讀片段）已對照掃描完成 AI 輔助校對，現保留 41 項修正；仍未經獨立學術審校。其餘新增 8 節（IV–VIII、X、XII、XX）待逐頁校對；全部新增節的中文後補。第 XVI 節頁 120 的六個星號是原版缺文標記，已補回，沒有補寫文字。"
     },
     {
       "book": "apocryphon-of-john",
