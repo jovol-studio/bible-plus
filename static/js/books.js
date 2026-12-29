@@ -636,6 +636,19 @@ const books = [
     "catalogNote": "部分東正教聖經列為附錄；收錄與地位因傳統及版本而異。"
   },
   {
+    "id": "1-enoch",
+    "chapterTitlesStandalone": true,
+    "name": "以諾一書",
+    "english": "1 Enoch",
+    "category": "埃塞俄比亞正教會增收書卷"
+  },
+  {
+    "id": "jubilees",
+    "name": "禧年書",
+    "english": "Book of Jubilees",
+    "category": "埃塞俄比亞正教會增收書卷"
+  },
+  {
     "id": "1-meqabyan",
     "name": "埃塞俄比亞馬加比一書",
     "english": "1 Meqabyan",
@@ -801,15 +814,219 @@ const books = [
     "available": true,
     "chinesePending": true,
     "partial": false,
-    "availabilityNote": "已收錄 43 章英文、870 段；I–IX 共 9 章、142 段已有掃描校對稿。其餘 X–XLIII 共 34 章、728 段待逐頁校對；全部英文仍待獨立審校，中文後補。",
-    "catalogNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX 章 37 段已按印刷頁 52–58 核對，清除混入的腳註殘字並修復漏字及標點。第 X–XLIII 章 728 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+    "availabilityNote": "已收錄 43 章英文、870 段；I–X 共 10 章、199 段已有掃描校對稿。其餘 XI–XLIII 共 33 章、671 段待逐頁校對；全部英文仍待獨立審校，中文後補。",
+    "catalogNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX 章 37 段已按印刷頁 52–58 核對，清除混入的腳註殘字並修復漏字及標點。第 X 章 57 段已按印刷頁 58–70 核對，補回五處漏文並修正 OCR；第 XI–XLIII 章 671 段仍待逐頁校對。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
     "englishReviewPending": true
+  },
+  {
+    "id": "life-of-adam-and-eve",
+    "chapterTitlesStandalone": true,
+    "name": "亞當和夏娃生平",
+    "english": "Life of Adam and Eve",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "2-enoch",
+    "name": "以諾二書",
+    "english": "2 Enoch",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "3-enoch",
+    "name": "以諾三書",
+    "english": "3 Enoch",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "testament-of-abraham",
+    "name": "亞伯拉罕遺訓",
+    "english": "Testament of Abraham",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "apocalypse-of-abraham",
+    "name": "亞伯拉罕啟示錄",
+    "english": "Apocalypse of Abraham",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "testaments-of-the-twelve-patriarchs",
+    "name": "十二族長遺訓",
+    "english": "Testaments of the Twelve Patriarchs",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "testament-of-moses",
+    "name": "摩西遺訓",
+    "english": "Testament of Moses",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "history-of-moses-armenian-issaverdens-1901",
+    "name": "摩西故事（亞美尼亞傳本，1901）",
+    "english": "History of Moses — Armenian recension (Issaverdens 1901)",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "本版英文全文已收錄，22 個編輯閱讀段落；中文後補。 Complete English edition; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞《The History of Moses》，印刷頁 165–175；獨立偽經故事參考文本，與《摩西遺訓》分開，不計作埃塞俄比亞待補正典書卷。"
+  },
+  {
+    "id": "king-solomon-armenian-issaverdens-1901",
+    "name": "所羅門王記（亞美尼亞傳本，1901）",
+    "english": "Concerning King Solomon — Armenian recension (Issaverdens 1901)",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "英文全文已收錄，3 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 209–210。與《所羅門書卷記》及《女王與所羅門問答》分開收錄；不是埃塞俄比亞待補書卷。"
+  },
+  {
+    "id": "questions-queen-solomon-armenian-1901",
+    "name": "女王與所羅門問答（亞美尼亞傳本，1901）",
+    "english": "Questions of the Queen and Answers of Solomon — Issaverdens 1901",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "可見英文已收錄，27 個編輯閱讀段落；底本有五處缺文，中文後補。 English text as printed; five source gaps; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞傳本問答篇。原版有五處省略，缺文保留為 […]；章段號為編輯導覽。此作品不計作埃塞俄比亞正典待補書卷。",
+    "sourceIncomplete": true
+  },
+  {
+    "id": "books-of-solomon-armenian-issaverdens-1901",
+    "name": "所羅門書卷記（亞美尼亞傳本，1901）",
+    "english": "Concerning the Books of Solomon — Armenian recension (Issaverdens 1901)",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "兩部分英文全文已收錄，14 個編輯閱讀段落；中文後補。 Complete English text in two parts; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞《Concerning the Books of Solomon》，原書 I、II 部分。與《所羅門詩篇》《所羅門智訓》不同，亦非埃塞俄比亞正典待補卷。"
+  },
+  {
+    "id": "psalms-of-solomon",
+    "name": "所羅門詩篇",
+    "english": "Psalms of Solomon",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "short-history-elias-armenian-issaverdens-1901",
+    "name": "先知以利亞小史（亞美尼亞傳本，1901）",
+    "english": "A Short History of the Prophet Elias — Armenian recension (Issaverdens 1901)",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "英文全文已收錄，69 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 225–240。原文不分章節；頁 241 起的約拿篇另列。此參考作品不計作埃塞俄比亞正典待補書卷。"
+  },
+  {
+    "id": "martyrdom-of-isaiah",
+    "name": "以賽亞殉道記",
+    "english": "Martyrdom of Isaiah",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "prophecy-of-jeremiah-to-pashur-james-1920",
+    "name": "耶利米對巴施戶珥的預言（James 1920）",
+    "english": "Prophecy of Jeremiah to Pashur — James 1920",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "partial": false,
+    "chinesePending": true,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "短篇引文英文已齊：1 個閱讀段落；中文後補。 Complete English quotation; Chinese pending.",
+    "catalogNote": "埃塞俄比亞耶利米相關附錄的歷史英譯參考，採 James 1920 頁 62；不是獨立正典書卷。Geʽez 原文、抄本異文與現行編排待核對。"
+  },
+  {
+    "id": "2-baruch",
+    "name": "巴錄二書",
+    "english": "2 Baruch",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "4-baruch-armenian-issaverdens-1901",
+    "name": "巴錄四書（亞美尼亞傳本，1901）",
+    "english": "4 Baruch — Armenian recension (Issaverdens 1901)",
+    "category": "舊約次經／偽經",
+    "available": true,
+    "chinesePending": true,
+    "partial": false,
+    "chapterTitlesStandalone": true,
+    "availabilityNote": "此亞美尼亞短傳本英文全文已收錄，56 個編輯段落；中文後補。 Complete English recension; Chinese pending.",
+    "catalogNote": "Issaverdens 1901 年版第一篇（MS 345），獨立參考版本；不是埃塞俄比亞傳本的替代文本，也不另計一部待補作品。"
   },
   {
     "id": "2-esdras",
     "name": "以斯拉續篇下卷",
     "english": "2 Esdras",
     "category": "舊約次經／偽經"
+  },
+  {
+    "id": "sibylline-oracles-3",
+    "name": "西卜神諭篇卷三",
+    "english": "Sibylline Oracles, Book 3",
+    "category": "舊約次經／偽經"
+  },
+  {
+    "id": "gospel-of-thomas",
+    "name": "多馬福音",
+    "english": "Gospel of Thomas",
+    "category": "新約次經／偽經"
+  },
+  {
+    "id": "gospel-of-philip",
+    "name": "腓力福音",
+    "english": "Gospel of Philip",
+    "category": "新約次經／偽經"
+  },
+  {
+    "id": "gospel-of-judas",
+    "name": "猶大福音",
+    "english": "Gospel of Judas",
+    "category": "新約次經／偽經"
+  },
+  {
+    "id": "gospel-of-peter",
+    "name": "彼得福音",
+    "english": "Gospel of Peter",
+    "category": "新約次經／偽經"
+  },
+  {
+    "id": "gospel-of-the-egyptians",
+    "name": "埃及人福音",
+    "english": "Gospel of the Egyptians",
+    "category": "新約次經／偽經",
+    "catalogNote": "收錄希臘文作品現存引文殘篇；不是同名科普特《大不可見靈聖書》。"
+  },
+  {
+    "id": "gospel-of-mary",
+    "name": "抹大拉的馬利亞福音",
+    "english": "Gospel of Mary",
+    "category": "新約次經／偽經"
+  },
+  {
+    "id": "gospel-of-barnabas",
+    "name": "巴拿巴福音",
+    "english": "Gospel of Barnabas",
+    "category": "新約次經／偽經"
+  },
+  {
+    "id": "apocryphon-of-john",
+    "name": "約翰密傳",
+    "english": "Apocryphon of John / Secret Book of John",
+    "category": "新約次經／偽經",
+    "available": true,
+    "chinesePending": true,
+    "catalogNote": "已收錄 Zinner／Mattison 公版英譯的 Codex II 欄（含來源共用 II & IV 段落），21 個編輯單元；中文後補。"
   },
   {
     "id": "1-clement",
@@ -866,229 +1083,12 @@ const books = [
     "category": "使徒教父文獻"
   },
   {
-    "id": "1-enoch",
-    "chapterTitlesStandalone": true,
-    "name": "以諾一書",
-    "english": "1 Enoch",
-    "category": "埃塞俄比亞正教會增收書卷"
-  },
-  {
-    "id": "2-enoch",
-    "name": "以諾二書",
-    "english": "2 Enoch",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "3-enoch",
-    "name": "以諾三書",
-    "english": "3 Enoch",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "jubilees",
-    "name": "禧年書",
-    "english": "Book of Jubilees",
-    "category": "埃塞俄比亞正教會增收書卷"
-  },
-  {
-    "id": "life-of-adam-and-eve",
-    "chapterTitlesStandalone": true,
-    "name": "亞當和夏娃生平",
-    "english": "Life of Adam and Eve",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "testament-of-abraham",
-    "name": "亞伯拉罕遺訓",
-    "english": "Testament of Abraham",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "apocalypse-of-abraham",
-    "name": "亞伯拉罕啟示錄",
-    "english": "Apocalypse of Abraham",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "testaments-of-the-twelve-patriarchs",
-    "name": "十二族長遺訓",
-    "english": "Testaments of the Twelve Patriarchs",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "testament-of-moses",
-    "name": "摩西遺訓",
-    "english": "Testament of Moses",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "4-baruch-armenian-issaverdens-1901",
-    "name": "巴錄四書（亞美尼亞傳本，1901）",
-    "english": "4 Baruch — Armenian recension (Issaverdens 1901)",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "chinesePending": true,
-    "partial": false,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "此亞美尼亞短傳本英文全文已收錄，56 個編輯段落；中文後補。 Complete English recension; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年版第一篇（MS 345），獨立參考版本；不是埃塞俄比亞傳本的替代文本，也不另計一部待補作品。"
-  },
-  {
-    "id": "prophecy-of-jeremiah-to-pashur-james-1920",
-    "name": "耶利米對巴施戶珥的預言（James 1920）",
-    "english": "Prophecy of Jeremiah to Pashur — James 1920",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "partial": false,
-    "chinesePending": true,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "短篇引文英文已齊：1 個閱讀段落；中文後補。 Complete English quotation; Chinese pending.",
-    "catalogNote": "埃塞俄比亞耶利米相關附錄的歷史英譯參考，採 James 1920 頁 62；不是獨立正典書卷。Geʽez 原文、抄本異文與現行編排待核對。"
-  },
-  {
-    "id": "history-of-moses-armenian-issaverdens-1901",
-    "name": "摩西故事（亞美尼亞傳本，1901）",
-    "english": "History of Moses — Armenian recension (Issaverdens 1901)",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "partial": false,
-    "chinesePending": true,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "本版英文全文已收錄，22 個編輯閱讀段落；中文後補。 Complete English edition; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞《The History of Moses》，印刷頁 165–175；獨立偽經故事參考文本，與《摩西遺訓》分開，不計作埃塞俄比亞待補正典書卷。"
-  },
-  {
-    "id": "martyrdom-of-isaiah",
-    "name": "以賽亞殉道記",
-    "english": "Martyrdom of Isaiah",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "2-baruch",
-    "name": "巴錄二書",
-    "english": "2 Baruch",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "king-solomon-armenian-issaverdens-1901",
-    "name": "所羅門王記（亞美尼亞傳本，1901）",
-    "english": "Concerning King Solomon — Armenian recension (Issaverdens 1901)",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "partial": false,
-    "chinesePending": true,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "英文全文已收錄，3 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 209–210。與《所羅門書卷記》及《女王與所羅門問答》分開收錄；不是埃塞俄比亞待補書卷。"
-  },
-  {
-    "id": "short-history-elias-armenian-issaverdens-1901",
-    "name": "先知以利亞小史（亞美尼亞傳本，1901）",
-    "english": "A Short History of the Prophet Elias — Armenian recension (Issaverdens 1901)",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "partial": false,
-    "chinesePending": true,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "英文全文已收錄，69 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 225–240。原文不分章節；頁 241 起的約拿篇另列。此參考作品不計作埃塞俄比亞正典待補書卷。"
-  },
-  {
-    "id": "questions-queen-solomon-armenian-1901",
-    "name": "女王與所羅門問答（亞美尼亞傳本，1901）",
-    "english": "Questions of the Queen and Answers of Solomon — Issaverdens 1901",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "partial": false,
-    "chinesePending": true,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "可見英文已收錄，27 個編輯閱讀段落；底本有五處缺文，中文後補。 English text as printed; five source gaps; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞傳本問答篇。原版有五處省略，缺文保留為 […]；章段號為編輯導覽。此作品不計作埃塞俄比亞正典待補書卷。",
-    "sourceIncomplete": true
-  },
-  {
-    "id": "books-of-solomon-armenian-issaverdens-1901",
-    "name": "所羅門書卷記（亞美尼亞傳本，1901）",
-    "english": "Concerning the Books of Solomon — Armenian recension (Issaverdens 1901)",
-    "category": "舊約次經／偽經",
-    "available": true,
-    "partial": false,
-    "chinesePending": true,
-    "chapterTitlesStandalone": true,
-    "availabilityNote": "兩部分英文全文已收錄，14 個編輯閱讀段落；中文後補。 Complete English text in two parts; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞《Concerning the Books of Solomon》，原書 I、II 部分。與《所羅門詩篇》《所羅門智訓》不同，亦非埃塞俄比亞正典待補卷。"
-  },
-  {
-    "id": "psalms-of-solomon",
-    "name": "所羅門詩篇",
-    "english": "Psalms of Solomon",
-    "category": "舊約次經／偽經"
-  },
-  {
-    "id": "sibylline-oracles-3",
-    "name": "西卜神諭篇卷三",
-    "english": "Sibylline Oracles, Book 3",
-    "category": "舊約次經／偽經"
-  },
-  {
     "id": "war-scroll",
     "referenceUrl": "https://www.qumran.org/js/qumran/hss/1qm",
     "catalogNote": "已收錄使用者提供的英文 HTML，按 1QM 第 1–19 欄及行號閱讀；保留缺文與來源拼寫，未另作中文翻譯。",
     "name": "戰卷",
     "english": "War Scroll",
     "category": "典外書卷"
-  },
-  {
-    "id": "apocryphon-of-john",
-    "name": "約翰密傳",
-    "english": "Apocryphon of John / Secret Book of John",
-    "category": "新約次經／偽經",
-    "available": true,
-    "chinesePending": true,
-    "catalogNote": "已收錄 Zinner／Mattison 公版英譯的 Codex II 欄（含來源共用 II & IV 段落），21 個編輯單元；中文後補。"
-  },
-  {
-    "id": "gospel-of-thomas",
-    "name": "多馬福音",
-    "english": "Gospel of Thomas",
-    "category": "新約次經／偽經"
-  },
-  {
-    "id": "gospel-of-philip",
-    "name": "腓力福音",
-    "english": "Gospel of Philip",
-    "category": "新約次經／偽經"
-  },
-  {
-    "id": "gospel-of-judas",
-    "name": "猶大福音",
-    "english": "Gospel of Judas",
-    "category": "新約次經／偽經"
-  },
-  {
-    "id": "gospel-of-peter",
-    "name": "彼得福音",
-    "english": "Gospel of Peter",
-    "category": "新約次經／偽經"
-  },
-  {
-    "id": "gospel-of-the-egyptians",
-    "name": "埃及人福音",
-    "english": "Gospel of the Egyptians",
-    "category": "新約次經／偽經",
-    "catalogNote": "收錄希臘文作品現存引文殘篇；不是同名科普特《大不可見靈聖書》。"
-  },
-  {
-    "id": "gospel-of-mary",
-    "name": "抹大拉的馬利亞福音",
-    "english": "Gospel of Mary",
-    "category": "新約次經／偽經"
-  },
-  {
-    "id": "gospel-of-barnabas",
-    "name": "巴拿巴福音",
-    "english": "Gospel of Barnabas",
-    "category": "新約次經／偽經"
   },
   {
     "id": "shuitu-xingji",

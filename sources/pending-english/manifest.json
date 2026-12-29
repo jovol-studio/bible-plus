@@ -435,10 +435,10 @@
       "6",
       "7",
       "8",
-      "9"
+      "9",
+      "10"
     ],
     "pendingReviewChapterIds": [
-      "10",
       "11",
       "12",
       "13",
@@ -475,12 +475,12 @@
     ],
     "reviewedSourcePages": [
       1,
-      58
+      70
     ],
     "additionalTranscript": {
       "path": "sources/reviewed-english/harden-1920-additional-sections.json",
-      "sha256": "6864709cda631003d80c5f703553a54af723dbb446406f69d2f72d9cd835788a"
+      "sha256": "368503f048c36c316102ce24ae1719152cf2f910c16deadaaf52897177393bd1"
     },
-    "note": "Chapters VIII–IX scan-checked; omitted text restored in VIII, footnote contamination removed in IX; all reading IDs retained. Independent review and Chinese pending."
+    "note": "Chapters VIII–X scan-checked; omitted text restored in VIII and X, footnote contamination removed. All reading IDs retained; independent review and Chinese pending."
   }
 }

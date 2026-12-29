@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-29",
-  "method": "AI-assisted visual comparison against Harden 1920 printed pp.47–58; not independent scholarly or Geʽez review. Footnote text and superscript reference numbers excluded, original comparison and critical marks retained.",
+  "method": "AI-assisted visual comparison against Harden 1920 printed pp.47–70; not independent scholarly or Geʽez review. Footnote text and superscript reference numbers excluded, original comparison and critical marks retained.",
   "scanUrl": "https://archive.org/download/cu31924096083336/cu31924096083336.pdf",
   "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
   "notes": [
@@ -8,7 +8,9 @@
     "Retained all 29 reading IDs; repaired the disordered sentence in entries 19–23 and joined page-break words without renumbering. Adjacent reading entries may remain sentence fragments.",
     "Preserved the printed (?) on p.49, † He † on p.49, and the wording it is right that for you also to honour on p.52. Restored [ii., 26.] through [ii., 30.] comparison markers.",
     "Chapter IX: removed footnote-only threaten, (p.53) and them, (p.55) from entries 14 and 22, redistributing the opening words of the following body entries without changing reading IDs.",
-    "Chapter IX: restored I in to-day I have begotten you (p.54), missing question marks and [ii., 31.]–[ii., 37.] reference marks. Retained creatures (?) (p.56) and original historical wording."
+    "Chapter IX: restored I in to-day I have begotten you (p.54), missing question marks and [ii., 31.]–[ii., 37.] reference marks. Retained creatures (?) (p.56) and original historical wording.",
+    "Chapter X: restored five omitted passages from printed pp.59–61, 63, 65 and 68 into existing entries 9, 13, 24, 32 and 48; retained all 57 reading IDs.",
+    "Chapter X: retained [slain] (p.61), berries (p.61), Christian Sabbath (p.66), the bracketed sentence about stealing (p.69), and printed comparison numbering which skips [ii., 48.] and [ii., 52.]. No missing comparison numbers or conjectured source text supplied."
   ],
   "chapters": [
     {
@@ -830,6 +832,714 @@
             }
           ],
           "text": "orphan, do justice to the oppressed and the needy, and save the desolate and destitute.” And moreover it is said, “Wherefore judge ye not amongst you in uprightness.”"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "sourcePages": [
+        58,
+        70
+      ],
+      "sectionBefore": "THAT THE BISHOP OUGHT TO EXAMINE AND TRY EVERY MATTER IN RIGHTEOUSNESS AND UPRIGHTNESS,",
+      "section": "THAT THE BISHOP OUGHT TO EXAMINE AND TRY EVERY MATTER IN RIGHTEOUSNESS AND UPRIGHTNESS",
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            58
+          ],
+          "beforeSha256": "563743ebd5ec847d528f5c5c86f0668d1d350aea3ed4460dae0f0051f7a4c318",
+          "corrections": [
+            {
+              "from": "Be ye then pure as the first fathers, good and wise! and prudent; and put away from you (every) evil habit and wicked custom. Choose rather for yourselves the way of life. The bishop ought to walk in this way, and do as it befitteth, and turn aside from evildoing, and do good works, and heal the sick who desire to repent, and cast forth such as refuse to turn.",
+              "to": "Be ye then pure as the first fathers, good and wise and prudent; and put away from you (every) evil habit and wicked custom. Choose rather for yourselves the way of life. The bishop ought to walk in this way, and do as it befitteth, and turn aside from evildoing, and do good works, and heal the sick who desire to repent, and cast forth such as refuse to turn."
+            }
+          ],
+          "text": "Be ye then pure as the first fathers, good and wise and prudent; and put away from you (every) evil habit and wicked custom. Choose rather for yourselves the way of life. The bishop ought to walk in this way, and do as it befitteth, and turn aside from evildoing, and do good works, and heal the sick who desire to repent, and cast forth such as refuse to turn."
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            58
+          ],
+          "beforeSha256": "5a293ec9de4b0570634fd2b012fc18ec1e21c15b7ac2d34d63afa5b180ab99b0",
+          "corrections": [],
+          "text": "For there are many who seek pretexts, and lay snares and accusations through envy, as did the two elders against Susanna in Babylon, and as did the Egyptian woman against Joseph. But do not thou, O man of God, as these do; but be good and merciful, and receive them that repent. And favour not the sinner, neither slay the just."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            58
+          ],
+          "beforeSha256": "e90179f1e2887061e817239e8a1547f53b002582a337061dde8b6b4ecb326058",
+          "corrections": [
+            {
+              "from": "But whoso receiveth. not the repentant, and bringeth not the sinner back is the father of anger, and in him is no peace. For in the place where anger is, there the Lord dwelleth not; but anger is the friend of Satan, who goeth to and fro amongst false brethren—and in him is no peace—and causeth trouble in the Church.",
+              "to": "But whoso receiveth not the repentant, and bringeth not the sinner back is the father of anger, and in him is no peace. For in the place where anger is, there the Lord dwelleth not; but anger is the friend of Satan, who goeth to and fro amongst false brethren—and in him is no peace—and causeth trouble in the Church."
+            }
+          ],
+          "text": "But whoso receiveth not the repentant, and bringeth not the sinner back is the father of anger, and in him is no peace. For in the place where anger is, there the Lord dwelleth not; but anger is the friend of Satan, who goeth to and fro amongst false brethren—and in him is no peace—and causeth trouble in the Church."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            58
+          ],
+          "beforeSha256": "8a0783937db1fe59dc634b5e9fb6ef1d495758f52dcf480542dd54b380adb7fd",
+          "corrections": [],
+          "text": "Understand, then, and follow not the way of fools who rejoice in evil, neither hearken to their voice, but beware of them, for there is no fear of God before their eyes, but rather revenge"
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            59
+          ],
+          "beforeSha256": "88fa3d38b36999241e62e46c1e88cc7374c83266e828bd85ea1e70a7f9bdc954",
+          "corrections": [],
+          "text": "and envy. For evil men accuse the good who are without sin, and raise against them an evil report, and bring them down into great trouble and affliction."
+        },
+        {
+          "number": "6",
+          "sourcePages": [
+            59
+          ],
+          "beforeSha256": "332b8b24f9b2d951d84a3db853a92a4318cd678321bcc38ad3fb76d5cda9d929",
+          "corrections": [
+            {
+              "from": "But thou, O bishop, understand, and examine those who come unto thee to tell their cause, and judge between them with wisdom, discerning how and what the matter is. And if a man be found to have transgressed, admonish him thyself alone,!! as _ the Lord hath commanded; take him with thee alone, and speak unto him, that he may turn to repentance.",
+              "to": "[ii., 38.] But thou, O bishop, understand, and examine those who come unto thee to tell their cause, and judge between them with wisdom, discerning how and what the matter is. And if a man be found to have transgressed, admonish him thyself alone, as the Lord hath commanded; take him with thee alone, and speak unto him, that he may turn to repentance."
+            }
+          ],
+          "text": "[ii., 38.] But thou, O bishop, understand, and examine those who come unto thee to tell their cause, and judge between them with wisdom, discerning how and what the matter is. And if a man be found to have transgressed, admonish him thyself alone, as the Lord hath commanded; take him with thee alone, and speak unto him, that he may turn to repentance."
+        },
+        {
+          "number": "7",
+          "sourcePages": [
+            59
+          ],
+          "beforeSha256": "2185766d959ecb7ed3d0f2fb445b936a72cb78ff068d0bad63762ff44261a5e3",
+          "corrections": [
+            {
+              "from": "And if he reject thee,! take with thee one or two, and tell him of his sloth and folly, and teach him in meekness and wisdom; and it (that is, wisdom) dwelleth in the heart of the good, and resteth in the mind of teachers.",
+              "to": "And if he reject thee, take with thee one or two, and tell him of his sloth and folly, and teach him in meekness and wisdom; and it (that is, wisdom) dwelleth in the heart of the good, and resteth in the mind of teachers."
+            }
+          ],
+          "text": "And if he reject thee, take with thee one or two, and tell him of his sloth and folly, and teach him in meekness and wisdom; and it (that is, wisdom) dwelleth in the heart of the good, and resteth in the mind of teachers."
+        },
+        {
+          "number": "8",
+          "sourcePages": [
+            59
+          ],
+          "beforeSha256": "c3505cb5103a85eddb57908d15ccd20d759b5d9b946fee68ca7ee2a89cb307dc",
+          "corrections": [
+            {
+              "from": "And if he hearken to the word of you three, he hath saved his soul and gained himself!; but if he refuse to hearken, tell it unto the Church, and if he refuse (to hear) the Church, he shall be unto thee as a heathen and a publican.",
+              "to": "And if he hearken to the word of you three, he hath saved his soul and gained himself; but if he refuse to hearken, tell it unto the Church, and if he refuse (to hear) the Church, he shall be unto thee as a heathen and a publican."
+            }
+          ],
+          "text": "And if he hearken to the word of you three, he hath saved his soul and gained himself; but if he refuse to hearken, tell it unto the Church, and if he refuse (to hear) the Church, he shall be unto thee as a heathen and a publican."
+        },
+        {
+          "number": "9",
+          "sourcePages": [
+            59,
+            60
+          ],
+          "beforeSha256": "1642b604f5ca1abbf7cfd9082f9fb06b6893bbffa138736471ba41f2e0f0e5fa",
+          "corrections": [
+            {
+              "from": "Receive him not, and permit him not to enter the Church, nor reckon him with the Christians.” But those that repent of their sins, and turn to our Lord Jesus Christ, the Son of God—let us receive their repentance.",
+              "to": "Receive him not, and permit him not to enter the Church, nor reckon him with the Christians. But those that repent of their sins, and turn to our Lord Jesus Christ, the Son of God—let us receive their repentance. [ii., 39.] Behold I, Matthew, one of the twelve, declare unto you the teaching of this new Didascalia, though before I was a publican. And when I repented and believed in the right faith, I became an apostle and a preacher of the holy gospel, for by faith a man is saved. And in like manner Zacchaeus also, though before he was a publican, (yet) when he turned and repented and prayed to the Lord, He received his repentance and despised him not. And behold as those soldiers and publicans, who entered into the Church, heard the word of repentance from John the Baptist, and that which he said after (their) baptism, “Do nothing beyond that which is commanded unto you”; (so) lay not ye burdens on the Gentiles who turn unto God, lest they rebel against the faith. And thus we give commandment: Those that turn ye shall bring into the Church that they may hear the word of the Scriptures, and bring forth fruits meet for repentance, lest they perish. But do not ye stand together with them in prayer, but let them be put forth after the reading of the Scriptures of the Law and the prophets and the Gospel. Then they shall be ready at all times to serve in the Church, that others, when they see, may fear and be admonished, and learn true godliness."
+            }
+          ],
+          "text": "Receive him not, and permit him not to enter the Church, nor reckon him with the Christians. But those that repent of their sins, and turn to our Lord Jesus Christ, the Son of God—let us receive their repentance. [ii., 39.] Behold I, Matthew, one of the twelve, declare unto you the teaching of this new Didascalia, though before I was a publican. And when I repented and believed in the right faith, I became an apostle and a preacher of the holy gospel, for by faith a man is saved. And in like manner Zacchaeus also, though before he was a publican, (yet) when he turned and repented and prayed to the Lord, He received his repentance and despised him not. And behold as those soldiers and publicans, who entered into the Church, heard the word of repentance from John the Baptist, and that which he said after (their) baptism, “Do nothing beyond that which is commanded unto you”; (so) lay not ye burdens on the Gentiles who turn unto God, lest they rebel against the faith. And thus we give commandment: Those that turn ye shall bring into the Church that they may hear the word of the Scriptures, and bring forth fruits meet for repentance, lest they perish. But do not ye stand together with them in prayer, but let them be put forth after the reading of the Scriptures of the Law and the prophets and the Gospel. Then they shall be ready at all times to serve in the Church, that others, when they see, may fear and be admonished, and learn true godliness."
+        },
+        {
+          "number": "10",
+          "sourcePages": [
+            60
+          ],
+          "beforeSha256": "594738ad08392fdf3f7e7cfb092a4494ed0b9631fecce7e1801b76c102eacf5c",
+          "corrections": [
+            {
+              "from": "i.,.] O bishop, help the sinners, and strengthen them by the word of the Lord, and despise them not, and refuse not to eat with them. For our Lord refused not to eat” with publicans and sinners and when the Pharisees said unto His disciples, ‘‘ Wherefore eateth your master with sinners and publicans he answered and said unto them, The sick have need of the physician, and not the whole.",
+              "to": "[ii., 40.] O bishop, help the sinners, and strengthen them by the word of the Lord, and despise them not, and refuse not to eat with them. For our Lord refused not to eat with publicans and sinners and when the Pharisees said unto His disciples, “Wherefore eateth your master with sinners and publicans? he answered and said unto them, The sick have need of the physician, and not the whole."
+            }
+          ],
+          "text": "[ii., 40.] O bishop, help the sinners, and strengthen them by the word of the Lord, and despise them not, and refuse not to eat with them. For our Lord refused not to eat with publicans and sinners and when the Pharisees said unto His disciples, “Wherefore eateth your master with sinners and publicans? he answered and said unto them, The sick have need of the physician, and not the whole."
+        },
+        {
+          "number": "11",
+          "sourcePages": [
+            60
+          ],
+          "beforeSha256": "9366eb113373d0c062e7a7b9e0511cf81ea573e0a14df8b6a94ec6ad3be71aef",
+          "corrections": [
+            {
+              "from": "I have not come to call the righteous, but sinners to repentance.’’ Wherefore it is right that thou visit them and comfort them, and eat with them in love, and be careful for their salvation, and help them, and say unto them, Be strong, clap your hands and dance (with) your feet.",
+              "to": "I have not come to call the righteous, but sinners to repentance.” Wherefore it is right that thou visit them and comfort them, and eat with them in love, and be careful for their salvation, and help them, and say unto them, Be strong, clap your hands and dance (with) your feet."
+            }
+          ],
+          "text": "I have not come to call the righteous, but sinners to repentance.” Wherefore it is right that thou visit them and comfort them, and eat with them in love, and be careful for their salvation, and help them, and say unto them, Be strong, clap your hands and dance (with) your feet."
+        },
+        {
+          "number": "12",
+          "sourcePages": [
+            60
+          ],
+          "beforeSha256": "acd1534407468bab6e4a343db75f6087aafdc4e3d1ce4218a3467ad0eeb766e3",
+          "corrections": [],
+          "text": "Ye ought then to console the sorrowful of heart, and bear patiently with the angry, lest they turn again unto folly, for the passionate man is ever a fool."
+        },
+        {
+          "number": "13",
+          "sourcePages": [
+            60,
+            61
+          ],
+          "beforeSha256": "bc7e8b7dff46cbecf8dffa4d64d9b28287134bf507b44226cc80fe5736a9561d",
+          "corrections": [
+            {
+              "from": "But if any man turn, and show forth the fruits of repentance, straightway receive him, as the prodigal son who scattered all his father’s substance,",
+              "to": "[ii., 41.] But if any man turn, and show forth the fruits of repentance, straightway receive him, as the prodigal son who scattered all his father’s substance, “living riotously. And he spent all that he had, and there came a great famine in that land, and he began to be in want. And he went and joined himself to one of the men of that country, and he sent him to his field to feed swine. And he would fain have filled himself with the berries that the swine did eat: and no man gave unto him. And he thought in his heart, and said, How many hired servants of my father’s (are there) who have bread enough and to spare, and I die here of hunger. I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and in thy sight; and am not worthy therefore to be called thy son: make me as (one) of thy servants. And he arose, and came to his father. And his father saw him from afar, and was moved with compassion for him, and ran, and fell on his neck, and kissed him. And his son said unto him, Father, I have sinned against heaven, and in thy sight, and am not worthy to be called thy son. And his father said to his servants, Bring quickly choice garments, and put (them) on him; (and) put a ring on his hand and shoes on his feet: and bring a fatted calf, and kill (it), and let us eat, and make merry: (for) this my son was dead and lived again; and was lost and is found.” Thus do, O bishop, when ye baptize the catechumens: receive them and lay thy hand upon them, for they have been purified by repentance. And after thou hast prayed over them, baptize them and bring them into the good flock. For when thou layest thy hand upon them the Holy Spirit descendeth upon them from our Lord Jesus Christ. And if one of the faithful brethren asketh thee, and saith to thee, Wherefore hast thou [slain]"
+            }
+          ],
+          "text": "[ii., 41.] But if any man turn, and show forth the fruits of repentance, straightway receive him, as the prodigal son who scattered all his father’s substance, “living riotously. And he spent all that he had, and there came a great famine in that land, and he began to be in want. And he went and joined himself to one of the men of that country, and he sent him to his field to feed swine. And he would fain have filled himself with the berries that the swine did eat: and no man gave unto him. And he thought in his heart, and said, How many hired servants of my father’s (are there) who have bread enough and to spare, and I die here of hunger. I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and in thy sight; and am not worthy therefore to be called thy son: make me as (one) of thy servants. And he arose, and came to his father. And his father saw him from afar, and was moved with compassion for him, and ran, and fell on his neck, and kissed him. And his son said unto him, Father, I have sinned against heaven, and in thy sight, and am not worthy to be called thy son. And his father said to his servants, Bring quickly choice garments, and put (them) on him; (and) put a ring on his hand and shoes on his feet: and bring a fatted calf, and kill (it), and let us eat, and make merry: (for) this my son was dead and lived again; and was lost and is found.” Thus do, O bishop, when ye baptize the catechumens: receive them and lay thy hand upon them, for they have been purified by repentance. And after thou hast prayed over them, baptize them and bring them into the good flock. For when thou layest thy hand upon them the Holy Spirit descendeth upon them from our Lord Jesus Christ. And if one of the faithful brethren asketh thee, and saith to thee, Wherefore hast thou [slain]"
+        },
+        {
+          "number": "14",
+          "sourcePages": [
+            62
+          ],
+          "beforeSha256": "cb000854957642a5ee1b448f645fc7a2ce51eadefa2aab22c6118a24a75c52c1",
+          "corrections": [],
+          "text": "the sinner? Oughtest thou not to rejoice with him, and to say to him, Because this thy brother was dead, and lived again; and was lost, and is found? For God is merciful, and forgiveth the sin of him that hath repented and done (that which is) good. Hear what David did when he sinned in the matter of the wife of Uriah."
+        },
+        {
+          "number": "15",
+          "sourcePages": [
+            62
+          ],
+          "beforeSha256": "ff543af1cf2d9a7c35d6a08728675ebdf2d8557af69e396eed4b1f68fc1f3b57",
+          "corrections": [
+            {
+              "from": "After his sin he repented, and said, ‘Turn thy face from my sin, and blot out all my transgression. Create for me a clean heart, O Lord, and renew a right spirit within me. And cast me not away from before thy face, and take not thy Holy Spirit from me.",
+              "to": "After his sin he repented, and said, “Turn thy face from my sin, and blot out all my transgression. Create for me a clean heart, O Lord, and renew a right spirit within me. And cast me not away from before thy face, and take not thy Holy Spirit from me."
+            }
+          ],
+          "text": "After his sin he repented, and said, “Turn thy face from my sin, and blot out all my transgression. Create for me a clean heart, O Lord, and renew a right spirit within me. And cast me not away from before thy face, and take not thy Holy Spirit from me."
+        },
+        {
+          "number": "16",
+          "sourcePages": [
+            62
+          ],
+          "beforeSha256": "ecdd618a468db35f216bb2de7a0e1a0122b790c9d18d3f185d95096979d0be53",
+          "corrections": [
+            {
+              "from": "Restore unto me joy and thy salvation and strengthen me with an excellent‘! spirit.’’, And thou also, O bishop, heal them as a wise physician, and as a faithful friend, who careth and seeketh for the salvation of his neighbour. In like manner do thou help and save, and heal from the wounds of sin those that turn unto God, that they may be saved from condemnation.",
+              "to": "Restore unto me joy and thy salvation and strengthen me with an excellent spirit.” And thou also, O bishop, heal them as a wise physician, and as a faithful friend, who careth and seeketh for the salvation of his neighbour. In like manner do thou help and save, and heal from the wounds of sin those that turn unto God, that they may be saved from condemnation."
+            }
+          ],
+          "text": "Restore unto me joy and thy salvation and strengthen me with an excellent spirit.” And thou also, O bishop, heal them as a wise physician, and as a faithful friend, who careth and seeketh for the salvation of his neighbour. In like manner do thou help and save, and heal from the wounds of sin those that turn unto God, that they may be saved from condemnation."
+        },
+        {
+          "number": "17",
+          "sourcePages": [
+            62
+          ],
+          "beforeSha256": "f7e6029d3646350d3bf3a561769820ed9976896469819fac0868bc95e4119ab8",
+          "corrections": [],
+          "text": "If their disease be great, give unto them the remedy which blotteth out uncleanness; and anoint them with the oil of life, which destroyeth the poison of the disease, that is, fasting and prayer; and bind up by prayer and supplication the defilement of the limbs of those that are broken."
+        },
+        {
+          "number": "18",
+          "sourcePages": [
+            62
+          ],
+          "beforeSha256": "fbf242104fd1dabb4d2a5c364b2dffb66a4b7e61d8c88aec91c520d9efbf31bf",
+          "corrections": [],
+          "text": "And if, when thou doest all this, thou art not able to heal them, be not against them as a saw which cutteth asunder, or as an axe which breaketh in pieces, but rather as a wise physician who cutteth with a lancet, and removeth the foulness of the disease that is hidden within: and then shall the whole limb become sound."
+        },
+        {
+          "number": "19",
+          "sourcePages": [
+            62
+          ],
+          "beforeSha256": "1dbe1c9f202576a8d7c345acee31102d6d67bfbfba7ee6fc319d85cd101ab3e0",
+          "corrections": [
+            {
+              "from": "But if thou seest a deceitful‘ man who refuseth to turn unto repentance, but liveth in folly and error, cut him off from the Church. For it is said, “Remove all evil from you.” “ It is right that thou admonish him, but it is right that thou reckon him not an‘ enemy, for he is a member of thine. And",
+              "to": "But if thou seest a deceitful man who refuseth to turn unto repentance, but liveth in folly and error, cut him off from the Church. For it is said, “Remove all evil from you.” It is right that thou admonish him, but it is right that thou reckon him not an enemy, for he is a member of thine. And"
+            }
+          ],
+          "text": "But if thou seest a deceitful man who refuseth to turn unto repentance, but liveth in folly and error, cut him off from the Church. For it is said, “Remove all evil from you.” It is right that thou admonish him, but it is right that thou reckon him not an enemy, for he is a member of thine. And"
+        },
+        {
+          "number": "20",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "07eb5c7afb9afc2604a6cc249ae9e595512c43f9d6545a9d66e5f7adff9dea31",
+          "corrections": [],
+          "text": "respect not persons in judgment, and favour neither the rich nor the poor."
+        },
+        {
+          "number": "21",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "8ffb8ec1b4e930675a0f739af14bee2b46314576009658581e27d62203b55fa5",
+          "corrections": [
+            {
+              "from": "And ye, O shepherds of the sheep and deacons, ought not to hearken to words of falsehood and accusation against an innocent man in whom is no sin, that ye should put him forth from the Church, seeking occasions to receive bribes, and to accept persons; for those that do thus are the friends of the devil.",
+              "to": "[ii., 42.] And ye, O shepherds of the sheep and deacons, ought not to hearken to words of falsehood and accusation against an innocent man in whom is no sin, that ye should put him forth from the Church, seeking occasions to receive bribes, and to accept persons; for those that do thus are the friends of the devil."
+            }
+          ],
+          "text": "[ii., 42.] And ye, O shepherds of the sheep and deacons, ought not to hearken to words of falsehood and accusation against an innocent man in whom is no sin, that ye should put him forth from the Church, seeking occasions to receive bribes, and to accept persons; for those that do thus are the friends of the devil."
+        },
+        {
+          "number": "22",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "feab771a9fab31581d84aa926e8c1389b890da632a503cfe66ca32201452fd84",
+          "corrections": [
+            {
+              "from": "Know, then, that ye shall be requited concerning this before the judgment-seat of the Lord, for it is written, saying, ‘Thou shalt not slay the righteous with the sinner, nor take a bribe to destroy life: for a bribe blindeth the ‘eyes of the wise, and perverteth the word of righteousness.’’ Honour not a_ transgressor because of a bribe, and change not righteousness for falsehood, but take heed to yourselves,” and do not any (such) thing.",
+              "to": "Know, then, that ye shall be requited concerning this before the judgment-seat of the Lord, for it is written, saying, “Thou shalt not slay the righteous with the sinner, nor take a bribe to destroy life: for a bribe blindeth the eyes of the wise, and perverteth the word of righteousness.” Honour not a transgressor because of a bribe, and change not righteousness for falsehood, but take heed to yourselves, and do not any (such) thing."
+            }
+          ],
+          "text": "Know, then, that ye shall be requited concerning this before the judgment-seat of the Lord, for it is written, saying, “Thou shalt not slay the righteous with the sinner, nor take a bribe to destroy life: for a bribe blindeth the eyes of the wise, and perverteth the word of righteousness.” Honour not a transgressor because of a bribe, and change not righteousness for falsehood, but take heed to yourselves, and do not any (such) thing."
+        },
+        {
+          "number": "23",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "28a42aa0aaa0c636a7f77e58c200afa914d4225884f63959ae46260d34c7a889",
+          "corrections": [
+            {
+              "from": "And judge not unrighteously, and be not partakers with evil-doers. For it is said by Isaiah the prophet, ‘“ Woe unto them that call good evil, and evil good; that call light darkness, and darkness light; that call sweet bitter, and bitter sweet. Woe unto them that are wise unto evil, and say, We are as the wise.’’ But if ye pervert judgment by iniquity, know that ye shall bring on yourselves grievous condemnation.",
+              "to": "And judge not unrighteously, and be not partakers with evil-doers. For it is said by Isaiah the prophet, “Woe unto them that call good evil, and evil good; that call light darkness, and darkness light; that call sweet bitter, and bitter sweet. Woe unto them that are wise unto evil, and say, We are as the wise.” But if ye pervert judgment by iniquity, know that ye shall bring on yourselves grievous condemnation."
+            }
+          ],
+          "text": "And judge not unrighteously, and be not partakers with evil-doers. For it is said by Isaiah the prophet, “Woe unto them that call good evil, and evil good; that call light darkness, and darkness light; that call sweet bitter, and bitter sweet. Woe unto them that are wise unto evil, and say, We are as the wise.” But if ye pervert judgment by iniquity, know that ye shall bring on yourselves grievous condemnation."
+        },
+        {
+          "number": "24",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "1f189243d29e88440e6f04f2869e68746368335e31225899689a607e6c67889b",
+          "corrections": [
+            {
+              "from": "For our Lord saith, “Even as ye have judged, ye shall be judged, and with the measure wherewith ye",
+              "to": "For our Lord saith, “Even as ye have judged, ye shall be judged, and with the measure wherewith ye have measured, men shall measure unto you.” But"
+            }
+          ],
+          "text": "For our Lord saith, “Even as ye have judged, ye shall be judged, and with the measure wherewith ye have measured, men shall measure unto you.” But"
+        },
+        {
+          "number": "25",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "5e830d882e72bff9e8780c1972124e4969d80772dfc72d34bc1641a984970754",
+          "corrections": [],
+          "text": "if ye have understanding, and enquire into matters of judgment, ye shall discern the evil, and the false, and the slanderers who would fain slay their neighbours by wrongdoing."
+        },
+        {
+          "number": "26",
+          "sourcePages": [
+            63
+          ],
+          "beforeSha256": "873fae5ee0492f13ace08e396061dbd4d3df0fabc25e36e84ea57acafb6b8d62",
+          "corrections": [
+            {
+              "from": "These are they that cause trouble, and observe words of vanity, and make snares for themselves by the words of their lips. Those that do thus put far away,” lest they destroy the Church of God. But if they turn and repent, and forsake their wickedness, and",
+              "to": "[ii., 43.] These are they that cause trouble, and observe words of vanity, and make snares for themselves by the words of their lips. Those that do thus put far away, lest they destroy the Church of God. But if they turn and repent, and forsake their wickedness, and"
+            }
+          ],
+          "text": "[ii., 43.] These are they that cause trouble, and observe words of vanity, and make snares for themselves by the words of their lips. Those that do thus put far away, lest they destroy the Church of God. But if they turn and repent, and forsake their wickedness, and"
+        },
+        {
+          "number": "27",
+          "sourcePages": [
+            64
+          ],
+          "beforeSha256": "3643d4e5530bf997dc966c6394491a379c878ab87344e2b12880ad0a13b482b2",
+          "corrections": [
+            {
+              "from": "’ do good, let them be received that they ma enter into the Church, for they have received the Body or Christ. If a man be born having in his members aught superfluous, will he not cut off that which is superfluous in his members, that it be not a shame unto him?",
+              "to": "do good, let them be received that they may enter into the Church, for they have received the Body of Christ. If a man be born having in his members aught superfluous, will he not cut off that which is superfluous in his members, that it be not a shame unto him?"
+            }
+          ],
+          "text": "do good, let them be received that they may enter into the Church, for they have received the Body of Christ. If a man be born having in his members aught superfluous, will he not cut off that which is superfluous in his members, that it be not a shame unto him?"
+        },
+        {
+          "number": "28",
+          "sourcePages": [
+            64
+          ],
+          "beforeSha256": "3fb029ce214fb043f7b755628e5fc32360fea7a4e0a4e87ddd38dd5a6e353eb3",
+          "corrections": [],
+          "text": "In like manner, ye shepherds of the sheep, drive out from the Church of God the ungodly and unbelieving; for it is a shame if there are with you those that believe not in the name of Jesus Christ. Cut them off entirely from the Church; ye are truly members of Christ and sons of the Church."
+        },
+        {
+          "number": "29",
+          "sourcePages": [
+            64
+          ],
+          "beforeSha256": "d370a34d6896c4594283464159d77d027373d90eb7904f8231d4a0ca5c5cb03d",
+          "corrections": [],
+          "text": "And if there be found in your midst a superfluous member, who hath thoughts of evil, and goeth to and fro among you with murder, and slander, and blasphemy—he that doeth thus hath accomplished all the devices of Satan, and hath blasphemed against the Church. Let those that do thus be put forth from the Church, and be requited according to their works, and entirely cut off from the people of the Lord."
+        },
+        {
+          "number": "30",
+          "sourcePages": [
+            64
+          ],
+          "beforeSha256": "40f8ddc1e98a99d5f78e4e3b534a9d958a97d5fd5172c46d5bcecd529de2a0c9",
+          "corrections": [],
+          "text": "Behold then the Church of the Lord is beautified, for the evil member hath gone forth from her, that dwelt within her, troubling her. These are destroyers, haters of good, and lovers of wealth and vain praise, who are wise unto evil, and scatter the sheep of the flock of Jesus Christ."
+        },
+        {
+          "number": "31",
+          "sourcePages": [
+            64
+          ],
+          "beforeSha256": "6e2a591e84d3e35194f73e6037cb8bbd71d7423092b03f4374676697aa3a9252",
+          "corrections": [
+            {
+              "from": "Bishops and people ought to judge in righteousness; for our Lord saith, “If ye walk in a crooked way, I also will walk with you in a crooked way.’’ And moreover somewhere it is said, ‘“ With a righteous man thou shalt be righteous; and with a pure man thou shalt be pure; and with the elect thou shalt be elect; and with the crooked thou shalt be crooked.” Walk, then, in the way of purity, that thou mayest find honour and favour with the Lord.",
+              "to": "[ii., 44.] Bishops and people ought to judge in righteousness; for our Lord saith, “If ye walk in a crooked way, I also will walk with you in a crooked way.” And moreover somewhere it is said, “With a righteous man thou shalt be righteous; and with a pure man thou shalt be pure; and with the elect thou shalt be elect; and with the crooked thou shalt be crooked.” Walk, then, in the way of purity, that thou mayest find honour and favour with the Lord."
+            }
+          ],
+          "text": "[ii., 44.] Bishops and people ought to judge in righteousness; for our Lord saith, “If ye walk in a crooked way, I also will walk with you in a crooked way.” And moreover somewhere it is said, “With a righteous man thou shalt be righteous; and with a pure man thou shalt be pure; and with the elect thou shalt be elect; and with the crooked thou shalt be crooked.” Walk, then, in the way of purity, that thou mayest find honour and favour with the Lord."
+        },
+        {
+          "number": "32",
+          "sourcePages": [
+            64,
+            65
+          ],
+          "beforeSha256": "afa7f61bf4901a20e78a704b7ca996c7beba3aea64071fb6e284e36835503ecf",
+          "corrections": [
+            {
+              "from": "Be of one heart and love one another: and let there be peace among you.",
+              "to": "Be of one heart and love one another: and let there be peace among you. And ye, O bishops, feed the people with firmness, with one heart and in uprightness and fellowship, that ye may glorify God in one faith. Be, then, one body and one spirit and one faith, even as the Lord hath granted unto you, in uprightness. Let the deacon tell the bishop of all that is done, even as Christ did nothing without the Father; for there is one will of the Father and the Son and the Holy Spirit. And when the deacon hath received ordination from the bishop, let him be an ear, and an eye, and a mouth to the bishop, and tell (him) the cares of the people as befitteth: even as Jethro told Moses the prophet and he received his word."
+            }
+          ],
+          "text": "Be of one heart and love one another: and let there be peace among you. And ye, O bishops, feed the people with firmness, with one heart and in uprightness and fellowship, that ye may glorify God in one faith. Be, then, one body and one spirit and one faith, even as the Lord hath granted unto you, in uprightness. Let the deacon tell the bishop of all that is done, even as Christ did nothing without the Father; for there is one will of the Father and the Son and the Holy Spirit. And when the deacon hath received ordination from the bishop, let him be an ear, and an eye, and a mouth to the bishop, and tell (him) the cares of the people as befitteth: even as Jethro told Moses the prophet and he received his word."
+        },
+        {
+          "number": "33",
+          "sourcePages": [
+            65
+          ],
+          "beforeSha256": "eca5230ccce4266a1dfd2c5b3cbcfd9c315555bdf30e4ca39c41f079fac37e62",
+          "corrections": [
+            {
+              "from": "This honour befitteth a Christian people. Let not the layman judge, nor the elders, but rather such as are set in authority in the Church. For Satan bringeth snares on the servants of God from the ungodly, and teacheth them reproaches and blasphemies. Is there not one among us of understanding that is able to judge between us in uprightness?",
+              "to": "[ii., 45.] This honour befitteth a Christian people. Let not the layman judge, nor the elders, but rather such as are set in authority in the Church. For Satan bringeth snares on the servants of God from the ungodly, and teacheth them reproaches and blasphemies. Is there not one among us of understanding that is able to judge between us in uprightness?"
+            }
+          ],
+          "text": "[ii., 45.] This honour befitteth a Christian people. Let not the layman judge, nor the elders, but rather such as are set in authority in the Church. For Satan bringeth snares on the servants of God from the ungodly, and teacheth them reproaches and blasphemies. Is there not one among us of understanding that is able to judge between us in uprightness?"
+        },
+        {
+          "number": "34",
+          "sourcePages": [
+            65
+          ],
+          "beforeSha256": "152e56113d06c5f28e756c564f962e922c8cee471fe6765ad47e0aaecf7797b2",
+          "corrections": [
+            {
+              "from": "Suffer not, then, the heathen to know the mystery of your hidden things, and accept not against yourselves the testimony of those that believe not, but keep that which has been given unto you.",
+              "to": "[ii., 46.] Suffer not, then, the heathen to know the mystery of your hidden things, and accept not against yourselves the testimony of those that believe not, but keep that which has been given unto you."
+            }
+          ],
+          "text": "[ii., 46.] Suffer not, then, the heathen to know the mystery of your hidden things, and accept not against yourselves the testimony of those that believe not, but keep that which has been given unto you."
+        },
+        {
+          "number": "35",
+          "sourcePages": [
+            65
+          ],
+          "beforeSha256": "38dd22cc3b461b334c6d681998ab66cbffa9f6de7462b77cb0adca6eef39397d",
+          "corrections": [
+            {
+              "from": "For it is said, “Give that which is the King’s unto the King, and that which is God’s unto God.” ” But if thou hast a debt to pay, delay not to give, saying, To my brother a believer I will pay, but to him that believeth not, I will not pay; but do as our Lord when He paid tribute.",
+              "to": "For it is said, “Give that which is the King’s unto the King, and that which is God’s unto God.” But if thou hast a debt to pay, delay not to give, saying, To my brother a believer I will pay, but to him that believeth not, I will not pay; but do as our Lord when He paid tribute."
+            }
+          ],
+          "text": "For it is said, “Give that which is the King’s unto the King, and that which is God’s unto God.” But if thou hast a debt to pay, delay not to give, saying, To my brother a believer I will pay, but to him that believeth not, I will not pay; but do as our Lord when He paid tribute."
+        },
+        {
+          "number": "36",
+          "sourcePages": [
+            65
+          ],
+          "beforeSha256": "18c74a5cc7b0abcc66ad6d1b6cc4b703afc859bbf1eab75225aee91bffa8f2ce",
+          "corrections": [],
+          "text": "And ye, O servants of God, keep the commandments of Christ; and if ye see among the brethren a quarrel or dispute, it is right for you to give word concerning them to those that are set in authority. If they are men of"
+        },
+        {
+          "number": "37",
+          "sourcePages": [
+            66
+          ],
+          "beforeSha256": "886986b5cad96a09f7e71de2670c887119edf110be14ec99e65964cb94a1d3b6",
+          "corrections": [],
+          "text": "evil habits, and causers of trouble, and haters of good, and such as walk not in the right way—them that are such admonish and put to shame; but when they repent, receive them. And if ye act thus, ye have made peace between brethren and saved them from sin."
+        },
+        {
+          "number": "38",
+          "sourcePages": [
+            66
+          ],
+          "beforeSha256": "cc155ecfce4d88c1052a2cbba63674686399cec36d8182b1761d67ba5ba24b84",
+          "corrections": [],
+          "text": "Ye ought to forgive and pardon the trespasses of your neighbours, even as the Lord commanded Peter, when he said unto Him, If my neighbour sin against me, how often shall I forgive him? Seven times? And Jesus said unto him, I say not unto thee, seven times, but, seventy times seven."
+        },
+        {
+          "number": "39",
+          "sourcePages": [
+            66
+          ],
+          "beforeSha256": "6e35bb4cf245e5a3492c60e1ec4c1a84e3e42b925c405faf701fa7af0dfb8a00",
+          "corrections": [
+            {
+              "from": "Thus, then, the Lord willeth that His disciples should do, and that they should never let revenge dwell in their hearts, nor envy,” nor anger, nor evil desire, but that they should make peace between brethren that they may live in unity. For our Lord saith, “Blessed are the peacemakers, for they shall be called the sons of God.’’",
+              "to": "Thus, then, the Lord willeth that His disciples should do, and that they should never let revenge dwell in their hearts, nor envy, nor anger, nor evil desire, but that they should make peace between brethren that they may live in unity. For our Lord saith, “Blessed are the peacemakers, for they shall be called the sons of God.”"
+            }
+          ],
+          "text": "Thus, then, the Lord willeth that His disciples should do, and that they should never let revenge dwell in their hearts, nor envy, nor anger, nor evil desire, but that they should make peace between brethren that they may live in unity. For our Lord saith, “Blessed are the peacemakers, for they shall be called the sons of God.”"
+        },
+        {
+          "number": "40",
+          "sourcePages": [
+            66
+          ],
+          "beforeSha256": "d60fc67f264b6c1901fe4c58ce7de296d3718b32d650316ea0ef404874a24a9b",
+          "corrections": [
+            {
+              "from": "Ye ought not then on the Christian Sabbath” to cause contention, but rather (to make) peace. Let judgment be given on other days. And it is right, O bishops, that presbyters and deacons should sit with you in judgment. And judge not with partiality or accepting of persons, but judge in righteousness and uprightness as servants of God.",
+              "to": "[ii., 47.] Ye ought not then on the Christian Sabbath to cause contention, but rather (to make) peace. Let judgment be given on other days. And it is right, O bishops, that presbyters and deacons should sit with you in judgment. And judge not with partiality or accepting of persons, but judge in righteousness and uprightness as servants of God."
+            }
+          ],
+          "text": "[ii., 47.] Ye ought not then on the Christian Sabbath to cause contention, but rather (to make) peace. Let judgment be given on other days. And it is right, O bishops, that presbyters and deacons should sit with you in judgment. And judge not with partiality or accepting of persons, but judge in righteousness and uprightness as servants of God."
+        },
+        {
+          "number": "41",
+          "sourcePages": [
+            66
+          ],
+          "beforeSha256": "1b5079c02c4af0d697fc35070a1a5d9020b29f744088512644ad3dc6d6b78a54",
+          "corrections": [
+            {
+              "from": "And if there be anyone that hath a suit with his fellow, let them come both of them together, and stand in the court, even as it is written in the law. Judge ye” then in righteousness and in uprightness. Take heed and quickly set them at one, and make peace between them, before the judgment of death come forth from the bishop on him that hath sinned.",
+              "to": "And if there be anyone that hath a suit with his fellow, let them come both of them together, and stand in the court, even as it is written in the law. Judge ye then in righteousness and in uprightness. Take heed and quickly set them at one, and make peace between them, before the judgment of death come forth from the bishop on him that hath sinned."
+            }
+          ],
+          "text": "And if there be anyone that hath a suit with his fellow, let them come both of them together, and stand in the court, even as it is written in the law. Judge ye then in righteousness and in uprightness. Take heed and quickly set them at one, and make peace between them, before the judgment of death come forth from the bishop on him that hath sinned."
+        },
+        {
+          "number": "42",
+          "sourcePages": [
+            66
+          ],
+          "beforeSha256": "761a85dccf75577067a9ba9deec1bacdcc0d5c42ba77544a4592dec43949ed8d",
+          "corrections": [],
+          "text": "For with you in the court of judgment is Christ the Son of God. And if any man say, Such a one hath blasphemed against the name of God, and walketh not in the way of righteousness, let not (your) judgment be given hastily, before his fellow appear."
+        },
+        {
+          "number": "43",
+          "sourcePages": [
+            67
+          ],
+          "beforeSha256": "fcc13c3c58dd46720d11f5f2794678de9f27ba1efef93db7e4e6f56483658b56",
+          "corrections": [
+            {
+              "from": "And when they have come both of them judge between them. Il or the judgment which proceedeth from you leadeth unto life, and on the other hand it goeth down unto eternal condemnation.",
+              "to": "[ii., 49.] And when they have come both of them judge between them. For the judgment which proceedeth from you leadeth unto life, and on the other hand it goeth down unto eternal condemnation."
+            }
+          ],
+          "text": "[ii., 49.] And when they have come both of them judge between them. For the judgment which proceedeth from you leadeth unto life, and on the other hand it goeth down unto eternal condemnation."
+        },
+        {
+          "number": "44",
+          "sourcePages": [
+            67
+          ],
+          "beforeSha256": "fcfd311c490b5db96eb0d06982ee9105795af2491383aa88ca26a239179f1699",
+          "corrections": [
+            {
+              "from": "Tor our Lord saith, ‘Follow righteousness and uprightness.’’ But he whose sin is manifestly known, and hath been justly brought up to judgment, shall be far from life eternal, and shall not see the glory of God, but shall be put to shame before the saints.",
+              "to": "For our Lord saith, “Follow righteousness and uprightness.” But he whose sin is manifestly known, and hath been justly brought up to judgment, shall be far from life eternal, and shall not see the glory of God, but shall be put to shame before the saints."
+            }
+          ],
+          "text": "For our Lord saith, “Follow righteousness and uprightness.” But he whose sin is manifestly known, and hath been justly brought up to judgment, shall be far from life eternal, and shall not see the glory of God, but shall be put to shame before the saints."
+        },
+        {
+          "number": "45",
+          "sourcePages": [
+            67
+          ],
+          "beforeSha256": "e9aa6e3df27cf8fad20dd4e7f3e028d327890c8c76470a9693377620ad69a20d",
+          "corrections": [],
+          "text": "But if ye judge wrongfully, ye shall find condemnation and shall be requited according to your works, even as God requited the two elders who spake falsely against Susanna. Beware then of speaking falsely, for he that speaketh falsely shall find great condemnation."
+        },
+        {
+          "number": "46",
+          "sourcePages": [
+            67
+          ],
+          "beforeSha256": "43daeda9af5ad320a5d214c16d9e03fbccbdfb634e0107a80baa0fbf7e2d34ee",
+          "corrections": [],
+          "text": "Be not as the men who were transgressors of the law, who spake falsely against Naboth in Samaria; and as the council of the Jews who spake falsely against Stephen the first martyr. They that bear witness must needs be faithful and meek men, in whom is no anger, pure and good and faithful, worshippers of God, in whom is no evil."
+        },
+        {
+          "number": "47",
+          "sourcePages": [
+            67
+          ],
+          "beforeSha256": "7279f47a17b00b4e592a2f9e04befe774b56e737fb228dbfa429029e3fdb39be",
+          "corrections": [],
+          "text": "Such men are worthy to bear witness, (being) pure, in whom is no blemish, and their testimony is sure. But receive not the testimony of those that live not thus."
+        },
+        {
+          "number": "48",
+          "sourcePages": [
+            67,
+            68
+          ],
+          "beforeSha256": "d79565a856d464641bf7e2376e3f8ed529b38a9c89d1de4ffc69b7de042ae346",
+          "corrections": [
+            {
+              "from": "And though the testimony of many false witnesses agree with one consent, hear not their words, for it is said, ‘‘Let me have no fellowship with their assembly of blood.” And moreover it is commanded in the law, ‘‘And hearken not unto a false accusation, nor sit with him that is unjust, lest thou become an unjust witness; nor join thyself with a multitude to do iniquity.’’",
+              "to": "And though the testimony of many false witnesses agree with one consent, hear not their words, for it is said, “Let me have no fellowship with their assembly of blood.” And moreover it is commanded in the law, “And hearken not unto a false accusation, nor sit with him that is unjust, lest thou become an unjust witness; nor join thyself with a multitude to do iniquity.” [ii., 50.] And if there be one who cometh before you in judgment, examine his life and (see) what his character and habits are; and (if) ye find witnesses concerning him that there is no evil in him, but that he followeth after righteousness, (being) a lover of God, and a receiver of strangers, and a lover of the poor, and a lover of the brethren; who loveth not gain, no extortioner, no drunkard, no sluggard; who putteth not forth his hand for oppression—him whose deeds are such judge in righteousness. But him that speaketh falsely against his neighbour admonish, for he is his brother’s murderer; that others, when they see, may fear, and not follow his way. And if there be one whose sin becometh manifest in judgment, admonish him and put him to shame. [ii., 51.] As we have said before, if there be one who maketh an accusation, give not judgment for the one until both of them are present together in court. But if ye give judgment for the one wrongfully, before his fellow standeth in the court of judgment, then are ye become speakers of lies, as the priests who spake falsely against Susanna in Babylon, and brought her down to the court unto a judgment of death. Howbeit Daniel the prophet saved Susanna, and brought down to the condemnation of death them that had spoken falsely against her."
+            }
+          ],
+          "text": "And though the testimony of many false witnesses agree with one consent, hear not their words, for it is said, “Let me have no fellowship with their assembly of blood.” And moreover it is commanded in the law, “And hearken not unto a false accusation, nor sit with him that is unjust, lest thou become an unjust witness; nor join thyself with a multitude to do iniquity.” [ii., 50.] And if there be one who cometh before you in judgment, examine his life and (see) what his character and habits are; and (if) ye find witnesses concerning him that there is no evil in him, but that he followeth after righteousness, (being) a lover of God, and a receiver of strangers, and a lover of the poor, and a lover of the brethren; who loveth not gain, no extortioner, no drunkard, no sluggard; who putteth not forth his hand for oppression—him whose deeds are such judge in righteousness. But him that speaketh falsely against his neighbour admonish, for he is his brother’s murderer; that others, when they see, may fear, and not follow his way. And if there be one whose sin becometh manifest in judgment, admonish him and put him to shame. [ii., 51.] As we have said before, if there be one who maketh an accusation, give not judgment for the one until both of them are present together in court. But if ye give judgment for the one wrongfully, before his fellow standeth in the court of judgment, then are ye become speakers of lies, as the priests who spake falsely against Susanna in Babylon, and brought her down to the court unto a judgment of death. Howbeit Daniel the prophet saved Susanna, and brought down to the condemnation of death them that had spoken falsely against her."
+        },
+        {
+          "number": "49",
+          "sourcePages": [
+            68
+          ],
+          "beforeSha256": "88c9c218ffb316f7c0e4f80be62c6604f253bd1dd754dbbef1c472e0a3432375",
+          "corrections": [
+            {
+              "from": "And ye also in like manner, if ye judge not in righteousness and uprightness, shall find condemnation, and the scourge of God shall come upon you. But if ye judge in righteousness and in uprightness, ye shall find a good reward and life eternal.",
+              "to": "[ii., 53.] And ye also in like manner, if ye judge not in righteousness and uprightness, shall find condemnation, and the scourge of God shall come upon you. But if ye judge in righteousness and in uprightness, ye shall find a good reward and life eternal."
+            }
+          ],
+          "text": "[ii., 53.] And ye also in like manner, if ye judge not in righteousness and uprightness, shall find condemnation, and the scourge of God shall come upon you. But if ye judge in righteousness and in uprightness, ye shall find a good reward and life eternal."
+        },
+        {
+          "number": "50",
+          "sourcePages": [
+            68
+          ],
+          "beforeSha256": "092ba133d321d76ffde2cf02142dccccd70760f7637988469105fe05431707a8",
+          "corrections": [],
+          "text": "Take heed, then, beloved brethren, and do good at all times, that ye may find honour before God with the holy fathers, Abraham, Isaac and Jacob in the Kingdom of heaven in life eternal; for that is right before God."
+        },
+        {
+          "number": "51",
+          "sourcePages": [
+            69
+          ],
+          "beforeSha256": "fdc5c0835e5024fc37363184309ba4358d2bb415ee4a6e33dfa91308f31236a1",
+          "corrections": [
+            {
+              "from": "Judge, then,\"” in righteousness and peace without anger, for he that provoketh his neighbour to anger without a cause, his portion shall be in Gehenna.",
+              "to": "Judge, then, in righteousness and peace without anger, for he that provoketh his neighbour to anger without a cause, his portion shall be in Gehenna."
+            }
+          ],
+          "text": "Judge, then, in righteousness and peace without anger, for he that provoketh his neighbour to anger without a cause, his portion shall be in Gehenna."
+        },
+        {
+          "number": "52",
+          "sourcePages": [
+            69
+          ],
+          "beforeSha256": "7202f02e374e81589c2abd5bc9badb8d58a505b2167b8fb96e75582761b3ac6d",
+          "corrections": [
+            {
+              "from": "For it is said, “Before the sun set, cool your anger, and give not place to Satan. [For let him that stole, steal no more.] ’ And again David saith, ‘Be ye angry and sin not.” Love one another, and remove evil from your hearts, and be at peace amongst yourselves. Hear, then, what our Master and our Lord and our Saviour Jesus Christ saith in the",
+              "to": "For it is said, “Before the sun set, cool your anger, and give not place to Satan. [For let him that stole, steal no more.]” And again David saith, “Be ye angry and sin not.” Love one another, and remove evil from your hearts, and be at peace amongst yourselves. Hear, then, what our Master and our Lord and our Saviour Jesus Christ saith in the"
+            }
+          ],
+          "text": "For it is said, “Before the sun set, cool your anger, and give not place to Satan. [For let him that stole, steal no more.]” And again David saith, “Be ye angry and sin not.” Love one another, and remove evil from your hearts, and be at peace amongst yourselves. Hear, then, what our Master and our Lord and our Saviour Jesus Christ saith in the"
+        },
+        {
+          "number": "53",
+          "sourcePages": [
+            69
+          ],
+          "beforeSha256": "f730d84c5e0ff399240dda44df46732cd0698a992a9ed5daf9a6fdbaeaa97154",
+          "corrections": [
+            {
+              "from": "Gospel, ‘‘When thou bringest thy gift to the altar, and there rememberest that thy brother hath wherewith to reproach thee, leave there thy offering before the altar, and go, first be reconciled with thy brother, and then, returning, offer thy gift.\" The sacrifice of God is a meek spirit and a humble heart, prayer and thanksgiving; but if thou provokest thy neighbour to anger, and grievest his heart, God will not receive thy sacrifice and thy prayer.",
+              "to": "Gospel, “When thou bringest thy gift to the altar, and there rememberest that thy brother hath wherewith to reproach thee, leave there thy offering before the altar, and go, first be reconciled with thy brother, and then, returning, offer thy gift.” The sacrifice of God is a meek spirit and a humble heart, prayer and thanksgiving; but if thou provokest thy neighbour to anger, and grievest his heart, God will not receive thy sacrifice and thy prayer."
+            }
+          ],
+          "text": "Gospel, “When thou bringest thy gift to the altar, and there rememberest that thy brother hath wherewith to reproach thee, leave there thy offering before the altar, and go, first be reconciled with thy brother, and then, returning, offer thy gift.” The sacrifice of God is a meek spirit and a humble heart, prayer and thanksgiving; but if thou provokest thy neighbour to anger, and grievest his heart, God will not receive thy sacrifice and thy prayer."
+        },
+        {
+          "number": "54",
+          "sourcePages": [
+            69
+          ],
+          "beforeSha256": "dd248922f4f060a83426d8da9210d10fe87906b81c3dd898250f5579573528ec",
+          "corrections": [],
+          "text": "Ye, beloved brethren, ought at all times to pray and make supplication, and utter your supplication to God, that He may remove from you indignation and anger."
+        },
+        {
+          "number": "55",
+          "sourcePages": [
+            69
+          ],
+          "beforeSha256": "94ee16a251509b7e74d1d8ec4842297abb5d85d4138883603a73a0d2ecd53f57",
+          "corrections": [
+            {
+              "from": "Praise the lord continually at every season, and make mention of His name (which is) Most high, that He may remove from you hatred, and anger, and revenge, that ye may be able to pray with a pure heart wherein is no defilement; for the Lord hath commanded us to love our enemies, and much more our friends.",
+              "to": "Praise the Lord continually at every season, and make mention of His name (which is) Most high, that He may remove from you hatred, and anger, and revenge, that ye may be able to pray with a pure heart wherein is no defilement; for the Lord hath commanded us to love our enemies, and much more our friends."
+            }
+          ],
+          "text": "Praise the Lord continually at every season, and make mention of His name (which is) Most high, that He may remove from you hatred, and anger, and revenge, that ye may be able to pray with a pure heart wherein is no defilement; for the Lord hath commanded us to love our enemies, and much more our friends."
+        },
+        {
+          "number": "56",
+          "sourcePages": [
+            69
+          ],
+          "beforeSha256": "81b1577ce309b977c43f500b0a49171b8e95b699446262140aa167dc45bebec8",
+          "corrections": [
+            {
+              "from": "And again it is said, “‘ Hate not any man, but some of them admonish, and some of them teach.” Neither hate thou thy brother with thy whole heart, nor hear an accusation against him, nor find” occasion of stumbling because of him. And persecute not the stranger that dwelleth with thee, for thou wast a",
+              "to": "And again it is said, “Hate not any man, but some of them admonish, and some of them teach.” Neither hate thou thy brother with thy whole heart, nor hear an accusation against him, nor find occasion of stumbling because of him. And persecute not the stranger that dwelleth with thee, for thou wast a"
+            }
+          ],
+          "text": "And again it is said, “Hate not any man, but some of them admonish, and some of them teach.” Neither hate thou thy brother with thy whole heart, nor hear an accusation against him, nor find occasion of stumbling because of him. And persecute not the stranger that dwelleth with thee, for thou wast a"
+        },
+        {
+          "number": "57",
+          "sourcePages": [
+            70
+          ],
+          "beforeSha256": "f7fddf6429ed13fbc5a586d5f3313d9b3729a4e20ff88d3695458719b54a9187",
+          "corrections": [
+            {
+              "from": "stranger in the land of Egypt; and hate not an Edomite, for he is thy brother. And David also saith, “If I have requited them that requited me evil, let mine enemies cause me to fall down naked.’’",
+              "to": "stranger in the land of Egypt; and hate not an Edomite, for he is thy brother. And David also saith, “If I have requited them that requited me evil, let mine enemies cause me to fall down naked.”"
+            }
+          ],
+          "text": "stranger in the land of Egypt; and hate not an Edomite, for he is thy brother. And David also saith, “If I have requited them that requited me evil, let mine enemies cause me to fall down naked.”"
         }
       ]
     }

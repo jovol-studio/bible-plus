@@ -869,7 +869,7 @@
       "catalogOnly": false,
       "importComplete": true,
       "englishUrl": "https://archive.org/details/cu31924096083336",
-      "englishNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX 章 37 段已按印刷頁 52–58 核對，清除混入的腳註殘字並修復漏字及標點。第 X–XLIII 章 728 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+      "englishNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX 章 37 段已按印刷頁 52–58 核對，清除混入的腳註殘字並修復漏字及標點。第 X 章 57 段已按印刷頁 58–70 核對，補回五處漏文並修正 OCR；第 XI–XLIII 章 671 段仍待逐頁校對。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
       "sourceSha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
       "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
@@ -893,15 +893,15 @@
         },
         {
           "path": "sources/reviewed-english/harden-1920-additional-sections.json",
-          "sha256": "6864709cda631003d80c5f703553a54af723dbb446406f69d2f72d9cd835788a"
+          "sha256": "368503f048c36c316102ce24ae1719152cf2f910c16deadaaf52897177393bd1"
         }
       ],
       "reviewPending": true,
       "snapshotManifest": "sources/pending-english/aingel-remaining/manifest.json",
-      "catalogNote": "已收錄 43 章英文、870 段；I–IX 共 9 章、142 段已有掃描校對稿。其餘 X–XLIII 共 34 章、728 段待逐頁校對；全部英文仍待獨立審校，中文後補。",
+      "catalogNote": "已收錄 43 章英文、870 段；I–X 共 10 章、199 段已有掃描校對稿。其餘 XI–XLIII 共 33 章、671 段待逐頁校對；全部英文仍待獨立審校，中文後補。",
       "reviewedSourcePages": [
         1,
-        58
+        70
       ],
       "reviewedChapterIds": [
         "1",
@@ -912,10 +912,10 @@
         "6",
         "7",
         "8",
-        "9"
+        "9",
+        "10"
       ],
       "pendingReviewChapterIds": [
-        "10",
         "11",
         "12",
         "13",
