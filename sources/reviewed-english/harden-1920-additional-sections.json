@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-29",
-  "method": "AI-assisted visual comparison against Harden 1920 printed pp.47–70; not independent scholarly or Geʽez review. Footnote text and superscript reference numbers excluded, original comparison and critical marks retained.",
+  "method": "AI-assisted visual comparison against Harden 1920 printed pp.47–92; not independent scholarly or Geʽez review. Footnote text and superscript reference numbers excluded, original comparison and critical marks retained.",
   "scanUrl": "https://archive.org/download/cu31924096083336/cu31924096083336.pdf",
   "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
   "notes": [
@@ -10,7 +10,15 @@
     "Chapter IX: removed footnote-only threaten, (p.53) and them, (p.55) from entries 14 and 22, redistributing the opening words of the following body entries without changing reading IDs.",
     "Chapter IX: restored I in to-day I have begotten you (p.54), missing question marks and [ii., 31.]–[ii., 37.] reference marks. Retained creatures (?) (p.56) and original historical wording.",
     "Chapter X: restored five omitted passages from printed pp.59–61, 63, 65 and 68 into existing entries 9, 13, 24, 32 and 48; retained all 57 reading IDs.",
-    "Chapter X: retained [slain] (p.61), berries (p.61), Christian Sabbath (p.66), the bracketed sentence about stealing (p.69), and printed comparison numbering which skips [ii., 48.] and [ii., 52.]. No missing comparison numbers or conjectured source text supplied."
+    "Chapter X: retained [slain] (p.61), berries (p.61), Christian Sabbath (p.66), the bracketed sentence about stealing (p.69), and printed comparison numbering which skips [ii., 48.] and [ii., 52.]. No missing comparison numbers or conjectured source text supplied.",
+    "Chapter XI, pp.70–71: removed superscript footnote contamination from the title and five body entries; restored [ii., 54.].",
+    "Chapter XI, p.70: the scan prints omission dots after Jeremiah the prophet saith; normalized as … and marked sourceIncomplete. The footnote mentions a quotation in AC, but that quotation is not supplied in this edition and has not been reconstructed.",
+    "Chapter XII: restored omitted p.72 and most of p.80 into entries 2 and 50; removed footnote-only wickedly. and the deacons. from entries 30 and 37, redistributing adjacent body text while preserving all 58 IDs.",
+    "Chapter XII: restored printed heading omission dots (normalized as …), [ii., 55.]–[ii., 61.] and dagger pairs around may glorify, after they have read, And when the catechumens ... departed, and ye who. Retained repeated Abel (p.72), fifteen prophets (p.74) and other historical wording; no conjectural supplementation.",
+    "Chapter XIII, pp.82–84: restored [ii., 62.] and [ii., 63.], removed footnote-number contamination, normalized quotation marks and restored advanced (?) as printed. Retained salutations, He appeared wise unto himself, and Fear Him; no modernization or substitution from another Bible version.",
+    "Chapter XIV: restored omitted p.85 text into entries 5–6 (previously footnote-only), reconstructed garbled transcription and omitted p.87 body from the scan in entries 22–23, and restored the p.90 widow/two-mites passage in entry 36. No text borrowed from another edition.",
+    "Chapter XIV: retained all 40 IDs; restored [iii., 1.]–[iii., 8.], appoint (?), the dagger pair around she lived with her husband, and then, and the original spelling Magdelene. Joined commanded across pp.86–87 without changing IDs.",
+    "Chapters XV–XVI, pp.91–92: visually checked all ten reading entries; removed footnote-number contamination and corrected punctuation, restored [iii., 9.]–[iii., 12.]. Removed the OCR comma at the end of the XV heading, matching the heading punctuation convention. Retained original wording and both sets of five reading IDs."
   ],
   "chapters": [
     {
@@ -1540,6 +1548,1557 @@
             }
           ],
           "text": "stranger in the land of Egypt; and hate not an Edomite, for he is thy brother. And David also saith, “If I have requited them that requited me evil, let mine enemies cause me to fall down naked.”"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "sourcePages": [
+        70,
+        71
+      ],
+      "sectionBefore": "THAT CHRISTIANS OUGHT EVER! TO FORGIVE THE TRESPASSES OF THEIR NEIGHBOURS, AND NOT LET REVENGE DWELL IN THEIR HEARTS, NOR THINK EVIL",
+      "section": "THAT CHRISTIANS OUGHT EVER TO FORGIVE THE TRESPASSES OF THEIR NEIGHBOURS, AND NOT LET REVENGE DWELL IN THEIR HEARTS, NOR THINK EVIL",
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            70
+          ],
+          "beforeSha256": "7e7dc52226742a272bf2ff152d1b8890d5a0ad7e9c03e67626d32efaafaaf010",
+          "corrections": [
+            {
+              "from": "But if ye desire to be Christians indeed, walk in the way of the Lord, and loose every band of sin; for the Saviour hath commanded you to forgive the trespasses of your neighbour (even unto) seventy times seven. And if ye desire not to forgive them, hear what Jeremiah the prophet saith?...",
+              "to": "But if ye desire to be Christians indeed, walk in the way of the Lord, and loose every band of sin; for the Saviour hath commanded you to forgive the trespasses of your neighbour (even unto) seventy times seven. And if ye desire not to forgive them, hear what Jeremiah the prophet saith …"
+            }
+          ],
+          "text": "But if ye desire to be Christians indeed, walk in the way of the Lord, and loose every band of sin; for the Saviour hath commanded you to forgive the trespasses of your neighbour (even unto) seventy times seven. And if ye desire not to forgive them, hear what Jeremiah the prophet saith …",
+          "sourceIncomplete": true
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            70
+          ],
+          "beforeSha256": "a2c94098a50e67dfc81e80d110cb743982b19004487bc1da5ed5930b78e4c8fc",
+          "corrections": [
+            {
+              "from": "But if thou thinkest evil in thy heart, and nursest hatred, and judgest in anger, thy prayer shall not be able to ascend unto God, for thou hast not done the commandments of thy Lord. But if thou hast forgiven‘ the trespass of thy brother four hundred and ninety times, thou art become slow of anger and great in mercy, that thou mayest save thyself.",
+              "to": "But if thou thinkest evil in thy heart, and nursest hatred, and judgest in anger, thy prayer shall not be able to ascend unto God, for thou hast not done the commandments of thy Lord. But if thou hast forgiven the trespass of thy brother four hundred and ninety times, thou art become slow of anger and great in mercy, that thou mayest save thyself."
+            }
+          ],
+          "text": "But if thou thinkest evil in thy heart, and nursest hatred, and judgest in anger, thy prayer shall not be able to ascend unto God, for thou hast not done the commandments of thy Lord. But if thou hast forgiven the trespass of thy brother four hundred and ninety times, thou art become slow of anger and great in mercy, that thou mayest save thyself."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            70
+          ],
+          "beforeSha256": "176fb0f7de17cc713422017c1f2c023eaae6610496086e63bb3741ba2c6bafc0",
+          "corrections": [],
+          "text": "And if thou doest thus, thou shalt be a son of thy Father who is in heaven, and when thou makest supplication unto Him, He shall hear thy prayer as a faithful friend."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            70
+          ],
+          "beforeSha256": "a2b1bf7dc82d40dd98dbfedfdf5bf8b522cae5d9074ea7751875fc2d5a26e6ab",
+          "corrections": [
+            {
+              "from": "Wherefore, O bishops, when ye are gathered together for prayer and praise and worship, and to hear the reading of the word of admonition, read the Holy Scriptures. Let the deacon stand amongst you, crying with a loud voice, and saying, If there be any man that hath’ in his heart revenge, or",
+              "to": "[ii., 54.] Wherefore, O bishops, when ye are gathered together for prayer and praise and worship, and to hear the reading of the word of admonition, read the Holy Scriptures. Let the deacon stand amongst you, crying with a loud voice, and saying, If there be any man that hath in his heart revenge, or"
+            }
+          ],
+          "text": "[ii., 54.] Wherefore, O bishops, when ye are gathered together for prayer and praise and worship, and to hear the reading of the word of admonition, read the Holy Scriptures. Let the deacon stand amongst you, crying with a loud voice, and saying, If there be any man that hath in his heart revenge, or"
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            71
+          ],
+          "beforeSha256": "f598f8b6c62517edbe5fdc5593416a295e16a2142b34d8fc08e074cd5fd17590",
+          "corrections": [
+            {
+              "from": "envy, or deceit, or any malice against his neighbour,‘ let him speedily be reconciled with him, and then God will receive their prayer and their supplication.! And when ye enter into a house, say thus, The peace of God be in this house. And if there be there sons of peace, your peace shall rest upon them.",
+              "to": "envy, or deceit, or any malice against his neighbour, let him speedily be reconciled with him, and then God will receive their prayer and their supplication. And when ye enter into a house, say thus, The peace of God be in this house. And if there be there sons of peace, your peace shall rest upon them."
+            }
+          ],
+          "text": "envy, or deceit, or any malice against his neighbour, let him speedily be reconciled with him, and then God will receive their prayer and their supplication. And when ye enter into a house, say thus, The peace of God be in this house. And if there be there sons of peace, your peace shall rest upon them."
+        },
+        {
+          "number": "6",
+          "sourcePages": [
+            71
+          ],
+          "beforeSha256": "38060e121f4ee65dd7c7942cc25b71779e78e3b3ab0c7280c34656864627eed0",
+          "corrections": [
+            {
+              "from": "Even as it is written, “He is peace to them that are afar off, and'! to them that are nigh,” even to the people that believe in Christ. All who enter into the Church of God ought to pray unto Him to send peace upon His people.",
+              "to": "Even as it is written, “He is peace to them that are afar off, and to them that are nigh,” even to the people that believe in Christ. All who enter into the Church of God ought to pray unto Him to send peace upon His people."
+            }
+          ],
+          "text": "Even as it is written, “He is peace to them that are afar off, and to them that are nigh,” even to the people that believe in Christ. All who enter into the Church of God ought to pray unto Him to send peace upon His people."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "sourcePages": [
+        71,
+        82
+      ],
+      "sectionBefore": "THAT BISHOPS OUGHT TO BE PEACEMAKERS, MEN OF MERCY, WHO PARDON HIM THAT HATH TRESPASSED AGAINST THEM, AND RECEIVE THE REPENTANCE OF THOSE THAT TURN TO GOD; AND IF THEY DO NOT THUS THEY SHALL NOT BE CALLED BISHOPS, BUT EVIL",
+      "section": "THAT BISHOPS OUGHT TO BE PEACEMAKERS, MEN OF MERCY, WHO PARDON HIM THAT HATH TRESPASSED AGAINST THEM, AND RECEIVE THE REPENTANCE OF THOSE THAT TURN TO GOD; AND IF THEY DO NOT THUS THEY SHALL NOT BE CALLED BISHOPS, BUT EVIL …",
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            71
+          ],
+          "beforeSha256": "e70ab80ad704539c6306f7813d6bdf5077b9e91c6fa3f8a393ea94f81e129098",
+          "corrections": [
+            {
+              "from": "But if the bishop pray for peace upon others, shall he not much more then be peaceable himself that he be not a son of darkness, and that he may be called a son of light‘ And if in himself there be no peace, how then can he give (peace) to others?",
+              "to": "But if the bishop pray for peace upon others, shall he not much more then be peaceable himself that he be not a son of darkness, and that he may be called a son of light? And if in himself there be no peace, how then can he give (peace) to others?"
+            }
+          ],
+          "text": "But if the bishop pray for peace upon others, shall he not much more then be peaceable himself that he be not a son of darkness, and that he may be called a son of light? And if in himself there be no peace, how then can he give (peace) to others?"
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            71,
+            72
+          ],
+          "beforeSha256": "62746d1dfa348876c84c75e33146ae40ec6303e24c1e92ed7ba6fb3f9e769c48",
+          "corrections": [
+            {
+              "from": "Wherefore the beginning of all his work must needs be peace, without evil or hatred; but in love and in peace let him feed the sheep of Christ. Especially let him guard them as a faithful friend, that they may be saved together and become one flock. But let evil men, who work iniquity and (cause) hatred and trouble, be far from God.",
+              "to": "Wherefore the beginning of all his work must needs be peace, without evil or hatred; but in love and in peace let him feed the sheep of Christ. Especially let him guard them as a faithful friend, that they may be saved together and become one flock. But let evil men, who work iniquity and (cause) hatred and trouble, be far from God. [ii., 55.] For the Lord the God of mercy desired to bring back all generations to repentance by the teaching of the Holy Spirit, and the righteous, and the prophets. For before the flood the people lived according to the teaching of Abel and the admonition of Abel, and Seth, and Enoch, who ascended to heaven; and those that were after the flood, Noah taught; and those of Sodom, Lot the lover of strangers taught. And after Lot (men were taught) by Melchizedek, and the patriarchs, and Job the lover of God; and the Egyptians and the children of Israel by the commandments of Moses, and Joshua the son of Nun, and Caleb, and Phinehas, and those (that were) after them; and after the law by the admonition of angels and prophets; and after these (came) our Lord, who became incarnate and was made man of our Lady the Holy Virgin Mary; and, after John the Baptist was cast into prison, He preached, saying, “Repent ye, for the kingdom of heaven is at hand.” And after He had suffered on the Cross, He commanded us, even us His twelve apostles to preach along with our good brother Paul. We are they to whom He hath granted that we should be witnesses concerning His Son our Lord Jesus Christ. And moreover (there are) with us James, the brother of our Lord, and the seven deacons. We have heard from His mouth the word of life, and have believed and known that He is Jesus Christ, in whom the Lord the Father is well pleased. We declare unto you perfectly that which we have heard from Him that none that believeth in Him shall perish. To Him let us offer up praise with one voice that we may obtain life eternal."
+            }
+          ],
+          "text": "Wherefore the beginning of all his work must needs be peace, without evil or hatred; but in love and in peace let him feed the sheep of Christ. Especially let him guard them as a faithful friend, that they may be saved together and become one flock. But let evil men, who work iniquity and (cause) hatred and trouble, be far from God. [ii., 55.] For the Lord the God of mercy desired to bring back all generations to repentance by the teaching of the Holy Spirit, and the righteous, and the prophets. For before the flood the people lived according to the teaching of Abel and the admonition of Abel, and Seth, and Enoch, who ascended to heaven; and those that were after the flood, Noah taught; and those of Sodom, Lot the lover of strangers taught. And after Lot (men were taught) by Melchizedek, and the patriarchs, and Job the lover of God; and the Egyptians and the children of Israel by the commandments of Moses, and Joshua the son of Nun, and Caleb, and Phinehas, and those (that were) after them; and after the law by the admonition of angels and prophets; and after these (came) our Lord, who became incarnate and was made man of our Lady the Holy Virgin Mary; and, after John the Baptist was cast into prison, He preached, saying, “Repent ye, for the kingdom of heaven is at hand.” And after He had suffered on the Cross, He commanded us, even us His twelve apostles to preach along with our good brother Paul. We are they to whom He hath granted that we should be witnesses concerning His Son our Lord Jesus Christ. And moreover (there are) with us James, the brother of our Lord, and the seven deacons. We have heard from His mouth the word of life, and have believed and known that He is Jesus Christ, in whom the Lord the Father is well pleased. We declare unto you perfectly that which we have heard from Him that none that believeth in Him shall perish. To Him let us offer up praise with one voice that we may obtain life eternal."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "d124949e33b1d46613e357410c0b4f51d83a2638e7e6b8d8f680f5bd68048c3f",
+          "corrections": [
+            {
+              "from": "Thus our Lord hath commanded us, When we pray to the Father, saying, Thy will be done, as in heaven, so also on earth; that as the hosts of heavenly and spiritual ones glorify (Him), so every creature on earth may glorify the One God by His only-begotten Son our Lord and our God and our Saviour Jesus Christ.",
+              "to": "[ii., 56.] Thus our Lord hath commanded us, when we pray to the Father, saying, Thy will be done, as in heaven, so also on earth; that as the hosts of heavenly and spiritual ones glorify (Him), so every creature on earth † may glorify † the One God by His only-begotten Son our Lord and our God and our Saviour Jesus Christ."
+            }
+          ],
+          "text": "[ii., 56.] Thus our Lord hath commanded us, when we pray to the Father, saying, Thy will be done, as in heaven, so also on earth; that as the hosts of heavenly and spiritual ones glorify (Him), so every creature on earth † may glorify † the One God by His only-begotten Son our Lord and our God and our Saviour Jesus Christ."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "db90c860affca19f70b658dce1669099ea65a57b999bb0a7ed2258774f6e25d1",
+          "corrections": [],
+          "text": "This, then, is His good pleasure that we should glorify Him and bless Him with one mind, and worship Him with one spirit. This is the good pleasure of Christ, that those that are saved should be many, and that not one of them should perish, nor the Church be diminished. Slay not the soul which hath been made alive through repentance, for it hath been saved from indignation and anger."
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "18cb30b5d037c62c00f7091140c02169cd817a651a92bf14a53b053ba7baf76b",
+          "corrections": [],
+          "text": "But do ye in the beauty of your patience fulfil every word of the Scriptures. But if ye scatter the sheep of His flock, ye shall be enemies of God. Destroy not the lambs that Christ hath fed."
+        },
+        {
+          "number": "6",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "b1c88b86efb416fa1e712f274682bb34424efa0113ee6fcf0b1afd18f29817e3",
+          "corrections": [],
+          "text": "Be of good understanding, then, O bishop, lest by thine occasion the sheep of Christ’s flock be scattered, whom we have gathered by the preaching of tongues from every quarter, by toil, and by weariness, and by sorrow, and by watching, and by hunger, and by thirst and labour (and) journeyings, and by persecutions, and by affliction, and by imprisonment."
+        },
+        {
+          "number": "7",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "718163b916bfe5e646d445801c90116565d2464c1696f08bde463dab55fd5642",
+          "corrections": [],
+          "text": "And behold we have done the good pleasure of God, and have filled with plants the house which is the holy congregation, the Church of God. Those that are called thereinto rejoice and are glad, glorifying and blessing God, even those that have been called by you unto life eternal."
+        },
+        {
+          "number": "8",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "6f09b6280c576211476dc6e1440136193ed6470b42e0fd622318139dad25e0fa",
+          "corrections": [],
+          "text": "And ye also, O people, work amongst you (the works of) love and peace, that ye may walk in the Church of God with one heart. And for this ye shall obtain a good reward from God."
+        },
+        {
+          "number": "9",
+          "sourcePages": [
+            73
+          ],
+          "beforeSha256": "fd430c78ffbcf9f4f87abe03ec23ebce5ab526cb7e1adb19d785412f0bf35164",
+          "corrections": [
+            {
+              "from": "But be thou, O bishop, holy, without",
+              "to": "[ii., 57.] But be thou, O bishop, holy, without"
+            }
+          ],
+          "text": "[ii., 57.] But be thou, O bishop, holy, without"
+        },
+        {
+          "number": "10",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "04f39aa0298cade33e95d101e022890b76aaf92583eaea8bcee0ac0666bbb2fb",
+          "corrections": [
+            {
+              "from": "blemish, and do not that which is unseemly, nor be Passionate, nor deceitful, nor of evil-disposition, but be a teacher and helper of those that perish, and a counsellor of good; and confirm the people as a man of God. And when ye are gathered together in the church, command them to walk in the good way as a wise ship-master.",
+              "to": "blemish, and do not that which is unseemly, nor be passionate, nor deceitful, nor of evil-disposition, but be a teacher and helper of those that perish, and a counsellor of good; and confirm the people as a man of God. And when ye are gathered together in the church, command them to walk in the good way as a wise ship-master."
+            }
+          ],
+          "text": "blemish, and do not that which is unseemly, nor be passionate, nor deceitful, nor of evil-disposition, but be a teacher and helper of those that perish, and a counsellor of good; and confirm the people as a man of God. And when ye are gathered together in the church, command them to walk in the good way as a wise ship-master."
+        },
+        {
+          "number": "11",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "029249d009c7ab6b562a5cf075539439488bf391aae75fb6ba08d072046ea252",
+          "corrections": [],
+          "text": "And command the deacons to be as the sailors, that they may make the brethren to sit down each one in his own place, as befitteth in righteousness and purity, for they are together with you in one ship."
+        },
+        {
+          "number": "12",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "b830d66b45bbbe8795c3e402d832585072636290705c539de4bbfc680ecb08f7",
+          "corrections": [],
+          "text": "Let the length, then, of the church be towards the East; and (let there be) two porches in its sides after the likeness of a ship; and let the throne of the bishop be set in the midst. Then let the presbyters sit on his right hand and on his left: and let the deacons also stand ready to serve with their garments girt up like sailors."
+        },
+        {
+          "number": "13",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "d581fd2e456431cced6ca2e0bf6bc965714d4aa37a4e1b2eb948d1addd7d0fad",
+          "corrections": [],
+          "text": "But let the people sit in their places in fear and trembling; and in like manner let the women sit by themselves in silence. And let the reader also stand in (his) place, and read the books of Moses, and of Joshua the son of Nun, and of the Judges, and the Kings, and the Chronicles, and the books after the captivity (and) return from Babylon, (and) Job and Solomon, and the fifteen prophets."
+        },
+        {
+          "number": "14",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "3bebf19b493ce63734f2b66d69fe4340bbdb8e3332ddcd25c8417e74dd4598d3",
+          "corrections": [
+            {
+              "from": "And after they have read ” from the books two at a time, one shall rise up and sing praises in the words of David, and the people shall answer with praises.",
+              "to": "And † after they have read † from the books two at a time, one shall rise up and sing praises in the words of David, and the people shall answer with praises."
+            }
+          ],
+          "text": "And † after they have read † from the books two at a time, one shall rise up and sing praises in the words of David, and the people shall answer with praises."
+        },
+        {
+          "number": "15",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "c658fadc487a2203a6a1adf4f2bd15e05d77c27bf86c2c78070636b3adb61bbb",
+          "corrections": [
+            {
+              "from": "Then they shall read the Acts of the Apostles and the -",
+              "to": "Then they shall read the Acts of the Apostles and the"
+            }
+          ],
+          "text": "Then they shall read the Acts of the Apostles and the"
+        },
+        {
+          "number": "16",
+          "sourcePages": [
+            74
+          ],
+          "beforeSha256": "16cde76ea0c08f08b5f622c0c8d0474ff55bbc4dbb3d03f0233b97fef8c33edb",
+          "corrections": [
+            {
+              "from": "Epistles of our brother Paul, our beloved fellowlabourer, which he wrote, and sent to all the churches by the help of the Holy Spirit. And after this let the presbyters or the deacons read the Gospel which we have given unto you, even I Matthew and John, and which Luke and Mark, the fellow-labourers of the renowned Paul, have proclaimed, (and) which they have appointed for you. And when the Gospel is read, let",
+              "to": "Epistles of our brother Paul, our beloved fellow-labourer, which he wrote, and sent to all the churches by the help of the Holy Spirit. And after this let the presbyters or the deacons read the Gospel which we have given unto you, even I Matthew and John, and which Luke and Mark, the fellow-labourers of the renowned Paul, have proclaimed, (and) which they have appointed for you. And when the Gospel is read, let"
+            }
+          ],
+          "text": "Epistles of our brother Paul, our beloved fellow-labourer, which he wrote, and sent to all the churches by the help of the Holy Spirit. And after this let the presbyters or the deacons read the Gospel which we have given unto you, even I Matthew and John, and which Luke and Mark, the fellow-labourers of the renowned Paul, have proclaimed, (and) which they have appointed for you. And when the Gospel is read, let"
+        },
+        {
+          "number": "17",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "da63dbe994f37ae32bb4854d68141845e0df2ab2c5a8227b92e02f574fcb54c5",
+          "corrections": [
+            {
+              "from": "the presbyters and the deacons and all the people stand in great fear; for it is written, ‘Be silent, O Israel, and hearken.” Then let the presbyters stand one by one, and confirm the people; and afterwards the bishop that he may save them by (his) admonition.",
+              "to": "the presbyters and the deacons and all the people stand in great fear; for it is written, “Be silent, O Israel, and hearken.” Then let the presbyters stand one by one, and confirm the people; and afterwards the bishop that he may save them by (his) admonition."
+            }
+          ],
+          "text": "the presbyters and the deacons and all the people stand in great fear; for it is written, “Be silent, O Israel, and hearken.” Then let the presbyters stand one by one, and confirm the people; and afterwards the bishop that he may save them by (his) admonition."
+        },
+        {
+          "number": "18",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "aac16a4860bd15f36999008362d9545a2cd470c8a7050ca26aeb4632962fce79",
+          "corrections": [],
+          "text": "And next let the doorkeepers stand where the men come in, and set them in their places: let the deaconess in like manner make the women stand in their places. If any man be found standing in a place which is not his, let the deacons put him to shame, and then bring him back to his own place; for the deacons are like the sailors, and the church like a ship."
+        },
+        {
+          "number": "19",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "984746915870a89c6f0b67dc1430d50ea459512b094bcde23b1d40d561702d5b",
+          "corrections": [],
+          "text": "Howbeit it is not a ship, but a flock of sheep. Now shepherds separate the sheep from the goats, and place them according to their kinds and according to their divisions; and in like manner let the people be found together in the church according to their classes."
+        },
+        {
+          "number": "20",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "2d48c03ed314e5256f83c32beb03a073e9365a2c29b3e68c73c7f737a2282e33",
+          "corrections": [
+            {
+              "from": "Let the young men stand by themselves; but if there be no place to contain them, let them stand with (the rest of) the people, And let the old men sit by themselves, and let the children sit in front of their fathers, these taking care of them. And let the maidens sit by themselves; but if there be no place, let them stand behind the married women.",
+              "to": "Let the young men stand by themselves; but if there be no place to contain them, let them stand with (the rest of) the people. And let the old men sit by themselves, and let the children sit in front of their fathers, these taking care of them. And let the maidens sit by themselves; but if there be no place, let them stand behind the married women."
+            }
+          ],
+          "text": "Let the young men stand by themselves; but if there be no place to contain them, let them stand with (the rest of) the people. And let the old men sit by themselves, and let the children sit in front of their fathers, these taking care of them. And let the maidens sit by themselves; but if there be no place, let them stand behind the married women."
+        },
+        {
+          "number": "21",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "1c6fd35c3b1e84a2d621a3305fc2812c05ad6e266262671f6ff288be65b8d720",
+          "corrections": [],
+          "text": "And let the virgins and the widows and the elder women stand before all the (other) women. And let those that have husbands and children sit by themselves. The deacons should arrange them one by one; and let no one pass over into his neighbour’s seat."
+        },
+        {
+          "number": "22",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "41bf39258c6d1d71c2dddc8dbedac627b6e5a7f7cf2239e19b561e8171d7d49e",
+          "corrections": [],
+          "text": "And let him mark the conduct and behaviour of the people in church, lest they sleep or be slothful in prayer; but let him watch them, and if any be found laughing or talking foolishly, let him admonish them and cause them to be silent."
+        },
+        {
+          "number": "23",
+          "sourcePages": [
+            75
+          ],
+          "beforeSha256": "9d5f5273f0ebabf2949c25b2457078db2828bcb6023ecd33680804cc0385f070",
+          "corrections": [
+            {
+              "from": "We ought, then, to stand in the church in fear and trembling, and to set our thoughts to hearken to the word of the Scriptures. And when the catechumens and those that are under penance have",
+              "to": "We ought, then, to stand in the church in fear and trembling, and to set our thoughts to hearken to the word of the Scriptures. † And when the catechumens and those that are under penance have"
+            }
+          ],
+          "text": "We ought, then, to stand in the church in fear and trembling, and to set our thoughts to hearken to the word of the Scriptures. † And when the catechumens and those that are under penance have"
+        },
+        {
+          "number": "24",
+          "sourcePages": [
+            76
+          ],
+          "beforeSha256": "c7418430ab3c3bfd89f0f9f271f65d7f69b3b4d79dc29a40fd783119566869db",
+          "corrections": [
+            {
+              "from": "departed let all the people rise up and look towards the East, and pray unto God, who is in every place. to bring them back to their former place, unto the garden of joy, from which the first man went forth, when he consented to the counsel of the Serpent, and transgressed the commandment of God. And after this let the presbyters rise up and offer the sacrifice to God with fear and trembling.",
+              "to": "departed † let all the people rise up and look towards the East, and pray unto God, who is in every place. to bring them back to their former place, unto the garden of joy, from which the first man went forth, when he consented to the counsel of the Serpent, and transgressed the commandment of God. And after this let the presbyters rise up and offer the sacrifice to God with fear and trembling."
+            }
+          ],
+          "text": "departed † let all the people rise up and look towards the East, and pray unto God, who is in every place. to bring them back to their former place, unto the garden of joy, from which the first man went forth, when he consented to the counsel of the Serpent, and transgressed the commandment of God. And after this let the presbyters rise up and offer the sacrifice to God with fear and trembling."
+        },
+        {
+          "number": "25",
+          "sourcePages": [
+            76
+          ],
+          "beforeSha256": "e0b1fb8f8841fabfd4b7d418cfd1485fc40f1a2afc4372e7b790b2de44216018",
+          "corrections": [
+            {
+              "from": "Then let the ministers rise and command them to keep silence; and let the deacon who standeth at the right hand ” of the bishop say thus to the people, Let no man harbour in his heart revenge, or hatred, or envy against his neighbour. Then let the men salute one another with a holy kiss; and in like manner let the women salute one another.",
+              "to": "Then let the ministers rise and command them to keep silence; and let the deacon who standeth at the right hand of the bishop say thus to the people, Let no man harbour in his heart revenge, or hatred, or envy against his neighbour. Then let the men salute one another with a holy kiss; and in like manner let the women salute one another."
+            }
+          ],
+          "text": "Then let the ministers rise and command them to keep silence; and let the deacon who standeth at the right hand of the bishop say thus to the people, Let no man harbour in his heart revenge, or hatred, or envy against his neighbour. Then let the men salute one another with a holy kiss; and in like manner let the women salute one another."
+        },
+        {
+          "number": "26",
+          "sourcePages": [
+            76
+          ],
+          "beforeSha256": "8c7535da3db610de8342e5a01d9906bbf79cfd5e8bed95dbd2ae717eb51a6457",
+          "corrections": [],
+          "text": "Howbeit salute not one another with guile like Judas Iscariot, who kissed our Lord and betrayed Him wickedly. And after this let the deacon pray, and make supplication for the whole world, and all that is therein, for the fruits of the ground, for the king, for the priests, for the rulers, for the chief priests, for the peace of the holy Apostolic Church."
+        },
+        {
+          "number": "27",
+          "sourcePages": [
+            76
+          ],
+          "beforeSha256": "2407b3899d7987aeac9767f3ee30ea79b4fca00cf191e76945c6a33ac0870480",
+          "corrections": [],
+          "text": "And after this let the chief priest make supplication and entreaty that peace may be upon the people."
+        },
+        {
+          "number": "28",
+          "sourcePages": [
+            76
+          ],
+          "beforeSha256": "e16a38e8ff248f19abfb5b1f816781322254408b4553ba606dc66586ef1000c0",
+          "corrections": [
+            {
+              "from": "Then let him bless them, as Moses commanded the priests to bless the people, saying thus, “The Lord bless thee, and keep thee, and make his face to shine on thee, and have mercy upon thee,‘ and give thee peace.” And after this let the bishop make supplication, and say, Save Thy people, and bless Thine heritage; feed them and lift them up for ever.",
+              "to": "Then let him bless them, as Moses commanded the priests to bless the people, saying thus, “The Lord bless thee, and keep thee, and make his face to shine on thee, and have mercy upon thee, and give thee peace.” And after this let the bishop make supplication, and say, Save Thy people, and bless Thine heritage; feed them and lift them up for ever."
+            }
+          ],
+          "text": "Then let him bless them, as Moses commanded the priests to bless the people, saying thus, “The Lord bless thee, and keep thee, and make his face to shine on thee, and have mercy upon thee, and give thee peace.” And after this let the bishop make supplication, and say, Save Thy people, and bless Thine heritage; feed them and lift them up for ever."
+        },
+        {
+          "number": "29",
+          "sourcePages": [
+            76
+          ],
+          "beforeSha256": "b5c8e3eb62f2a0d46a3227c9686a834a929951c3e338430a15fe8120c9a39ee6",
+          "corrections": [],
+          "text": "Thou hast purchased and redeemed by Thy precious Blood Thy Holy Church"
+        },
+        {
+          "number": "30",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "04c9c2caea85f4807286458a58ca29cc79ff0a05af7a6280bc3b0f2542431b2f",
+          "corrections": [
+            {
+              "from": "wickedly.",
+              "to": "through our Lord Jesus Christ,"
+            }
+          ],
+          "text": "through our Lord Jesus Christ,"
+        },
+        {
+          "number": "31",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "db845056a71da8cff2964c34abf7f0316f514a41b2efcd0facf70f4b274e0f4d",
+          "corrections": [
+            {
+              "from": "through our Lord Jesus Christ, Who hath called her to be a congregation of kings and priests, a pure family, a holy people. And after that the priests have taken up the mysteries, let them take heed lest (any) enter who are not of the faithful.",
+              "to": "Who hath called her to be a congregation of kings and priests, a pure family, a holy people. And after that the priests have taken up the mysteries, let them take heed lest (any) enter who are not of the faithful."
+            }
+          ],
+          "text": "Who hath called her to be a congregation of kings and priests, a pure family, a holy people. And after that the priests have taken up the mysteries, let them take heed lest (any) enter who are not of the faithful."
+        },
+        {
+          "number": "32",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "d8edd3ae38980add1b48c1e282fe18c4f8e889f7cbe0a738cd34fd5bd81f1810",
+          "corrections": [
+            {
+              "from": "And then let the men stand up, and the women also,‘ veiling their heads, (and) let them put forth their hands, and pray for pardon, (and) receive His holy ‘’ Flesh and precious blood.",
+              "to": "And then let the men stand up, and the women also, veiling their heads, (and) let them put forth their hands, and pray for pardon, (and) receive His holy Flesh and precious Blood."
+            }
+          ],
+          "text": "And then let the men stand up, and the women also, veiling their heads, (and) let them put forth their hands, and pray for pardon, (and) receive His holy Flesh and precious Blood."
+        },
+        {
+          "number": "33",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "4ce6a4d784a3412463e9ed15a16f6671f013f55f288d41d7f6f0dfc3de2b080c",
+          "corrections": [
+            {
+              "from": "And if any brethren or sisters come from a distant place, let the deacon enquire into their lives, and get knowledge of their faith. And if they have the tokens of the right faith, let him permit them to enter the church; but if they are unbelievers, let him not permit them to enter. And if a presbyter come from a distant place, let the presbyters receive him; and in like manner the deacons.",
+              "to": "[ii., 58.] And if any brethren or sisters come from a distant place, let the deacon enquire into their lives, and get knowledge of their faith. And if they have the tokens of the right faith, let him permit them to enter the church; but if they are unbelievers, let him not permit them to enter. And if a presbyter come from a distant place, let the presbyters receive him; and in like manner the deacons."
+            }
+          ],
+          "text": "[ii., 58.] And if any brethren or sisters come from a distant place, let the deacon enquire into their lives, and get knowledge of their faith. And if they have the tokens of the right faith, let him permit them to enter the church; but if they are unbelievers, let him not permit them to enter. And if a presbyter come from a distant place, let the presbyters receive him; and in like manner the deacons."
+        },
+        {
+          "number": "34",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "7a93de8906023d68ea6c2ea660eb622b13544156af824768e447e2706feef468",
+          "corrections": [
+            {
+              "from": "And if a bishop come, a stranger, let the bishop, who is like unto him, receive him, and let him sit with him, and let (the bishop) show him honour. Then let him ask him to teach and admonish! the people; for it is said, “A prophet is not had in honour in his own city.” Entreat him to offer up the sacrifice.",
+              "to": "And if a bishop come, a stranger, let the bishop, who is like unto him, receive him, and let him sit with him, and let (the bishop) show him honour. Then let him ask him to teach and admonish the people; for it is said, “A prophet is not had in honour in his own city.” Entreat him to offer up the sacrifice."
+            }
+          ],
+          "text": "And if a bishop come, a stranger, let the bishop, who is like unto him, receive him, and let him sit with him, and let (the bishop) show him honour. Then let him ask him to teach and admonish the people; for it is said, “A prophet is not had in honour in his own city.” Entreat him to offer up the sacrifice."
+        },
+        {
+          "number": "35",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "e88c07b7b83eb616770b308fb967d4ab322e8d0668fc7f8bc0430ed7342c8907",
+          "corrections": [],
+          "text": "But if, by reason of fear, he refuseth, let them all the more entreat him to bestow a blessing on the people. And if there be one that cometh to thee, a stranger, or one of the men of the place, clothed in goodly apparel, full of grace, do thou, O bishop, declare unto him the word of God."
+        },
+        {
+          "number": "36",
+          "sourcePages": [
+            77
+          ],
+          "beforeSha256": "b4006c0cd027047db3804c9b961b78e138645c375540bb2785b94b6ec6ae3336",
+          "corrections": [],
+          "text": "And when thou hearest them teaching or reading the Scriptures, cease not the work of thy ministry. The brethren ought to receive strangers,"
+        },
+        {
+          "number": "37",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "006e773719dc909378c47f48943d902684ad43a15c524f6a98adda075d7d8f65",
+          "corrections": [
+            {
+              "from": "the deacons.",
+              "to": "and magnify and honour them."
+            }
+          ],
+          "text": "and magnify and honour them."
+        },
+        {
+          "number": "38",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "05061d7f210387a5a5fb877d6df4ed8014428e394cfb0119b7c091bf1c0578d0",
+          "corrections": [
+            {
+              "from": "and magnify and honour them. But if there be one (who is) haughty, and (who) honoureth not a stranger, let the deacon coming admonish him, and set him behind (the rest of) the people, that others, when they see, may fear.",
+              "to": "But if there be one (who is) haughty, and (who) honoureth not a stranger, let the deacon coming admonish him, and set him behind (the rest of) the people, that others, when they see, may fear."
+            }
+          ],
+          "text": "But if there be one (who is) haughty, and (who) honoureth not a stranger, let the deacon coming admonish him, and set him behind (the rest of) the people, that others, when they see, may fear."
+        },
+        {
+          "number": "39",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "50ea0471c523c7d7a8e97476ec40dd839eff34313c89b26b36ee521ddb67560b",
+          "corrections": [],
+          "text": "And if there come unto you poor men, whether young or old, let the deacon receive them with a glad heart, and set them each one in his place, as befitteth, without respect of persons, but (so) that your service be that which is well pleasing to God. And let the deaconess also do in like manner with the women, whether rich or poor."
+        },
+        {
+          "number": "40",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "cec1f7be975016d9307f1509da81cad43c6a4df4076904fd387165d8a47eebe5",
+          "corrections": [
+            {
+              "from": "Admonish, then, O bishop, thy people, and bid them come to the church day and night, and never absent themselves from it, that the congregation therein be not diminished, for they are members of Christ. And we say this not concerning the priests alone, but concerning all the people, that each one may understand the word of the Lord.",
+              "to": "[ii., 59.] Admonish, then, O bishop, thy people, and bid them come to the church day and night, and never absent themselves from it, that the congregation therein be not diminished, for they are members of Christ. And we say this not concerning the priests alone, but concerning all the people, that each one may understand the word of the Lord."
+            }
+          ],
+          "text": "[ii., 59.] Admonish, then, O bishop, thy people, and bid them come to the church day and night, and never absent themselves from it, that the congregation therein be not diminished, for they are members of Christ. And we say this not concerning the priests alone, but concerning all the people, that each one may understand the word of the Lord."
+        },
+        {
+          "number": "41",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "ed13e9cb7c47fffa45d9b5384f598bdcb8c739a41136c1a67817b53b4e59e457",
+          "corrections": [],
+          "text": "For our Lord saith, “But he that is not with me is mine adversary, and he that gathereth not with me scattereth.” Be not slothful, then, for ye are members of Christ; separate not yourselves from His Body and His Blood; nor choose the cares of this world before the commandments of God."
+        },
+        {
+          "number": "42",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "b8b332dfbe4046c5316bb6c34d0474e460a1a3e98348890b055c2391d909c736",
+          "corrections": [],
+          "text": "Gather yourselves together in the church in the evening and in the morning; glorify God, and sing, and read the Psalms of David, the sixty-second, and the hundred and fortieth as well."
+        },
+        {
+          "number": "43",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "64519fea739d6781cdd9e38da9d431d2ff04d4a36548cc32db18843041e65184",
+          "corrections": [],
+          "text": "And especially on the Christian Sabbath. which is (the day of) His holy resurrection, offer praise and thanksgiving and honour to God, who created all things by His Son Jesus Christ, whom He sent unto us; who was well pleased to suffer according to His will, and was buried in the earth, and rose again from the dead."
+        },
+        {
+          "number": "44",
+          "sourcePages": [
+            78
+          ],
+          "beforeSha256": "18cfb8dc721efb1f8c19fbff066113e692ce754953ff96b10e2b19db3335634a",
+          "corrections": [],
+          "text": "But if ye come not to the church, what excuse, or what answer will ye make to God? For on this day, the Christian Sabbath,"
+        },
+        {
+          "number": "45",
+          "sourcePages": [
+            79
+          ],
+          "beforeSha256": "cee3248649680a4535c8b59a820b22b9086dd2519b85dc796f0d7a7755175275",
+          "corrections": [],
+          "text": "we ought to hear the preaching of His holy resurrection, and remember His sufferings, and make remembrance of Him, and read the Scriptures of the prophets, and the Gospel; and (celebrate) the eucharist, the sacrifice, and oblation, (our) spiritual food."
+        },
+        {
+          "number": "46",
+          "sourcePages": [
+            79
+          ],
+          "beforeSha256": "5a36af8d40e459b316923b66d3b1c5b6647aca97b5882c94074b8fb58d4f9108",
+          "corrections": [
+            {
+              "from": "But if ye watch not day and night,’ and do not according as we say, ye are transgressors against God, and enemies unto Him, for ye have chosen pleasure, eating and drinking, and delights, that wax old and perish, and ye have forsaken that which waxeth not old, nor perisheth.",
+              "to": "[ii., 60.] But if ye watch not day and night, and do not according as we say, ye are transgressors against God, and enemies unto Him, for ye have chosen pleasure, eating and drinking, and delights, that wax old and perish, and ye have forsaken that which waxeth not old, nor perisheth."
+            }
+          ],
+          "text": "[ii., 60.] But if ye watch not day and night, and do not according as we say, ye are transgressors against God, and enemies unto Him, for ye have chosen pleasure, eating and drinking, and delights, that wax old and perish, and ye have forsaken that which waxeth not old, nor perisheth."
+        },
+        {
+          "number": "47",
+          "sourcePages": [
+            79
+          ],
+          "beforeSha256": "49a4cd96de5dbe2f4d1bc5e75e202f871f721368f6766d5c5c221b176d1c6041",
+          "corrections": [
+            {
+              "from": "And to them that do such things God saith, “The foolish people ’ are better than you”; as He reproached” Jerusalem, and said unto her, “Sodom is better than thou.” Behold, then, let us look at the foolish Gentiles.",
+              "to": "And to them that do such things God saith, “The foolish people are better than you”; as He reproached Jerusalem, and said unto her, “Sodom is better than thou.” Behold, then, let us look at the foolish Gentiles."
+            }
+          ],
+          "text": "And to them that do such things God saith, “The foolish people are better than you”; as He reproached Jerusalem, and said unto her, “Sodom is better than thou.” Behold, then, let us look at the foolish Gentiles."
+        },
+        {
+          "number": "48",
+          "sourcePages": [
+            79
+          ],
+          "beforeSha256": "dd93c9ac9d9cbb888e3e5f68dff2a5508852f1272f3b35b0cad364260b9d7276",
+          "corrections": [
+            {
+              "from": "Every day, when they awake and rise from sleep, they betake them forthwith to those gods that ’ profit not, and they worship them, and make supplication to them concerning their needs; and they gather themselves together, great and small, on their feast-days, and not these alone, but others also come from distant places, and worship and serve them.",
+              "to": "Every day, when they awake and rise from sleep, they betake them forthwith to those gods that profit not, and they worship them, and make supplication to them concerning their needs; and they gather themselves together, great and small, on their feast-days, and not these alone, but others also come from distant places, and worship and serve them."
+            }
+          ],
+          "text": "Every day, when they awake and rise from sleep, they betake them forthwith to those gods that profit not, and they worship them, and make supplication to them concerning their needs; and they gather themselves together, great and small, on their feast-days, and not these alone, but others also come from distant places, and worship and serve them."
+        },
+        {
+          "number": "49",
+          "sourcePages": [
+            79
+          ],
+          "beforeSha256": "a814ed9789f7e5f4c838545e5dcee2f2222a09bb0bd5bfef577e5522ff840876",
+          "corrections": [],
+          "text": "And the foolish Jews, though ungodly (and) unbelieving, yet work six days, and rest on the seventh day. Then they gather themselves together in the synagogues, and keep a feast to idols, and magnify them, and honour them that have no life, nor spirit, and (that) profit not at all. Howbeit they vaunt themselves, and say, We are Jews."
+        },
+        {
+          "number": "50",
+          "sourcePages": [
+            79,
+            80
+          ],
+          "beforeSha256": "50b0f1f020484213c32ecc03eaeeea83c1dc383eac2a2be99796223f34beb1b8",
+          "corrections": [
+            {
+              "from": "But if these do thus, and gather themselves together at all times, and in ’ folly serve those in whom is no profit, how is it then that ye who have received grace from the Lord God, are slothful, and neglect the service of the church? If ye keep far from the church, ye shall lose your hope, and abandon your salvation, and become ungodly,",
+              "to": "But if these do thus, and gather themselves together at all times, and in folly serve those in whom is no profit, how is it then that ye who have received grace from the Lord God, are slothful, and neglect the service of the church? If ye keep far from the church, ye shall lose your hope, and abandon your salvation, and become ungodly, † ye who † turn aside from that which is good, and become evil. Behold the Lord said by Jeremiah the prophet, “For my people have forsaken my law which I set before their face, and have not heard my voice, but have gone and have followed the desire of their own hearts, and have followed idols, as their fathers taught them.” And moreover it is said, “Rebellious Israel hath justified herself more than treacherous Judah,” and, “Their shepherds have led them to the mountains, and driven them away; and they wander on the hills.” What excuse do they make who are slothful to go to the church, and go out therefrom at the time of prayer? At what time shall they hear of the salvation of their souls? and what answer shall they give to God? Understand, then, that the service of the faithful (which) abideth with them in truth, is this, the worship of God. Let not your work and your toil be of the cares of this transitory world, which waxeth old and perisheth, but let your thoughts be toward God. Even as our Lord saith, “Take no thought for transitory meat that waxeth old and perisheth, but for the meat that endureth unto life eternal.” And moreover He saith, “The work which pleaseth God is this that ye believe in him whom he hath sent unto you.”"
+            }
+          ],
+          "text": "But if these do thus, and gather themselves together at all times, and in folly serve those in whom is no profit, how is it then that ye who have received grace from the Lord God, are slothful, and neglect the service of the church? If ye keep far from the church, ye shall lose your hope, and abandon your salvation, and become ungodly, † ye who † turn aside from that which is good, and become evil. Behold the Lord said by Jeremiah the prophet, “For my people have forsaken my law which I set before their face, and have not heard my voice, but have gone and have followed the desire of their own hearts, and have followed idols, as their fathers taught them.” And moreover it is said, “Rebellious Israel hath justified herself more than treacherous Judah,” and, “Their shepherds have led them to the mountains, and driven them away; and they wander on the hills.” What excuse do they make who are slothful to go to the church, and go out therefrom at the time of prayer? At what time shall they hear of the salvation of their souls? and what answer shall they give to God? Understand, then, that the service of the faithful (which) abideth with them in truth, is this, the worship of God. Let not your work and your toil be of the cares of this transitory world, which waxeth old and perisheth, but let your thoughts be toward God. Even as our Lord saith, “Take no thought for transitory meat that waxeth old and perisheth, but for the meat that endureth unto life eternal.” And moreover He saith, “The work which pleaseth God is this that ye believe in him whom he hath sent unto you.”"
+        },
+        {
+          "number": "51",
+          "sourcePages": [
+            80
+          ],
+          "beforeSha256": "6de0eb8be5d2ec59b6d794263c55a868a2f05db36b3dd79174c16aff7df65e37",
+          "corrections": [
+            {
+              "from": "Take heed, then, that ye keep not far from the church of God, nor follow the steps of the ungodly and unbelievers, and the worshippers of idols, and the congregation of the Jews. And go not toa temple of devils, nor have fellowship with Christ’s murderers, nor",
+              "to": "[ii., 61.] Take heed, then, that ye keep not far from the church of God, nor follow the steps of the ungodly and unbelievers, and the worshippers of idols, and the congregation of the Jews. And go not to a temple of devils, nor have fellowship with Christ’s murderers, nor"
+            }
+          ],
+          "text": "[ii., 61.] Take heed, then, that ye keep not far from the church of God, nor follow the steps of the ungodly and unbelievers, and the worshippers of idols, and the congregation of the Jews. And go not to a temple of devils, nor have fellowship with Christ’s murderers, nor"
+        },
+        {
+          "number": "52",
+          "sourcePages": [
+            81
+          ],
+          "beforeSha256": "6cb6819aa9f6cb7c54fd3b0f054746b4338a1670613331a968d2f246a92e8c2a",
+          "corrections": [
+            {
+              "from": "enter into a congregation of the ungodly. Have ye not heard that which is said, “I have not sat in the assembly of vanity, nor have I gone in with evil-doers: I have hated the congregation of the wicked, and I will not sit with the deceitful and evil-doers ’’?",
+              "to": "enter into a congregation of the ungodly. Have ye not heard that which is said, “I have not sat in the assembly of vanity, nor have I gone in with evil-doers: I have hated the congregation of the wicked, and I will not sit with the deceitful and evil-doers”?"
+            }
+          ],
+          "text": "enter into a congregation of the ungodly. Have ye not heard that which is said, “I have not sat in the assembly of vanity, nor have I gone in with evil-doers: I have hated the congregation of the wicked, and I will not sit with the deceitful and evil-doers”?"
+        },
+        {
+          "number": "53",
+          "sourcePages": [
+            81
+          ],
+          "beforeSha256": "8731d309eb4228768802c36c256c5db19b5d1db604b5dfd27d7f55b2245d5e8d",
+          "corrections": [],
+          "text": "And again it is said, “Blessed is the man that hath not walked in the counsel of the ungodly, and that hath not stood in the way of sinners, and that hath not sat in the seat of the scornful."
+        },
+        {
+          "number": "54",
+          "sourcePages": [
+            81
+          ],
+          "beforeSha256": "454f6123e49fd9a46219ebf4489a4dad9a7c6db0ad992682cd5b8baf0dad4a8f",
+          "corrections": [],
+          "text": "But his delight is in the law of the Lord; and on his law he meditated day and night.” But behold thou hast left the congregation of the faithful, and hast despised the Church of God, and hast not kept His law and His ordinance; but hast followed the way of robbers, and hast counted the unclean as clean, and hast become a companion of those that were separated from thee, and hast made thy dwelling with the heathen, and hast inclined thine ear unto the words of the theatre, which are full of all uncleanness and vanity, wherein is no profit."
+        },
+        {
+          "number": "55",
+          "sourcePages": [
+            81
+          ],
+          "beforeSha256": "e9a0e9231ff500a806bc6925b5ec1f73c3a56cf1c970a0b46d45da906fd1c76f",
+          "corrections": [
+            {
+              "from": "And thou hast refused to hearken to the words of Jeremiah the prophet, who saith, ‘‘O Lord, I have not sat on the seat of judgment with injustice, but I am afraid before thy face.” Wherefore desirest thou to hear the words of the dead heathen, who were wounded through sin, by the works of the devil, (and) slay the man who followeth them, and draw him away from the right faith, and make him to serve many gods?",
+              "to": "And thou hast refused to hearken to the words of Jeremiah the prophet, who saith, “O Lord, I have not sat on the seat of judgment with injustice, but I am afraid before thy face.” Wherefore desirest thou to hear the words of the dead heathen, who were wounded through sin, by the works of the devil, (and) slay the man who followeth them, and draw him away from the right faith, and make him to serve many gods?"
+            }
+          ],
+          "text": "And thou hast refused to hearken to the words of Jeremiah the prophet, who saith, “O Lord, I have not sat on the seat of judgment with injustice, but I am afraid before thy face.” Wherefore desirest thou to hear the words of the dead heathen, who were wounded through sin, by the works of the devil, (and) slay the man who followeth them, and draw him away from the right faith, and make him to serve many gods?"
+        },
+        {
+          "number": "56",
+          "sourcePages": [
+            81
+          ],
+          "beforeSha256": "5636e16e9c298ced2be32875ced680d074d08e46051d73d9345b7dcbb4e62949",
+          "corrections": [],
+          "text": "But do not ye thus, but keep the commandments of God, and choose for yourselves life. And above all seek after the law of the Church of the Lord, which Christ, His beloved Son, who was before the world was created, hath purchased with His Blood."
+        },
+        {
+          "number": "57",
+          "sourcePages": [
+            81
+          ],
+          "beforeSha256": "c8ba59e99f6c86c517e9c5b637c2aff37b4ba301f14b0eeb933df63976b77c13",
+          "corrections": [],
+          "text": "For His Church is the Daughter of the Most High, she who strengtheneth our hearts, and bringeth us near to God, that we may find a place with Him; for we are His members and His"
+        },
+        {
+          "number": "58",
+          "sourcePages": [
+            82
+          ],
+          "beforeSha256": "9ad85771e23b57c88754393f9069c0afcfb378e90bf444d2374173276f8f6c4e",
+          "corrections": [],
+          "text": "friends. Let us, then, be good and pure, without uncleanness, and perfect in the right faith and in every good work."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "sourcePages": [
+        82,
+        84
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            82
+          ],
+          "beforeSha256": "fd71ec5ae5d4db460693a6ba74e96f80d2c0bd8c474c36a097fad72165137d4c",
+          "corrections": [
+            {
+              "from": "Beware, then, of deeds such as these, and take no part in the assembly of the Gentiles, and keep far from the devices of Satan, for the devil hath no love toward God. For he who hath fellowship with a singer to do the will of the enemy, shall be reckoned with the devil, and shall inherit a curse.",
+              "to": "[ii., 62.] Beware, then, of deeds such as these, and take no part in the assembly of the Gentiles, and keep far from the devices of Satan, for the devil hath no love toward God. For he who hath fellowship with a singer to do the will of the enemy, shall be reckoned with the devil, and shall inherit a curse."
+            }
+          ],
+          "text": "[ii., 62.] Beware, then, of deeds such as these, and take no part in the assembly of the Gentiles, and keep far from the devices of Satan, for the devil hath no love toward God. For he who hath fellowship with a singer to do the will of the enemy, shall be reckoned with the devil, and shall inherit a curse."
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            82
+          ],
+          "beforeSha256": "ec7d4cf4b39580890f4022e105ad5032112f6afad43edb6165484ef0c454c357",
+          "corrections": [
+            {
+              "from": "Keep far then from evil deeds, wherein is no good thing, such are, play-acting, and worshipping of idols, and (consulting of) seers,’ and diviners, and augurs, and necromancers. Even as it is written, ‘And let there be no wickedness in Jacob, nor evil in Israel.”\"? Depart then from such works as these which idolaters do to lead men astray: they are the works of Satan.",
+              "to": "Keep far then from evil deeds, wherein is no good thing, such are, play-acting, and worshipping of idols, and (consulting of) seers, and diviners, and augurs, and necromancers. Even as it is written, “And let there be no wickedness in Jacob, nor evil in Israel.” Depart then from such works as these which idolaters do to lead men astray: they are the works of Satan."
+            }
+          ],
+          "text": "Keep far then from evil deeds, wherein is no good thing, such are, play-acting, and worshipping of idols, and (consulting of) seers, and diviners, and augurs, and necromancers. Even as it is written, “And let there be no wickedness in Jacob, nor evil in Israel.” Depart then from such works as these which idolaters do to lead men astray: they are the works of Satan."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            82
+          ],
+          "beforeSha256": "a04253023495112c3fcca01e32a08280d78fbc711f87420316f06a4476e9bd23",
+          "corrections": [
+            {
+              "from": "The faithful ought to separate themselves from the congregation of the ungodly, and not join in keeping a feast with them. And in like manner let us keep far from them, and not enter into their houses, nor eat with them, nor drink; for they are full of the deeds of Satan. Let us turn aside from worshipping of idols and from error, and their salutations’ and (their) vows to their gods.",
+              "to": "The faithful ought to separate themselves from the congregation of the ungodly, and not join in keeping a feast with them. And in like manner let us keep far from them, and not enter into their houses, nor eat with them, nor drink; for they are full of the deeds of Satan. Let us turn aside from worshipping of idols and from error, and their salutations and (their) vows to their gods."
+            }
+          ],
+          "text": "The faithful ought to separate themselves from the congregation of the ungodly, and not join in keeping a feast with them. And in like manner let us keep far from them, and not enter into their houses, nor eat with them, nor drink; for they are full of the deeds of Satan. Let us turn aside from worshipping of idols and from error, and their salutations and (their) vows to their gods."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            82
+          ],
+          "beforeSha256": "177fd7977b7f1440538c0e849cf303716bbd70b41f55d2e5cefdec299aa23c8e",
+          "corrections": [
+            {
+              "from": "Ye also, young men, perform without sloth for the Holy Church every duty that is fitting, and support yourselves by the fruit of your toil in purity, that ye may need nothing, nor be a burden on the Church of God: so that we may be without care. But",
+              "to": "[ii., 63.] Ye also, young men, perform without sloth for the Holy Church every duty that is fitting, and support yourselves by the fruit of your toil in purity, that ye may need nothing, nor be a burden on the Church of God: so that we may be without care. But"
+            }
+          ],
+          "text": "[ii., 63.] Ye also, young men, perform without sloth for the Holy Church every duty that is fitting, and support yourselves by the fruit of your toil in purity, that ye may need nothing, nor be a burden on the Church of God: so that we may be without care. But"
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            83
+          ],
+          "beforeSha256": "e3d3887b084ede3227e895c014bea7f4ca6b36e8c5ddc76a13728e80e8965a6b",
+          "corrections": [],
+          "text": "in the preaching of the holy Gospel let us not neglect the labour of our hands, nor be slothful. For some of us are fishermen, and some of us tent-makers, and some tillers of the ground. Solomon saith, “Turn to the ant, thou sluggard, and when thou seest her way, imitate her, and become wiser than she."
+        },
+        {
+          "number": "6",
+          "sourcePages": [
+            83
+          ],
+          "beforeSha256": "490a0a6e1205599f9ba5105691f25690c2894565fb7268c6ba3f5b7a76aa1c50",
+          "corrections": [],
+          "text": "For she, having no field, nor any that constraineth her, and having no master, prepareth in summer her food, and laboureth much in the time of harvest."
+        },
+        {
+          "number": "7",
+          "sourcePages": [
+            83
+          ],
+          "beforeSha256": "1289fef0d6bcca3d49e9d45f9635e6e533fa9cfa34c02d1c42dd07cfcee31bd6",
+          "corrections": [
+            {
+              "from": "Or go to the bee, and learn how laborious she is, and how she maketh her work good; of whose labour kings and people take for health; who is desired of all and had in honour, yet in strength is she weak; honouring wisdom she is advanced ().' How long, thou sluggard, wilt thou sit and sleep? When wilt thou awake from sleep?",
+              "to": "Or go to the bee, and learn how laborious she is, and how she maketh her work good; of whose labour kings and people take for health; who is desired of all and had in honour, yet in strength is she weak; honouring wisdom she is advanced (?). How long, thou sluggard, wilt thou sit and sleep? When wilt thou awake from sleep?"
+            }
+          ],
+          "text": "Or go to the bee, and learn how laborious she is, and how she maketh her work good; of whose labour kings and people take for health; who is desired of all and had in honour, yet in strength is she weak; honouring wisdom she is advanced (?). How long, thou sluggard, wilt thou sit and sleep? When wilt thou awake from sleep?"
+        },
+        {
+          "number": "8",
+          "sourcePages": [
+            83
+          ],
+          "beforeSha256": "cca297fbb1df449168284220a1d0fed3a673eb3023b9b3129dd5e0f8ca554d2e",
+          "corrections": [
+            {
+              "from": "A while thou sleepest, and a while thou sittest, and a while thou slumberest, and a while thou foldest thy hands on the breast: and then poverty shall come on thee as an evil messenger, and want as a swift courier. But if thou be not slothful, thy harvest shall come” as a fountain of water, and poverty as a slow courier shall be far from thee.",
+              "to": "A while thou sleepest, and a while thou sittest, and a while thou slumberest, and a while thou foldest thy hands on the breast: and then poverty shall come on thee as an evil messenger, and want as a swift courier. But if thou be not slothful, thy harvest shall come as a fountain of water, and poverty as a slow courier shall be far from thee."
+            }
+          ],
+          "text": "A while thou sleepest, and a while thou sittest, and a while thou slumberest, and a while thou foldest thy hands on the breast: and then poverty shall come on thee as an evil messenger, and want as a swift courier. But if thou be not slothful, thy harvest shall come as a fountain of water, and poverty as a slow courier shall be far from thee."
+        },
+        {
+          "number": "9",
+          "sourcePages": [
+            83
+          ],
+          "beforeSha256": "e916ca9498005d0b81c82793ac7887cf0b8480ea26861f400525eeb46d53fb3b",
+          "corrections": [
+            {
+              "from": "A foolish and lawless man walketh in ways that are not good.” And again he saith, “He that tilleth the ground shall be filled with bread.” And moreover he saith, “The sluggard hideth his hand in his bosom, and it troubleth him to bring it to his mouth.” “He appeared wise unto himself.\"’_ “A foolish sluggard foldeth his hands together, and eateth his own flesh”; for the doings",
+              "to": "A foolish and lawless man walketh in ways that are not good.” And again he saith, “He that tilleth the ground shall be filled with bread.” And moreover he saith, “The sluggard hideth his hand in his bosom, and it troubleth him to bring it to his mouth.” “He appeared wise unto himself.” “A foolish sluggard foldeth his hands together, and eateth his own flesh”; for the doings"
+            }
+          ],
+          "text": "A foolish and lawless man walketh in ways that are not good.” And again he saith, “He that tilleth the ground shall be filled with bread.” And moreover he saith, “The sluggard hideth his hand in his bosom, and it troubleth him to bring it to his mouth.” “He appeared wise unto himself.” “A foolish sluggard foldeth his hands together, and eateth his own flesh”; for the doings"
+        },
+        {
+          "number": "10",
+          "sourcePages": [
+            84
+          ],
+          "beforeSha256": "b79c5cd3e269a6ecbdce78fd43b565e70bae5372281d00e68224f080656436bd",
+          "corrections": [],
+          "text": "of a sluggard are without remedy. Whosoever will not work, let him not eat, and let him not sit idly with you. Fear Him, then, at all times, and keep far from sloth, for the Lord our God hateth all the slothful. Let not the slothful man sit with those that are obedient to God the Father, to whom be honour and glory for ever and ever. Amen."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "sourcePages": [
+        84,
+        91
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            84
+          ],
+          "beforeSha256": "cde8d3a5504e6603833f411ab08054fd78f4ce942bd8ed9df8ae4ed88b7ed1cf",
+          "corrections": [
+            {
+              "from": "(A widow) ought to be appointed at sixty years of age, in whom are good works, and (who is) elect and pure, and desireth not another husband. Younger widows are not worthy of the office.",
+              "to": "[iii., 1.] (A widow) ought to be appointed at sixty years of age, in whom are good works, and (who is) elect and pure, and desireth not another husband. Younger widows are not worthy of the office."
+            }
+          ],
+          "text": "[iii., 1.] (A widow) ought to be appointed at sixty years of age, in whom are good works, and (who is) elect and pure, and desireth not another husband. Younger widows are not worthy of the office."
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            84
+          ],
+          "beforeSha256": "d9e2f6f0b7ff62eb19c32fac94a5045e774759d75bdc940015bd3efe9261a80c",
+          "corrections": [],
+          "text": "But if ye appoint a young widow, as she is not able to have continency as the elder widows, but desireth to marry again, trust her not, for she will bring a shameful report, and dishonour, and reproach on the Church, and shall be condemned before God, for she hath married a second husband, and hath not kept the command of the Scriptures."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            84
+          ],
+          "beforeSha256": "3e6a71b1f12a1678c944955f8c0e148a58bc28ed68ba50898aabf62318739f89",
+          "corrections": [
+            {
+              "from": "Wherefore they ought not to appoint (them) hastily, until they make enquiry as to their lives, and prove them (to see) if they have (the gift of) continence. But if they cannot have continency it is better not to appoint ()! them, for they keep not that which they have promised.",
+              "to": "Wherefore they ought not to appoint (them) hastily, until they make enquiry as to their lives, and prove them (to see) if they have (the gift of) continence. But if they cannot have continency it is better not to appoint (?) them, for they keep not that which they have promised."
+            }
+          ],
+          "text": "Wherefore they ought not to appoint (them) hastily, until they make enquiry as to their lives, and prove them (to see) if they have (the gift of) continence. But if they cannot have continency it is better not to appoint (?) them, for they keep not that which they have promised."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            84
+          ],
+          "beforeSha256": "501877ca17beb51b5e95e3990019ac200ac0ce00c82b31b3d3e24d789419576e",
+          "corrections": [],
+          "text": "But if there be a young widow, who hath lived for a little while with her husband, and been separated from him by death, and then hath lived alone, and observeth the duties of the widows, she who doeth thus is blessed: for she is like unto the widow"
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            85
+          ],
+          "beforeSha256": "c601349c76986d344f8d78ebee4ff5ee76b51d8ef0a5aca05b889c763be6131e",
+          "corrections": [
+            {
+              "from": "P them.",
+              "to": "who was in Sarepta of Sidon unto whom Elijah the holy prophet of God came, and she received him, and unto the daughter of Phanuel of the tribe of Asher, who lived in the house of God day and night, ready continually for prayer and supplication, though her years were so many. Seven years † she lived with her husband, and then † entered into the temple, and remained fifty-seven years as a virgin, hoping for the coming of Christ, and giving thanks to the Lord, and speaking of Him to all who were hoping for the coming of the salvation of Israel."
+            }
+          ],
+          "text": "who was in Sarepta of Sidon unto whom Elijah the holy prophet of God came, and she received him, and unto the daughter of Phanuel of the tribe of Asher, who lived in the house of God day and night, ready continually for prayer and supplication, though her years were so many. Seven years † she lived with her husband, and then † entered into the temple, and remained fifty-seven years as a virgin, hoping for the coming of Christ, and giving thanks to the Lord, and speaking of Him to all who were hoping for the coming of the salvation of Israel."
+        },
+        {
+          "number": "6",
+          "sourcePages": [
+            85
+          ],
+          "beforeSha256": "9849d510addce40884df17a562048904b1a16f3e6dcbac9ebc225a98d80017e7",
+          "corrections": [
+            {
+              "from": "P glory and honour.",
+              "to": "The widow who doeth thus findeth honour and favour and praise in this world, and also in the next before God in the Kingdom of heaven."
+            }
+          ],
+          "text": "The widow who doeth thus findeth honour and favour and praise in this world, and also in the next before God in the Kingdom of heaven."
+        },
+        {
+          "number": "7",
+          "sourcePages": [
+            85
+          ],
+          "beforeSha256": "33d713dc18f296f28846ee21a3ade1f27f8fcdd7184cc74a7afaca3ae3620dc9",
+          "corrections": [
+            {
+              "from": "And let not younger widows be appointed to the order (of widows) of the Church, for they cannot have continency while they are in the vigour of their youth; and they will marry a second husband. And as for such as these their youth is (given over) to Satan; but let them take heed for their own salvation that they marry not a second husband.",
+              "to": "[iii., 2.] And let not younger widows be appointed to the order (of widows) of the Church, for they cannot have continency while they are in the vigour of their youth; and they will marry a second husband. And as for such as these their youth is (given over) to Satan; but let them take heed for their own salvation that they marry not a second husband."
+            }
+          ],
+          "text": "[iii., 2.] And let not younger widows be appointed to the order (of widows) of the Church, for they cannot have continency while they are in the vigour of their youth; and they will marry a second husband. And as for such as these their youth is (given over) to Satan; but let them take heed for their own salvation that they marry not a second husband."
+        },
+        {
+          "number": "8",
+          "sourcePages": [
+            85
+          ],
+          "beforeSha256": "8edcdb5b0143c96b4afad3de6296e0c1b6e45f01a147a036f28f1cb0be0681e9",
+          "corrections": [],
+          "text": "And as for such as these ye must needs understand this, that a first marriage is pure before God; but those that marry a second time are transgressors of the law; yet it is not on account of their union, but (because) they have proved false against God the Creator."
+        },
+        {
+          "number": "9",
+          "sourcePages": [
+            85
+          ],
+          "beforeSha256": "c90d411123280dd61891120e8da76048057b088db9e65a34677a9950bcdce7eb",
+          "corrections": [],
+          "text": "And those that marry a third time shall not be reckoned with the flock of the Lord Christ; and those that marry a fourth time, their wantonness is still more abundantly manifested, and they shall find shame and dishonour. For in the first creation God gave one woman to one man, and for this cause they two are one flesh."
+        },
+        {
+          "number": "10",
+          "sourcePages": [
+            85
+          ],
+          "beforeSha256": "6aa4d155dd739b2ef420e155dad86c42bcd229a3a8556c41dc608ebfea65336b",
+          "corrections": [],
+          "text": "Thus we command the younger women; if their first husbands die, let them marry a second husband, if they cannot have continency, lest they fall again into the snare and devices of Satan, and into evil desires that destroy"
+        },
+        {
+          "number": "11",
+          "sourcePages": [
+            86
+          ],
+          "beforeSha256": "0b7a1fb1f5dadfcc6e650c6bebe8c030dba55790c2550fd57b4e090c8938260b",
+          "corrections": [
+            {
+              "from": "souls, and go down themselves into the eternal condemnation of Gehenna, where is no “ rest.",
+              "to": "souls, and go down themselves into the eternal condemnation of Gehenna, where is no rest."
+            }
+          ],
+          "text": "souls, and go down themselves into the eternal condemnation of Gehenna, where is no rest."
+        },
+        {
+          "number": "12",
+          "sourcePages": [
+            86
+          ],
+          "beforeSha256": "3ae4fa9cc164f5229462b43880017043986d853d70fc3c84ce9f45e71383d9b2",
+          "corrections": [
+            {
+              "from": "But widows who are known for righteousness, women who have married one man, and concerning whom many bear witness that they have lived in purity, let such be reckoned with the faithful widows, and (those who) bring up their children without blame.! Those that are such ye ought to help, and give them what they need, for their trust is in God.",
+              "to": "[iii., 3.] But widows who are known for righteousness, women who have married one man, and concerning whom many bear witness that they have lived in purity, let such be reckoned with the faithful widows, and (those who) bring up their children without blame. Those that are such ye ought to help, and give them what they need, for their trust is in God."
+            }
+          ],
+          "text": "[iii., 3.] But widows who are known for righteousness, women who have married one man, and concerning whom many bear witness that they have lived in purity, let such be reckoned with the faithful widows, and (those who) bring up their children without blame. Those that are such ye ought to help, and give them what they need, for their trust is in God."
+        },
+        {
+          "number": "13",
+          "sourcePages": [
+            86
+          ],
+          "beforeSha256": "c618aee801da81756d69b30ffd35ccc798fb6cf1b7e6e882492808a07126e8f1",
+          "corrections": [
+            {
+              "from": "And now also stretch forth thy hand to give, and remember the poor,’ and give to each one according to his need, and visit the widows and the orphans and the afflicted.",
+              "to": "And now also stretch forth thy hand to give, and remember the poor, and give to each one according to his need, and visit the widows and the orphans and the afflicted."
+            }
+          ],
+          "text": "And now also stretch forth thy hand to give, and remember the poor, and give to each one according to his need, and visit the widows and the orphans and the afflicted."
+        },
+        {
+          "number": "14",
+          "sourcePages": [
+            86
+          ],
+          "beforeSha256": "23adcc68af24751d95edadda441386549bd03f2c6d57016f59e5452045e4d765",
+          "corrections": [
+            {
+              "from": "The bishop, then, ought to help and save and supply the need of all the destitute and troubled, and help them, and feed in his good pasture all the people, who bring their offering of alms. From what they have brought to thee, give what they have given to thee,“ to each one, as is fitting, as a good and merciful steward, for this is well-pleasing before God.",
+              "to": "[iii., 4.] The bishop, then, ought to help and save and supply the need of all the destitute and troubled, and help them, and feed in his good pasture all the people, who bring their offering of alms. From what they have brought to thee, give what they have given to thee, to each one, as is fitting, as a good and merciful steward, for this is well-pleasing before God."
+            }
+          ],
+          "text": "[iii., 4.] The bishop, then, ought to help and save and supply the need of all the destitute and troubled, and help them, and feed in his good pasture all the people, who bring their offering of alms. From what they have brought to thee, give what they have given to thee, to each one, as is fitting, as a good and merciful steward, for this is well-pleasing before God."
+        },
+        {
+          "number": "15",
+          "sourcePages": [
+            86
+          ],
+          "beforeSha256": "83f439a3fa2e763ad85b3bbdd86fcb256b510d161564ca8c19e103213df62f3a",
+          "corrections": [
+            {
+              "from": "Everyone that giveth to the destitute shall find a good reward; and thou, who hast toiled for God, shalt obtain a recompense. And say thus unto those to whom thou hast given, (It is) such a one who hath offered (this), and I have given (it) to you, that ye may pray for him,‘ and entreat on his behalf.",
+              "to": "Everyone that giveth to the destitute shall find a good reward; and thou, who hast toiled for God, shalt obtain a recompense. And say thus unto those to whom thou hast given, (It is) such a one who hath offered (this), and I have given (it) to you, that ye may pray for him, and entreat on his behalf."
+            }
+          ],
+          "text": "Everyone that giveth to the destitute shall find a good reward; and thou, who hast toiled for God, shalt obtain a recompense. And say thus unto those to whom thou hast given, (It is) such a one who hath offered (this), and I have given (it) to you, that ye may pray for him, and entreat on his behalf."
+        },
+        {
+          "number": "16",
+          "sourcePages": [
+            86
+          ],
+          "beforeSha256": "51504453415a32c1f8d72007702bb2f2f42439f6aac538d0151f4da1cf4f6a07",
+          "corrections": [
+            {
+              "from": "Ye ‘ ought to do good unto all men, and not say, To this man will I give, and the other I will refuse. Do thou make no distinction between any.",
+              "to": "Ye ought to do good unto all men, and not say, To this man will I give, and the other I will refuse. Do thou make no distinction between any."
+            }
+          ],
+          "text": "Ye ought to do good unto all men, and not say, To this man will I give, and the other I will refuse. Do thou make no distinction between any."
+        },
+        {
+          "number": "17",
+          "sourcePages": [
+            86,
+            87
+          ],
+          "beforeSha256": "c4a424ffea223b7f9e4d50c1362c19b80d1c9e9adcb182868d914aa7bded62fb",
+          "corrections": [
+            {
+              "from": "For our.Lord saith, “Give to everyone that hath asked of thee,” that is, either thy friend, or thine enemy, or thy kinsman, or a stranger, or one that is married, or one that hath no wife, or a widow, or an orphan—even to every one that is destitute do thou good. For our Lord hath com-",
+              "to": "For our Lord saith, “Give to everyone that hath asked of thee,” that is, either thy friend, or thine enemy, or thy kinsman, or a stranger, or one that is married, or one that hath no wife, or a widow, or an orphan—even to every one that is destitute do thou good. For our Lord hath commanded"
+            }
+          ],
+          "text": "For our Lord saith, “Give to everyone that hath asked of thee,” that is, either thy friend, or thine enemy, or thy kinsman, or a stranger, or one that is married, or one that hath no wife, or a widow, or an orphan—even to every one that is destitute do thou good. For our Lord hath commanded"
+        },
+        {
+          "number": "18",
+          "sourcePages": [
+            87
+          ],
+          "beforeSha256": "f1788bcd4ce625d33fba9a60f2842a214965a3f8ebbafd3643cba37322623cd8",
+          "corrections": [
+            {
+              "from": "manded in the Scriptures that we should be merciful to the poor, for He saith by the mouth of Isaiah the prophet, “Break thy bread to the hungry, and give the poor to eat, and make him to dwell in the shadow of thy house.",
+              "to": "in the Scriptures that we should be merciful to the poor, for He saith by the mouth of Isaiah the prophet, “Break thy bread to the hungry, and give the poor to eat, and make him to dwell in the shadow of thy house."
+            }
+          ],
+          "text": "in the Scriptures that we should be merciful to the poor, for He saith by the mouth of Isaiah the prophet, “Break thy bread to the hungry, and give the poor to eat, and make him to dwell in the shadow of thy house."
+        },
+        {
+          "number": "19",
+          "sourcePages": [
+            87
+          ],
+          "beforeSha256": "6039f7d104c2a2ab5f4df1101c6cf300781febf995e3b9f34b16dc48d2d2f489",
+          "corrections": [],
+          "text": "And if thou seest one that is naked, clothe him; and shut not thine eyes (to him that is) of the seed of thy house.” And Daniel also saith, “Therefore let my counsel be pleasing unto thee, O King, and"
+        },
+        {
+          "number": "20",
+          "sourcePages": [
+            87
+          ],
+          "beforeSha256": "525b4b39186bf4738023494515f39f7aea29a5d3658c185c18b5aa649a1656b6",
+          "corrections": [
+            {
+              "from": "by almsgiving in righteousness thou shalt be saved, and (atone for) thy sin by shewing mercy to the poor, until God pardon thine iniquity.” And again Solomon saith, “By faith and by mercy sin shall be blotted out.” And moreover David saith, “Blessed is he that considereth the poor and needy: the Lord shall deliver him from the day of evil.",
+              "to": "by almsgiving in righteousness thou shalt be saved, and (atone for) thy sin by shewing mercy to the poor, until God pardon thine iniquity.” And again Solomon saith, “By faith and by mercy sin shall be blotted out.” And moreover David saith, “Blessed is he that considereth the poor and needy: the Lord shall deliver him from the day of evil.”"
+            }
+          ],
+          "text": "by almsgiving in righteousness thou shalt be saved, and (atone for) thy sin by shewing mercy to the poor, until God pardon thine iniquity.” And again Solomon saith, “By faith and by mercy sin shall be blotted out.” And moreover David saith, “Blessed is he that considereth the poor and needy: the Lord shall deliver him from the day of evil.”"
+        },
+        {
+          "number": "21",
+          "sourcePages": [
+            87
+          ],
+          "beforeSha256": "88db3e3891fc41cfacaaca6e6700cd083e2633fc389ea7364661009e042100a2",
+          "corrections": [],
+          "text": "And again he saith, “He hath scattered abroad, and given to the poor: and his righteousness remaineth for ever.” And again Solomon saith once more, “He that sheweth mercy to the poor lendeth unto the Lord, and he shall be recompensed even as he hath given."
+        },
+        {
+          "number": "22",
+          "sourcePages": [
+            87
+          ],
+          "beforeSha256": "12cc1902e47c6e0a6c361e24ad305928fc40de86f46a4b5657a2c024af5b6081",
+          "corrections": [
+            {
+              "from": "aes! his ear, lest he hear the cry of the poor, a",
+              "to": "For he that stoppeth his ear, lest he hear the cry of the poor, and"
+            }
+          ],
+          "text": "For he that stoppeth his ear, lest he hear the cry of the poor, and"
+        },
+        {
+          "number": "23",
+          "sourcePages": [
+            87
+          ],
+          "beforeSha256": "7622d62444804be054aaf97053cecd59a4fc68f56ec0ce9a057f7dafb3ca4de3",
+          "corrections": [
+            {
+              "from": "he that covereth Res be Sn pee the oppressed,",
+              "to": "he that covereth his eye, lest he see the oppressed, to him also shall the Lord be deaf.” [iii., 5.] Widows ought to be patient, not talkative, (women) in whom is no evil nor anger, but pure and worshipping God in righteousness. And whensoever they see evil deeds, or hear evil words, let them be silent, as if they saw and heard not. Let the widow have no care except to pray and entreat for those that come and make offerings to the Church. And if there be anyone who seeketh after idle words of vanity, let"
+            }
+          ],
+          "text": "he that covereth his eye, lest he see the oppressed, to him also shall the Lord be deaf.” [iii., 5.] Widows ought to be patient, not talkative, (women) in whom is no evil nor anger, but pure and worshipping God in righteousness. And whensoever they see evil deeds, or hear evil words, let them be silent, as if they saw and heard not. Let the widow have no care except to pray and entreat for those that come and make offerings to the Church. And if there be anyone who seeketh after idle words of vanity, let"
+        },
+        {
+          "number": "24",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "83b2badd2f0493a5d4435fd923284201b8cf019fa1c773bc82c1d41874310316",
+          "corrections": [],
+          "text": "them not answer him, but let them receive those that"
+        },
+        {
+          "number": "25",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "2593f2a87ba37a9cd06cb44645a589bc0e6903093e0ef2da655a9b2eb1a11956",
+          "corrections": [],
+          "text": "seek words of faith and deeds of righteousness, and a good hope before God. But let those (widows) that desire to learn that which is appointed, go to those in authority to learn and hear the word of admonition: and let them not hearken to slander, nor follow after other gods, but worship the One God who created all things."
+        },
+        {
+          "number": "26",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "774d47557516e2ed4e90c08e4acc5650d85185fce8bf21e18d54b1017dfcbda1",
+          "corrections": [
+            {
+              "from": "For the Lord hath likened the Kingdom of heaven to a grain of mustard seed, which is smaller than all seeds, and when a man tastes it, it burneth him. And so the word of the doctrine of the faith burneth Satan. We ought not to transgress the words of the prophets, nor reveal mysteries to unbelievers but we (ought) to be firm in faith.",
+              "to": "For the Lord hath likened the Kingdom of heaven to a grain of mustard seed, which is smaller than all seeds, and when a man tastes it, it burneth him. And so the word of the doctrine of the faith burneth Satan. We ought not to transgress the words of the prophets, nor reveal mysteries to unbelievers, but we (ought) to be firm in faith."
+            }
+          ],
+          "text": "For the Lord hath likened the Kingdom of heaven to a grain of mustard seed, which is smaller than all seeds, and when a man tastes it, it burneth him. And so the word of the doctrine of the faith burneth Satan. We ought not to transgress the words of the prophets, nor reveal mysteries to unbelievers, but we (ought) to be firm in faith."
+        },
+        {
+          "number": "27",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "bdf6a30aed0ba230fd553c461a7ef00ff3b4b2e16ac7163628dc3c72a148babb",
+          "corrections": [
+            {
+              "from": "For our Lord hath commanded us, saying, “Cast not your pearls before swine, nor give your holy things to the dogs, lest they trample your pearls with their feet, and turn and rend you.’’ _ For when the ungodly know the word of the mysteries, they despise (it), and in their foll a (it) i dishonour and a shame.:",
+              "to": "For our Lord hath commanded us, saying, “Cast not your pearls before swine, nor give your holy things to the dogs, lest they trample your pearls with their feet, and turn and rend you.” For when the ungodly know the word of the mysteries, they despise (it), and in their folly count (it) a dishonour and a shame."
+            }
+          ],
+          "text": "For our Lord hath commanded us, saying, “Cast not your pearls before swine, nor give your holy things to the dogs, lest they trample your pearls with their feet, and turn and rend you.” For when the ungodly know the word of the mysteries, they despise (it), and in their folly count (it) a dishonour and a shame."
+        },
+        {
+          "number": "28",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "f4131580440618bae5304cb2b60e01dd9469cb88d9a17ef21be9c22c14278ff2",
+          "corrections": [
+            {
+              "from": "i.,.) But teach them rather the words of",
+              "to": "[iii., 6.] But teach them rather the words of the"
+            }
+          ],
+          "text": "[iii., 6.] But teach them rather the words of the"
+        },
+        {
+          "number": "29",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "0117ee96fff70ada9d576913e48292447551645e27fbdd12d8295a3c08d29dcc",
+          "corrections": [
+            {
+              "from": "Law, and the prophets who prophesied of the ae of Christ. For our Master Jesus Christ sent us the Twelve to teach all nations; but He commanded not women to teach, nor to speak in the Church to the people. But let them rather receive admonition and (keep) from deeds of fornication, and be obedient in fasting and prayer and in hearing”! the words of the Scriptures.",
+              "to": "Law, and the prophets who prophesied of the coming of Christ. For our Master Jesus Christ sent us the Twelve to teach all nations; but He commanded not women to teach, nor to speak in the Church to the people. But let them rather receive admonition and (keep) from deeds of fornication, and be obedient in fasting and prayer and in hearing the words of the Scriptures."
+            }
+          ],
+          "text": "Law, and the prophets who prophesied of the coming of Christ. For our Master Jesus Christ sent us the Twelve to teach all nations; but He commanded not women to teach, nor to speak in the Church to the people. But let them rather receive admonition and (keep) from deeds of fornication, and be obedient in fasting and prayer and in hearing the words of the Scriptures."
+        },
+        {
+          "number": "30",
+          "sourcePages": [
+            88
+          ],
+          "beforeSha256": "3878c11ecccb499c4aaf9e61fbe79b3caf01c13ba82fee7e526f7d18e99d0f49",
+          "corrections": [
+            {
+              "from": "For there abode with us Mary Magdelene, and the sisters of Lazarus, Mary and Martha and Salome, and others also with them”: (and) since He commanded not them to teach along with us neither is it right for other women to teach. For the man is the head of the woman, so it is not right",
+              "to": "For there abode with us Mary Magdelene, and the sisters of Lazarus, Mary and Martha and Salome, and others also with them: (and) since He commanded not them to teach along with us neither is it right for other women to teach. For the man is the head of the woman, so it is not right"
+            }
+          ],
+          "text": "For there abode with us Mary Magdelene, and the sisters of Lazarus, Mary and Martha and Salome, and others also with them: (and) since He commanded not them to teach along with us neither is it right for other women to teach. For the man is the head of the woman, so it is not right"
+        },
+        {
+          "number": "31",
+          "sourcePages": [
+            89
+          ],
+          "beforeSha256": "126b3c1a2975054d902ec6717d0e14f33037409d7ba9c9b09735daa0c959c82f",
+          "corrections": [
+            {
+              "from": "that the member should be greater than the head.” Widows and virgins ought not to walk about in the streets, nor enter men’s houses, but they who do thus are not widows nor virgins, but rather become a stumbling-block to men.",
+              "to": "that the member should be greater than the head. Widows and virgins ought not to walk about in the streets, nor enter men’s houses, but they who do thus are not widows nor virgins, but rather become a stumbling-block to men."
+            }
+          ],
+          "text": "that the member should be greater than the head. Widows and virgins ought not to walk about in the streets, nor enter men’s houses, but they who do thus are not widows nor virgins, but rather become a stumbling-block to men."
+        },
+        {
+          "number": "32",
+          "sourcePages": [
+            89
+          ],
+          "beforeSha256": "9c876771dcd5c29353add3b1e7e68c6882a6d7c489a7ad8ef0be3accf69f9a98",
+          "corrections": [],
+          "text": "And if they cleave not to the Church, they become slothful and insatiate, and covetous of the goods of others, and they lead men captive, and become seducers of others, and cause souls to fall; and they that follow them are far from the Lord."
+        },
+        {
+          "number": "33",
+          "sourcePages": [
+            89
+          ],
+          "beforeSha256": "bc36b4146c35bad2b7f58b5d371f6ba53ded0ced857217e946774574e7a53e27",
+          "corrections": [],
+          "text": "But as for those that enter the Church and understand not that which is in the Scriptures, and hearken not to the word of the book of admonition, concerning them that do thus Isaiah the prophet saith, “Hearing they shall hear, and shall not understand; and seeing they shall see, and shall not perceive: for the heart of this people is darkened.”"
+        },
+        {
+          "number": "34",
+          "sourcePages": [
+            89
+          ],
+          "beforeSha256": "f5f29373b89b53402a8573a8806e5bd4d48b6a326831c66d5a8e96b93317342c",
+          "corrections": [
+            {
+              "from": "And to widows such as these show thou not the sacrifice of Christ. But let her that desireth to please Christ dwell in her house in quietness, and glorify Him by day and by night with a mouth that keepeth not silence, and let her pray to God with a pure heart like wise Judith who prayed to God for Israel day and night.",
+              "to": "[iii., 7.] And to widows such as these show thou not the sacrifice of Christ. But let her that desireth to please Christ dwell in her house in quietness, and glorify Him by day and by night with a mouth that keepeth not silence, and let her pray to God with a pure heart like wise Judith who prayed to God for Israel day and night."
+            }
+          ],
+          "text": "[iii., 7.] And to widows such as these show thou not the sacrifice of Christ. But let her that desireth to please Christ dwell in her house in quietness, and glorify Him by day and by night with a mouth that keepeth not silence, and let her pray to God with a pure heart like wise Judith who prayed to God for Israel day and night."
+        },
+        {
+          "number": "35",
+          "sourcePages": [
+            89
+          ],
+          "beforeSha256": "2ce0fe19dbd9605335bdd386e57bcec68d27de26f06f6feb0ef605cccd05daf7",
+          "corrections": [
+            {
+              "from": "In like manner the merciful widow will pray to God, ceasing not to resort to the church every day,! for all her thoughts are ready continually for (His) service, and she turneth not to pleasure; but her eyes are pure, and her ears holy, and she stretcheth not out her hands to covetousness, and her feet run in the way of peace, and her mouth speaketh not lies, and her food is in moderation.",
+              "to": "In like manner the merciful widow will pray to God, ceasing not to resort to the church every day, for all her thoughts are ready continually for (His) service, and she turneth not to pleasure; but her eyes are pure, and her ears holy, and she stretcheth not out her hands to covetousness, and her feet run in the way of peace, and her mouth speaketh not lies, and her food is in moderation."
+            }
+          ],
+          "text": "In like manner the merciful widow will pray to God, ceasing not to resort to the church every day, for all her thoughts are ready continually for (His) service, and she turneth not to pleasure; but her eyes are pure, and her ears holy, and she stretcheth not out her hands to covetousness, and her feet run in the way of peace, and her mouth speaketh not lies, and her food is in moderation."
+        },
+        {
+          "number": "36",
+          "sourcePages": [
+            89,
+            90
+          ],
+          "beforeSha256": "432046c3c89c929453e05cabfeb290fd4f890bb831eb1bb09fa171a8d68ee52b",
+          "corrections": [
+            {
+              "from": "As for her whose works are such, the Lord will hear her prayer and her supplication, for it ts said, ‘‘ When call upon thee, hear me speedily.\"’ Let such a",
+              "to": "As for her whose works are such, the Lord will hear her prayer and her supplication, for it is said, “When I call upon thee, hear me speedily.” Let such a widow be appointed, who loveth not money, in whom is no vanity, nor avarice, (who is) no lover of gain, but is elect and prudent, and abideth at home, giving praise, and singing, and reading the Scriptures, and observeth the times of the hours by day and by night, and fasteth and prayeth to God at all times, and giveth to the poor from the labour of her hands, and seeketh no gain, remembering the widow who offered the two mites in the sanctuary of the Lord; of whom Jesus Christ bare witness in the Gospel: “Verily I say unto you that this widow hath offered more than all they that offered to the treasury. For all they that offered, offered of their abundance, but she of her want offered all that she had, even all her living.”"
+            }
+          ],
+          "text": "As for her whose works are such, the Lord will hear her prayer and her supplication, for it is said, “When I call upon thee, hear me speedily.” Let such a widow be appointed, who loveth not money, in whom is no vanity, nor avarice, (who is) no lover of gain, but is elect and prudent, and abideth at home, giving praise, and singing, and reading the Scriptures, and observeth the times of the hours by day and by night, and fasteth and prayeth to God at all times, and giveth to the poor from the labour of her hands, and seeketh no gain, remembering the widow who offered the two mites in the sanctuary of the Lord; of whom Jesus Christ bare witness in the Gospel: “Verily I say unto you that this widow hath offered more than all they that offered to the treasury. For all they that offered, offered of their abundance, but she of her want offered all that she had, even all her living.”"
+        },
+        {
+          "number": "37",
+          "sourcePages": [
+            90
+          ],
+          "beforeSha256": "3a1aa281f6d101f963a4e7d80d34f850fe67f49566e0d7658b1ea95a40f09ae3",
+          "corrections": [
+            {
+              "from": "The widows, then, ought to be pure, and to be in subjection with fear and trembling, but above all to the bishop and to the presbyters and to the deacons and to the deaconesses. And let them do nothing without the counsel of the deacons, nor go after pleasant meats or wantonness. But if they be found doing thus, let them be admonished by the deacon, and let him command them to fast.",
+              "to": "[iii., 8.] The widows, then, ought to be pure, and to be in subjection with fear and trembling, but above all to the bishop and to the presbyters and to the deacons and to the deaconesses. And let them do nothing without the counsel of the deacons, nor go after pleasant meats or wantonness. But if they be found doing thus, let them be admonished by the deacon, and let him command them to fast."
+            }
+          ],
+          "text": "[iii., 8.] The widows, then, ought to be pure, and to be in subjection with fear and trembling, but above all to the bishop and to the presbyters and to the deacons and to the deaconesses. And let them do nothing without the counsel of the deacons, nor go after pleasant meats or wantonness. But if they be found doing thus, let them be admonished by the deacon, and let him command them to fast."
+        },
+        {
+          "number": "38",
+          "sourcePages": [
+            90
+          ],
+          "beforeSha256": "af9cf7bf17ce88d648044f7405b3930ce1b080bff8d7935f1b2ae0e0f67949f7",
+          "corrections": [],
+          "text": "And in like manner let not the priests receive gifts from robbers and moneychangers and adulterers. Receive thou nothing from those that do thus, nor offer (it) as an offering to the Lord thy God. The widows ought, then, to be ready to hearken to the words of their elders, and to do all that they command them, and to observe the word of the bishop, and to honour him as God."
+        },
+        {
+          "number": "39",
+          "sourcePages": [
+            90
+          ],
+          "beforeSha256": "ad322364f38bf7b8cbe05749ed4a254ea6a455c4d64c7d4a2eba42ba97b2a198",
+          "corrections": [],
+          "text": "But if there be anyone that receiveth alms from the evil-doers and the ungodly, he shall fall into their error, and die in their iniquity. If he prayeth for them, he grieveth Christ."
+        },
+        {
+          "number": "40",
+          "sourcePages": [
+            91
+          ],
+          "beforeSha256": "5dcf86911935fb2a813ce71189562c2486079681320331ecd28f1a97e07cfd6c",
+          "corrections": [
+            {
+              "from": "But let him turn them to repentance; and those that convert not’ the evil-doers and liars! and sinners are partakers with them in the evil of their deeds.",
+              "to": "But let him turn them to repentance; and those that convert not the evil-doers and liars and sinners are partakers with them in the evil of their deeds."
+            }
+          ],
+          "text": "But let him turn them to repentance; and those that convert not the evil-doers and liars and sinners are partakers with them in the evil of their deeds."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "sourcePages": [
+        91,
+        91
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            91
+          ],
+          "beforeSha256": "63750ff0deb12229e44c700ed9bdf073055cfd9705056047d66eed78c856776a",
+          "corrections": [
+            {
+              "from": "Behold we declare unto you that great is the condemnation of those that thus do these deeds.! We command you not to do this, for this thing is a transgression of the law. For the head of the woman is the man, who is appointed unto the priesthood. We then ought not to transgress against the Creator, (and) leave the head and follow the member.",
+              "to": "[iii., 9.] Behold we declare unto you that great is the condemnation of those that thus do these deeds. We command you not to do this, for this thing is a transgression of the law. For the head of the woman is the man, who is appointed unto the priesthood. We then ought not to transgress against the Creator, (and) leave the head and follow the member."
+            }
+          ],
+          "text": "[iii., 9.] Behold we declare unto you that great is the condemnation of those that thus do these deeds. We command you not to do this, for this thing is a transgression of the law. For the head of the woman is the man, who is appointed unto the priesthood. We then ought not to transgress against the Creator, (and) leave the head and follow the member."
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            91
+          ],
+          "beforeSha256": "52cb36c962144b691297640945dba60301fad74d6ab61a1a0964312a520309ac",
+          "corrections": [
+            {
+              "from": "For the woman is the member of the man, and came forth from him; and from her children are born. Because He said unto her, ‘‘He is thy lord,” as we have already said, suffer not the women to admonish or teach, or execute the office of the priesthood, which is not commanded in the law.",
+              "to": "For the woman is the member of the man, and came forth from him; and from her children are born. Because He said unto her, “He is thy lord,” as we have already said, suffer not the women to admonish or teach, or execute the office of the priesthood, which is not commanded in the law."
+            }
+          ],
+          "text": "For the woman is the member of the man, and came forth from him; and from her children are born. Because He said unto her, “He is thy lord,” as we have already said, suffer not the women to admonish or teach, or execute the office of the priesthood, which is not commanded in the law."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            91
+          ],
+          "beforeSha256": "7f41e5ae2e256903b1185e56ccec866b5c56d499d1346c0f8c55668a93de84ed",
+          "corrections": [
+            {
+              "from": "And he that doeth thus hath transgressed against God, and is as those that are without knowledge, even those that appoint women to be priestesses to graven images of women. Such women keep far away from the institution’ of Christ. Wherefore women ought never to baptize anyone.",
+              "to": "And he that doeth thus hath transgressed against God, and is as those that are without knowledge, even those that appoint women to be priestesses to graven images of women. Such women keep far away from the institution of Christ. Wherefore women ought never to baptize anyone."
+            }
+          ],
+          "text": "And he that doeth thus hath transgressed against God, and is as those that are without knowledge, even those that appoint women to be priestesses to graven images of women. Such women keep far away from the institution of Christ. Wherefore women ought never to baptize anyone."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            91
+          ],
+          "beforeSha256": "c09128f96c2ec02249668ef76c23d1fe0c9412bb5ec6cd01f4499c9b8e98dcc4",
+          "corrections": [],
+          "text": "If it were lawful for women to baptize, our Lord Jesus Christ would have been baptized by His mother, and would not have been baptized by John; and He would not have sent us (only) into the world to baptize, but would have sent women to baptize along with us. We too command you that they do no such thing."
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            91
+          ],
+          "beforeSha256": "3ed858e797b504b8e329016faa212f6920cf59570736b4fc244b4c7c394f7daf",
+          "corrections": [],
+          "text": "Even if they are very wise, and have faith, and know the Scriptures, we do not permit them to baptize or preach the Gospel."
+        }
+      ],
+      "sectionBefore": "THAT WOMEN OUGHT NOT TO BAPTIZE,",
+      "section": "THAT WOMEN OUGHT NOT TO BAPTIZE"
+    },
+    {
+      "id": "16",
+      "sourcePages": [
+        92,
+        92
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "sourcePages": [
+            92
+          ],
+          "beforeSha256": "87ccc4c4c3d1a38a5ce8d9aecd14465ebf3be15f7c3b36b8d2b068342fb59809",
+          "corrections": [
+            {
+              "from": "We command you,! then, that no layman execute the office of the priesthood,. (that he) neither offer incense, nor baptize, nor lay on hands, nor bless, nor give the bread of the blessing. For there is none that can receive this grace, unless it be given him of God. But they must needs receive this grace and honour from the bishop.",
+              "to": "[iii., 10.] We command you, then, that no layman execute the office of the priesthood, (that he) neither offer incense, nor baptize, nor lay on hands, nor bless, nor give the bread of the blessing. For there is none that can receive this grace, unless it be given him of God. But they must needs receive this grace and honour from the bishop."
+            }
+          ],
+          "text": "[iii., 10.] We command you, then, that no layman execute the office of the priesthood, (that he) neither offer incense, nor baptize, nor lay on hands, nor bless, nor give the bread of the blessing. For there is none that can receive this grace, unless it be given him of God. But they must needs receive this grace and honour from the bishop."
+        },
+        {
+          "number": "2",
+          "sourcePages": [
+            92
+          ],
+          "beforeSha256": "871cb1854755c5cdb44a4650b7c35e3c90f2311a1b404efba0fd3cb87f089a59",
+          "corrections": [],
+          "text": "And he to whom the dignity of the priesthood hath not been given shall find condemnation, if he transgress, like Uzziah the King."
+        },
+        {
+          "number": "3",
+          "sourcePages": [
+            92
+          ],
+          "beforeSha256": "628aec9854f146e86e1c5ff9bd33174de53b18db673ba10aced4caeb8ed42e03",
+          "corrections": [
+            {
+              "from": "Moreover we do not command that all that are in the Church should baptize—(that is) neither the readers, nor the singers, nor the doorkeepers but only the bishops and the presbyters, and let. the deacons minister together with them. And they who transgress and do thus shall find the condemnation which befell the sons of Korah.",
+              "to": "[iii., 11.] Moreover we do not command that all that are in the Church should baptize—(that is) neither the readers, nor the singers, nor the doorkeepers, but only the bishops and the presbyters, and let the deacons minister together with them. And they who transgress and do thus shall find the condemnation which befell the sons of Korah."
+            }
+          ],
+          "text": "[iii., 11.] Moreover we do not command that all that are in the Church should baptize—(that is) neither the readers, nor the singers, nor the doorkeepers, but only the bishops and the presbyters, and let the deacons minister together with them. And they who transgress and do thus shall find the condemnation which befell the sons of Korah."
+        },
+        {
+          "number": "4",
+          "sourcePages": [
+            92
+          ],
+          "beforeSha256": "5e91ca362ee18769a41508cac84cb30fc39a811851b4a3098e74f11e80083ef9",
+          "corrections": [],
+          "text": "Behold we command that presbyters ordain not deacons, nor deaconesses, nor readers, nor singers, nor doorkeepers; but let bishops only ordain according to the order of the Church—and such in whom is no revenge, nor envy, nor slander, nor hatred, nor malice."
+        },
+        {
+          "number": "5",
+          "sourcePages": [
+            92
+          ],
+          "beforeSha256": "1481357dba7b30ccd5c4b2249082c43e5c47285736680a465712476714bca0a6",
+          "corrections": [
+            {
+              "from": "Behold we have told you before that they that do thus are aliens from the society of Christians: and above all widows.",
+              "to": "[iii., 12.] Behold we have told you before that they that do thus are aliens from the society of Christians: and above all widows."
+            }
+          ],
+          "text": "[iii., 12.] Behold we have told you before that they that do thus are aliens from the society of Christians: and above all widows."
         }
       ]
     }
