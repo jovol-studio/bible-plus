@@ -7,7 +7,7 @@
   "language": "en",
   "source": {
     "url": "https://archive.org/details/cu31924096083336",
-    "credit": "J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–VIII: Bible+ scan-checked transcription; IX–XLIII: Aingel Chronicles transcription, pending scan review.",
+    "credit": "J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–IX: Bible+ scan-checked transcription; X–XLIII: Aingel Chronicles transcription, pending scan review.",
     "retrieved": "2026-12-26",
     "ocrUrl": "https://archive.org/download/cu31924096083336/cu31924096083336_djvu.txt",
     "sha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
@@ -34,13 +34,13 @@
       },
       {
         "path": "sources/reviewed-english/harden-1920-additional-sections.json",
-        "sha256": "444b9a438f58228f377831cdbfeed32c0f50135c2b98c0bec7252b832cebf95f"
+        "sha256": "6864709cda631003d80c5f703553a54af723dbb446406f69d2f72d9cd835788a"
       }
     ],
     "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
     "rightsNotice": "J. M. Harden 1920 年歷史英譯；譯者於 1931 年逝世。Commons 將此掃描標示公版。僅收錄原版正文，不包含網站現代編輯內容。",
-    "editionNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX–XLIII 章 765 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
-    "navigationNote": "章號沿用 Harden 版。第 I–VII 章保留 Bible+ 原有閱讀段號；第 VIII–XLIII 章沿用來源網站的編輯段號，均不是原書經文節號。第 VIII 章保留全部 29 個段號，依掃描修正斷字及錯置句序；相鄰段落仍可能是同一句的片段。保留原版校勘標記與對照標記；第 IX–XLIII 章仍有 OCR 疑誤，註釋請查原版掃描。",
+    "editionNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX 章 37 段已按印刷頁 52–58 核對，清除混入的腳註殘字並修復漏字及標點。第 X–XLIII 章 728 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+    "navigationNote": "章號沿用 Harden 版。第 I–VII 章保留 Bible+ 原有閱讀段號；第 VIII–XLIII 章沿用來源網站的編輯段號，均不是原書經文節號。第 VIII 章保留全部 29 個段號，依掃描修正斷字及錯置句序；相鄰段落仍可能是同一句的片段。保留原版校勘標記與對照標記；第 IX 章保留 37 個段號，清除腳註污染並重分相鄰片段；第 X–XLIII 章仍有 OCR 疑誤，註釋請查原版掃描。",
     "importComplete": true,
     "expectedSourceSections": 43,
     "importedSourceSections": [
@@ -97,10 +97,10 @@
       "5",
       "6",
       "7",
-      "8"
+      "8",
+      "9"
     ],
     "pendingReviewChapterIds": [
-      "9",
       "10",
       "11",
       "12",
@@ -747,152 +747,268 @@
       "verses": [
         {
           "number": "1",
-          "text": "Even-as the Son is the good pleasure of the Father,"
+          "text": "Even as the Son is the good pleasure of the Father,",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "2",
-          "text": "and His angel of counsel"
+          "text": "and His angel of counsel",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "3",
-          "text": "and His prophet, in like"
+          "text": "and His prophet, in like",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "4",
-          "text": "manner is the deacon the messenger! and prophet of"
+          "text": "manner is the deacon the messenger and prophet of",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "5",
-          "text": "the bishop.: Wherefore it"
+          "text": "the bishop. [ii., 31.] Wherefore it",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "6",
-          "text": "is not right that he should"
+          "text": "is not right that he should",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "7",
-          "text": "do anything without the counsel of the bishop. And if he give in secret to one that is destitute without the knowledge of the bishop, he causeth reproach, and imputeth (unto him) neglect and sloth as touching the poor, and needy,” and afflicted."
+          "text": "do anything without the counsel of the bishop. And if he give in secret to one that is destitute without the knowledge of the bishop, he causeth reproach, and imputeth (unto him) neglect and sloth as touching the poor, and needy, and afflicted.",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "8",
-          "text": "And he that speaketh evil against the bishop, or doeth (him) wrong, hath sinned against God, not understanding that which is said, “Thou shalt not speak evil against the ruler of thy people.’’ For this law was not ordained concerning stones and trees which the Gentiles worship, but rather with respect to priests and wise men. For to"
+          "text": "And he that speaketh evil against the bishop, or doeth (him) wrong, hath sinned against God, not understanding that which is said, “Thou shalt not speak evil against the ruler of thy people.” For this law was not ordained concerning stones and trees which the Gentiles worship, but rather with respect to priests and wise men. For to",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "9",
-          "text": "these He said, “Ye are gods, and all of you sons of the Most High.”"
+          "text": "these He said, “Ye are gods, and all of you sons of the Most High.”",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "10",
-          "text": "Understand then, O deacon, if thou seest a destitute man, and he be ashamed to beg, speak concerning him to the bishop, and reveal not his poverty to another, nor speak of it, lest he be ashamed and murmur. But if thou revealest his secrets, thou shalt bring sorrow on thy brother, and for his sake the Lord will be wroth with thee."
+          "text": "[ii., 32.] Understand then, O deacon, if thou seest a destitute man, and he be ashamed to beg, speak concerning him to the bishop, and reveal not his poverty to another, nor speak of it, lest he be ashamed and murmur. But if thou revealest his secrets, thou shalt bring sorrow on thy brother, and for his sake the Lord will be wroth with thee.",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "11",
-          "text": "‘And He said unto them, Wherefore were ye not afraid to speak evil against my servant Moses? And the anger of the wrath of the Lord came (upon them)."
+          "text": "“And He said unto them, Wherefore were ye not afraid to speak evil against my servant Moses? And the anger of the wrath of the Lord came (upon them).",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "12",
-          "text": "And Moses said unto those that murmured against him, And we, what are we and this your murmuring—it is not against me that ye murmur, (but) against the Creator.” And if there be anyone that saith to a layman, Thou fool he shall be condemned, for he hath blasphemed against the name of Christ. And if this be so, much more then shall those (be condemned) that blaspheme against the bishop."
+          "text": "And Moses said unto those that murmured against him, And we, what are we? and this your murmuring—it is not against me that ye murmur, (but) against the Creator.” And if there be anyone that saith to a layman, Thou fool, he shall be condemned, for he hath blasphemed against the name of Christ. And if this be so, much more then shall those (be condemned) that blaspheme against the bishop.",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "13",
-          "text": "For when he stretcheth forth his hands the Holy. Spirit cometh down'; and by him ye are taught the spiritual commandment, and know God, and"
+          "text": "For when he stretcheth forth his hands the Holy Spirit cometh down; and by him ye are taught the spiritual commandment, and know God, and",
+          "sourcePages": [
+            53
+          ]
         },
         {
           "number": "14",
-          "text": "threaten,"
+          "text": "have believed in Christ, by whom ye are saved by",
+          "sourcePages": [
+            54
+          ]
         },
         {
           "number": "15",
-          "text": "have believed in Christ, by whom ye are saved by the oil of gladness and the holy chrism, and are made the sons of light. For when the bishop layeth his hand upon you in holy baptism, the Lord sendeth His holy Word upon you, saying, ‘““Ye arc my sons, and to-day have begotten you.’’"
+          "text": "the oil of gladness and the holy chrism, and are made the sons of light. For when the bishop layeth his hand upon you in holy baptism, the Lord sendeth His holy Word upon you, saying, “Ye are my sons, and to-day I have begotten you.”",
+          "sourcePages": [
+            54
+          ]
         },
         {
           "number": "16",
-          "text": "Understand, then, O man, that by the prayer of the bishop thou art called a son of God. Now also know that!” which was granted unto thee; and love him that hath loved thee, and called thee to this glory and honour. Revere the bishop! who is under God a father unto thee."
+          "text": "[ii., 33.] Understand, then, O man, that by the prayer of the bishop thou art called a son of God. Now also know that which was granted unto thee; and love him that hath loved thee, and called thee to this glory and honour. Revere the bishop who is under God a father unto thee.",
+          "sourcePages": [
+            54
+          ]
         },
         {
           "number": "17",
-          "text": "For ye have heard the word which saith concerning those who begat you according to the flesh, “Honour thy father and thy mother, and for this thou shalt find good\"; and, “he that speaketh an evil word against his father or his mother, let him die the death.” And if this be so, how then is it that ye do not magnify and honour those who have begotten you again with water and the Holy Spirit, and have fed you with spiritual milk, and nurtured you with the word of admonition, and strengthened you by the eucharist, and made you meet to receive the holy Body and the precious Blood of our Lord and Saviour Jesus Christ?"
+          "text": "For ye have heard the word which saith concerning those who begat you according to the flesh, “Honour thy father and thy mother, and for this thou shalt find good”; and, “he that speaketh an evil word against his father or his mother, let him die the death.” And if this be so, how then is it that ye do not magnify and honour those who have begotten you again with water and the Holy Spirit, and have fed you with spiritual milk, and nurtured you with the word of admonition, and strengthened you by the eucharist, and made you meet to receive the holy Body and the precious Blood of our Lord and Saviour Jesus Christ?",
+          "sourcePages": [
+            54
+          ]
         },
         {
           "number": "18",
-          "text": "These are they who have loosed you from the bond of sin, and made you partakers of the holy eucharist,! and of the love of God, that ye may be partakers of the inheritance and joint-heirs with His Son."
+          "text": "These are they who have loosed you from the bond of sin, and made you partakers of the holy eucharist, and of the love of God, that ye may be partakers of the inheritance and joint-heirs with His Son.",
+          "sourcePages": [
+            54
+          ]
         },
         {
           "number": "19",
-          "text": "Fear them, then, and honour them in every thing, for they have been granted life from God, that they may give judgment against them that have sinned, and save them from the fire of Gehenna, and pardon them that turn from their sins."
+          "text": "Fear them, then, and honour them in every thing, for they have been granted life from God, that they may give judgment against them that have sinned, and save them from the fire of Gehenna, and pardon them that turn from their sins.",
+          "sourcePages": [
+            54
+          ]
         },
         {
           "number": "20",
-          "text": "These then you ought to fear as chiefs and rulers; and obey them as kings, and receive them into your houses. Even as Samuel the prophet commanded the people concerning the king in the first Book of Kings, and Moses also commanded concerning the priests, we in like manner command you concerning the bishops, that ye give them their due, even as is appointed. For of old Moses and Elijah and Samuel commanded the people to honour kings and priests, who do service in matters of this world; and if this be so, much more is it meet that you should give their due and their maintenance to bishops and priests who watch and do service on your behalf, and are your guides unto the Kingdom of heaven. And if of old kings raised armies to fight and war, that they might guard and save men’s bodies, how much more are they (worthy of honour) who have received from God the office of the priesthood, (and) who preserve soul and body from condemnation. For the soul is of more account than the body, and the priestly office is of more account than the kingly, for this is the office which bindeth those that deserve condemnation, and looseth those that seek for healing. Wherefore it is right that ye should honour and love the bishop as a father, and fear him as a king, and trust in him as (in) God. Bring unto him your gifts, both the fruits of your ground, and the labour of your hands, and your first-fruits, and your presents, and your vows; even the first-fruits of your wheat and wine and oil and wool. And for this shall he pronounce a blessing upon you, that your oblation may be acceptable and well-pleasing as incense, even a sweet savour before the Lord your God; and that the Lord may bless the work of your hands, and multiply the good fruits of your land. For the blessing of the Lord is upon the heads of the righteous who shew mercy."
+          "text": "[ii., 34.] These then you ought to fear as chiefs and rulers; and obey them as kings, and receive them into your houses. Even as Samuel the prophet commanded the people concerning the king in the first Book of Kings, and Moses also commanded concerning the priests, we in like manner command you concerning the bishops, that ye give them their due, even as is appointed. For of old Moses and Elijah and Samuel commanded the people to honour kings and priests, who do service in matters of this world; and if this be so, much more is it meet that you should give their due and their maintenance to bishops and priests who watch and do service on your behalf, and are your guides unto the Kingdom of heaven. And if of old kings raised armies to fight and war, that they might guard and save men’s bodies, how much more are they (worthy of honour) who have received from God the office of the priesthood, (and) who preserve soul and body from condemnation. For the soul is of more account than the body, and the priestly office is of more account than the kingly, for this is the office which bindeth those that deserve condemnation, and looseth those that seek for healing. Wherefore it is right that ye should honour and love the bishop as a father, and fear him as a king, and trust in him as (in) God. Bring unto him your gifts, both the fruits of your ground, and the labour of your hands, and your first-fruits, and your presents, and your vows; even the first-fruits of your wheat and wine and oil and wool. And for this shall he pronounce a blessing upon you, that your oblation may be acceptable and well-pleasing as incense, even a sweet savour before the Lord your God; and that the Lord may bless the work of your hands, and multiply the good fruits of your land. For the blessing of the Lord is upon the heads of the righteous who shew mercy.",
+          "sourcePages": [
+            54,
+            55
+          ]
         },
         {
           "number": "21",
-          "text": "Behold now, know ye that the Lord hath freed us from the curse of the Law, and brought us"
+          "text": "[ii., 35.] Behold now, know ye that the Lord hath freed us from the curse of the Law, and brought us",
+          "sourcePages": [
+            55
+          ]
         },
         {
           "number": "22",
-          "text": "them,"
+          "text": "back to life,",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "23",
-          "text": "back to life, when we were scattered abroad and lost as sheep without a shepherd, and as the beasts that cannot speak. He hath turned us from our sins, and cleansed"
+          "text": "when we were scattered abroad and lost as sheep without a shepherd, and as the beasts that cannot speak. He hath turned us from our sins, and cleansed",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "24",
-          "text": "us from our iniquities, and commanded us to bring our"
+          "text": "us from our iniquities, and commanded us to bring our",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "25",
-          "text": "sacrifices to the priests, and to give alms to the poor who have nothing."
+          "text": "sacrifices to the priests, and to give alms to the poor who have nothing.",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "26",
-          "text": "For our Lord saith in the Gospel, “Unless ye abound more than the Scribes and Pharisees in doing righteousness ye cannot enter into the Kingdom of heaven.” (This will ye do) if ye take care to give to the priests and the widows and the orphans; even as it is written, saying, ‘He hath dispersed abroad and hath given to the poor, and his righteousness remaineth for ever,” for ‘by righteousness and uprightness and mercy sin is pardoned.”"
+          "text": "For our Lord saith in the Gospel, “Unless ye abound more than the Scribes and Pharisees in doing righteousness ye cannot enter into the Kingdom of heaven.” (This will ye do) if ye take care to give to the priests and the widows and the orphans; even as it is written, saying, “He hath dispersed abroad and hath given to the poor, and his righteousness remaineth for ever,” for “by righteousness and uprightness and mercy sin is pardoned.”",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "27",
-          "text": "For a pure and blessed soul pleaseth God. Do, then, righteousness thus as the Lord hath commanded; give to the priests as it befitteth, the first-fruits of thy winepress and thy threshing-floor, for they have authority to give to all the destitute, and power over every matter of the Church."
+          "text": "For a pure and blessed soul pleaseth God. Do, then, righteousness thus as the Lord hath commanded; give to the priests as it befitteth, the first-fruits of thy winepress and thy threshing-floor, for they have authority to give to all the destitute, and power over every matter of the Church.",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "28",
-          "text": "Strive not, then, against the bishops in anything that they do, saying, When did he do it or, To whom hath he given or, When did he spend it or, Whither did he send it? (Nor discuss) whether he hath done good or evil, or acted justly or unjustly, for the Lord God will require it of them, who hath given them the office of the priesthood, and granted unto them the greater degree."
+          "text": "Strive not, then, against the bishops in anything that they do, saying, When did he do it? or, To whom hath he given? or, When did he spend it? or, Whither did he send it? (Nor discuss) whether he hath done good or evil, or acted justly or unjustly, for the Lord God will require it of them, who hath given them the office of the priesthood, and granted unto them the greater degree.",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "29",
-          "text": "But do thou set the fear of God before thine eyes, and remember at all times the word that saith, “Love the One Lord, thy God with all thy heart and with all thy strength,” and follow not the way which leadeth unto (false) gods, nor anything like thereto that have no life in them, nor the doctrine of devils, and other creatures () which Christ has not commanded."
+          "text": "[ii., 36.] But do thou set the fear of God before thine eyes, and remember at all times the word that saith, “Love the One Lord, thy God with all thy heart and with all thy strength,” and follow not the way which leadeth unto (false) gods, nor anything like thereto that have no life in them, nor the doctrine of devils, and other creatures (?) which Christ has not commanded.",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "30",
-          "text": "But seek thou to read the Scriptures"
+          "text": "But seek thou to read the Scriptures",
+          "sourcePages": [
+            56
+          ]
         },
         {
           "number": "31",
-          "text": "which are the law of the Lord thy God, and cease not to read His Scriptures at all times. And remove from thee all evil that opposeth itself, which is not commanded in the law, (even) mocking and anger. But honour thy father and thy mother who begat thee according to the flesh, and love thy neighbour as thyself, and shew mercy to the poor, and keep far from false swearing wherein is no profit."
+          "text": "which are the law of the Lord thy God, and cease not to read His Scriptures at all times. And remove from thee all evil that opposeth itself, which is not commanded in the law, (even) mocking and anger. But honour thy father and thy mother who begat thee according to the flesh, and love thy neighbour as thyself, and shew mercy to the poor, and keep far from false swearing wherein is no profit.",
+          "sourcePages": [
+            57
+          ]
         },
         {
           "number": "32",
-          "text": "But keep not far from the Church of Christ; resort thither early at all times, and worship humbly with the lowly, who sleep not night or day, giving thanks to God for the life that He hath bestowed upon them."
+          "text": "But keep not far from the Church of Christ; resort thither early at all times, and worship humbly with the lowly, who sleep not night or day, giving thanks to God for the life that He hath bestowed upon them.",
+          "sourcePages": [
+            57
+          ]
         },
         {
           "number": "33",
-          "text": "Live by (thy) labour, the work of thy hands, and offer unto the Lord of what thou hast according to thy power; and be a friend of the poor, and gain the Kingdom of heaven, where is no moth nor rust, neither doth the thief find it. And if thou desirest to save thyself, strive not in judgment with the bishop, nor with a layman, thy brother, nor with thy fellow wrongfully."
+          "text": "Live by (thy) labour, the work of thy hands, and offer unto the Lord of what thou hast according to thy power; and be a friend of the poor, and gain the Kingdom of heaven, where is no moth nor rust, neither doth the thief find it. And if thou desirest to save thyself, strive not in judgment with the bishop, nor with a layman, thy brother, nor with thy fellow wrongfully.",
+          "sourcePages": [
+            57
+          ]
         },
         {
           "number": "34",
-          "text": "And if thou strivest in judgment with him wrongfully, thou hast drawn on thyself transgression and sin, none constraining thee. For judgment hath been given to the priests, and not to the layman. For the Lord saith (to them) “Judge in righteousness and uprightness ’’; and, “Be of understanding and judge the great ones of the people, each one of them.’’ But to you it is not permitted to judge any man."
+          "text": "And if thou strivest in judgment with him wrongfully, thou hast drawn on thyself transgression and sin, none constraining thee. For judgment hath been given to the priests, and not to the layman. For the Lord saith (to them) “Judge in righteousness and uprightness”; and, “Be of understanding and judge the great ones of the people, each one of them.” But to you it is not permitted to judge any man.",
+          "sourcePages": [
+            57
+          ]
         },
         {
           "number": "35",
-          "text": "For it is said to those that have not the office of the priesthood, “Judge not, for your judgment shall not be acceptable.”"
+          "text": "For it is said to those that have not the office of the priesthood, “Judge not, for your judgment shall not be acceptable.”",
+          "sourcePages": [
+            57
+          ]
         },
         {
           "number": "36",
-          "text": "But let the bishop judge in uprightness, even as it is written, saying, “Judge the poor and the"
+          "text": "[ii., 37.] But let the bishop judge in uprightness, even as it is written, saying, “Judge the poor and the",
+          "sourcePages": [
+            57
+          ]
         },
         {
           "number": "37",
-          "text": "orphan, do justice to the oppressed and the needy, and save the desolate and destitute.” And moreover it is said, “Wherefore judge ye not amongst you in uprightness, ’’"
+          "text": "orphan, do justice to the oppressed and the needy, and save the desolate and destitute.” And moreover it is said, “Wherefore judge ye not amongst you in uprightness.”",
+          "sourcePages": [
+            58
+          ]
         }
+      ],
+      "sourcePages": [
+        52,
+        58
       ]
     },
     {

@@ -82,3 +82,9 @@ Platt 第二批續校：IX、XI、XV、XVI、XVIII 已核對，連同首批共 1
 已依原版印刷頁 47–52 核對 VIII 的 29 個閱讀片段，修訂其中 17 個片段。補回原來源轉錄漏掉的整頁 48 及頁 49 前半正文，加入原有第 1 段；修復頁 52 Moses was called the god of Pharaoh 一句的錯置次序，以及跨頁斷字、腳註號污染與 OCR 標點。保留全部 29 個段號，片段仍可跨句閱讀；復原 [ii., 26.]–[ii., 30.] 對照標記、(?) 及 † He †，不補入腳註內容或改寫原版措辭。
 
 目前 I–VIII 共 8 章、105 段已有掃描校對稿，尚餘 IX–XLIII 共 35 章、765 段。全版仍為 43 章、870 段，原 I–VII 及其他章的正文未改動。AI 輔助掃描校對不等於獨立學術或 Geʽez 原文審校；中文後補。原始來源快照保留，修正記錄及來源頁碼見 `sources/reviewed-english/harden-1920-additional-sections.json`。
+
+### Harden 第 IX 章掃描校對（2026-12-29）
+
+已按印刷頁 52–58 核對第 IX 章全部 37 個閱讀片段，修訂其中 24 個片段。移除誤作正文的腳註殘字 threaten, 及 them,，將相鄰正文重新分配至原有第 14、22 段，保留全部段號。補回 to-day I have begotten you 的 I、問號、[ii., 31.]–[ii., 37.] 對照標記，以及 creatures (?) 的原版疑問標記；清除上標腳註號污染並統一引號，沒有改寫歷史措辭。
+
+I–IX 累計 9 章、142 段已有掃描校對稿，尚餘 X–XLIII 共 34 章、728 段。全版保持 43 章、870 段；本批只改第 IX 章，其他章正文及定位保留。這是 AI 輔助掃描校對，獨立學術審校及中文翻譯仍待完成。修正及頁碼記錄於 `sources/reviewed-english/harden-1920-additional-sections.json`。
