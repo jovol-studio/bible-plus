@@ -14,13 +14,20 @@
     59,
     156
   ],
-  "review": "English regions separated from Geʽez OCR; section headings and truncated ending visually checked. Full body OCR review remains pending. Original introduction and I–III unchanged.",
+  "review": "English regions separated from Geʽez OCR; all added sections IV–XXII now visually compared against the scan using the pinned reviewed transcript. Original introduction and I–III unchanged. Independent scholarly review and Chinese translation remain pending.",
   "rights": "Thomas Pell Platt, 1834 historical English translation; public domain. No modern translation used.",
   "subsequentScanReview": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "chapterIds": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
       "9",
+      "10",
       "11",
+      "12",
       "13",
       "14",
       "15",
@@ -28,12 +35,13 @@
       "17",
       "18",
       "19",
+      "20",
       "21",
       "22"
     ],
     "transcript": "sources/reviewed-english/platt-1834-short-sections.json",
-    "sha256": "b3dc5fa91be460b31532ab77a3605eafeb52de18a06149ba33031df8e32df5f8",
-    "corrections": 41,
+    "sha256": "cbc8be490e2dd5bef9979dbc618a6dac42b0c8a127d6d6b3e84a5a253ca757ff",
+    "corrections": 235,
     "independentScholarlyReviewPending": true
   }
 }

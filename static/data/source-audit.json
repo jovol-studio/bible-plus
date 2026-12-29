@@ -800,7 +800,7 @@
       "catalogUpdated": "2026-12-28",
       "importComplete": true,
       "englishUrl": "https://archive.org/details/ethiopicdidascal00platrich",
-      "englishNote": "已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文仍有 OCR 疑誤待逐頁校對。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。 本次續校：IX、XI、XIII–XIX、XXI–XXII 共 11 節（27 個閱讀片段）已對照掃描完成 AI 輔助校對，現保留 41 項修正；仍未經獨立學術審校。其餘新增 8 節（IV–VIII、X、XII、XX）待逐頁校對；全部新增節的中文後補。第 XVI 節頁 120 的六個星號是原版缺文標記，已補回，沒有補寫文字。",
+      "englishNote": "已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文已完成 AI 輔助逐頁掃描校對，仍待獨立審校。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。 本次續校：新增 IV–XXII 共 19 節（113 個閱讀片段）已全部對照掃描完成 AI 輔助校對，校對記錄共 235 項修正；連同原有導言及 I–III 校對稿，本版現存英文均已有校對稿，仍未經獨立學術審校。全部新增節的中文後補。第 XVI 節頁 120 的六個星號及末尾省略號為原版缺文標記，沒有補寫失落文字。",
       "chineseUrl": "https://archive.org/details/ethiopicdidascal00platrich",
       "chineseNote": "正文導言及 I–III 原有 91 段中文 AI 初稿保持不變；IV–XXII 中文後補。",
       "translationUpdated": "2026-12-25",
@@ -821,8 +821,15 @@
         "1",
         "2",
         "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
         "9",
+        "10",
         "11",
+        "12",
         "13",
         "14",
         "15",
@@ -830,22 +837,14 @@
         "17",
         "18",
         "19",
+        "20",
         "21",
         "22"
       ],
-      "pendingReviewChapterIds": [
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "10",
-        "12",
-        "20"
-      ],
+      "pendingReviewChapterIds": [],
       "additionalReviewedTranscript": "sources/reviewed-english/platt-1834-short-sections.json",
-      "additionalReviewedTranscriptSha256": "b3dc5fa91be460b31532ab77a3605eafeb52de18a06149ba33031df8e32df5f8",
-      "transcriptionReviewNote": "IX、XI、XIII–XIX、XXI–XXII 共 11 節（27 個閱讀片段）已對照掃描完成 AI 輔助校對，現保留 41 項修正；仍未經獨立學術審校。其餘新增 8 節（IV–VIII、X、XII、XX）待逐頁校對；全部新增節的中文後補。第 XVI 節頁 120 的六個星號是原版缺文標記，已補回，沒有補寫文字。"
+      "additionalReviewedTranscriptSha256": "cbc8be490e2dd5bef9979dbc618a6dac42b0c8a127d6d6b3e84a5a253ca757ff",
+      "transcriptionReviewNote": "新增 IV–XXII 共 19 節（113 個閱讀片段）已全部對照掃描完成 AI 輔助校對，校對記錄共 235 項修正；連同原有導言及 I–III 校對稿，本版現存英文均已有校對稿，仍未經獨立學術審校。全部新增節的中文後補。第 XVI 節頁 120 的六個星號及末尾省略號為原版缺文標記，沒有補寫失落文字。"
     },
     {
       "book": "apocryphon-of-john",
@@ -870,11 +869,11 @@
       "catalogOnly": false,
       "importComplete": true,
       "englishUrl": "https://archive.org/details/cu31924096083336",
-      "englishNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII–XLIII 章 794 段採 Aingel 的 Harden 1920 年版轉錄，仍有 OCR 疑誤，尚未由本專案逐頁校對，不等於已審校正文。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+      "englishNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX–XLIII 章 765 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
       "sourceSha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
       "scanSha256": "ee81a3167258c07fb135a8763deffbe8a5512e67094c67dc3b25151346c637c8",
       "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
-      "catalogUpdated": "2026-12-28",
+      "catalogUpdated": "2026-12-29",
       "additionalReviewedTranscripts": [
         {
           "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-IV.txt",
@@ -891,14 +890,18 @@
         {
           "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-VII.txt",
           "sha256": "c53a8fafc64844bcebbe71d87d501f1ab41b042669622dd1406ea0463c5e0544"
+        },
+        {
+          "path": "sources/reviewed-english/harden-1920-additional-sections.json",
+          "sha256": "444b9a438f58228f377831cdbfeed32c0f50135c2b98c0bec7252b832cebf95f"
         }
       ],
       "reviewPending": true,
       "snapshotManifest": "sources/pending-english/aingel-remaining/manifest.json",
-      "catalogNote": "已收錄 43 章英文、870 段；前七章沿用既有校對稿，其餘 36 章為來源轉錄，仍有 OCR 疑誤待逐頁校對。英文待審校；中文後補。",
+      "catalogNote": "已收錄 43 章英文、870 段；I–VIII 共 8 章、105 段已有掃描校對稿。其餘 IX–XLIII 共 35 章、765 段待逐頁校對；全部英文仍待獨立審校，中文後補。",
       "reviewedSourcePages": [
         1,
-        47
+        52
       ],
       "reviewedChapterIds": [
         "1",
@@ -907,10 +910,10 @@
         "4",
         "5",
         "6",
-        "7"
+        "7",
+        "8"
       ],
       "pendingReviewChapterIds": [
-        "8",
         "9",
         "10",
         "11",

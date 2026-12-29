@@ -419,3 +419,21 @@ Sinodos 的兩份新譯保留 Cory Brent / Aingel Chronicles 與 Beta maṣāḥ
 Platt 後續校對：XIII、XIV、XVII、XIX、XXI、XXII 六節的 12 個閱讀片段已逐段對照同一掃描，修正 18 處 OCR 字詞、大小寫及標點；記錄在 `sources/reviewed-english/platt-1834-short-sections.json`，含原文雜湊與校正全文。原始 OCR 快照不變。其餘新增 13 節仍待校對，所有中文後補；這是 AI 輔助掃描校對，仍待獨立學術審校。
 
 Platt 第二批續校：IX、XI、XV、XVI、XVIII 已核對，連同首批共 11 節、27 個閱讀片段，尚餘 IV–VIII、X、XII、XX 八節待校對。已恢復頁 120 原印六個星號缺文標記並移除頁 89 的印張記號 N；保留原印 dose、atisfy。另修正首批頁 116 Institution 的大小寫及頁 125 Amen 前標點。最新校對檔共 41 項有效修改，來源雜湊同步更新；原始 OCR、閱讀定位及中文正文不變。
+
+### Platt 第三批掃描校對（2026-12-29）
+
+本批核對 IV–VIII（印刷頁 34–88），共 57 個閱讀片段，記錄 135 項修正，包括 OCR 誤字、引語標點，以及混入正文的印張記號。頁 83 的 believe 曾被誤讀為 behave；依掃描恢復原文。保留頁 50 原印 against m 及頁 88 的 much more then our friends，不補寫或現代化原版措辭。
+
+新增部分累計 16 節、84 個閱讀片段完成 AI 輔助掃描校對，校對檔共 176 項修改；尚餘 X、XII、XX 三節（29 個閱讀片段）待核對。全版仍為 23 個閱讀單元、204 條目，原有 91 段中文與閱讀定位保留，新增中文後補。原版缺文標記保留，仍待獨立學術審校；不表示其他版本或全庫已校對完成。
+
+### Platt 餘下三節掃描校對（2026-12-29）
+
+已核對 X、XII、XX（印刷頁 90–103、105–114、125–129），共 29 個閱讀片段、59 項修正。修正 Church、likeness、service、appointed、trust、publicans、wizards、widow、Elias、labour、barns 等 OCR 誤讀與引語標點，移除頁 113 混入正文的印張記號 Q。保留原版 Fifteen Prophets、Adonias、Elias / Hazael 等歷史措辭，未以其他聖經版本改寫。
+
+至此新增 IV–XXII 共 19 節、113 個閱讀片段均完成 AI 輔助逐頁掃描校對，累計 235 項修正；原有導言及 I–III 的 91 段校對稿保留。全版仍為 23 個閱讀單元、204 條目，閱讀定位及原有中文正文不變，新增中文後補。原版缺文標記保留，獨立學術審校仍待完成。Harden 版 VIII–XLIII 及其他待審譯本仍未完成校對，不能視為全庫英文校對完成。
+
+### Harden 第 VIII 章掃描校對（2026-12-29）
+
+已依原版印刷頁 47–52 核對 VIII 的 29 個閱讀片段，修訂其中 17 個片段。補回原來源轉錄漏掉的整頁 48 及頁 49 前半正文，加入原有第 1 段；修復頁 52 Moses was called the god of Pharaoh 一句的錯置次序，以及跨頁斷字、腳註號污染與 OCR 標點。保留全部 29 個段號，片段仍可跨句閱讀；復原 [ii., 26.]–[ii., 30.] 對照標記、(?) 及 † He †，不補入腳註內容或改寫原版措辭。
+
+目前 I–VIII 共 8 章、105 段已有掃描校對稿，尚餘 IX–XLIII 共 35 章、765 段。全版仍為 43 章、870 段，原 I–VII 及其他章的正文未改動。AI 輔助掃描校對不等於獨立學術或 Geʽez 原文審校；中文後補。原始來源快照保留，修正記錄及來源頁碼見 `sources/reviewed-english/harden-1920-additional-sections.json`。

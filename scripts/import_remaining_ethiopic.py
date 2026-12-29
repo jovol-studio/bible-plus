@@ -97,15 +97,34 @@ def extend_harden(data):
     assert [c['id'] for c in data['chapters']] == list(map(str, range(1, 8)))
     extra = [chapter('did', n) for n in range(8, 44)]
     assert sum(len(c['verses']) for c in extra) == 794
+    review_path = ROOT / 'sources/reviewed-english/harden-1920-additional-sections.json'
+    review_sha256 = '444b9a438f58228f377831cdbfeed32c0f50135c2b98c0bec7252b832cebf95f'
+    assert hashlib.sha256(review_path.read_bytes()).hexdigest() == review_sha256
+    review = json.loads(review_path.read_text())
+    assert review['scanSha256'] == data['source']['scanSha256']
+    assert [c['id'] for c in review['chapters']] == ['8']
+    for checked in review['chapters']:
+        target = next(c for c in extra if c['id'] == checked['id'])
+        assert [v['number'] for v in target['verses']] == [v['number'] for v in checked['verses']]
+        target['sourcePages'] = checked['sourcePages']
+        for verse, corrected in zip(target['verses'], checked['verses']):
+            assert hashlib.sha256(verse['text'].encode()).hexdigest() == corrected['beforeSha256']
+            text = verse['text']
+            for change in corrected['corrections']:
+                assert text.count(change['from']) == 1
+                text = text.replace(change['from'], change['to'])
+            assert text == corrected['text']
+            verse.update(text=text, sourcePages=corrected['sourcePages'])
+    data['source']['additionalReviewedTranscripts'].append({'path': str(review_path.relative_to(ROOT)), 'sha256': review_sha256})
     data['chapters'].extend(extra)
     data['source'].update({
-        'credit': 'J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–VII: Bible+ scan-checked transcription; VIII–XLIII: Aingel Chronicles transcription, pending scan review.',
-        'editionNote': '已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII–XLIII 章 794 段採 Aingel 的 Harden 1920 年版轉錄，仍有 OCR 疑誤，尚未由本專案逐頁校對，不等於已審校正文。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。',
-        'navigationNote': '章號沿用 Harden 版。第 I–VII 章保留 Bible+ 原有閱讀段號；第 VIII–XLIII 章沿用來源網站的編輯段號，均不是原書經文節號。原稿的校勘標記、拼字及 OCR 疑誤照錄，註釋及可靠讀法請查原版掃描。',
+        'credit': 'J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–VIII: Bible+ scan-checked transcription; IX–XLIII: Aingel Chronicles transcription, pending scan review.',
+        'editionNote': '已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX–XLIII 章 765 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。',
+        'navigationNote': '章號沿用 Harden 版。第 I–VII 章保留 Bible+ 原有閱讀段號；第 VIII–XLIII 章沿用來源網站的編輯段號，均不是原書經文節號。第 VIII 章保留全部 29 個段號，依掃描修正斷字及錯置句序；相鄰段落仍可能是同一句的片段。保留原版校勘標記與對照標記；第 IX–XLIII 章仍有 OCR 疑誤，註釋請查原版掃描。',
         'importComplete': True, 'reviewPending': True,
         'importedSourceSections': [str(i) for i in range(1, 44)],
-        'reviewedChapterIds': [str(i) for i in range(1, 8)],
-        'pendingReviewChapterIds': [str(i) for i in range(8, 44)],
+        'reviewedChapterIds': [str(i) for i in range(1, 9)],
+        'pendingReviewChapterIds': [str(i) for i in range(9, 44)],
         'transcriptionUrl': BASE + 'standard/did/',
         'transcriptionRetrieved': '2026-12-28',
         'snapshotManifest': str((SNAPSHOTS / 'manifest.json').relative_to(ROOT)),

@@ -1,4 +1,4 @@
-"""Append Platt IV–XXII from pinned English page regions; body OCR review pending."""
+"""Append Platt IV–XXII from pinned English page regions; with scan-reviewed English corrections."""
 import hashlib
 import json
 import re
@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = ROOT / 'sources/pending-english/platt-1834/english-pages-34-131.json'
 MANIFEST = ROOT / 'sources/pending-english/platt-1834/manifest.json'
 REVIEW = ROOT / 'sources/reviewed-english/platt-1834-short-sections.json'
-REVIEW_SHA256 = 'b3dc5fa91be460b31532ab77a3605eafeb52de18a06149ba33031df8e32df5f8'
+REVIEW_SHA256 = 'cbc8be490e2dd5bef9979dbc618a6dac42b0c8a127d6d6b3e84a5a253ca757ff'
 # Scan-checked titles and first-body anchors; OCR markers kept to locate boundaries.
 SECTIONS = [
  (4, 'IV', 34, 'IV.', 'See then, beloved brethren', 'Concerning the duty of Bishops to receive the repentance of those who turn, in love and meekness.'),
@@ -84,7 +84,7 @@ def extend(data):
     review = json.loads(REVIEW.read_text())
     assert review['scanSha256'] == lock['scanSha256']
     reviewed_ids = [c['id'] for c in review['chapters']]
-    assert reviewed_ids == ['9', '11', '13', '14', '15', '16', '17', '18', '19', '21', '22']
+    assert reviewed_ids == [str(i) for i in range(4, 23)]
     for checked in review['chapters']:
         chapter = next(c for c in chapters if c['id'] == checked['id'])
         assert chapter['sourcePages'] == checked['sourcePages']
@@ -103,7 +103,7 @@ def extend(data):
     data['chapters'].extend(chapters)
     data['source'].update({
         'credit':'Thomas Pell Platt, The Ethiopic Didascalia (London: Richard Bentley, 1834), pp. 1–131; English translation of the Ethiopic text.',
-        'editionNote':'已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文仍有 OCR 疑誤待逐頁校對。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。',
+        'editionNote':'已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文已完成 AI 輔助逐頁掃描校對，仍待獨立審校。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。',
         'navigationNote':'章欄 1 是正文導言，2–23 對應第 I–XXII 節；URL 的原有 introduction、1、2、3 不變。前 91 段保留原有定位；新增段號依印刷頁及節界分成閱讀片段，不是原書經文節號或原有段落，句子可能跨片段。合併換行、空白與排版斷字；保留 peace-makers、judgment-seat 的連字號。正文不混用 Harden 版或現代聖經措辭。最後掃描的省略點統一為 …，沒有補寫失落文字。',
         'importComplete':True,
         'importedSourceSections':['I','II','III']+[s[1] for s in SECTIONS],
@@ -113,7 +113,7 @@ def extend(data):
         'pendingReviewChapterIds':[str(s[0]) for s in SECTIONS if str(s[0]) not in reviewed_ids],
         'additionalReviewedTranscript':str(REVIEW.relative_to(ROOT)),
         'additionalReviewedTranscriptSha256':REVIEW_SHA256,
-        'transcriptionReviewNote':'IX、XI、XIII–XIX、XXI–XXII 共 11 節（27 個閱讀片段）已對照掃描完成 AI 輔助校對，現保留 41 項修正；仍未經獨立學術審校。其餘新增 8 節（IV–VIII、X、XII、XX）待逐頁校對；全部新增節的中文後補。第 XVI 節頁 120 的六個星號是原版缺文標記，已補回，沒有補寫文字。',
+        'transcriptionReviewNote':'新增 IV–XXII 共 19 節（113 個閱讀片段）已全部對照掃描完成 AI 輔助校對，校對記錄共 235 項修正；連同原有導言及 I–III 校對稿，本版現存英文均已有校對稿，仍未經獨立學術審校。全部新增節的中文後補。第 XVI 節頁 120 的六個星號及末尾省略號為原版缺文標記，沒有補寫失落文字。',
         'englishRegionsManifest':str(MANIFEST.relative_to(ROOT)),
         'englishExtended':'2026-12-28',
     })

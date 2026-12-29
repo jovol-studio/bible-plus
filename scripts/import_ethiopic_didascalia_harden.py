@@ -93,7 +93,7 @@ def main():
         assert json.loads(target.read_text()) == data, 'Reader data differs from reviewed transcript/source snapshots'
     else:
         target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
-    print(f'Harden 1920: 43/43 chapters (VIII–XLIII transcription pending review), {sum(len(c["verses"]) for c in data["chapters"])} English reading paragraphs; Chinese deferred.')
+    print(f'Harden 1920: 43/43 chapters (I–VIII scan-checked; IX–XLIII transcription pending review), {sum(len(c["verses"]) for c in data["chapters"])} English reading paragraphs; Chinese deferred.')
 
 
 if __name__ == '__main__':

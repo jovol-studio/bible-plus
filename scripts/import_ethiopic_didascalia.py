@@ -1,7 +1,7 @@
 """Import all extant Platt (1834), pp. 1–131, preserving reviewed I–III.
 
 Pinned IA OCR reconstructs the original 91 bilingual paragraphs. The extension
-adds IV–XXII from English page regions; its body OCR review and Chinese are pending.
+adds IV–XXII from scan-reviewed English page regions; independent review and Chinese are pending.
 """
 import argparse
 import hashlib
@@ -155,7 +155,7 @@ def main():
             assert json.loads(target.read_text()) == item, f'{target.name} differs from the verified import'
         else:
             target.write_text(json.dumps(item,ensure_ascii=False,indent=2)+'\n')
-    print(f'{SLUG}: introduction and Sections I–XXII; {sum(len(c["verses"]) for c in data["chapters"])} reading entries; IV–XXII OCR review and Chinese pending.')
+    print(f'{SLUG}: introduction and Sections I–XXII; {sum(len(c["verses"]) for c in data["chapters"])} reading entries; IV–XXII scan review complete; independent review and Chinese pending.')
 
 
 if __name__ == '__main__':

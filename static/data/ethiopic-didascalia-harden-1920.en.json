@@ -7,7 +7,7 @@
   "language": "en",
   "source": {
     "url": "https://archive.org/details/cu31924096083336",
-    "credit": "J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–VII: Bible+ scan-checked transcription; VIII–XLIII: Aingel Chronicles transcription, pending scan review.",
+    "credit": "J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–VIII: Bible+ scan-checked transcription; IX–XLIII: Aingel Chronicles transcription, pending scan review.",
     "retrieved": "2026-12-26",
     "ocrUrl": "https://archive.org/download/cu31924096083336/cu31924096083336_djvu.txt",
     "sha256": "b1c8e1fe5a2072457bcef927e0ab3442efd499e8bceb79a9bfce1f89fe947e25",
@@ -31,12 +31,16 @@
       {
         "path": "sources/reviewed-english/ethiopic-didascalia-harden-1920-VII.txt",
         "sha256": "c53a8fafc64844bcebbe71d87d501f1ab41b042669622dd1406ea0463c5e0544"
+      },
+      {
+        "path": "sources/reviewed-english/harden-1920-additional-sections.json",
+        "sha256": "444b9a438f58228f377831cdbfeed32c0f50135c2b98c0bec7252b832cebf95f"
       }
     ],
     "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
     "rightsNotice": "J. M. Harden 1920 年歷史英譯；譯者於 1931 年逝世。Commons 將此掃描標示公版。僅收錄原版正文，不包含網站現代編輯內容。",
-    "editionNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII–XLIII 章 794 段採 Aingel 的 Harden 1920 年版轉錄，仍有 OCR 疑誤，尚未由本專案逐頁校對，不等於已審校正文。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
-    "navigationNote": "章號沿用 Harden 版。第 I–VII 章保留 Bible+ 原有閱讀段號；第 VIII–XLIII 章沿用來源網站的編輯段號，均不是原書經文節號。原稿的校勘標記、拼字及 OCR 疑誤照錄，註釋及可靠讀法請查原版掃描。",
+    "editionNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX–XLIII 章 765 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+    "navigationNote": "章號沿用 Harden 版。第 I–VII 章保留 Bible+ 原有閱讀段號；第 VIII–XLIII 章沿用來源網站的編輯段號，均不是原書經文節號。第 VIII 章保留全部 29 個段號，依掃描修正斷字及錯置句序；相鄰段落仍可能是同一句的片段。保留原版校勘標記與對照標記；第 IX–XLIII 章仍有 OCR 疑誤，註釋請查原版掃描。",
     "importComplete": true,
     "expectedSourceSections": 43,
     "importedSourceSections": [
@@ -92,10 +96,10 @@
       "4",
       "5",
       "6",
-      "7"
+      "7",
+      "8"
     ],
     "pendingReviewChapterIds": [
-      "8",
       "9",
       "10",
       "11",
@@ -525,120 +529,215 @@
       "verses": [
         {
           "number": "1",
-          "text": "(ii..) Hear now also, ye people of the elect Church of God. For of old the Hebrews were called the people of God, a holy people; but now ye are priests,"
+          "text": "[ii., 26.] Hear now also, ye people of the elect Church of God. For of old the Hebrews were called the people of God, a holy people; but now ye are priests, a holy people, elect (in) your generation, and your names are written in heaven for a kingdom and a priesthood, a holy people, a bride adorned for the Lord God, a glorious and faithful Church. Hear how it was appointed of old what should be given to those set in authority over the Church of God, (whether) vows, first-fruits of corn, or tithes for the salvation of men’s souls. The beginning of the name of Jesus is iota, by number, ten. Hear, O thou Holy Church, the congregation of people which hath been founded on iota, which was manifested in the law, and hath kept the faith, and believed in our Lord Jesus Christ, and been a guide to the knowledge of the word iota, and hath stood fast in the perfection of His glory. For in old times they brought sacrifices, and thank-offerings, and vows, and tithes, and first-fruits, which were their oblations in those days; but now let the bishops and priests offer the sacrifice of the oblation to the Lord our God and our Lord Jesus Christ, who died as a ransom for us. And He hath appointed high-priests, and presbyters, and deacons, and readers, and singers, and doorkeepers, and deaconesses; and also widows, and virgins, and orphans. And over all these is set the bishop, for he is the teacher and instructor of all who serve God in the right faith, and for their sakes he delivereth the word. It is right that they obey him, for he is the teacher of the law for all, and besides their father, who hath begotten them by water and by the spirit. Since he is your chief and your teacher, and your stay, and your god on earth under the true God, ye ought to magnify him, and others who are like him; even as God spake by the mouth of David the prophet, saying, “I said ye are gods, and all of you children of the Most High.” Speak no evil word against the gods, that is, the bishops; but let the bishops have the first seat amongst you, for to them hath been given honour and glory from the Lord God, that they may feed His people in peace, as Christ the great High-priest. But let the deacon minister in purity without blame, and let him do nothing without the permission of the bishop his father. And let the deaconess do nothing without the permission of the deacon. And let no other woman go to the deacon save only with the deaconess; and in like manner let no woman go to the bishop save with the deacon. Honour then the priests, for they admonish you and teach you the way of God; and ye shall receive from them the word in the right faith. For He sent them to preach, and teach, and admonish, and baptize into the name of the Father, and of the Son, and of the Holy Spirit, and to teach men to observe all that † He † had commanded them. Honour widows and orphans as the Church; and virgins also as the altar and the offering of incense.",
+          "sourcePages": [
+            47,
+            48,
+            49
+          ]
         },
         {
           "number": "2",
-          "text": "For of old none was able to offer sacrifice except he were of the sons of Levi, and the people could not approach the altar except along with the priests.\" And in like manner do ye also do nothing without the counsel of the bishop. He who acteth thus without the permission of the bishop his work () is idle and vain and without profit."
+          "text": "[ii., 27.] For of old none was able to offer sacrifice except he were of the sons of Levi, and the people could not approach the altar except along with the priests. And in like manner do ye also do nothing without the counsel of the bishop. He who acteth thus without the permission of the bishop his work (?) is idle and vain and without profit.",
+          "sourcePages": [
+            49
+          ]
         },
         {
           "number": "3",
-          "text": "As Saul offered a sacrifice without Samuel the prophet, and heard a voice saying, “Thy sacrifice is vain”;' in like manner, if a layman do (anything) without the priest, it is vain. Uzziah the King also, when he was not a priest, and yet did the office of a priest, became a leper."
+          "text": "As Saul offered a sacrifice without Samuel the prophet, and heard a voice saying, “Thy sacrifice is vain”; in like manner, if a layman do (anything) without the priest, it is vain. Uzziah the King also, when he was not a priest, and yet did the office of a priest, became a leper.",
+          "sourcePages": [
+            49
+          ]
         },
         {
           "number": "4",
-          "text": "And if there be anyone of the people that usurpeth the priest’s office, and doeth not the commandments of God, he shall not escape judgment, for he hath taken an honour that was not given unto him, and hath resisted the priest-"
+          "text": "And if there be anyone of the people that usurpeth the priest’s office, and doeth not the commandments of God, he shall not escape judgment, for he hath taken an honour that was not given unto him, and hath resisted the priesthood,",
+          "sourcePages": [
+            49,
+            50
+          ]
         },
         {
           "number": "5",
-          "text": "hood, and hath not imitated Christ, ‘‘who glorified not Himself to be made a great High-priest”;' but patiently endured until He heard the voice of the Father saying, ‘‘The Lord sware, and will not repent, thou art his priest for ever after the order of Melchizedek.” But if Christ glorified not Himself without the Father who is equal with Him, how then can a man by himself take the priesthood to himself, unless he that hath authority over him have given it unto him?"
+          "text": "and hath not imitated Christ, “who glorified not Himself to be made a great High-priest”; but patiently endured until He heard the voice of the Father saying, “The Lord sware, and will not repent, thou art his priest for ever after the order of Melchizedek.” But if Christ glorified not Himself without the Father who is equal with Him, how then can a man by himself take the priesthood to himself, unless he that hath authority over him have given it unto him?",
+          "sourcePages": [
+            50
+          ]
         },
         {
           "number": "6",
-          "text": "For the sons of Korah were of the tribe of Levi, yet when they strove against Moses and Aaron, the fire consumed them, because they sought to take that which belonged not to them. Dathan! and Abiram went down alive into Sheol. The rod that budded destroyed the counsel of many foolish men, and He made manifest thereby the great High-priest who was ordained by God."
+          "text": "For the sons of Korah were of the tribe of Levi, yet when they strove against Moses and Aaron, the fire consumed them, because they sought to take that which belonged not to them. Dathan and Abiram went down alive into Sheol. The rod that budded destroyed the counsel of many foolish men, and He made manifest thereby the great High-priest who was ordained by God.",
+          "sourcePages": [
+            50
+          ]
         },
         {
           "number": "7",
-          "text": "Therefore, brethren, ye ought to bring your sacrifices and your incense to the bishop, for he is the High-priest. Bring unto him your first-fruits and tithes (and) all your vows, that he may give to each one according to his need, even to the destitute who have nothing. Let him appoint unto them as is fitting, that none wrong his neighbour in receiving alms."
+          "text": "Therefore, brethren, ye ought to bring your sacrifices and your incense to the bishop, for he is the High-priest. Bring unto him your first-fruits and tithes (and) all your vows, that he may give to each one according to his need, even to the destitute who have nothing. Let him appoint unto them as is fitting, that none wrong his neighbour in receiving alms.",
+          "sourcePages": [
+            50
+          ]
         },
         {
           "number": "8",
-          "text": "The bishop ought to exercise due care concerning all the destitute, and to examine their lives and know well their condition.. at Moreover when the faithful desire to invite to a feast the destitute and the widows, as the Lord hath commanded, the deacons ought to minister. And let them, knowing well the lives (of all), invite them and set them each one in his place, as is fitting."
+          "text": "The bishop ought to exercise due care concerning all the destitute, and to examine their lives and know well their condition. [ii., 28.] Moreover when the faithful desire to invite to a feast the destitute and the widows, as the Lord hath commanded, the deacons ought to minister. And let them, knowing well the lives (of all), invite them and set them each one in his place, as is fitting.",
+          "sourcePages": [
+            50
+          ]
         },
         {
           "number": "9",
-          "text": "And let them distribute unto them; and to the shepherd also let them give thereof in secret, for the honour of God, seeing that the priesthood hath been given unto"
+          "text": "And let them distribute unto them; and to the shepherd also let them give thereof in secret, for the honour of God, seeing that the priesthood hath been given unto him.",
+          "sourcePages": [
+            50,
+            51
+          ]
         },
         {
           "number": "10",
-          "text": "him. And after distribution hath been made unto the widows, let the deacons take thereof two portions; and in like manner the presbyters also, who watch, and teach the word of admonition, and let them receive double,’ for they are apostles of our Lord,” they being counsellors of the bishop, and the crown of the Church, who therein judge uprightly."
+          "text": "And after distribution hath been made unto the widows, let the deacons take thereof two portions; and in like manner the presbyters also, who watch, and teach the word of admonition, and let them receive double, for they are apostles of our Lord, they being counsellors of the bishop, and the crown of the Church, who therein judge uprightly.",
+          "sourcePages": [
+            51
+          ]
         },
         {
           "number": "11",
-          "text": "And let the reader receive one portion, and in like manner the singers also, and let the doorkeepers get each one according to the appointment of the Church; and to the people let them give such portions as befit them. And let them not neglect the bishop, nor delay to give unto him, but send speedily unto him along with the ministering deacons."
+          "text": "And let the reader receive one portion, and in like manner the singers also, and let the doorkeepers get each one according to the appointment of the Church; and to the people let them give such portions as befit them. And let them not neglect the bishop, nor delay to give unto him, but send speedily unto him along with the ministering deacons.",
+          "sourcePages": [
+            51
+          ]
         },
         {
           "number": "12",
-          "text": "The deacons ought to inform the bishop of every need of the people, that he may command them to do as befitteth. For of old there was no man that entered into the temple, or did anything (therein) without the Priest. Malachi the prophet saith, “For the priest’s lips keep counsel and search out the law.”"
+          "text": "The deacons ought to inform the bishop of every need of the people, that he may command them to do as befitteth. For of old there was no man that entered into the temple, or did anything (therein) without the Priest. Malachi the prophet saith, “For the priest’s lips keep counsel and search out the law.”",
+          "sourcePages": [
+            51
+          ]
         },
         {
           "number": "13",
-          "text": "For those who serve (false) gods, and do their will, and set themselves up. as righteous, though they are impure and their works evil, and (who) have no good works, and account themselves as the saints—men indeed seeing their works mock at, and detest, and despise them— yet is there none of these that can accomplish or do anything without the counsel of the idol-priests, but they look up to them and hearken to the voice of him that commandeth them, and do all that he saith unto them; and they honour the idol-priests, and put their trust in them, and believe in their gods."
+          "text": "For those who serve (false) gods, and do their will, and set themselves up as righteous, though they are impure and their works evil, and (who) have no good works, and account themselves as the saints—men indeed seeing their works mock at, and detest, and despise them—yet is there none of these that can accomplish or do anything without the counsel of the idol-priests, but they look up to them and hearken to the voice of him that commandeth them, and do all that he saith unto them; and they honour the idol-priests, and put their trust in them, and believe in their gods.",
+          "sourcePages": [
+            51
+          ]
         },
         {
           "number": "14",
-          "text": "Now if they believe in these that have no life, and (if they) serve unclean spirits in whom is no profit, and hope in vanity"
+          "text": "Now if they believe in these that have no life, and (if they) serve unclean spirits in whom is no profit, and hope in vanity",
+          "sourcePages": [
+            51
+          ]
         },
         {
           "number": "15",
-          "text": "and set themselves up as righteous, how much more should we, who have received grace, and have an enlightened faith and a perfect hope wherein is no"
+          "text": "and set themselves up as righteous, how much more should we, who have received grace, and have an enlightened faith and a perfect hope wherein is no",
+          "sourcePages": [
+            51
+          ]
         },
         {
           "number": "16",
-          "text": "deceit,! believe the message which is full of glory and without fear, that we may please the Lord our God. For know of a truth that the first fathers and"
+          "text": "deceit, believe the message which is full of glory and without fear, that we may please the Lord our God. For know of a truth that the first fathers and",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "17",
-          "text": "the bishops are the mouth of God."
+          "text": "the bishops are the mouth of God.",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "18",
-          "text": "(ii,.] For Aaron spake to Pharaoh, being a _helper to Moses, and therefore he was called the"
+          "text": "[ii., 29.] For Aaron spake to Pharaoh, being a helper to Moses, and therefore he was called the",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "19",
-          "text": "prophet, and Moses was ca"
+          "text": "prophet, and Moses was called the god of Pharaoh,",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "20",
-          "text": "as a king and high-priest."
+          "text": "as a king and high-priest.",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "21",
-          "text": "lled the god of Pharaoh,"
+          "text": "Even as God said unto",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "22",
-          "text": "Even as God said unto"
+          "text": "him,",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "23",
-          "text": "him, “Behold, I have made thee to be a god unto Pharaoh, and Aaron thy brother to be unto thee a prophet.” ‘ How then do ye not believe them, for they intercede for you, and deliver the word?"
+          "text": "“Behold, I have made thee to be a god unto Pharaoh, and Aaron thy brother to be unto thee a prophet.” How then do ye not believe them, for they intercede for you, and deliver the word?",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "24",
-          "text": "Serve them,"
+          "text": "[ii., 30.] Serve them,",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "25",
-          "text": "for they are prophets and"
+          "text": "for they are prophets and",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "26",
-          "text": "servants of God, the deacon like Aaron, and the bishop like Moses. And if Moses was called a god by the Lord, it is right that for you also to honour the bishops as God, and the deacon as a prophet. As Christ did nothing without the Father, in like manner let the deacon do nothing without the counsel of the bishop."
+          "text": "servants of God, the deacon like Aaron, and the bishop like Moses. And if Moses was called a god by the Lord, it is right that for you also to honour the bishops as God, and the deacon as a prophet. As Christ did nothing without the Father, in like manner let the deacon do nothing without the counsel of the bishop.",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "27",
-          "text": "Also there is nothing that"
+          "text": "Also there is nothing that",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "28",
-          "text": "the Son doeth without the"
+          "text": "the Son doeth without the",
+          "sourcePages": [
+            52
+          ]
         },
         {
           "number": "29",
-          "text": "Father, and as the Son is subject to His Father, in like manner let the deacon be subject to the bishop."
+          "text": "Father, and as the Son is subject to His Father, in like manner let the deacon be subject to the bishop.",
+          "sourcePages": [
+            52
+          ]
         }
+      ],
+      "sourcePages": [
+        47,
+        52
       ]
     },
     {

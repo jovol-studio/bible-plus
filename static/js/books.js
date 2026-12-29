@@ -787,8 +787,8 @@ const books = [
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
     "partial": false,
-    "availabilityNote": "已收錄 Platt 1834 年版全部現存英文：導言及 I–XXII，共 23 個閱讀單元、204 條目。新增部分已有 11 節對照掃描校對，其餘 8 節 OCR 待校對；英文仍待獨立審校，中文後補。原有 91 段中英對照保留；第 XVI 節及底本末尾缺文。",
-    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Platt 1834 年歷史英譯，已匯入印刷頁 1–131 的現存英文；第 XVI 節頁 120 的星號及末尾省略號均為原版缺文標記。新增部分已有 11 節掃描校對，另 8 節待校對；中文後補。",
+    "availabilityNote": "已收錄 Platt 1834 年版全部現存英文：導言及 I–XXII，共 23 個閱讀單元、204 條目。新增 19 節已全部對照掃描完成 AI 輔助校對；英文仍待獨立審校，中文後補。原有 91 段中英對照保留；第 XVI 節及底本末尾缺文。",
+    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Platt 1834 年歷史英譯，已匯入印刷頁 1–131 的現存英文；第 XVI 節頁 120 的星號及末尾省略號均為原版缺文標記。新增 IV–XXII 全部 19 節已完成 AI 輔助掃描校對，仍待獨立學術審校；中文後補。",
     "chinesePending": true,
     "englishReviewPending": true,
     "sourceIncomplete": true
@@ -801,8 +801,8 @@ const books = [
     "available": true,
     "chinesePending": true,
     "partial": false,
-    "availabilityNote": "已收錄 43 章英文、870 段；前七章沿用既有校對稿，其餘 36 章為來源轉錄，仍有 OCR 疑誤待逐頁校對。英文待審校；中文後補。",
-    "catalogNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII–XLIII 章 794 段採 Aingel 的 Harden 1920 年版轉錄，仍有 OCR 疑誤，尚未由本專案逐頁校對，不等於已審校正文。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+    "availabilityNote": "已收錄 43 章英文、870 段；I–VIII 共 8 章、105 段已有掃描校對稿。其餘 IX–XLIII 共 35 章、765 段待逐頁校對；全部英文仍待獨立審校，中文後補。",
+    "catalogNote": "已收錄全版 43 章英文，共 870 個閱讀段落。第 I–VII 章 76 段沿用既有逐頁校對稿（印刷頁 1–47），未改動。第 VIII 章 29 段已按印刷頁 47–52 完成 AI 輔助掃描校對，補回原轉錄漏掉的頁 48–49 正文並修正句序。第 IX–XLIII 章 765 段仍為待逐頁校對的來源轉錄。全部英文仍待獨立學術審校。英文待審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
     "englishReviewPending": true
   },
   {
