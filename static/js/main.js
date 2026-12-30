@@ -49,7 +49,7 @@ for (const [category, englishLabel] of Object.entries(categoryEnglish)) {
   const group = document.createElement('optgroup');
   group.label = `${category} · ${englishLabel}`;
   for (const book of members) {
-    const statuses = [book.available === false && (book.englishSourcePending ? '英文來源待核對' : '尚未備妥'), book.available !== false && book.partial && '部分收錄', book.sourceIncomplete && '底本有缺文', book.sourceNumberingGaps && '來源有跳號', book.englishReviewPending && '英文待審校', book.chinesePending && '中文後補'].filter(Boolean);
+    const statuses = [book.available === false && (book.englishSourcePending ? '英文來源待核對' : '尚未備妥'), book.available !== false && book.partial && '部分收錄', book.sourceIncomplete && '底本有缺文', book.sourceNumberingGaps && '來源有跳號', book.englishReviewPending && '英文待審校', book.chineseDraft && '部分中文初稿待審校', book.chinesePending && '中文後補'].filter(Boolean);
     group.append(option(book.id, `${book.name} · ${book.english}${statuses.length ? `（${statuses.join('；')}）` : ''}`));
   }
   $('book').append(group);

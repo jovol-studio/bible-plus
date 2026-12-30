@@ -1,0 +1,468 @@
+{
+  "id": "ethiopic-didascalia-harden-1920",
+  "title": {
+    "en": "Ethiopic Didascalia — Harden 1920",
+    "zh-Hant": "教誨書（Harden 1920 年版）"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://archive.org/details/cu31924096083336",
+    "credit": "Bible+ 正體中文 AI 翻譯初稿，依 J. M. Harden 1920 年公版英譯的本專案掃描校對稿翻譯。",
+    "retrieved": "2026-12-30",
+    "translationNote": "由英文轉譯，未直接核對吉茲文；並非教會核定譯本。罕見人名採暫譯；原版疑讀、缺文、校勘及對照標記保留。",
+    "editionNote": "部分中文：第 XXXIX–XLIII 章共 43 段 AI 初稿，待人工審校；第 I–XXXVIII 章 827 段中文後補。",
+    "rightsNotice": "依 1920 年公版英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+    "reviewPending": true,
+    "translationComplete": false,
+    "translatedChapterIds": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "pendingTranslationChapterIds": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "englishFileSha256": "bfc7bc94850b2207fd45b9989105a36e961d3fae0ed1ac0230d19dd0e4656fc4",
+    "scanUrl": "https://archive.org/download/cu31924096083336/cu31924096083336.pdf"
+  },
+  "chapters": [
+    {
+      "id": "39",
+      "label": "第 39 章",
+      "section": "論願意受洗的慕道者",
+      "sourcePages": [
+        182,
+        184
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "凡願意受洗的人，必須先受教導，明白關於父上帝的知識，並受教認識獨生子的道成肉身及聖靈的美意。",
+          "sourcePages": [
+            182
+          ],
+          "englishTextSha256": "997315a104835a93f543e6fc30cabe12e5e05f1af91f60eab3a929ffb9d27408"
+        },
+        {
+          "number": "2",
+          "text": "也當告訴他，上帝創造了世界及其上的人，如何以洪水審判惡人，以火毀滅罪人，並在歷世歷代尊榮聖徒。",
+          "sourcePages": [
+            182
+          ],
+          "englishTextSha256": "6e787d939896a6dfd8a6dcd2d10dc091c298848c04c4214a9dff13ca35668852"
+        },
+        {
+          "number": "3",
+          "text": "這些人有塞特、以挪士、以諾、挪亞、亞伯拉罕，以及他們所有的後裔，又有麥基洗德、約伯、摩西、約書亞、迦勒、祭司非尼哈，以及各世代一切義人；也當教導他，上帝如何憐憫並揀選人類，不棄絕他們，反倒呼召他們，不斷使他們離開錯謬與虛妄，轉向真知識；又使他們脫離仇敵的奴役，成為遵行祂誡命的軍旅，救他們脫離致死的錯謬，引領他們進入生命。",
+          "sourcePages": [
+            182
+          ],
+          "englishTextSha256": "662a4723d25f0f3a605c39dec049a768918509497e3e1f04c592cc4ddb7fb376"
+        },
+        {
+          "number": "4",
+          "text": "願受洗的人當明白這一切，然後領受洗禮。為他按手的人當敬拜父上帝，就是萬物的創造主；祂差遣自己的獨生子耶穌基督到我們這裏，拯救人類脫離肉身與靈魂的污穢，並要",
+          "sourcePages": [
+            182
+          ],
+          "englishTextSha256": "5515dd803fd6abfa73514d94f583cdd30a4078d9a04af345eae541300ae323e5"
+        },
+        {
+          "number": "5",
+          "text": "照祂良善的美意使他們成聖，引導他們走正路，照亮他們心中的眼睛，使他們明白祂奇妙的作為，學習祂的公義，遠離邪惡，行在正直的道路上，得以配受洗禮，成為基督的兒子，懷有充滿恩典與真理的盼望。",
+          "sourcePages": [
+            183
+          ],
+          "englishTextSha256": "807066074ec5dabf67b3620d64a14eed6cff1361f6d7947629e5c923e844eb37"
+        },
+        {
+          "number": "6",
+          "text": "要使他們明白智慧與知識，領受公義的作為，好使他們進入生命。感恩之後，要教導他們主的道成肉身、受苦、從死裏復活，以及升天。",
+          "sourcePages": [
+            183
+          ],
+          "englishTextSha256": "d027d466f103bc5654bd5f2cfa1b82a656d6ed89133dc24ef08d925665f96c3c"
+        },
+        {
+          "number": "7",
+          "text": "[vii., 40.] 要教導願意受洗的慕道者棄絕撒但，相信基督，離棄以往的習慣，使自己的心脫離一切邪惡、報復、污穢及詭詐，成為潔淨。然後讓他們領受神聖的奧祕。",
+          "sourcePages": [
+            183
+          ],
+          "englishTextSha256": "3fe41479d60453ab42ad38bca69ba22f537cb2949c75b3ce1a8bbbdf8016b2d9"
+        },
+        {
+          "number": "8",
+          "text": "正如智慧人清除田裏的荊棘與蒺藜，在其中撒下麥種，你們也必須離開一切污穢，潔淨自己的心，除去邪惡，好配領受聖洗。因為我們的主這樣教導我們說：「奉父、子、聖靈的名，給萬民施洗。」",
+          "sourcePages": [
+            183
+          ],
+          "englishTextSha256": "2980d041f69d4a3dcd01d266660cafdc9fc76e55fdeb03e2919ad6fb7a788d34"
+        },
+        {
+          "number": "9",
+          "text": "[vii., 41.] 又要吩咐受洗的人這樣說：撒但，我棄絕你，以及你一切的作為、一切邪惡、一切事奉，並你一切的使者、一切法術和一切能力。",
+          "sourcePages": [
+            183
+          ],
+          "englishTextSha256": "e79fb1cffd25432e8da85abaf213150124d5bc00554186c005333e9541c88fdd"
+        },
+        {
+          "number": "10",
+          "text": "棄絕之後，你當宣認說：我相信基督；又說：我相信獨一、非受生的真上帝，祂是我們的主和救主耶穌基督的父，是全能者、萬物的創造主，萬物都是藉祂而有的。我受洗歸入祂的獨生子耶穌基督；祂在世界存在以前，按父的旨意受生，萬物都是藉父而造的，無論在天上或地上，可見或不可見；祂在末後的日子從天降下，",
+          "sourcePages": [
+            183
+          ],
+          "englishTextSha256": "5a3c9e6a42ee847de277eccce25d142b24ddbad66bdd5a375743b12d19393112"
+        },
+        {
+          "number": "11",
+          "text": "由聖童貞女馬利亞成了肉身，在純潔中降生；祂成全了祂父的律法，在本丟彼拉多任內為我們被釘十字架，死了，在地心裏住了三日三夜，又從死裏復活，在榮耀中升天，坐在父的右邊；祂在末日還要再來，審判活人死人，祂的國度沒有窮盡。",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "59d98356a96d09e1f9defc575f83e4cd1f20b843d2272466d25d5988a7d7ac72"
+        },
+        {
+          "number": "12",
+          "text": "我也受洗歸入保惠師聖靈；祂從父而出，藉著子成為強盛（？），住在聖祖們裏面；祂又由父藉我們的主耶穌基督降在使徒身上；使徒之後，祂被差遣，",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "f187a22c272b3c7452bd76a2a124dc49c434a3c75df3b4325ae21a06bbef06b1"
+        },
+        {
+          "number": "13",
+          "text": "賜給在耶穌基督裏忠信的人；我也受洗",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "ed21e4fb73ae710e04029d7fa1939c08d814000a436ed422f439472479e38d45"
+        },
+        {
+          "number": "14",
+          "text": "歸入使徒的教會，為得罪的赦免、天國，以及將來永遠的生命。",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "cee3150b4803b05714b7bd8b15d359c84bc89db435ce1cf2e3624208b272abae"
+        },
+        {
+          "number": "15",
+          "text": "[vii., 42.] 他作了宣認之後，要讓他前來領受聖油的膏抹；這油是祭司們為赦罪而祝聖的。祭司要向上帝禱告祈求，說：願非受生的父上帝，就是我們的主和救主、萬王之王耶穌基督的父，奉祂獨生子耶穌基督的名，使這油成聖、潔淨；願它成為屬靈的恩典與赦罪的能力，又藉著這聖油的膏抹，成為這洗禮的憑據（？），使",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "c2946bfe97fd9716cae74bf5a87146070ffecc3028eca63d5fe53c122dbd358e"
+        },
+        {
+          "number": "16",
+          "text": "前來領受的人配得遵守祢的誡命。",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "4a51b5940be0b92aa7972d914f407462182123ee4d5b5f53719d583bf1d73932"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "label": "第 40 章",
+      "section": "論在水前所作的禱告",
+      "sourcePages": [
+        184,
+        185
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "[vii., 43.] 祭司站在水前時，要這樣禱告說：主我們的上帝，",
+          "sourcePages": [
+            184
+          ],
+          "englishTextSha256": "61523e7e7ab55590cccc04cc9dddc394626a102a673ea737613df5c7f155787c"
+        },
+        {
+          "number": "2",
+          "text": "全能者，祢的獨生子、我們的主耶穌基督的父，我感謝祢，因祢差遣了祢的獨生子，祂拯救了全世界，也垂聽所有向祂祈求的人；",
+          "sourcePages": [
+            185
+          ],
+          "englishTextSha256": "bd78724c04f900c2c95093c02d86dc533577543a4c97feedf3b3bb3f324765ba"
+        },
+        {
+          "number": "3",
+          "text": "祂宣告天國、罪的赦免和死人復活的事。我榮耀祢，感謝祢，並†讚美†祢，因祢為眾人忍受了十字架上死亡的苦楚；祢賜給我們洗禮，就是新生。",
+          "sourcePages": [
+            185
+          ],
+          "englishTextSha256": "4cf6d7503e7272b2900437bba766a51b4a0071ca63d506c3f66107d2dcf33ea4"
+        },
+        {
+          "number": "4",
+          "text": "父上帝，獨一的上帝，我奉耶穌基督及聖靈的名榮耀祢，因祢這行一切奇事的主並未棄絕人類。祢創造亞當，把他安置在園中；他違背祢的誡命時，祢以公義的審判把他逐出園外；但祢大施憐憫，沒有棄絕他，反倒在末後的日子差遣祢的兒子成為人，在無罪中受苦。",
+          "sourcePages": [
+            185
+          ],
+          "englishTextSha256": "fd270baa5723ad2e8d0849e2a0d784e83da5de85bde7b4811153a9929e0436f2"
+        },
+        {
+          "number": "5",
+          "text": "我向祢禱告，向祢懇求：求祢從天垂看這水，以祢的能力使它成聖，使一切按基督的命令藉這水受洗的人，都與祂一同有分於祂的受釘、死亡、復活及升天；願祢救他們脫離罪的死亡，使他們活在公義中。[vii., 44.] 此後，要奉父、子、聖靈的名給他施洗，用香膏油膏抹，並說：",
+          "sourcePages": [
+            185
+          ],
+          "englishTextSha256": "140723d5edae4dc5111bca2faf91eb0fc16453c43720602e09ae2622a6d0f0d7"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "label": "第 41 章",
+      "section": "論在聖膏前所作的禱告",
+      "sourcePages": [
+        185,
+        186
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "主上帝，全受造界的主，祢把這聖膏的馨香賜給我們，也賜給",
+          "sourcePages": [
+            185
+          ],
+          "englishTextSha256": "6d6fa6d2a10abf419b705f2fe2a8bbbe1658874b54d6263e0a8f256f586b9ad9"
+        },
+        {
+          "number": "2",
+          "text": "一切相信祢的民族；求祢也賜下",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "77f7ec00d27c32b3f000fe4c4e489053b1b4d9de3d093b8067d900104908c474"
+        },
+        {
+          "number": "3",
+          "text": "這聖膏的功效，作為奧祕（？），給那些奉祢的名受洗的人。",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "a8974b480661536bcf22d9aef0ab77289176f47db777efca4bf06ee1d4bf6eab"
+        },
+        {
+          "number": "4",
+          "text": "[vii., 45.] 此後，他要站立，",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "a2315fd605665aa171a34411655e5343f3bf88057889196659ff8f6e9e4951be"
+        },
+        {
+          "number": "5",
+          "text": "禱告我們的主所教導的這篇禱文：「我們",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "47b0e2e680af46aa1e51f56293c9a670738af1fa1ab3a3ab6095a693063e753f"
+        },
+        {
+          "number": "6",
+          "text": "在天上的父」，一直念到末了。然後",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "0f81607e83b1824707a79c42267e565a51b680a98dce4df15fc37745f79f09ce"
+        },
+        {
+          "number": "7",
+          "text": "祭司要轉向東方，舉目",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "2933e8d4440bf54829c3055a637a3f5d84ca7ab3776241ea867c824c82fe2447"
+        },
+        {
+          "number": "8",
+          "text": "望天，說：「你們要榮耀主，因主",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "7b185432486a90ef15cd0127a7220a7c7aed79cd4237dff4e8f2537b5f886f2c"
+        },
+        {
+          "number": "9",
+          "text": "本為善；要歌頌祂的名，因祂的名美善，祂的憐憫永遠長存。」",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "03a9e2803870a6de5a45aaf65f337c89d548982f8b41f1c1cce0ceca4419388b"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "label": "第 42 章",
+      "section": "［新受洗者的禱告——Harden 原版無標題］",
+      "sourcePages": [
+        186,
+        186
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "已經受洗的慕道者要禱告",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "1dc7bc6fa82b92d71267d3e7843b2942cf224009e90360b9c218849830ddf9aa"
+        },
+        {
+          "number": "2",
+          "text": "這篇禱文：全能的上帝，我們的主和救主、獨生子耶穌基督的父，祢喜愛不受玷污的身體，悅納溫柔的心、謙卑的靈，以及不朽壞的智慧知識；求祢按祢的美意，以祢大能的力量，藉耶穌基督使祢的聖靈住在我們裏面。願榮耀和權能藉著祂歸於祢，並與祂和聖靈同在，直到永永遠遠。",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "3a1eae918854dbc757955ac5b829802609feb6726c6cc65ff8076cafe13d8149"
+        },
+        {
+          "number": "3",
+          "text": "阿們。",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "d07a178bc193c1910055e2cfd1e2c19eece00b6cd3368d5e96308f79539eaad3"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "label": "第 43 章",
+      "section": "論由使徒按立的主教",
+      "sourcePages": [
+        186,
+        188
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "[vii., 46.] 以下是由我們按立之人的名字。首先在耶路撒冷，是我們主的兄弟雅各；",
+          "sourcePages": [
+            186
+          ],
+          "englishTextSha256": "20c7175fc4d31d6ac2d4a7632c41ad8deacaece4df9e5693145e04f56ab835a6"
+        },
+        {
+          "number": "2",
+          "text": "他之後，革羅罷的兒子西緬被按立接替他；西緬之後，是雅各的兒子猶大。在巴勒斯坦的凱撒利亞，首先是稅吏撒該；其後是哥尼流；再後是提阿非羅。在安提阿，首先是由彼得按立的埃沃狄烏；其後是由保羅按立的依納爵。",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "ea8b9f6ea7e6db4a8fd6368d3e802a4b4c5d1e3f71f00e9befe7724843545c6d"
+        },
+        {
+          "number": "3",
+          "text": "在亞歷山大，首先是由傳福音者馬可按立的亞尼亞努；其後是由傳福音者路加按立的†阿維利烏†。在羅馬教會，首先是由保羅按立的利奴；其後是由彼得按立的革利免。在以弗所，首先是由保羅按立的提摩太；其後是由傳福音者約翰按立的約翰。",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "445d1d092857c60c3a3ca35a6f76260aa14b7b34eab9dc7d5eacbfbfe3f74e26"
+        },
+        {
+          "number": "4",
+          "text": "在士每拿，首先是亞里斯托；其後是†羅以†的兒子斯特拉提亞；再後是亞里斯頓。在別迦摩，首先是該猶。在非拉鐵非，首先是由彼得按立的底米丟。在堅革哩†，首先是由保羅按立的路求。在克里特，是提多。在雅典，是丟尼修。在腓尼基的三座城，是馬爾托內斯†。在老底嘉，是亞基布。在歌羅西，是腓利門。在馬其頓及庇哩亞，是腓利門的僕人阿尼西母。",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "702a6bfac8fd4f3d50fd7df82c6186af0a42afe329967298bf75dc5996b90461"
+        },
+        {
+          "number": "5",
+          "text": "在加拉太教會，是革勒士。在亞細亞地區，是亞居拉及尼基塔。在埃伊納教會，是基利司布。",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "07e116b57408341312334b511d432c4d60203406fc47f0a80b95f9d41e1fb19b"
+        },
+        {
+          "number": "6",
+          "text": "這些人就是我們把眾教會託付給他們、在耶路撒冷按立，並差遣到各自地區傳道教導的人。所以，你們當記念他們的勞苦，領受他們的勸誡，遵守他們的話。",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "c095f9f65d90680bce5bb2aa99668516dca9ae8b22b88a5034562d8b953079e7"
+        },
+        {
+          "number": "7",
+          "text": "願主從今直到永遠與你們同在，正如祂升天到父那裏時對我們說：「看哪，我天天與你們同在，直到世界的終結。」",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "54e13953aa7611be4eba84b89e930ebebbfba7b65d46c8bfa22cc7cb822aeda9"
+        },
+        {
+          "number": "8",
+          "text": "榮耀歸於上帝，願榮耀尊貴歸於祂，直到",
+          "sourcePages": [
+            187
+          ],
+          "englishTextSha256": "28074c390e1c4d81b2a11d7b5dc94269003b55b00b03413fa515db2062428bd7"
+        },
+        {
+          "number": "9",
+          "text": "永遠、永遠、永遠。",
+          "sourcePages": [
+            188
+          ],
+          "englishTextSha256": "275a7dd0663fb7bb876f28d93c1b027148f050ecaeabe7ba7a061ccda4a12928"
+        },
+        {
+          "number": "10",
+          "text": "阿們，阿們。願如此成就。願如此成就。",
+          "sourcePages": [
+            188
+          ],
+          "englishTextSha256": "9e746f0c99d4f1fe1beb20afb94fa0f95921bea0b6c660c74faa8c806a041e9e"
+        }
+      ]
+    }
+  ]
+}

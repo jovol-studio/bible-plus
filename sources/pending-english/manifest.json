@@ -425,7 +425,7 @@
     "independentScholarlyReviewPending": true
   },
   "harden1920ScanReview": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "reviewedChapterIds": [
       "1",
       "2",
@@ -442,9 +442,7 @@
       "13",
       "14",
       "15",
-      "16"
-    ],
-    "pendingReviewChapterIds": [
+      "16",
       "17",
       "18",
       "19",
@@ -473,14 +471,15 @@
       "42",
       "43"
     ],
+    "pendingReviewChapterIds": [],
     "reviewedSourcePages": [
       1,
-      92
+      188
     ],
     "additionalTranscript": {
       "path": "sources/reviewed-english/harden-1920-additional-sections.json",
-      "sha256": "e28ac10da3bb544d02d29c706dcd2a790c51b06bd05598a01e74d4cccbb7be4e"
+      "sha256": "eae8c8650f370b94776aa2a3a612e42ef83da1c9bb3fca32fcda41d66ec2c311"
     },
-    "note": "Chapters VIII–XVI scan-checked; omitted text restored in VIII and X, footnote contamination removed. All reading IDs retained; independent review and Chinese pending."
+    "note": "All 43 body chapters scan-checked (870 reading entries); original gaps and critical signs retained. Independent scholarly review and Chinese pending. Introduction, footnotes, Additional Notes and separate p.188 colophon excluded from chapter text."
   }
 }
