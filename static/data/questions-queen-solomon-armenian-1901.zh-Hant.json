@@ -1,0 +1,189 @@
+{
+  "id": "questions-queen-solomon-armenian-1901",
+  "title": {
+    "en": "Questions of the Queen and Answers of Solomon — Issaverdens 1901",
+    "zh-Hant": "女王與所羅門問答（亞美尼亞傳本，1901）"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://archive.org/details/cu31924091353445",
+    "scanUrl": "https://archive.org/download/cu31924091353445/cu31924091353445.pdf",
+    "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+    "sourceIncomplete": true,
+    "sourceOmissionEntries": [
+      "1:9",
+      "1:10",
+      "1:11",
+      "1:19",
+      "1:20"
+    ],
+    "sourcePrintedPages": [
+      211,
+      212,
+      213,
+      214,
+      215
+    ],
+    "importComplete": true,
+    "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+    "retrieved": "2026-12-30",
+    "englishCredit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Questions Addressed by the Queen, and Answers Given by Solomon, Son of David, printed pp. 211–215; introduction pp. 205–207.",
+    "englishFileSha256": "f283ccd73d0da53b9959dfaeb857bca8476ccaf64e158c64563e39388f9cbe32",
+    "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+    "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+    "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+    "translationComplete": true,
+    "reviewPending": true,
+    "translatedChapterIds": [
+      "1"
+    ],
+    "pendingTranslationChapterIds": []
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "女王的提問與大衛之子所羅門的回答",
+      "sourcePages": [
+        211,
+        215
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "女王：你的上帝是誰？祂像甚麼，或具有甚麼形體？",
+          "englishTextSha256": "d3fe70ec0205a4d26ee09a3281964892825a94c3dd1b4fe46b0ac63b96ebfdad"
+        },
+        {
+          "number": "2",
+          "text": "所羅門：我的上帝是「那存在者」，一切存在都源於祂；祂超越一切存在，沒有形體。萬物都會變化，也各有其相反者；但我的主既不改變，也沒有與祂相反者。",
+          "englishTextSha256": "9a3232a9d853ce3f0ee8792ace030feabb9a954af5cfd0561c1a292dbb161ff9"
+        },
+        {
+          "number": "3",
+          "text": "女王：天球怎樣運行，是向右還是向左？它轉動時，是否完成一個整圓？",
+          "englishTextSha256": "059c5332a4c80cc5f58b5de66686d50cfd3609d86262c2f0376783a027741cc5"
+        },
+        {
+          "number": "4",
+          "text": "所羅門：它有雙重的旋轉。",
+          "englishTextSha256": "552c7bd815a1a969bbf803ab8a7901deaa94658ded84a96e854697aee65dff99"
+        },
+        {
+          "number": "5",
+          "text": "女王：是怎樣的？",
+          "englishTextSha256": "5b1465fac7d02254e455bf44b5509b375a6bf8b5c6a084807ecfb133e34b8db7"
+        },
+        {
+          "number": "6",
+          "text": "所羅門：穹蒼的圓環向東、向右運行，再向南轉往西方，然後向北回到原處；它這樣奉命迅速運行，一晝夜完成一周。但稱為行星的眾星，向西、向左朝東方旋轉；它們各按軌道的高低與大小，從克羅諾斯到薩赫拉，也就是從土星到月亮，分別以三十年乃至三十日完成一周。",
+          "englishTextSha256": "f65a2f44bb4a77ea286630799f85ccb74c8086c255fc5555a312cc752fe00f88"
+        },
+        {
+          "number": "7",
+          "text": "女王：一切受造物存在以前，萬物的創造主住在哪裏？萬物毀滅以後，那不改變的主又將住在何處？",
+          "englishTextSha256": "fd070aa14e038d3ff013b9a609a97b9f6abd05314c43c54a9e929b4860ed322d"
+        },
+        {
+          "number": "8",
+          "text": "所羅門：萬有存在以前，創造主住在自身之中，祂非受造的本性是完全的，並以永恆的善為樂。受造之物不再存在時，祂仍將如從前一樣，住在祂的不變之中。如今萬有都在祂裏面；那時，清潔之人的靈魂也將在祂裏面，祂也在他們裏面。祂將榮耀，也得榮耀，永遠不變，始終如一。",
+          "englishTextSha256": "56a8cb663020a20b88e0130750f3568220c120dd7cd7bce985d5f0450f2ea5ba"
+        },
+        {
+          "number": "9",
+          "text": "女王：為甚麼印度女子吃了石榴之後[…]？",
+          "englishTextSha256": "c40c11f1347222aa66243de454b6d24612c90c06ba8390ea81ac1367e7adedcf"
+        },
+        {
+          "number": "10",
+          "text": "所羅門：石榴性寒而濕，印度之地炎熱乾燥；印度女子卻性濕而寒。女子的性質與石榴的性質混合，[…]",
+          "englishTextSha256": "53b9cd409a16c802fedc4cec6d5ef90235d29f5ae25e56d80a90b5db2674349f"
+        },
+        {
+          "number": "11",
+          "text": "女王：為甚麼印度的嗜酒者[…]？",
+          "englishTextSha256": "2e3f1bd646a6f5ad7c998fead6848ec85c03cc7ef361f0443e883ab8d041ff8f"
+        },
+        {
+          "number": "12",
+          "text": "所羅門：酒性熱而燥，使人昏睡，對印度男子尤其如此；酒的性質與那地的性質混合，使他不能生育。",
+          "englishTextSha256": "0d136fdaeaf6d058179e0f95c1b0ba55233251027a5b770ba7dc98709ab6f78b"
+        },
+        {
+          "number": "13",
+          "text": "女王：智慧是普遍的，還是局部的？是天生的，還是所賜的？",
+          "englishTextSha256": "3d27035012c204685ca1cdfe063229d097a683ee4d63f634256a40d00bf8bf31"
+        },
+        {
+          "number": "14",
+          "text": "所羅門：它既普遍，也局部；作為「屬」是普遍的，作為「種」則是局部的。它既天生，也是所賜的。作為天生的，它是共有的，尤其是有生命之物所共有；作為所賜的，它不是共有的，而是個別的。揀選取決於賜予者，天生的智慧也同樣取決於祂。",
+          "englishTextSha256": "0467c53fccefc4b894a97c825ca839ebac4333cb13e97d677ce7c1ab1d1d1374"
+        },
+        {
+          "number": "15",
+          "text": "女王：植物給自己戴上冠冕，卻非出於本性；帶著火焰的光芒安置其上；它為不配的兒子戴上榮耀的冠冕。",
+          "englishTextSha256": "23d5ede2ccab6f470073c6b8b2ca4d775ec326821bcb9b334f90e32881cfc95e"
+        },
+        {
+          "number": "16",
+          "text": "所羅門：你聽過，上帝在荊棘中的火焰裏向摩西顯現；由那次顯現，便有了問與答。",
+          "englishTextSha256": "f375b4a935ff003981fe7c70b3b1501a53eacf54dd4a8f8f027a2f1ea2876d76"
+        },
+        {
+          "number": "17",
+          "text": "女王：異族的母親有異族的兒子；她殺害又養育不敬虔之人；盜竊被發現，盜賊卻逃脫；她因醜行成了眾王之母。",
+          "englishTextSha256": "0e9d804df6a4fcd6b0a3d68a0ac60a73b3bb91c14e0441c5b8a287281c94194b"
+        },
+        {
+          "number": "18",
+          "text": "所羅門：你是在侮辱我的父親和我嗎？因為他瑪——那被指稱為殺害男人的女子——藉著從猶大那裏偷取，成了我們祖先的先母。",
+          "englishTextSha256": "8ce8540c8740314e56e043f002938235299507dd920eb3cc1a6717acd501305d"
+        },
+        {
+          "number": "19",
+          "text": "女王：那污穢之物是甚麼？它經變化便滋養君王，被雲包圍，行進到[…]",
+          "englishTextSha256": "57f3d7ac22326ce9a88bf5d36dad0a379d91cca31807610f519ed4d3bf16a96e"
+        },
+        {
+          "number": "20",
+          "text": "所羅門：就是那從[…]變化進入雲懷之中，滋養君王和窮人的東西。",
+          "englishTextSha256": "6479a5a918c76cc40a43a019e69123ef0b2424ee30303da70f04198b8da48082"
+        },
+        {
+          "number": "21",
+          "text": "女王：王的主廚增添廚工的人數，自己勞累，也使別人勞累，為要讓菜餚各有不同滋味；然而味道仍是一樣的。",
+          "englishTextSha256": "b4540772f1c0872677df06d39f457dcdd5cdf632df842eb5149187280c0ea8b9"
+        },
+        {
+          "number": "22",
+          "text": "所羅門：若你本國有出色的廚師，就讓他加入我們的千人之列；但照你的話，味道是一樣的。然而，那惡人更好，遠離他的主人，等候他的審判。",
+          "englishTextSha256": "e8ab75f85d671e9e507e5f60b5ba3c137bb67ea2a65cfb9e1fca24f474455bbc"
+        },
+        {
+          "number": "23",
+          "text": "女王：新郎不可見，婚姻不能改變，洞房純潔；新娘卻陷入激烈的情慾，蒙了羞。",
+          "englishTextSha256": "ecc8d588609a9c0880af3915d993fa433d7d826bc85d4838f4cac155235fe3b5"
+        },
+        {
+          "number": "24",
+          "text": "所羅門：不要侮辱我們的百姓；他們藉著不可言說的應許，永遠與上帝結合，因此我們不敬拜外族的神。若我們蒙羞，你們也因敬拜特拉韋鳥——鳳凰——而蒙羞。",
+          "englishTextSha256": "ffd841a4e0cbc868e8f7beb3165731fd2f0507333224088f36b487182bb6be23"
+        },
+        {
+          "number": "25",
+          "text": "所羅門：你也從我們這裏領受一個比喻吧。",
+          "englishTextSha256": "9f3a2bfbc8414f6811dcd2f0099a280c4ffced3fd21ebfc84170887ff8b91786"
+        },
+        {
+          "number": "26",
+          "text": "一座堅固的塔，一件殺人的工具，有一座三角形的殿宇；它的石頭是歡欣，根基是愛，外殼是水；奠基是愛撫，頂棚是舞蹈，柱子是喜樂，構造奇異；其中的居民不是人，它的仿造物無用而不穩定；它的垛口在它裏面，又在它裏面；窗戶各自獨立、彼此隔離，工具與建造各異，守衛則不可見。",
+          "englishTextSha256": "df732fa310a2a8ec9696b39e3cf9a08e7cd332f65c72efc75f553e5ab26fdac6"
+        },
+        {
+          "number": "27",
+          "text": "女王：我們曾聽聞你的智慧，卻不知道你能看見隱祕的心思。如今我相信，你的上帝是真上帝，是一切可見及不可見之物的上帝。",
+          "englishTextSha256": "7d4d92adce945aae17d49d260532a3101a3d806be6d64b8ee3d90702586f86df"
+        }
+      ]
+    }
+  ]
+}

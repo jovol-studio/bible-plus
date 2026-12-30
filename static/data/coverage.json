@@ -327,44 +327,44 @@
     {
       "book": "4-baruch-armenian-issaverdens-1901",
       "englishSections": 1,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 1,
+      "complete": true
     },
     {
       "book": "prophecy-of-jeremiah-to-pashur-james-1920",
       "englishSections": 1,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 1,
+      "complete": true
     },
     {
       "book": "history-of-moses-armenian-issaverdens-1901",
       "englishSections": 1,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 1,
+      "complete": true
     },
     {
       "book": "questions-queen-solomon-armenian-1901",
       "englishSections": 1,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 1,
+      "complete": true
     },
     {
       "book": "books-of-solomon-armenian-issaverdens-1901",
       "englishSections": 2,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 2,
+      "complete": true
     },
     {
       "book": "king-solomon-armenian-issaverdens-1901",
       "englishSections": 1,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 1,
+      "complete": true
     },
     {
       "book": "short-history-elias-armenian-issaverdens-1901",
       "englishSections": 1,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 1,
+      "complete": true
     },
     {
       "book": "1-meqabyan",

@@ -1,0 +1,47 @@
+{
+  "id": "prophecy-of-jeremiah-to-pashur-james-1920",
+  "title": {
+    "en": "Prophecy of Jeremiah to Pashur — James 1920",
+    "zh-Hant": "耶利米對巴施戶珥的預言（James 1920）"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+    "scanUrl": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+    "scanSha256": "ce40d9ade4682f1a4cbc2af3ab7abb9e56acc018f9fa4399a2869947de821114",
+    "sourcePrintedPages": [
+      62
+    ],
+    "importComplete": true,
+    "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+    "retrieved": "2026-12-30",
+    "englishCredit": "M. R. James, The Lost Apocrypha of the Old Testament: Their Titles and Fragments (London: SPCK; New York: Macmillan, 1920), p. 62, A Prophecy of Jeremiah.",
+    "englishFileSha256": "5d3789d5e80234097d90474c054168236b882fbbe656c7f3255477816cb6d73f",
+    "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+    "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+    "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+    "translationComplete": true,
+    "reviewPending": true,
+    "translatedChapterIds": [
+      "1"
+    ],
+    "pendingTranslationChapterIds": []
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "耶利米的預言",
+      "sourcePages": [
+        62,
+        62
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "耶利米的預言。耶利米這樣對巴施戶珥說：你們終日與真理爭戰，你們的祖先和你們以後的子孫也都如此。他們所犯的罪，比你們的更當受定罪：他們要出賣那無價之人，傷害那將醫治痛苦之人，定那將赦免罪惡之人的罪；他們要收取三十塊銀子，就是那被估價之人的身價，以色列人將要出賣他，並把那筆錢用來買（或：投入）窯戶的田。主怎樣吩咐我，我就怎樣說。因此，審判與永遠的毀滅必臨到他們，也臨到他們以後的子孫，因為他們在審判中流了無辜者的血。",
+          "englishTextSha256": "a40eba6cd0a7b5097c29774eb80f50b6bf845a5f5b494204e49929c3d81bdb7a"
+        }
+      ]
+    }
+  ]
+}

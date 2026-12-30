@@ -1,0 +1,58 @@
+{
+  "id": "king-solomon-armenian-issaverdens-1901",
+  "title": {
+    "en": "Concerning King Solomon — Armenian recension (Issaverdens 1901)",
+    "zh-Hant": "所羅門王記（亞美尼亞傳本，1901）"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://archive.org/details/cu31924091353445",
+    "scanUrl": "https://archive.org/download/cu31924091353445/cu31924091353445.pdf",
+    "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+    "sourcePrintedPages": [
+      209,
+      210
+    ],
+    "importComplete": true,
+    "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+    "retrieved": "2026-12-30",
+    "englishCredit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning King Solomon, printed pp. 209–210; introduction pp. 204–207.",
+    "englishFileSha256": "52a0e0e4fdc3adf4db626a003b5dae7f3e71ff116761ab101cd4acabc577d3d6",
+    "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+    "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+    "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+    "translationComplete": true,
+    "reviewPending": true,
+    "translatedChapterIds": [
+      "1"
+    ],
+    "pendingTranslationChapterIds": []
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "所羅門王記",
+      "sourcePages": [
+        209,
+        210
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "摩西寫道：「不可把你的女兒嫁給他的兒子，也不可容許你的兒子成為他們的女婿，免得他們引誘你的兒女隨從他們的神；你卻要用火焚燒他們的祭壇，打碎他們的偶像。不可與他們立約，因他們不會像基遍人和喇合家那七十人一樣，幫助這百姓。」",
+          "englishTextSha256": "b52a8cd14a8af054da29a418c3bd90d55f097673c0c845b5595188cef54e23c8"
+        },
+        {
+          "number": "2",
+          "text": "但所羅門為自己娶了許多妻子，足有七百人，仍不滿足，又轉向外邦人，從迦南人中納了三百個不潔的妾，就是他們君王和首領的女兒；這些人成為他的羞辱，也使他眾多的妻子受辱。那些妻子因他奇妙的智慧而聚集，來到他這裏；正如那位智慧的女子，從埃塞俄比亞人中前來，求這智慧人的祝福，並親見他的智慧；她曾從希蘭王的商人那裏聽聞這智慧。",
+          "englishTextSha256": "ad2a75706ececbf32d8bfbeb8451b268da0fa008f44265df2ce72878910e1aa9"
+        },
+        {
+          "number": "3",
+          "text": "然而，他娶了外族妻子，使以色列人大受羞辱。因此，他不但行淫，甚至參與她們可恥的敬拜。他雖有智慧，卻仍受欺騙，把自己交給那些女人；她們合謀，要使他的靈魂走入歧途，以致他竟在山上設立偶像，在聖殿對面、在敵人眼前公然行淫。",
+          "englishTextSha256": "070f0a103d211dda95aab12d030c7bee0ff6ed2d81bf48ffc286d21e60f807bd"
+        }
+      ]
+    }
+  ]
+}

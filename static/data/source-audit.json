@@ -1028,7 +1028,13 @@
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
-      "catalogUpdated": "2026-12-26"
+      "catalogUpdated": "2026-12-26",
+      "chineseNote": "選定來源正文全部 56 個閱讀段落已有 AI 中文初稿，待審校；不混用其他傳本。",
+      "translatedChapterIds": [
+        "1"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     },
     {
       "book": "prophecy-of-jeremiah-to-pashur-james-1920",
@@ -1046,7 +1052,13 @@
       ],
       "sourceSha256": "b7e925f5c93807844609328a9e99e3acab2359b1759c8109e6301c6c1dc089a4",
       "scanSha256": "ce40d9ade4682f1a4cbc2af3ab7abb9e56acc018f9fa4399a2869947de821114",
-      "catalogUpdated": "2026-12-26"
+      "catalogUpdated": "2026-12-26",
+      "chineseNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+      "translatedChapterIds": [
+        "1"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     },
     {
       "book": "history-of-moses-armenian-issaverdens-1901",
@@ -1074,7 +1086,13 @@
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
-      "catalogUpdated": "2026-12-26"
+      "catalogUpdated": "2026-12-26",
+      "chineseNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+      "translatedChapterIds": [
+        "1"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     },
     {
       "book": "questions-queen-solomon-armenian-1901",
@@ -1098,7 +1116,13 @@
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
-      "catalogUpdated": "2026-12-27"
+      "catalogUpdated": "2026-12-27",
+      "chineseNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+      "translatedChapterIds": [
+        "1"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     },
     {
       "book": "books-of-solomon-armenian-issaverdens-1901",
@@ -1120,7 +1144,14 @@
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
-      "catalogUpdated": "2026-12-27"
+      "catalogUpdated": "2026-12-27",
+      "chineseNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+      "translatedChapterIds": [
+        "1",
+        "2"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     },
     {
       "book": "king-solomon-armenian-issaverdens-1901",
@@ -1139,7 +1170,13 @@
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
-      "catalogUpdated": "2026-12-27"
+      "catalogUpdated": "2026-12-27",
+      "chineseNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+      "translatedChapterIds": [
+        "1"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     },
     {
       "book": "short-history-elias-armenian-issaverdens-1901",
@@ -1172,7 +1209,13 @@
       ],
       "sourceSha256": "577d362428529f09361bc11cab3db842792bb41dceb2ea8ecacf985efb09a5ed",
       "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
-      "catalogUpdated": "2026-12-27"
+      "catalogUpdated": "2026-12-27",
+      "chineseNote": "選定來源正文全部 69 個閱讀段落已有 AI 中文初稿，待審校；不混用其他傳本。",
+      "translatedChapterIds": [
+        "1"
+      ],
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true
     }
   ]
 }

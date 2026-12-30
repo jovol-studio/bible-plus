@@ -1,0 +1,129 @@
+{
+  "id": "books-of-solomon-armenian-issaverdens-1901",
+  "title": {
+    "en": "Concerning the Books of Solomon — Armenian recension (Issaverdens 1901)",
+    "zh-Hant": "所羅門書卷記（亞美尼亞傳本，1901）"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://archive.org/details/cu31924091353445",
+    "scanUrl": "https://archive.org/download/cu31924091353445/cu31924091353445.pdf",
+    "scanSha256": "bc60d12bdf36f126117d6ab2383669e9945bdbaa145c51d29d117cdd4512dced",
+    "sourcePrintedPages": [
+      216,
+      217,
+      218,
+      219,
+      220
+    ],
+    "importComplete": true,
+    "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+    "retrieved": "2026-12-30",
+    "englishCredit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning the Books of Solomon, Parts I–II, printed pp. 216–220.",
+    "englishFileSha256": "b5f6b216a37abd4c50efb205b2bc1394502cf3b742392cd3b7c493695b8bae45",
+    "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+    "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+    "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+    "translationComplete": true,
+    "reviewPending": true,
+    "translatedChapterIds": [
+      "1",
+      "2"
+    ],
+    "pendingTranslationChapterIds": []
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "所羅門書卷記——第一部分",
+      "section": "第一部分",
+      "sourcePages": [
+        216,
+        217
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "主興起以東王哈大列謝，作所羅門的敵人；所羅門多次被他苦待、擊敗之後，才明白主的手已轉而敵對他，幫助他的仇敵，因為他心思上的三項過犯惹動了上帝的怒氣。",
+          "englishTextSha256": "cf4daa28029cf08de70e2568939b93cd196f1e74a5e816e28fb6b0eebe02dd71"
+        },
+        {
+          "number": "2",
+          "text": "第一，他廢棄了摩西從前所寫的律法：「不可與住在你四圍的列國通婚。」",
+          "englishTextSha256": "50df8f23f3cb45ffa2a19889f8236e23157d7f0c21d562a6a5d83f11391ce57a"
+        },
+        {
+          "number": "3",
+          "text": "第二，他用黎巴嫩的香柏木建造主的殿，卻用極精美的金子和象牙建造法老女兒的宮室。",
+          "englishTextSha256": "592a30f680ff26cfa4de1c4618a83969ba00dd32daa387b040a94aa8e8280e4b"
+        },
+        {
+          "number": "4",
+          "text": "第三，他的心轉去隨從西頓人所憎惡的神亞斯她錄。",
+          "englishTextSha256": "de21e5d1ec6fac05c35720c00caa2a0589d88cec3e01172a824dd38df5f527b6"
+        },
+        {
+          "number": "5",
+          "text": "主不再幫助他時，他命令內侍用火毀掉他的書卷。這些書卷載有三千則箴言，是受聖靈感動而寫的，從黎巴嫩的香柏樹講到牆上生長的牛膝草，也包括飛鳥、野獸和爬蟲。但那內侍取了其中一部分藏起來，後來希西家的朋友們抄錄了它們。",
+          "englishTextSha256": "a340c025cdd22448fcb39ae95f64162e320ecca2d81d8b0a665e3712a2c44792"
+        },
+        {
+          "number": "6",
+          "text": "所羅門查問他所下的焚書命令，問所有書卷是否真的已焚燒，又有甚麼徵兆顯現。內侍回答說：「火焰燃起時，有烈火升到天上。」所羅門回答說：「那就是感動我寫下這些書的聖靈。」於是他淚如泉湧，悔改並痛哭，上帝也算這為悔罪。",
+          "englishTextSha256": "e4cd4304105b8ca7e6d9a3688ba85ebc363146d9472aecb01757436b64cc8e24"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "所羅門書卷記——第二部分",
+      "section": "第二部分",
+      "sourcePages": [
+        218,
+        220
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "蒙福的以法蓮這樣說：「智慧的所羅門因女人的欺騙犯罪、離開上帝之後，有一天坐在父親大衛家中的冬宮裏，想起父親臨終時所給的吩咐，便走進自己的房間，在主面前痛哭。他許願，要一直哭到房門自行打開；也有人說，他許願要哭到房門自行關閉。然而，門打開才是上帝憐憫之門開啟的恰當徵兆；事情也果然如此，房門自行打開了。他走出來，對自己說：『我眾多的書卷使許多人沉淪；他們對上帝失去信心，不再行善，因為他們說：如果敬拜主是好的，為甚麼他有那麼多智慧，卻仍離棄主？』於是，他命令親信焚燒自己所寫的一切書卷，其中約有八千則箴言和詩歌。他們十分憂傷，退到他面前以外；彼此商議之後，並沒有焚燒書卷，卻回來對他說，他們已遵行他的命令。",
+          "englishTextSha256": "4ec7cde23cb99425fa0f1b23681186e7e7b417c70ce967568059896624b31804"
+        },
+        {
+          "number": "2",
+          "text": "他說：「你們看見了甚麼？」",
+          "englishTextSha256": "e9d8cc33fe9db449ac6d61130de5a05acae6aa34c0c774c4a3073c9f8ad285be"
+        },
+        {
+          "number": "3",
+          "text": "他們說：「甚麼也沒有。」",
+          "englishTextSha256": "9c00650fc8170cea21c5c0e5aaca0b1e0fc97403674dc08e4f0f451f36274988"
+        },
+        {
+          "number": "4",
+          "text": "他大發雷霆，在怒中再次命令他們焚燒書卷。他們出去照辦，然後回來告訴他，全世界都充滿光明和馨香；這光與香凝聚起來，好像鴿子一般升到天上，進入其中，便消失了。",
+          "englishTextSha256": "505cfd06e5d67a73ed92302b252dd0f7d904cccb7cc9b92e78d17a926ae86044"
+        },
+        {
+          "number": "5",
+          "text": "所羅門聽見這話，心中自責，十分憂傷，被良心的責備壓倒。",
+          "englishTextSha256": "3b2080e77877f42a4e05076bb74741eaac2c15638bb61dc8c9e694d2b5f1c236"
+        },
+        {
+          "number": "6",
+          "text": "但有一位蒙上帝眷顧的首領，把那書藏在懷裏；教會將它保存為三部分，就是《箴言》、《悔悟之書》——又稱《傳道書》，以及《詩歌之書》——又稱《雅歌》。這三部分代表人生的三個階段。然而，人們有理由懷疑，那本以「你們要愛公義」開頭的書是否出自他手。",
+          "englishTextSha256": "4430f512cb6af258884c732868aadce7173758b4a270bc127768062dbbc2795f"
+        },
+        {
+          "number": "7",
+          "text": "他在房間裏得著良機，思想並記起父親的吩咐，要行在主的道路上，遵守祂僕人摩西的律法。他想起父親的吩咐和大衛臨終的時刻，便從心底哭泣，甚至用淚水濕透了王宮冬室中的房間和床榻。他親自關上房門，沒有別人幫助。",
+          "englishTextSha256": "c615f1bc80d374aa96bfe486dfbcb3c8a5dbb457aa7eecfb22dbb3c310053d04"
+        },
+        {
+          "number": "8",
+          "text": "大衛夜夜哭泣，所羅門卻讓淚水淹滿他的房間。",
+          "englishTextSha256": "2382475c828c8c32d3db44072d8dc1928921d9fdf1e9278aca9d50ed6409564f"
+        }
+      ]
+    }
+  ]
+}

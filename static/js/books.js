@@ -869,10 +869,11 @@ const books = [
     "category": "舊約次經／偽經",
     "available": true,
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "本版英文全文已收錄，22 個編輯閱讀段落；中文後補。 Complete English edition; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞《The History of Moses》，印刷頁 165–175；獨立偽經故事參考文本，與《摩西遺訓》分開，不計作埃塞俄比亞待補正典書卷。"
+    "availabilityNote": "英文已收錄；全部 22 個閱讀段落已有 AI 中文初稿，待人工審校。",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞《The History of Moses》，印刷頁 165–175；獨立偽經故事參考文本，與《摩西遺訓》分開，不計作埃塞俄比亞待補正典書卷。",
+    "chineseDraft": true
   },
   {
     "id": "king-solomon-armenian-issaverdens-1901",
@@ -881,10 +882,11 @@ const books = [
     "category": "舊約次經／偽經",
     "available": true,
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "英文全文已收錄，3 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 209–210。與《所羅門書卷記》及《女王與所羅門問答》分開收錄；不是埃塞俄比亞待補書卷。"
+    "availabilityNote": "英文已收錄；全部 3 個閱讀段落已有 AI 中文初稿，待人工審校。",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 209–210。與《所羅門書卷記》及《女王與所羅門問答》分開收錄；不是埃塞俄比亞待補書卷。",
+    "chineseDraft": true
   },
   {
     "id": "questions-queen-solomon-armenian-1901",
@@ -893,11 +895,12 @@ const books = [
     "category": "舊約次經／偽經",
     "available": true,
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "可見英文已收錄，27 個編輯閱讀段落；底本有五處缺文，中文後補。 English text as printed; five source gaps; Chinese pending.",
+    "availabilityNote": "英文已收錄；全部 27 個閱讀段落已有 AI 中文初稿，待人工審校。底本五處缺文保留。",
     "catalogNote": "Issaverdens 1901 年亞美尼亞傳本問答篇。原版有五處省略，缺文保留為 […]；章段號為編輯導覽。此作品不計作埃塞俄比亞正典待補書卷。",
-    "sourceIncomplete": true
+    "sourceIncomplete": true,
+    "chineseDraft": true
   },
   {
     "id": "books-of-solomon-armenian-issaverdens-1901",
@@ -906,10 +909,11 @@ const books = [
     "category": "舊約次經／偽經",
     "available": true,
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "兩部分英文全文已收錄，14 個編輯閱讀段落；中文後補。 Complete English text in two parts; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞《Concerning the Books of Solomon》，原書 I、II 部分。與《所羅門詩篇》《所羅門智訓》不同，亦非埃塞俄比亞正典待補卷。"
+    "availabilityNote": "英文已收錄；全部 14 個閱讀段落已有 AI 中文初稿，待人工審校。",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞《Concerning the Books of Solomon》，原書 I、II 部分。與《所羅門詩篇》《所羅門智訓》不同，亦非埃塞俄比亞正典待補卷。",
+    "chineseDraft": true
   },
   {
     "id": "psalms-of-solomon",
@@ -924,10 +928,11 @@ const books = [
     "category": "舊約次經／偽經",
     "available": true,
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "英文全文已收錄，69 個編輯閱讀段落；中文後補。 Complete English text; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 225–240。原文不分章節；頁 241 起的約拿篇另列。此參考作品不計作埃塞俄比亞正典待補書卷。"
+    "availabilityNote": "此傳本英文已收錄；全部 69 個閱讀段落已有 AI 中文初稿，待人工審校。原版數字差異及異常措辭保留。",
+    "catalogNote": "Issaverdens 1901 年亞美尼亞短篇，印刷頁 225–240。原文不分章節；頁 241 起的約拿篇另列。此參考作品不計作埃塞俄比亞正典待補書卷。",
+    "chineseDraft": true
   },
   {
     "id": "martyrdom-of-isaiah",
@@ -942,10 +947,11 @@ const books = [
     "category": "舊約次經／偽經",
     "available": true,
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "短篇引文英文已齊：1 個閱讀段落；中文後補。 Complete English quotation; Chinese pending.",
-    "catalogNote": "埃塞俄比亞耶利米相關附錄的歷史英譯參考，採 James 1920 頁 62；不是獨立正典書卷。Geʽez 原文、抄本異文與現行編排待核對。"
+    "availabilityNote": "英文已收錄；全部 1 個閱讀段落已有 AI 中文初稿，待人工審校。",
+    "catalogNote": "埃塞俄比亞耶利米相關附錄的歷史英譯參考，採 James 1920 頁 62；不是獨立正典書卷。Geʽez 原文、抄本異文與現行編排待核對。",
+    "chineseDraft": true
   },
   {
     "id": "2-baruch",
@@ -959,11 +965,12 @@ const books = [
     "english": "4 Baruch — Armenian recension (Issaverdens 1901)",
     "category": "舊約次經／偽經",
     "available": true,
-    "chinesePending": true,
+    "chinesePending": false,
     "partial": false,
     "chapterTitlesStandalone": true,
-    "availabilityNote": "此亞美尼亞短傳本英文全文已收錄，56 個編輯段落；中文後補。 Complete English recension; Chinese pending.",
-    "catalogNote": "Issaverdens 1901 年版第一篇（MS 345），獨立參考版本；不是埃塞俄比亞傳本的替代文本，也不另計一部待補作品。"
+    "availabilityNote": "此傳本英文已收錄；全部 56 個閱讀段落已有 AI 中文初稿，待人工審校。原版數字差異及異常措辭保留。",
+    "catalogNote": "Issaverdens 1901 年版第一篇（MS 345），獨立參考版本；不是埃塞俄比亞傳本的替代文本，也不另計一部待補作品。",
+    "chineseDraft": true
   },
   {
     "id": "2-esdras",
