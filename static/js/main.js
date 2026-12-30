@@ -49,8 +49,7 @@ for (const [category, englishLabel] of Object.entries(categoryEnglish)) {
   const group = document.createElement('optgroup');
   group.label = `${category} · ${englishLabel}`;
   for (const book of members) {
-    const statuses = [book.available === false && (book.englishSourcePending ? '英文來源待核對' : '尚未備妥'), book.available !== false && book.partial && '部分收錄', book.sourceIncomplete && '底本有缺文', book.sourceNumberingGaps && '來源有跳號', book.englishReviewPending && '英文待審校', book.chineseDraft && (book.chinesePending ? '部分中文初稿待審校' : '中文初稿待審校'), book.chinesePending && '中文後補'].filter(Boolean);
-    group.append(option(book.id, `${book.name} · ${book.english}${statuses.length ? `（${statuses.join('；')}）` : ''}`));
+    group.append(option(book.id, `${book.name} · ${book.english}`));
   }
   $('book').append(group);
 }
@@ -444,6 +443,96 @@ $('version').addEventListener('change', () => loadBook(chapters[current]?.id, ch
 $('language').addEventListener('change', render);
 $('size').addEventListener('change', () => { document.body.dataset.size = $('size').value; persist(); if (ready) selectPassage(selected); });
 $('previous').addEventListener('click', () => move(-1)); $('next').addEventListener('click', () => move(1));
+// Info tabs keep status detail out of the reading selector.
+const aboutTabIds = ['guide', 'sources'];
+function selectAboutTab(name, focus = false) {
+  for (const id of aboutTabIds) {
+    const tab = $(`about-tab-${id}`), active = id === name;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    $(`about-panel-${id}`).hidden = !active;
+    if (active && focus) tab.focus();
+  }
+  if (name === 'sources') renderBookAudit();
+}
+for (const [index, name] of aboutTabIds.entries()) {
+  const tab = $(`about-tab-${name}`);
+  tab.addEventListener('click', () => selectAboutTab(name));
+  tab.addEventListener('keydown', event => {
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? 1 : event.key === 'ArrowRight' ? (index + 1) % 2 : event.key === 'ArrowLeft' ? (index + 1) % 2 : null;
+    if (next === null) return;
+    event.preventDefault(); event.stopPropagation();
+    selectAboutTab(aboutTabIds[next], true);
+  });
+}
+let bookAuditLoading = false, bookAuditReady = false;
+function auditText(parent, text, tag = 'p') {
+  const node = document.createElement(tag); node.textContent = text; parent.append(node); return node;
+}
+function auditLink(parent, label, url) {
+  if (!/^https?:\/\//.test(url || '')) return;
+  const a = auditText(parent, label, 'a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+}
+function auditReview(book, editions) {
+  if (book.index !== undefined) return '沿用出版譯本；電子版本及收錄權利核對詳見授權說明。';
+  if (!editions.length) return '內容尚未備妥；來源待核對。';
+  return editions.map(e => {
+    const s = e.source, label = e.language === 'en' ? '英文' : '中文';
+    const note = [s.credit, s.translationNote, s.editionNote].filter(Boolean).join(' ');
+    const checked = s.reviewedChapterIds?.length;
+    const pending = s.reviewPending || (e.language === 'en' && book.englishReviewPending) || (e.language !== 'en' && book.chineseDraft) || /待.*審校|未經.*審校|AI.*初稿|AI draft/i.test(note);
+    return `${label}：${checked ? `${checked} 章已有掃描校對稿；` : ''}${pending ? '待審校' : '未有獨立審校完成紀錄'}。`;
+  }).join('\n');
+}
+async function renderBookAudit() {
+  if (bookAuditReady || bookAuditLoading) return;
+  bookAuditLoading = true; $('book-audit-status').textContent = '載入書卷資料…';
+  try {
+    const data = await fetchData('book-info');
+    const metadata = new Map(data.books.map(b => [b.id, b]));
+    const rows = [];
+    for (const category of Object.keys(categoryEnglish)) {
+      for (const book of books.filter(b => b.category === category)) {
+        const editions = metadata.get(book.id)?.editions || [];
+        const tr = document.createElement('tr'), name = document.createElement('th');
+        name.scope = 'row'; auditText(name, book.name, 'strong'); auditText(name, book.english); auditText(name, category, 'small'); tr.append(name);
+        const progress = document.createElement('td');
+        if (book.index !== undefined) auditText(progress, '和合本・和修本・新譯本\n英文 WEB 英式版');
+        else {
+          for (const e of editions) auditText(progress, `${e.language === 'en' ? '英文' : '中文'}：${e.chapters} 個閱讀單元／${e.paragraphs} 段`);
+          if (!editions.some(e => e.language === 'zh-Hant')) auditText(progress, '中文後補');
+          if (book.availabilityNote) auditText(progress, book.availabilityNote);
+          if (book.sourceIncomplete) auditText(progress, '底本有缺文');
+          if (book.sourceNumberingGaps) auditText(progress, '來源有跳號');
+        }
+        tr.append(progress);
+        const review = document.createElement('td'); review.className = 'audit-review'; auditText(review, auditReview(book, editions)); tr.append(review);
+        const source = document.createElement('td'), detail = document.createElement('details');
+        auditText(detail, '查看版本、來源與授權', 'summary');
+        if (book.index !== undefined) {
+          for (const id of ['cuv', 'rcuv', 'cnv', 'web']) {
+            const rights = bibleContentRights[id]; auditText(detail, rights.notice); auditText(detail, rights.scope);
+            for (const [label, url] of rights.links) auditLink(detail, label, url);
+          }
+        } else {
+          for (const e of editions) {
+            const s = e.source; auditText(detail, e.language === 'en' ? '英文版本' : '中文版本', 'strong');
+            for (const field of ['credit', 'rightsNotice', 'translationNote', 'editionNote']) if (s[field]) auditText(detail, s[field]);
+            if (!s.rightsNotice) auditText(detail, '未記錄內容授權，待核對。');
+            auditLink(detail, '原始來源', s.url); auditLink(detail, '權利說明', s.rightsUrl);
+          }
+          if (!editions.length) { auditText(detail, book.catalogNote || '版本與授權尚未確認。'); auditLink(detail, '參考來源', book.referenceUrl); }
+        }
+        source.append(detail); tr.append(source); rows.push(tr);
+      }
+    }
+    $('book-audit-rows').replaceChildren(...rows);
+    $('book-audit-status').textContent = `共 ${rows.length} 個書目／版本。`; bookAuditReady = true;
+  } catch (error) {
+    $('book-audit-status').textContent = '書卷資料載入失敗，請切換分頁後重試。';
+  } finally { bookAuditLoading = false; }
+}
+
 let shareResetTimer;
 function resetShareLabel() {
   clearTimeout(shareResetTimer);

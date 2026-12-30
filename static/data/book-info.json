@@ -1,0 +1,2303 @@
+{
+  "books": [
+    {
+      "id": "bible-0",
+      "editions": []
+    },
+    {
+      "id": "bible-1",
+      "editions": []
+    },
+    {
+      "id": "bible-2",
+      "editions": []
+    },
+    {
+      "id": "bible-3",
+      "editions": []
+    },
+    {
+      "id": "bible-4",
+      "editions": []
+    },
+    {
+      "id": "bible-5",
+      "editions": []
+    },
+    {
+      "id": "bible-6",
+      "editions": []
+    },
+    {
+      "id": "bible-7",
+      "editions": []
+    },
+    {
+      "id": "bible-8",
+      "editions": []
+    },
+    {
+      "id": "bible-9",
+      "editions": []
+    },
+    {
+      "id": "bible-10",
+      "editions": []
+    },
+    {
+      "id": "bible-11",
+      "editions": []
+    },
+    {
+      "id": "bible-12",
+      "editions": []
+    },
+    {
+      "id": "bible-13",
+      "editions": []
+    },
+    {
+      "id": "bible-14",
+      "editions": []
+    },
+    {
+      "id": "bible-15",
+      "editions": []
+    },
+    {
+      "id": "bible-16",
+      "editions": []
+    },
+    {
+      "id": "bible-17",
+      "editions": []
+    },
+    {
+      "id": "bible-18",
+      "editions": []
+    },
+    {
+      "id": "bible-19",
+      "editions": []
+    },
+    {
+      "id": "bible-20",
+      "editions": []
+    },
+    {
+      "id": "bible-21",
+      "editions": []
+    },
+    {
+      "id": "bible-22",
+      "editions": []
+    },
+    {
+      "id": "bible-23",
+      "editions": []
+    },
+    {
+      "id": "bible-24",
+      "editions": []
+    },
+    {
+      "id": "bible-25",
+      "editions": []
+    },
+    {
+      "id": "bible-26",
+      "editions": []
+    },
+    {
+      "id": "bible-27",
+      "editions": []
+    },
+    {
+      "id": "bible-28",
+      "editions": []
+    },
+    {
+      "id": "bible-29",
+      "editions": []
+    },
+    {
+      "id": "bible-30",
+      "editions": []
+    },
+    {
+      "id": "bible-31",
+      "editions": []
+    },
+    {
+      "id": "bible-32",
+      "editions": []
+    },
+    {
+      "id": "bible-33",
+      "editions": []
+    },
+    {
+      "id": "bible-34",
+      "editions": []
+    },
+    {
+      "id": "bible-35",
+      "editions": []
+    },
+    {
+      "id": "bible-36",
+      "editions": []
+    },
+    {
+      "id": "bible-37",
+      "editions": []
+    },
+    {
+      "id": "bible-38",
+      "editions": []
+    },
+    {
+      "id": "bible-39",
+      "editions": []
+    },
+    {
+      "id": "bible-40",
+      "editions": []
+    },
+    {
+      "id": "bible-41",
+      "editions": []
+    },
+    {
+      "id": "bible-42",
+      "editions": []
+    },
+    {
+      "id": "bible-43",
+      "editions": []
+    },
+    {
+      "id": "bible-44",
+      "editions": []
+    },
+    {
+      "id": "bible-45",
+      "editions": []
+    },
+    {
+      "id": "bible-46",
+      "editions": []
+    },
+    {
+      "id": "bible-47",
+      "editions": []
+    },
+    {
+      "id": "bible-48",
+      "editions": []
+    },
+    {
+      "id": "bible-49",
+      "editions": []
+    },
+    {
+      "id": "bible-50",
+      "editions": []
+    },
+    {
+      "id": "bible-51",
+      "editions": []
+    },
+    {
+      "id": "bible-52",
+      "editions": []
+    },
+    {
+      "id": "bible-53",
+      "editions": []
+    },
+    {
+      "id": "bible-54",
+      "editions": []
+    },
+    {
+      "id": "bible-55",
+      "editions": []
+    },
+    {
+      "id": "bible-56",
+      "editions": []
+    },
+    {
+      "id": "bible-57",
+      "editions": []
+    },
+    {
+      "id": "bible-58",
+      "editions": []
+    },
+    {
+      "id": "bible-59",
+      "editions": []
+    },
+    {
+      "id": "bible-60",
+      "editions": []
+    },
+    {
+      "id": "bible-61",
+      "editions": []
+    },
+    {
+      "id": "bible-62",
+      "editions": []
+    },
+    {
+      "id": "bible-63",
+      "editions": []
+    },
+    {
+      "id": "bible-64",
+      "editions": []
+    },
+    {
+      "id": "bible-65",
+      "editions": []
+    },
+    {
+      "id": "tobit",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 14,
+          "paragraphs": 244,
+          "source": {
+            "credit": "World English Bible Classic, Tobit, chapters 1–14. Public domain. Original chapter and verse numbering retained.",
+            "url": "https://ebible.org/eng-web/TOB01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "採用 WEB Classic 的多比傳，共 14 章、244 節。不同文本傳統與譯本的分節及細節可能不同；本書依此英文底本對齊，保留原有名稱、數字及敘事差異。逐節文字來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 14,
+          "paragraphs": 244,
+          "source": {
+            "credit": "World English Bible Classic, Tobit, chapters 1–14. Public domain. Original chapter and verse numbering retained.",
+            "url": "https://ebible.org/eng-web/TOB01.htm",
+            "rightsNotice": "中文為 Bible+ 根據所列公版英文底本製作的 AI 翻譯初稿，並非已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited World English Bible Classic edition; not a published Chinese edition; not independently scholarly reviewed.",
+            "editionNote": "採用 WEB Classic 的多比傳，共 14 章、244 節。不同文本傳統與譯本的分節及細節可能不同；本書依此英文底本對齊，保留原有名稱、數字及敘事差異。逐節文字來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "judith",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 16,
+          "paragraphs": 339,
+          "source": {
+            "credit": "World English Bible Classic, Judith, chapters 1–16. Public domain. Original chapter and verse numbering retained.",
+            "url": "https://ebible.org/eng-web/JDT01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "採用 WEB Classic 的猶滴傳，共 16 章、339 節。中文依此英文底本逐節翻譯，保留原有名稱、數字及敘事，不以其他版本改寫。逐節文字來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 16,
+          "paragraphs": 339,
+          "source": {
+            "credit": "World English Bible Classic, Judith, chapters 1–16. Public domain. Original chapter and verse numbering retained.",
+            "url": "https://ebible.org/eng-web/JDT01.htm",
+            "rightsNotice": "中文為 Bible+ 根據所列公版英文底本製作的 AI 翻譯初稿，並非思高或其他已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited World English Bible Classic edition; not a published Chinese edition or the Studium Biblicum (Sigao) version; not independently scholarly reviewed.",
+            "editionNote": "採用 WEB Classic 的猶滴傳，共 16 章、339 節。中文依此英文底本逐節翻譯，保留原有名稱、數字及敘事，不以其他版本改寫。逐節文字來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "additions-to-esther",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 6,
+          "paragraphs": 101,
+          "source": {
+            "credit": "World English Bible Classic, Esther (Greek): additions A–F extracted in narrative order. English wording and punctuation retained; reader chapter and paragraph numbers are editorial, not WEB verse numbers.",
+            "url": "https://ebible.org/eng-web/ESG.htm",
+            "rightsNotice": "英文摘錄底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。此處僅重新編排補錄及閱讀段落，未改寫英文文字；World English Bible 名稱為商標，用於標示底本，不表示本應用的編號或中文譯稿為官方 WEB 版本。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "本書僅收錄希臘文以斯帖記的六段補錄，按甲至己（A–F）的故事次序排列，不重複收錄原有十章正文。章欄 1–6 為補錄閱讀順序；節欄為本應用的段落編號（各篇 21、6、30、18、15、11 段，共 101 段），並非 WEB、思高或拉丁通行本的原有章節號。英文措辭及標點保留，部分長節依句子分段；方括號沿用底本。底本位置：甲＝ESG 1:1 方括號內；乙＝3:13 方括號內及 4:8 後段末底改的囑咐；丙＝4:18–47；丁＝5:1–2 的擴充敘事；戊＝8:13 方括號內；己＝10:4–14（含末尾譯者題記）。逐節文字來源不含註腳，簡題為編輯導覽文字。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 6,
+          "paragraphs": 101,
+          "source": {
+            "credit": "World English Bible Classic, Esther (Greek): additions A–F extracted in narrative order. English wording and punctuation retained; reader chapter and paragraph numbers are editorial, not WEB verse numbers.",
+            "url": "https://ebible.org/eng-web/ESG.htm",
+            "rightsNotice": "中文為 Bible+ 根據所列公版英文底本製作的 AI 翻譯初稿，並非思高或其他已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited World English Bible Classic excerpts; not the Sigao version or another published Chinese edition; not independently scholarly reviewed. 英文底本補錄甲（ESG 1:1）出現 affection 一詞；中文依災難語境暫譯「苦況」，此處仍待學術校訂。",
+            "editionNote": "本書僅收錄希臘文以斯帖記的六段補錄，按甲至己（A–F）的故事次序排列，不重複收錄原有十章正文。章欄 1–6 為補錄閱讀順序；節欄為本應用的段落編號（各篇 21、6、30、18、15、11 段，共 101 段），並非 WEB、思高或拉丁通行本的原有章節號。英文措辭及標點保留，部分長節依句子分段；方括號沿用底本。底本位置：甲＝ESG 1:1 方括號內；乙＝3:13 方括號內及 4:8 後段末底改的囑咐；丙＝4:18–47；丁＝5:1–2 的擴充敘事；戊＝8:13 方括號內；己＝10:4–14（含末尾譯者題記）。逐節文字來源不含註腳，簡題為編輯導覽文字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-maccabees",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 16,
+          "paragraphs": 924,
+          "source": {
+            "credit": "World English Bible Classic, 1 Maccabees, chapters 1–16. Public domain. Original text and chapter/verse numbering retained.",
+            "url": "https://ebible.org/eng-web/1MA01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "採用 WEB Classic 的馬加比一書，共 16 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 16,
+          "paragraphs": 924,
+          "source": {
+            "credit": "Bible+ 正體中文翻譯初稿；根據 World English Bible Classic 公版英文，由 Google Translate 建立初稿，經 AI 修訂；部分段落由 AI 直接翻譯。",
+            "url": "https://ebible.org/eng-web/1MA01.htm",
+            "rightsNotice": "中文為 Bible+ 根據公版英文製作的機器翻譯初稿（Google Translate，經 AI 修訂），並非思高或其他已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated / machine-translated Traditional Chinese draft from the cited WEB Classic English: Google Translate with AI edits, with some passages translated directly by AI. Structural checks and selected wording corrections do not constitute a full independent scholarly review. Not the Sigao edition or an official Chinese WEB translation.",
+            "editionNote": "採用 WEB Classic 的馬加比一書，共 16 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-maccabees",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 15,
+          "paragraphs": 555,
+          "source": {
+            "credit": "World English Bible Classic, 2 Maccabees, chapters 1–15. Public domain. Original text and chapter/verse numbering retained.",
+            "url": "https://ebible.org/eng-web/2MA01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "採用 WEB Classic 的馬加比二書，共 15 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 15,
+          "paragraphs": 555,
+          "source": {
+            "credit": "Bible+ 正體中文翻譯初稿；根據 World English Bible Classic 公版英文，由 Google Translate 建立初稿，經 AI 修訂；部分段落由 AI 直接翻譯。",
+            "url": "https://ebible.org/eng-web/2MA01.htm",
+            "rightsNotice": "中文為 Bible+ 根據公版英文製作的機器翻譯初稿（Google Translate，經 AI 修訂），並非思高或其他已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated / machine-translated Traditional Chinese draft from the cited WEB Classic English: Google Translate with AI edits, with some passages translated directly by AI. Structural checks and selected wording corrections do not constitute a full independent scholarly review. Not the Sigao edition or an official Chinese WEB translation.",
+            "editionNote": "採用 WEB Classic 的馬加比二書，共 15 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wisdom-of-solomon",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 19,
+          "paragraphs": 436,
+          "source": {
+            "credit": "World English Bible Classic, Wisdom of Solomon, chapters 1–19. Public domain. Original text and chapter/verse numbering retained.",
+            "url": "https://ebible.org/eng-web/WIS01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "採用 WEB Classic 的所羅門智訓，共 19 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 19,
+          "paragraphs": 436,
+          "source": {
+            "credit": "Bible+ 正體中文翻譯初稿；根據 World English Bible Classic 公版英文，由 Google Translate 建立初稿，經 AI 修訂；部分段落由 AI 直接翻譯。",
+            "url": "https://ebible.org/eng-web/WIS01.htm",
+            "rightsNotice": "中文為 Bible+ 根據公版英文製作的機器翻譯初稿（Google Translate，經 AI 修訂），並非思高或其他已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated / machine-translated Traditional Chinese draft from the cited WEB Classic English: Google Translate with AI edits, with some passages translated directly by AI. Structural checks and selected wording corrections do not constitute a full independent scholarly review. Not the Sigao edition or an official Chinese WEB translation.",
+            "editionNote": "採用 WEB Classic 的所羅門智訓，共 19 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sirach",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 51,
+          "paragraphs": 1384,
+          "source": {
+            "credit": "World English Bible Classic, Sirach, chapters 1–51. Public domain. Original text and chapter/verse numbering retained.",
+            "url": "https://ebible.org/eng-web/SIR01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "採用 WEB Classic 的便西拉智訓，共 51 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。英文來源有 24 個空白節條目，按原節號保留，中文同樣留空並顯示缺文提示，不作補寫。古代譯者的序言取自官方章節網頁，放於第 1 章經文之前；不計作編號經節。底本另直接略去 12 個節號：11:16, 16:16, 19:19, 22:10, 26:20, 26:21, 26:22, 26:23, 26:24, 26:25, 26:26, 26:27；保留原有跳號，不自行重新編號或補寫。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 51,
+          "paragraphs": 1384,
+          "source": {
+            "credit": "Bible+ 正體中文翻譯初稿；根據 World English Bible Classic 公版英文，由 Google Translate 建立初稿，經 AI 修訂；部分段落由 AI 直接翻譯。",
+            "url": "https://ebible.org/eng-web/SIR01.htm",
+            "rightsNotice": "中文為 Bible+ 根據公版英文製作的機器翻譯初稿（Google Translate，經 AI 修訂），並非思高或其他已出版中文譯本，尚未經獨立學術審校。本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated / machine-translated Traditional Chinese draft from the cited WEB Classic English: Google Translate with AI edits, with some passages translated directly by AI. Structural checks and selected wording corrections do not constitute a full independent scholarly review. Not the Sigao edition or an official Chinese WEB translation.",
+            "editionNote": "採用 WEB Classic 的便西拉智訓，共 51 章。中文依此英文底本逐節翻譯，保留原有名稱、數字與敘事，不混用其他譯本。逐節來源不含註腳；章節簡題為 Bible+ 編輯導覽文字。英文來源有 24 個空白節條目，按原節號保留，中文同樣留空並顯示缺文提示，不作補寫。古代譯者的序言取自官方章節網頁，放於第 1 章經文之前；不計作編號經節。底本另直接略去 12 個節號：11:16, 16:16, 19:19, 22:10, 26:20, 26:21, 26:22, 26:23, 26:24, 26:25, 26:26, 26:27；保留原有跳號，不自行重新編號或補寫。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "baruch",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 5,
+          "paragraphs": 140,
+          "source": {
+            "credit": "World English Bible Classic, Baruch. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/BAR01.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "巴錄書第 1–5 章；第 6 章已獨立列為耶利米書信。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 5,
+          "paragraphs": 140,
+          "source": {
+            "credit": "《次經》，中華聖公會書籍委員會，1933；信望愛數位文本。",
+            "url": "https://bible.fhl.net/new/readsub.php?chineses=%E5%B7%B4&chap=1&VERSION1=c1933&TABFLAG=0",
+            "rightsNotice": "1933 年中華聖公會書籍委員會譯本；信望愛來源聲明列為已逾保護期之中文次經。保留來源署名。",
+            "rightsUrl": "https://fhl.net/main/fhl/fhl8.html",
+            "editionNote": "直接收錄信望愛所載 1933 年聖公會中文舊譯，保留來源字句及標點；不是本 App 新譯。閱讀節號配合所收錄的 WEB 英文，原中文節號記錄於 sourceReferences。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letter-of-jeremiah",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 73,
+          "source": {
+            "credit": "World English Bible Classic, Baruch 6:1–73 (The Letter of Jeremy/Jeremiah). Public domain; text unchanged.",
+            "url": "https://ebible.org/eng-web/BAR06.htm",
+            "rightsNotice": "英文採 World English Bible Classic 公版全文；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "從 WEB Classic 巴錄書第 6 章完整抽出，共 73 節，在本 App 作獨立書卷第 1 章閱讀；保留英文原文及節號，逐節記錄原始出處。思高中文列於《巴路克》第 6 章，採序文加 72 節，分節亦有差異，不能直接按相同節號對齊。中文全文尚未收錄；資訊中提供原文連結，本次未另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 73,
+          "source": {
+            "credit": "《次經》，中華聖公會書籍委員會，1933；信望愛數位文本。",
+            "url": "https://bible.fhl.net/new/readsub.php?chineses=%E8%80%B6%E4%BF%A1&chap=1&VERSION1=c1933&TABFLAG=0",
+            "rightsNotice": "1933 年中華聖公會書籍委員會譯本；信望愛來源聲明列為已逾保護期之中文次經。保留來源署名。",
+            "rightsUrl": "https://fhl.net/main/fhl/fhl8.html",
+            "editionNote": "直接收錄信望愛所載 1933 年聖公會中文舊譯，保留來源字句及標點；不是本 App 新譯。閱讀節號配合所收錄的 WEB 英文，原中文節號記錄於 sourceReferences。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prayer-of-azariah",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 67,
+          "source": {
+            "credit": "World English Bible Classic, Prayer of Azariah and Song of the Three Holy Children. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/DNG03.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "但以理希臘文補編 3:24–90；App 以 1:1–67 閱讀，逐節記錄原始出處。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 67,
+          "source": {
+            "credit": "《次經》，中華聖公會書籍委員會，1933；信望愛數位文本。",
+            "url": "https://bible.fhl.net/new/readsub.php?chineses=%E7%AB%A5&chap=1&VERSION1=c1933&TABFLAG=0",
+            "rightsNotice": "1933 年中華聖公會書籍委員會譯本；信望愛來源聲明列為已逾保護期之中文次經。保留來源署名。",
+            "rightsUrl": "https://fhl.net/main/fhl/fhl8.html",
+            "editionNote": "直接收錄信望愛所載 1933 年聖公會中文舊譯，保留來源字句及標點；不是本 App 新譯。閱讀節號配合所收錄的 WEB 英文，原中文節號記錄於 sourceReferences。 中文底本共 68 節，WEB 共 67 節；讚歌順序不同，按內容對齊。中文 47–48 節合列於閱讀第 49 節，所有 68 節均保留。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "susanna",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 64,
+          "source": {
+            "credit": "World English Bible Classic, Susanna. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/DNG13.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "但以理希臘文補編第 13 章；App 獨立列作第 1 章。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 64,
+          "source": {
+            "credit": "《次經》，中華聖公會書籍委員會，1933；信望愛數位文本。",
+            "url": "https://bible.fhl.net/new/readsub.php?chineses=%E8%98%87&chap=1&VERSION1=c1933&TABFLAG=0",
+            "rightsNotice": "1933 年中華聖公會書籍委員會譯本；信望愛來源聲明列為已逾保護期之中文次經。保留來源署名。",
+            "rightsUrl": "https://fhl.net/main/fhl/fhl8.html",
+            "editionNote": "直接收錄信望愛所載 1933 年聖公會中文舊譯，保留來源字句及標點；不是本 App 新譯。閱讀節號配合所收錄的 WEB 英文，原中文節號記錄於 sourceReferences。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bel-and-the-dragon",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 42,
+          "source": {
+            "credit": "World English Bible Classic, Bel and the Dragon. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/DNG14.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "但以理希臘文補編第 14 章；App 獨立列作第 1 章。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 42,
+          "source": {
+            "credit": "《次經》，中華聖公會書籍委員會，1933；信望愛數位文本。",
+            "url": "https://bible.fhl.net/new/readsub.php?chineses=%E5%8B%92&chap=1&VERSION1=c1933&TABFLAG=0",
+            "rightsNotice": "1933 年中華聖公會書籍委員會譯本；信望愛來源聲明列為已逾保護期之中文次經。保留來源署名。",
+            "rightsUrl": "https://fhl.net/main/fhl/fhl8.html",
+            "editionNote": "直接收錄信望愛所載 1933 年聖公會中文舊譯，保留來源字句及標點；不是本 App 新譯。閱讀節號配合所收錄的 WEB 英文，原中文節號記錄於 sourceReferences。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-esdras",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 9,
+          "paragraphs": 448,
+          "source": {
+            "credit": "World English Bible Classic, 1 Esdras, chapters 1–9. Public domain. Original chapter and verse numbering retained.",
+            "url": "https://ebible.org/eng-web/1ES01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "以斯拉一書（1 Esdras）為獨立的典外書卷，並非原有聖經的以斯拉記。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 9,
+          "paragraphs": 448,
+          "source": {
+            "credit": "World English Bible Classic, 1 Esdras, chapters 1–9. Public domain. Original chapter and verse numbering retained.",
+            "url": "https://ebible.org/eng-web/1ES01.htm",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited World English Bible Classic edition; not a published Chinese edition; not independently scholarly reviewed.",
+            "editionNote": "以斯拉一書（1 Esdras）為獨立的典外書卷，並非原有聖經的以斯拉記。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3-maccabees",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 7,
+          "paragraphs": 228,
+          "source": {
+            "credit": "World English Bible Classic, 3 Maccabees. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/3MA01.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "保留原章節號。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 7,
+          "paragraphs": 228,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 World English Bible Classic《馬加比三書》英文逐節翻譯。",
+            "url": "https://ebible.org/eng-web/3MA01.htm",
+            "rightsNotice": "中文為本 App 新製作的 AI 翻譯初稿，英文底本為公版 WEB Classic；不是官方中文 WEB 譯本，亦未複製其他出版中文譯本。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation draft, produced sequentially from the bundled WEB Classic English. 未經獨立學術審校；不是已出版的中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "逐節對照所收錄的 WEB Classic 英文，保留原章節及敘事差異。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "psalm-151",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 7,
+          "source": {
+            "credit": "World English Bible Classic, Psalm 151. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/PSX01.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "詩篇第 151 篇；App 以單章閱讀。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 7,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 World English Bible Classic《詩篇第 151 篇》英文逐節翻譯。",
+            "url": "https://ebible.org/eng-web/PSX01.htm",
+            "rightsNotice": "中文為本 App 新製作的 AI 翻譯初稿，英文底本為公版 WEB Classic；不是官方中文 WEB 譯本，亦未複製其他出版中文譯本。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation draft, produced sequentially from the bundled WEB Classic English. 未經獨立學術審校；不是已出版的中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "逐節對照所收錄的 WEB Classic 英文，保留原章節及敘事差異。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prayer-of-manasseh",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 15,
+          "source": {
+            "credit": "World English Bible Classic, Prayer of Manasseh. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/PRM01.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "瑪拿西禱言；保留原節號。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 15,
+          "source": {
+            "credit": "《次經》，中華聖公會書籍委員會，1933；信望愛數位文本。",
+            "url": "https://bible.fhl.net/new/readsub.php?chineses=%E7%A6%B1&chap=1&VERSION1=c1933&TABFLAG=0",
+            "rightsNotice": "1933 年中華聖公會書籍委員會譯本；信望愛來源聲明列為已逾保護期之中文次經。保留來源署名。",
+            "rightsUrl": "https://fhl.net/main/fhl/fhl8.html",
+            "editionNote": "直接收錄信望愛所載 1933 年聖公會中文舊譯，保留來源字句及標點；不是本 App 新譯。閱讀節號配合所收錄的 WEB 英文，原中文節號記錄於 sourceReferences。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4-maccabees",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 18,
+          "paragraphs": 484,
+          "source": {
+            "credit": "World English Bible Classic, 4 Maccabees. Unchanged public-domain English text.",
+            "url": "https://ebible.org/eng-web/4MA01.htm",
+            "rightsNotice": "WEB Classic 英文全文為公版；World English Bible 名稱為商標。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "保留原章節號。僅收錄英文原文，未另作中文翻譯；註腳不含在此逐節來源。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 18,
+          "paragraphs": 484,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 World English Bible Classic《馬加比四書》英文逐節翻譯。",
+            "url": "https://ebible.org/eng-web/4MA01.htm",
+            "rightsNotice": "中文為本 App 新製作的 AI 翻譯初稿，英文底本為公版 WEB Classic；不是官方中文 WEB 譯本，亦未複製其他出版中文譯本。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation draft, produced sequentially from the bundled WEB Classic English. 未經獨立學術審校；不是已出版的中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "逐節對照所收錄的 WEB Classic 英文，保留原章節及敘事差異。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-enoch",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 109,
+          "paragraphs": 1086,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2 (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org. The wording follows the 1913 edition; Charles's text-critical signs (half-brackets, daggers) and the accents on names are not reproduced.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 109,
+          "paragraphs": 1086,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2 (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org. The wording follows the 1913 edition; Charles's text-critical signs (half-brackets, daggers) and the accents on names are not reproduced.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/1-enoch.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jubilees",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 50,
+          "paragraphs": 1357,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2 (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org. Transcribed from the 1913 edition with Charles's signs (†…† for corrupt text, ‹ › for supplied words) and accents; his Anno Mundi dates, printed in the margin, are given in brackets in the text.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 50,
+          "paragraphs": 1357,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2 (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org. Transcribed from the 1913 edition with Charles's signs (†…† for corrupt text, ‹ › for supplied words) and accents; his Anno Mundi dates, printed in the margin, are given in brackets in the text.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/jubilees.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-meqabyan",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 36,
+          "paragraphs": 756,
+          "source": {
+            "credit": "The Biblical Record, 1 Meqabyan, AI-assisted English working translation from the Beta maṣāḥǝft Geʽez text; CC BY-SA 4.0.",
+            "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/",
+            "rightsNotice": "英文文本依 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）使用；須保留來源署名及授權，改作依同一授權分享。非公版，亦不適用專案程式碼的 AGPL 授權。Bible+ 的改動僅為擷取正文、移除 HTML／Wiki 標記、合併空白及轉為章節 JSON。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "translationNote": "第三方 AI 輔助英文工作譯稿，未經學者審校；不是 BSB 譯本，網址中的 bsb 僅為來源網站其他書卷的版本選項。來源稱章節沿用阿姆哈拉語 81 卷聖經，並從上下文修復數碼化損壞的數字。Bible+ 未重新翻譯或補寫缺文。",
+            "editionNote": "已匯入此工作譯稿全部 36 章；英文待審校，中文後補。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。",
+            "reviewPending": true,
+            "sourceIncomplete": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-meqabyan",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 21,
+          "paragraphs": 421,
+          "source": {
+            "credit": "Wikisource contributors, Translation:2 Meqabyan, revision 16044810; CC BY-SA 4.0. Contributor history: https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&action=history",
+            "url": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810",
+            "rightsNotice": "英文文本依 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）使用；須保留來源署名及授權，改作依同一授權分享。非公版，亦不適用專案程式碼的 AGPL 授權。Bible+ 的改動僅為擷取正文、移除 HTML／Wiki 標記、合併空白及轉為章節 JSON。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "editionNote": "已匯入此 Wikisource 社群譯本全部 21 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "3-meqabyan",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 10,
+          "paragraphs": 208,
+          "source": {
+            "credit": "Wikisource contributors, Translation:3 Meqabyan, revision 16044811; CC BY-SA 4.0. Contributor history: https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&action=history",
+            "url": "https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811",
+            "rightsNotice": "英文文本依 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）使用；須保留來源署名及授權，改作依同一授權分享。非公版，亦不適用專案程式碼的 AGPL 授權。Bible+ 的改動僅為擷取正文、移除 HTML／Wiki 標記、合併空白及轉為章節 JSON。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "editionNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "4-baruch",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 9,
+          "paragraphs": 142,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working/source edition, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/4bar/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁明示取得副本後可自由散布；此處只擷取 Standard 版正文、保留措辭與疑讀標記，移除網頁標記並合併空白。這不是公版或 AGPL 授權聲明，亦未取得對新譯稿另作中文翻譯的明示授權。 來源另列 IAM Geʽez 數碼底本為 CC BY-NC-SA 4.0；本項須保留該署名及非商業、相同方式分享限制，不視為可商用素材。 底本署名：IAM — Divine Word Restoration Project，所列來源 Beta maṣāḥəft TEI XML（Universität Hamburg）；授權 https://creativecommons.org/licenses/by-nc-sa/4.0/ 。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立本項目。此處收錄其英文工作／來源版本，來源所述抄本校勘不等於本專案已獨立驗證。",
+            "editionNote": "來源自述由 IAM Divine Word Restoration Project 的 Geʽez 數碼文本新譯；9 章、142 個來源編輯段號，並非通行節號。未經本專案逐段核對 Geʽez 或獨立學術審校；不可當作已核定的教會英譯本。與既有亞美尼亞 1901 年版分開，不混合正文。 英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "josippon",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 75,
+          "paragraphs": 637,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working/source edition, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/josip/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁明示取得副本後可自由散布；此處只擷取 Standard 版正文、保留措辭與疑讀標記，移除網頁標記並合併空白。這不是公版或 AGPL 授權聲明，亦未取得對新譯稿另作中文翻譯的明示授權。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立本項目。此處收錄其英文工作／來源版本，來源所述抄本校勘不等於本專案已獨立驗證。",
+            "editionNote": "採來源於 2026-12-15 更正後的 75 個編輯章、637 個編輯段，原抄本為八部分、沒有這些章段號。來源自述底本為 British Library Or. 824 ff. 3r–135r，參照 Strasbourg Éthiop. 5 及 Or. 822；舊版誤收的 104 章 Sawiros 神學文集未匯入。來源承認第 60–65 章曾替換首輪填充文字，Or. 824 的 f. 67v 附近可能有抄寫跳頁，全文逐句校勘仍待完成；保留目前譯文的疑讀及未讀提示。底本辨識與翻譯準確度尚待本專案獨立核查。 英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "sinodos-sirate-tsion",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 5,
+          "paragraphs": 72,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working translation, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁允許取得副本後自由散布。僅移除 HTML、合併空白及調整閱讀定位，保留英文措辭；不宣稱現代新譯稿為公版或 AGPL，亦不推定自由散布聲明允許另作中文翻譯。 此部分來源明示 share-alike，Geʽez 文本署名 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg），CC BY-SA 4.0；本文及其衍生文本須保留署名及相同授權：https://creativecommons.org/licenses/by-sa/4.0/ 。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
+            "editionNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2673CanonsAscension 新譯，含三十條規章。此處保留來源 Sinodos 第 38–42 章的五個編輯閱讀單元及 72 段；五個單元不是五條規章，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "sinodos-tizaz",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 75,
+          "paragraphs": 227,
+          "source": {
+            "credit": "George Horner, The Statutes of the Apostles, or Canones Ecclesiastici (London: Williams & Norgate, 1904), Translation of the Ethiopic Text, opening, Statutes 1–72 (including both occurrences of Statute 40), and closing prayers, printed pp. 127–232.",
+            "url": "https://archive.org/details/statutesapostle00unkngoog",
+            "rightsNotice": "George Horner 1904 年歷史英譯；譯者於 1930 年逝世。採公版原書正文，不含現代網站轉寫或評論；原始 OCR 與校對稿保存在專案來源目錄。",
+            "editionNote": "Horner 1904 埃塞俄比亞文本英譯正文已齊：開首問候、第 1–72 條（兩處第 40 條以 40a、40b 區分）及末尾 13 篇禱文，印刷頁 127–232；中文後補。未混入同冊阿拉伯或撒希迪文本英譯。原版缺文、省略及傳本問題照錄，完成僅指本版英文正文範圍，不代表所有埃塞俄比亞傳本。已逐頁核對掃描，未經獨立學術審校。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sinodos-gitsew",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 57,
+          "paragraphs": 165,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working translation, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/gess/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁允許取得副本後自由散布。僅移除 HTML、合併空白及調整閱讀定位，保留英文措辭；不宣稱現代新譯稿為公版或 AGPL，亦不推定自由散布聲明允許另作中文翻譯。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
+            "editionNote": "來源稱由 W. Fell《Canones apostolorum Aethiopice》（1871）的 Geʽez 文本新譯，含 56 條及結語（第 57 單元），共 165 段。這不是 Schodde 1885 年歷史英譯；來源只稱以 Schodde 核對編號。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "sinodos-abtilis",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 7,
+          "paragraphs": 83,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working translation, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁允許取得副本後自由散布。僅移除 HTML、合併空白及調整閱讀定位，保留英文措辭；不宣稱現代新譯稿為公版或 AGPL，亦不推定自由散布聲明允許另作中文翻譯。 此部分來源明示 share-alike，Geʽez 文本署名 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg），CC BY-SA 4.0；本文及其衍生文本須保留署名及相同授權：https://creativecommons.org/licenses/by-sa/4.0/ 。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
+            "editionNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2677ACABt1 新譯，含八十一條使徒規條。此處保留來源 Sinodos 第 43–49 章的七個編輯閱讀單元及 83 段；七個單元不是七條規條，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-covenant-1",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 60,
+          "paragraphs": 535,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working/source edition, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/cov1/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁明示取得副本後可自由散布；此處只擷取 Standard 版正文、保留措辭與疑讀標記，移除網頁標記並合併空白。這不是公版或 AGPL 授權聲明，亦未取得對新譯稿另作中文翻譯的明示授權。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立本項目。此處收錄其英文工作／來源版本，來源所述抄本校勘不等於本專案已獨立驗證。",
+            "editionNote": "採來源所稱由 BnF Éthiopien d’Abbadie 51 ff. 78ra–113va 新譯，並參照 d’Abbadie 90、199 的 Geʽez 形式；不是 Cooper／Maclean 1902 年敘利亞文版。保留來源 60 章編排及 [?] 疑讀；來源稱有 237 處疑讀。第 32 章只有來源編輯註，稱相關內容在第 31 章，沒有獨立正文；該註清楚標示為註，不作經文節數。共 534 個正文段及 1 項編輯註。抄本對應與英譯仍待獨立審校。 英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-covenant-2",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 62,
+          "paragraphs": 212,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working/source edition, snapshot 2026-12-28.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/cov2/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁明示取得副本後可自由散布；此處只擷取 Standard 版正文、保留措辭與疑讀標記，移除網頁標記並合併空白。這不是公版或 AGPL 授權聲明，亦未取得對新譯稿另作中文翻譯的明示授權。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立本項目。此處收錄其英文工作／來源版本，來源所述抄本校勘不等於本專案已獨立驗證。",
+            "editionNote": "按來源的 62 章編排收錄：第 1–11 章是從 Guerrier／Grébaut 1913 年法文《加利利遺訓》新譯；第 12–62 章採 M. R. James 1924 年《使徒書信》英譯。後者涉及科普特及埃塞俄比亞傳本，不能說成全書直接由 Geʽez 翻譯。此來源編排與埃塞俄比亞《盟約書》下卷的完整對應尚待獨立核對。共 212 個來源段號，保留括注及版本差異。 英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-clement",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 94,
+          "paragraphs": 1150,
+          "source": {
+            "credit": "Cory Brent, Aingel Chronicles, Standard Edition; English working translation, snapshot 2026-12-28. Chapters 1–43: Verses Across AI translation from Sylvain Grébaut’s French (1911–1928); Chapters 44–94: Aingel working translation from Geʽez.",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/",
+            "rightsNotice": "© Cory Brent / Aingel Chronicles。來源首頁允許取得副本後自由散布。僅移除 HTML、合併空白及調整閱讀定位，保留英文措辭；不宣稱現代新譯稿為公版或 AGPL，亦不推定自由散布聲明允許另作中文翻譯。 第 1–43 章所採 Verses Across AI 英譯按其 LICENSES.md 以 CC0 1.0 釋出：https://creativecommons.org/publicdomain/zero/1.0/ ；保留 Verses Across、Skylar Knapp / Michael Knapp 及 Grébaut 底本署名。CC0 不延伸至 Aingel 新譯的第 44–94 章。",
+            "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
+            "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
+            "editionNote": "來源以 94 個編輯章收錄所稱七卷，共 1150 個編號條目（包括末尾三段抄寫跋語）。第 1–43 章採 Verses Across 從 Grébaut 法文製作的 AI 英譯（第一、二卷及第三卷前十章）；第 44–94 章是 Aingel 從 BnF Éthiopien d’Abbadie 78 ff. 104v–206v 所作新譯，僅用一個抄本，未校合第二抄本，也未參照 Bausi 1992 年譯本。正文保留 1028 處 [?] 疑讀；不能視為已核定完整譯本。不是《革利免前書》或《革利免後書》。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-didascalia",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 23,
+          "paragraphs": 204,
+          "source": {
+            "credit": "Thomas Pell Platt, The Ethiopic Didascalia (London: Richard Bentley, 1834), pp. 1–131; English translation of the Ethiopic text.",
+            "url": "https://archive.org/details/ethiopicdidascal00platrich",
+            "rightsNotice": "1834 年 Thomas Pell Platt 歷史英譯；譯者於 1852 年逝世。Wikimedia Commons 將此掃描標示為公版。僅收錄歷史英譯正文，不含網站現代編輯內容。",
+            "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
+            "editionNote": "已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文已完成 AI 輔助逐頁掃描校對，仍待獨立審校。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。 本次續校：新增 IV–XXII 共 19 節（113 個閱讀片段）已全部對照掃描完成 AI 輔助校對，校對記錄共 235 項修正；連同原有導言及 I–III 校對稿，本版現存英文均已有校對稿，仍未經獨立學術審校。全部新增節的中文後補。第 XVI 節頁 120 的六個星號及末尾省略號為原版缺文標記，沒有補寫失落文字。",
+            "reviewPending": true,
+            "reviewedChapterIds": [
+              "introduction",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22"
+            ],
+            "pendingReviewChapterIds": [],
+            "sourceIncomplete": true
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 4,
+          "paragraphs": 91,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯製作。",
+            "url": "https://archive.org/details/ethiopicdidascal00platrich",
+            "rightsNotice": "中文為 Bible+ 根據 1834 年公版英譯製作的 AI 翻譯初稿；不是現代出版中文譯本。本專案未為此譯稿另訂內容授權，程式碼 AGPL 授權不自動適用於經文。",
+            "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
+            "translationNote": "逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。第 III 節的 Ozias 名稱、七歲與第八年的記載，以及「以色列家所想像之物」（imagination）均依底本保留，不按常見聖經譯文改寫。",
+            "editionNote": "中文仍僅有正文導言及 I–III 節，共 91 段待審校 AI 初稿，文字與定位未改動。英文現已匯入本版全部現存 I–XXII 節；IV–XXII 中文後補。原抄本末尾缺損，不補寫缺文。",
+            "reviewPending": true,
+            "reviewedChapterIds": [
+              "introduction",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22"
+            ],
+            "pendingReviewChapterIds": [],
+            "sourceIncomplete": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-didascalia-harden-1920",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 43,
+          "paragraphs": 870,
+          "source": {
+            "credit": "J. M. Harden, The Ethiopic Didascalia (1920), Chapters I–XLIII. I–XLIII: Bible+ AI-assisted scan-checked transcription; VIII–XLIII based on the Aingel Chronicles transcription, corrected against the original scan.",
+            "url": "https://archive.org/details/cu31924096083336",
+            "rightsNotice": "J. M. Harden 1920 年歷史英譯；譯者於 1931 年逝世。Commons 將此掃描標示公版。僅收錄原版正文，不包含網站現代編輯內容。",
+            "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia_(IA_cu31924096083336).pdf",
+            "editionNote": "已收錄 Harden 1920 年版正文全 43 章，共 870 個閱讀段落，均已有 AI 輔助逐頁掃描校對稿（印刷頁 1–188）。保留原版缺文、疑讀及校勘標記；完整掃描校對不代表底本無缺文或已完成獨立學術審校。序言、腳註、附加註釋及頁 188 獨立抄寫跋語不計入正文章節。英文待獨立審校；中文後補。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+            "reviewPending": true,
+            "reviewedChapterIds": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25",
+              "26",
+              "27",
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "35",
+              "36",
+              "37",
+              "38",
+              "39",
+              "40",
+              "41",
+              "42",
+              "43"
+            ],
+            "pendingReviewChapterIds": []
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 5,
+          "paragraphs": 43,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依 J. M. Harden 1920 年公版英譯的本專案掃描校對稿翻譯。",
+            "url": "https://archive.org/details/cu31924096083336",
+            "rightsNotice": "依 1920 年公版英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "由英文轉譯，未直接核對吉茲文；並非教會核定譯本。罕見人名採暫譯；原版疑讀、缺文、校勘及對照標記保留。",
+            "editionNote": "部分中文：第 XXXIX–XLIII 章共 43 段 AI 初稿，待人工審校；第 I–XXXVIII 章 827 段中文後補。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "life-of-adam-and-eve",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 64,
+          "paragraphs": 194,
+          "source": {
+            "credit": "Translation by L. S. A. Wells, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2, ed. R. H. Charles (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 64,
+          "paragraphs": 194,
+          "source": {
+            "credit": "Translation by L. S. A. Wells, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2, ed. R. H. Charles (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/life-of-adam-and-eve.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-enoch",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 68,
+          "paragraphs": 416,
+          "source": {
+            "credit": "Translation by W. R. Morfill, The Book of the Secrets of Enoch, translated by W. R. Morfill, edited by R. H. Charles (Oxford: Clarendon Press, 1896) ; public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html",
+            "editionNote": "This is the 68-chapter Morfill/Charles 1896 main text. Chapter 22 begins at verse 4 because the editors print 22:1–3 in manuscript A’s apparatus on printed page 27, not in the running text. Numbering is preserved. 這是1896年版正文；第22章從第4節開始，因第1–3節列於第27頁抄本A的校勘註中。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 68,
+          "paragraphs": 416,
+          "source": {
+            "credit": "Translation by W. R. Morfill, The Book of the Secrets of Enoch, translated by W. R. Morfill, edited by R. H. Charles (Oxford: Clarendon Press, 1896) ; public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/2-enoch.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed.",
+            "editionNote": "This is the 68-chapter Morfill/Charles 1896 main text. Chapter 22 begins at verse 4 because the editors print 22:1–3 in manuscript A’s apparatus on printed page 27, not in the running text. Numbering is preserved. 這是1896年版正文；第22章從第4節開始，因第1–3節列於第27頁抄本A的校勘註中。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3-enoch",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 54,
+          "paragraphs": 408,
+          "source": {
+            "credit": "Translation by Hugo Odeberg, 3 Enoch or The Hebrew Book of Enoch (Cambridge University Press, 1928); described as public domain by the source host; territorial rights require verification. Introduction by StudyLight.org. Where Odeberg prints two manuscript recensions in parallel columns, one column is given; his diacritics on transliterated Hebrew are not reproduced.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html",
+            "rightsNotice": "英文採 Hugo Odeberg 1928年譯本。來源網站標示為公版，但各地保護期可能不同；本專案尚未確認所有使用地區的權利狀況或取得全球再散布許可，不應視為已全面清權。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 54,
+          "paragraphs": 408,
+          "source": {
+            "credit": "Translation by Hugo Odeberg, 3 Enoch or The Hebrew Book of Enoch (Cambridge University Press, 1928); described as public domain by the source host; territorial rights require verification. Introduction by StudyLight.org. Where Odeberg prints two manuscript recensions in parallel columns, one column is given; his diacritics on transliterated Hebrew are not reproduced.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/3-enoch.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "testament-of-abraham",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 35,
+          "paragraphs": 35,
+          "source": {
+            "credit": "Source. Translated by W.A. Craigie. From Ante-Nicene Fathers , Vol. 9. Edited by Allan Menzies. ( Buffalo, NY: Christian Literature Publishing Co., 1896. ) Revised and edited for New Advent by Kevin Knight. <https://www.newadvent.org/fathers/1007.htm>.",
+            "url": "https://www.newadvent.org/fathers/1007.htm",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "採用所列 Ante-Nicene Fathers 歷史英譯，閱讀段號為 App 定位，非原經節號。包括長本 20 章及短本；此底本短本有重複第 8 章及第 12 章移位，共 15 段，照原來源次序保留，App 共 35 個連續閱讀單元。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 35,
+          "paragraphs": 35,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Source. Translated by W.A. Craigie. From Ante-Nicene Fathers , Vol. 9. Edited by Allan Menzies. ( Buffalo, NY: Christian Literature Publishing Co., 1896. ) Revised and edited for New Advent by Kevin Knight. <https://www.newadvent.org/fathers/1007.htm>.",
+            "url": "https://www.newadvent.org/fathers/1007.htm",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "採用所列 Ante-Nicene Fathers 歷史英譯，閱讀段號為 App 定位，非原經節號。包括長本 20 章及短本；此底本短本有重複第 8 章及第 12 章移位，共 15 段，照原來源次序保留，App 共 35 個連續閱讀單元。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 已完成長本 20 章與短本 15 個閱讀單元，共 35 單元。短本第 3 章英文缺詞以中文編者註標示，短本第 13 章末尾省略號照底本保留；不補寫缺文。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apocalypse-of-abraham",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 33,
+          "paragraphs": 33,
+          "source": {
+            "credit": "Translation by G. H. Box with J. I. Landsman, The Apocalypse of Abraham (London: SPCK, 1918); public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 33,
+          "paragraphs": 33,
+          "source": {
+            "credit": "Translation by G. H. Box with J. I. Landsman, The Apocalypse of Abraham (London: SPCK, 1918); public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/apocalypse-of-abraham.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "testaments-of-the-twelve-patriarchs",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 142,
+          "paragraphs": 989,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2, ed. R. H. Charles (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org. Where Charles prints two or three manuscript recensions in parallel columns, the main running-text column is given; so T. Zebulun 4 has no verse 4, T. Gad 2 no verse 4, and T. Joseph 19 no verses 3–7, which are preserved only in the other witnesses. Charles's half-brackets (“omitted by the Armenian”) are shown as ⌈ ⌉.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 142,
+          "paragraphs": 989,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2, ed. R. H. Charles (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org. Where Charles prints two or three manuscript recensions in parallel columns, the main running-text column is given; so T. Zebulun 4 has no verse 4, T. Gad 2 no verse 4, and T. Joseph 19 no verses 3–7, which are preserved only in the other witnesses. Charles's half-brackets (“omitted by the Armenian”) are shown as ⌈ ⌉.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/testaments-of-the-twelve-patriarchs.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "testament-of-moses",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 12,
+          "paragraphs": 134,
+          "source": {
+            "credit": "R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament (1913), historical English text.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/assumption-of-moses.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "只收錄歷史譯文，未匯入網站現代導言。保留底本殘缺及原章節號；現存抄本結尾殘缺。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 12,
+          "paragraphs": 134,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament (1913), historical English text.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/assumption-of-moses.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "只收錄歷史譯文，未匯入網站現代導言。保留底本殘缺及原章節號；現存抄本結尾殘缺。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 已完成現存英文 12 章、134 個編號段落的中文初稿。保留 †、‹› 等校勘標記、方括號內容及省略號；第 7 章缺文及第 12 章殘缺結尾未補寫。第 10 章 CCL 譯為二百五十，未將底本的時期或年代改寫成其他版本的數字。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "history-of-moses-armenian-issaverdens-1901",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 22,
+          "source": {
+            "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), The History of Moses, printed pp. 165–175; introduction pp. 162–163.",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+            "editionNote": "亞美尼亞傳本 The History of Moses 全文（印刷頁 165–175）。獨立的偽經故事參考文本，與現有《摩西遺訓》分開；不計作埃塞俄比亞正典待補書卷的完成。導言頁 162–163 介紹 St. Lazarus 所藏相關亞美尼亞抄本；導言未作正文匯入。本版英文已齊，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 22,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+            "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-solomon-armenian-issaverdens-1901",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 3,
+          "source": {
+            "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning King Solomon, printed pp. 209–210; introduction pp. 204–207.",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+            "editionNote": "亞美尼亞傳本《Concerning King Solomon》印刷頁 209–210 全文，3 個編輯閱讀段落。印刷頁 204–207 是版本與抄本介紹，沒有混入正文。與《所羅門書卷記》及《女王與所羅門問答》分別列出；不計作埃塞俄比亞正教會待補書卷。英文已齊，中文後補。AI 輔助逐頁對照掃描，尚待獨立學術審校。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 3,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+            "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "questions-queen-solomon-armenian-1901",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 27,
+          "source": {
+            "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Questions Addressed by the Queen, and Answers Given by Solomon, Son of David, printed pp. 211–215; introduction pp. 205–207.",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+            "editionNote": "亞美尼亞女王與所羅門問答，收錄印刷頁 211–215 的全部可見正文。底本有五處點列省略，統一以 […] 保留；不重建缺文。本版導言頁 206 說明譯者已把較晚傳本異文納入較早版本，因此此處是該歷史編輯英譯，不能當作單一抄本的逐字翻譯。中文後補；AI 輔助逐頁核對，尚待獨立學術審校。此參考作品不計作埃塞俄比亞正典待補書卷。",
+            "sourceIncomplete": true
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 27,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+            "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+            "reviewPending": true,
+            "sourceIncomplete": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "books-of-solomon-armenian-issaverdens-1901",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 2,
+          "paragraphs": 14,
+          "source": {
+            "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning the Books of Solomon, Parts I–II, printed pp. 216–220.",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+            "editionNote": "亞美尼亞傳本《Concerning the Books of Solomon》第一、二部分全文（印刷頁 216–220），共 2 個來源部分、14 個編輯段落。這兩篇短文分述所羅門被記載焚書與悔罪故事，中文題名為編輯用名稱。是獨立偽經參考作品，不是《所羅門詩篇》或《所羅門智訓》，也不計作埃塞俄比亞正典待補書卷。正文英文已齊，中文後補；AI 輔助逐頁核對，尚待獨立學術審校。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 2,
+          "paragraphs": 14,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+            "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "psalms-of-solomon",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 18,
+          "paragraphs": 605,
+          "source": {
+            "credit": "G. Buchanan Gray (1913), Wesley Center transcription edited by George Lyons (2000).",
+            "url": "https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/",
+            "rightsNotice": "English historical translation by G. Buchanan Gray (1913); edited and slightly adapted by George Lyons for the Wesley Center for Applied Theology at Northwest Nazarene University. Copyright 2000 by the Wesley Center for Applied Theology. Text may be freely used for personal or scholarly purposes or mirrored on other web sites, provided the notice below the horizontal line is left intact. Any use of this material for commercial purposes of any kind is strictly forbidden without the express permission of the Wesley Center at Northwest Nazarene University, Nampa, ID 83686. Contact the webmaster for permission or to report errors.",
+            "editionNote": "以來源段落提供閱讀定位，並非聖經節號；原文中的節號、括號及來源誤植均保留，未自行校訂。使用條件及署名照錄。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 18,
+          "paragraphs": 605,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：G. Buchanan Gray (1913), Wesley Center transcription edited by George Lyons (2000).",
+            "url": "https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/",
+            "rightsNotice": "English historical translation by G. Buchanan Gray (1913); edited and slightly adapted by George Lyons for the Wesley Center for Applied Theology at Northwest Nazarene University. Copyright 2000 by the Wesley Center for Applied Theology. Text may be freely used for personal or scholarly purposes or mirrored on other web sites, provided the notice below the horizontal line is left intact. Any use of this material for commercial purposes of any kind is strictly forbidden without the express permission of the Wesley Center at Northwest Nazarene University, Nampa, ID 83686. Contact the webmaster for permission or to report errors. 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "以來源段落提供閱讀定位，並非聖經節號；原文中的節號、括號及來源誤植均保留，未自行校訂。使用條件及署名照錄。 中文保留來源節號、空括號及缺文省略號，不補寫佚失內容；英文括號中的補充詞譯入句中。 已完成 18 篇、605 個編號段落。保留來源重複、跳號及不完整節號；第 17 篇方括號內容照譯，第 18 篇不配對括號照錄。中文標點作閱讀排版，原英文未改動。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "short-history-elias-armenian-issaverdens-1901",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 69,
+          "source": {
+            "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), A Short History of the Prophet Elias, printed pp. 225–240.",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不包含現代網站編輯內容。",
+            "editionNote": "亞美尼亞傳本 A Short History of the Prophet Elias 全文，印刷頁 225–240，共 1 個閱讀單元、69 個編輯段落。頁 225 是無印頁碼的開篇，正文到頁 240 結束；頁 241 起為另一篇 Jonah 文本，未混入。採歷史公版英譯，中文後補。AI 輔助逐頁核對，尚待獨立學術審校。此作品不計作埃塞俄比亞正典待補書卷。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 69,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依 Jacques Issaverdens 1901 年歷史公版英譯轉譯。",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "依 1901 年公版英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依本專案英文掃描校對稿轉譯，未直接核對亞美尼亞文；待人工審校。保留來源年數、數字差異及異常措辭，不按其他聖經版本重寫。罕見人名採暫譯。",
+            "editionNote": "選定來源正文全部 69 個閱讀段落已有 AI 中文初稿，待審校；不混用其他傳本。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "martyrdom-of-isaiah",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 4,
+          "paragraphs": 42,
+          "source": {
+            "credit": "R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament (1913), historical English text.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/martyrdom-of-isaiah.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "只收錄歷史譯文，未匯入網站現代導言。底本為抽出的殉道記，僅含第 1、2、3、5 章，保留缺章及跳號；不是完整以賽亞升天記。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 4,
+          "paragraphs": 42,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament (1913), historical English text.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/martyrdom-of-isaiah.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "只收錄歷史譯文，未匯入網站現代導言。底本為抽出的殉道記，僅含第 1、2、3、5 章，保留缺章及跳號；不是完整以賽亞升天記。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 原文內嵌的 6b、7 等節號照錄為 6下、7 等；† 表示底本疑難讀文，‹ › 與方括號保留。第 2 章第 12 段開出的方括號在底本無閉合，未補正文。不同拼法的人名依底本保留。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prophecy-of-jeremiah-to-pashur-james-1920",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 1,
+          "source": {
+            "credit": "M. R. James, The Lost Apocrypha of the Old Testament: Their Titles and Fragments (London: SPCK; New York: Macmillan, 1920), p. 62, A Prophecy of Jeremiah.",
+            "url": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+            "rightsNotice": "M. R. James 1920 年公版英譯（作者 1936 年逝世）。依原版掃描轉錄，不包含現代網站的編輯內容。",
+            "editionNote": "短篇附錄參考文本：僅收錄 James 1920 頁 62 引出的 A Prophecy of Jeremiah 全段；James 指出它在埃塞俄比亞傳統中通常附於《耶利米書》，並引 Dillmann 的 Chrestomathia Æthiopica 頁 viii。這是歷史英譯參考，不是《耶利米書》20 章或《巴錄四書》，也不是所有失傳耶利米文獻的完整重建。此引文英文已齊，中文後補；Geʽez 原文、抄本異文與現行正典編排仍待核對。AI 輔助對照掃描，尚待獨立學術審校。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 1,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依本專案已校對歷史公版英譯轉譯。",
+            "url": "https://earlychurch.gospelstudies.org.uk/pdf/e-books/james_m-r/lost-apocrypha-of-the-ot_translations-of-early-document_james.pdf",
+            "rightsNotice": "依 1901／1920 年公版歷史英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依英文轉譯，未直接核對原語抄本；中文初稿待人工審校。保留來源的數字、異文、古代觀念及缺文，不用正典經文改寫。罕見人名採暫譯。",
+            "editionNote": "本次已翻譯此選定英文來源的全部已收錄正文；不代表失傳作品已完整重建。中文為 AI 初稿，待審校。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-baruch",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 87,
+          "paragraphs": 694,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2, ed. R. H. Charles (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html",
+            "rightsNotice": "英文歷史譯本的譯者及版次見上述來源署名；來源網站將該版本標示為公版。這不是全球適用的授權保證，後來的導言、編輯或網站內容不因此一併成為公版；本應用未收錄網站的現代導言。",
+            "rightsUrl": "https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 87,
+          "paragraphs": 694,
+          "source": {
+            "credit": "Translation by R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 2, ed. R. H. Charles (Oxford: Clarendon Press, 1913) ; public domain. Introduction by StudyLight.org.",
+            "url": "https://www.studylight.org/historical-writings/pseudepigrapha/2-baruch.html",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited historical English edition; not a published Chinese edition; not independently scholarly reviewed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "4-baruch-armenian-issaverdens-1901",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 56,
+          "source": {
+            "credit": "Jacques Issaverdens, The Uncanonical Writings of the Old Testament Found in the Armenian MSS. of the Library of St. Lazarus (Venice, 1901), Concerning the Prophet Jeremiah from the Book of Baruch, even printed pages 254–280.",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "Jacques Issaverdens 1901 年歷史公版英譯，取自原版掃描；不使用現代 CATSS 譯文或網頁編輯內容。",
+            "editionNote": "亞美尼亞傳本參考版：原書第一篇 Concerning the Prophet Jeremiah from the Book of Baruch 全文。序言頁 252 指出來自 1220 年抄寫的 MS 345。僅取左頁（偶數印刷頁 254–280）；右頁為另一傳本，不混合。此短篇英文已齊，中文後補；並不表示埃塞俄比亞《巴錄四書》已補齊。原書其餘傳本不在本閱讀項目的範圍內。AI 輔助逐頁校對，尚待獨立學術審校。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 56,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 翻譯初稿，依 Jacques Issaverdens 1901 年歷史公版英譯轉譯。",
+            "url": "https://archive.org/details/cu31924091353445",
+            "rightsNotice": "依 1901 年公版英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依本專案英文掃描校對稿轉譯，未直接核對亞美尼亞文；待人工審校。保留來源年數、數字差異及異常措辭，不按其他聖經版本重寫。罕見人名採暫譯。",
+            "editionNote": "選定來源正文全部 56 個閱讀段落已有 AI 中文初稿，待審校；不混用其他傳本。",
+            "reviewPending": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-esdras",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 16,
+          "paragraphs": 944,
+          "source": {
+            "credit": "World English Bible Classic, 2 Esdras, chapters 1–16. Public domain. Chapters 1–2, 3–14 and 15–16 are also known as 5 Ezra, 4 Ezra and 6 Ezra respectively. Chapter 7 includes the restored passage (140 verses).",
+            "url": "https://ebible.org/eng-web/2ES01.htm",
+            "rightsNotice": "英文底本採 World English Bible Classic；出版者已將譯文奉獻為公版（Public Domain），可複製與再散布，包括商業使用。World English Bible 名稱為商標；修改經文後不應繼續使用此譯本名稱。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "editionNote": "以斯拉二書（2 Esdras）合併第1–2章（5 Ezra）、第3–14章（4 Ezra）和第15–16章（6 Ezra），依原章號順序排列，並非原有聖經的以斯拉記或尼希米記。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 16,
+          "paragraphs": 944,
+          "source": {
+            "credit": "World English Bible Classic, 2 Esdras, chapters 1–16. Public domain. Chapters 1–2, 3–14 and 15–16 are also known as 5 Ezra, 4 Ezra and 6 Ezra respectively. Chapter 7 includes the restored passage (140 verses).",
+            "url": "https://ebible.org/eng-web/2ES01.htm",
+            "rightsNotice": "中文為 Bible+ 根據所列英文底本製作的 AI 翻譯初稿，並非已出版中文譯本。底本的權利限制仍適用；本專案未為此譯稿另訂內容授權，不應將程式碼的 AGPL 授權視為譯稿或底本的再散布許可。",
+            "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+            "translationNote": "AI-generated Traditional Chinese translation from the cited World English Bible Classic edition; not a published Chinese edition; not independently scholarly reviewed.",
+            "editionNote": "以斯拉二書（2 Esdras）合併第1–2章（5 Ezra）、第3–14章（4 Ezra）和第15–16章（6 Ezra），依原章號順序排列，並非原有聖經的以斯拉記或尼希米記。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sibylline-oracles-3",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 986,
+          "source": {
+            "credit": "Milton S. Terry, Sibylline Oracles (1890), Book III, pp. 69–110.",
+            "url": "https://elfinspell.com/SibyllineOraclesBk3.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "完整卷三 986 行英語詩譯，App 以單章逐行閱讀；行號為 Terry 英譯行號，不是希臘原文行號。未含註釋。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 986,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Milton S. Terry, Sibylline Oracles (1890), Book III, pp. 69–110.",
+            "url": "https://elfinspell.com/SibyllineOraclesBk3.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "完整卷三 986 行英語詩譯，App 以單章逐行閱讀；行號為 Terry 英譯行號，不是希臘原文行號。未含註釋。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 中文按 Terry 英譯 986 行逐行對應，跨行句子須連讀；並非依希臘原文重新分行。古代地名採音譯，保留詩中神話、預言及結尾敘事，不作歷史訂正。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-thomas",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 115,
+          "source": {
+            "credit": "Mark M. Mattison, The Gospel of Thomas; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/thomas",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。第 1 章收錄序言及 114 則語錄。僅匯入譯文，不含書籍廣告。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 115,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Mark M. Mattison, The Gospel of Thomas; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/thomas",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。第 1 章收錄序言及 114 則語錄。僅匯入譯文，不含書籍廣告。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 序言及 114 則語錄完整對應；／ ＼ 保留英譯 / \\ 的異讀標記，第 114 則沿用此底本的問句形式，未改用其他版本。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-philip",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 18,
+          "paragraphs": 103,
+          "source": {
+            "credit": "Mark M. Mattison, The Gospel of Philip; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/philip",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。按來源主題分段列為閱讀單元；App 章／段號不是古抄本章節號。僅匯入譯文，不含書籍廣告。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 18,
+          "paragraphs": 103,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Mark M. Mattison, The Gospel of Philip; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/philip",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。按來源主題分段列為閱讀單元；App 章／段號不是古抄本章節號。僅匯入譯文，不含書籍廣告。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 已完成 18 個閱讀單元、103 段。保留手稿頁碼 51–86、缺文、補入文字及譯者校訂符號（／＼）；洞房等特殊用語依所收錄英文翻譯。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-judas",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 7,
+          "paragraphs": 66,
+          "source": {
+            "credit": "Mark M. Mattison, The Gospel of Judas; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/judas",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。按來源主題分段列為閱讀單元；App 章／段號不是古抄本章節號。僅匯入譯文，不含書籍廣告。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 7,
+          "paragraphs": 66,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Mark M. Mattison, The Gospel of Judas; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/judas",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。按來源主題分段列為閱讀單元；App 章／段號不是古抄本章節號。僅匯入譯文，不含書籍廣告。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 數字 33–58 為底本手稿頁碼，保留在對應文字位置；缺文不補，跨段的不完整引文及括號依底本保留。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-peter",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 14,
+          "paragraphs": 14,
+          "source": {
+            "credit": "Source. Translated by J. Armitage Robinson. From Ante-Nicene Fathers , Vol. 9. Edited by Allan Menzies. ( Buffalo, NY: Christian Literature Publishing Co., 1896. ) Revised and edited for New Advent by Kevin Knight. <https://www.newadvent.org/fathers/1001.htm>.",
+            "url": "https://www.newadvent.org/fathers/1001.htm",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "採用所列 Ante-Nicene Fathers 歷史英譯，閱讀段號為 App 定位，非原經節號。本作品以殘篇流傳，收錄來源現存全文並不表示原書完整。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 14,
+          "paragraphs": 14,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Source. Translated by J. Armitage Robinson. From Ante-Nicene Fathers , Vol. 9. Edited by Allan Menzies. ( Buffalo, NY: Christian Literature Publishing Co., 1896. ) Revised and edited for New Advent by Kevin Knight. <https://www.newadvent.org/fathers/1001.htm>.",
+            "url": "https://www.newadvent.org/fathers/1001.htm",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "採用所列 Ante-Nicene Fathers 歷史英譯，閱讀段號為 App 定位，非原經節號。本作品以殘篇流傳，收錄來源現存全文並不表示原書完整。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 已完成所收錄的 14 個閱讀單元。保留底本補字與殘缺結尾；譯完現存殘篇不表示原書完整。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-the-egyptians",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 1,
+          "paragraphs": 14,
+          "source": {
+            "credit": "M. R. James, The Apocryphal New Testament (1924), pp. 10–12; historical English quotations and commentary.",
+            "url": "https://mail.earlychristianwritings.com/text/gospelegyptians.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "本項明確採希臘文《埃及人福音》的教父引文殘篇及 James 說明，不是拿戈瑪第同名科普特《大不可見靈聖書》。原完整作品已佚；段號為閱讀定位，並非原章節。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 1,
+          "paragraphs": 14,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：M. R. James, The Apocryphal New Testament (1924), pp. 10–12; historical English quotations and commentary.",
+            "url": "https://mail.earlychristianwritings.com/text/gospelegyptians.html",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "本項明確採希臘文《埃及人福音》的教父引文殘篇及 James 說明，不是拿戈瑪第同名科普特《大不可見靈聖書》。原完整作品已佚；段號為閱讀定位，並非原章節。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 中文包含所收錄的教父引文與 M. R. James 說明，兩者都按英文翻譯，不能視為古代福音原著完整正文；其中頁碼為歷史書籍頁碼。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-mary",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 5,
+          "paragraphs": 35,
+          "source": {
+            "credit": "Mark M. Mattison, The Gospel of Mary; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/mary",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。按來源主題分段列為閱讀單元；App 章／段號不是古抄本章節號。僅匯入譯文，不含書籍廣告。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 5,
+          "paragraphs": 35,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐段翻譯。英文來源：Mark M. Mattison, The Gospel of Mary; translation explicitly dedicated to the public domain by the translator.",
+            "url": "https://www.gospels.net/mary",
+            "rightsNotice": "譯者在來源頁明確將此英譯奉獻為公版，允許任何用途之複製及修改。 中文為本 App 新製作的 AI 翻譯初稿。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留底本缺文記號及手稿頁碼。按來源主題分段列為閱讀單元；App 章／段號不是古抄本章節號。僅匯入譯文，不含書籍廣告。 中文保留底本缺文、異讀標記及閱讀定位，未以其他版本補寫。 數字 7–19 為手稿頁碼；第 1–6、11–14 頁缺失的提示保留，未補寫。／ ＼ 保留英譯的異讀標記。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gospel-of-barnabas",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 222,
+          "paragraphs": 669,
+          "source": {
+            "credit": "Lonsdale and Laura Ragg, The Gospel of Barnabas (1907), English translation; Zoraweb transcription.",
+            "url": "https://media.zoraweb.com/gospel-barnabas",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "收錄序言及 222 章；段號為閱讀定位。這是《巴拿巴福音》，不是《巴拿巴書信》。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 222,
+          "paragraphs": 669,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄英文逐段翻譯。英文來源：Lonsdale and Laura Ragg, The Gospel of Barnabas (1907), English translation; Zoraweb transcription.",
+            "url": "https://media.zoraweb.com/gospel-barnabas",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是原語文直譯。",
+            "editionNote": "收錄序言及 222 章；段號為閱讀定位。這是《巴拿巴福音》，不是《巴拿巴書信》。 已完成序言及全部 222 章（669 個編號段落）；中文為尚待獨立審校的 AI 翻譯初稿。 保留底本敘述、序言目錄及章段定位，不以其他福音書改寫。 序言原列第 28–222 章僅有編號，照錄不補題；第 23 章英文轉錄的第一人稱跳轉按底本保留。第 135 章英文 pound 誤植按下文譯為驕傲者，並保留原字註記。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apocryphon-of-john",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 21,
+          "paragraphs": 279,
+          "source": {
+            "credit": "Samuel Zinner, translated from Coptic; edited by Mark M. Mattison; technical editing by Rachel Bousfield. Other Gospels, The Secret Book of John, Codex II column (including shared II & IV passages).",
+            "url": "https://othergospels.com/john/",
+            "rightsNotice": "Zinner／Mattison 的 Other Gospels 公版翻譯計畫文本；網站亦將其分節與修改釋出至公版。未採用另列且保留權利的 Stevan Davies 譯本，未收錄網站介紹或評論。來源及授權頁快照保存於 sources/pending-english。",
+            "rightsUrl": "https://othergospels.com/about/#mission",
+            "editionNote": "英文已收錄；中文後補。採下載快照的第一欄：Codex II，部分段落由來源合列為 Codex II & IV；並非四份抄本合成的新文本。保留方括號、圓括號、缺文及 «頁碼»。第 10 單元第 2、3、16–20 號在此欄留空，故略過並保留原跳號；不以其他抄本補寫。第 10 單元第三欄亦被來源標為 codex-ii，視為來源標籤疑點，不併入所選第一欄。來源稱分節仍在修訂；本次鎖定下載雜湊。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-clement",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 65,
+          "paragraphs": 394,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 65,
+          "paragraphs": 394,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 J. B. Lightfoot《革利免前書》公版英文逐段翻譯；英文底本由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "英文歷史譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，並非既有出版中文譯本。保留英文來源及譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 未經獨立學術審校；不是已出版中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "依所收錄 Lightfoot 英文逐段翻譯，保留原章序、序文、段落定位及底本異讀。段落號為 App 閱讀定位，不是古抄本節號。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-clement",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 20,
+          "paragraphs": 118,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 20,
+          "paragraphs": 118,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 J. B. Lightfoot《革利免後書》公版英文逐段翻譯；英文底本由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "英文歷史譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，並非既有出版中文譯本。保留英文來源及譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 未經獨立學術審校；不是已出版中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "依所收錄 Lightfoot 英文逐段翻譯，保留原章序、段落定位及底本異讀。段落號為 App 閱讀定位，不是古抄本節號。 第 13 章第 4 段的英文轉錄句意不完整，中文明示而不擅補；第 11 章第 7 段的重複語句保留。第 14 章第 4 段及第 16 章第 4 段的 HTML 殘留標記不當作正文翻譯。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters-of-ignatius",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 91,
+          "paragraphs": 206,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。七封書信按底本次序合併為連續閱讀章號，並記錄各信原章號。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 91,
+          "paragraphs": 206,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 J. B. Lightfoot《依格那丟七書》公版英文逐段翻譯；英文底本由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿。保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 未經獨立學術審校；不是已出版中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "七封書信按 Lightfoot 底本次序編為 91 個閱讀章，保留各信原章號、序文、段落定位及底本異讀。段落號為 App 閱讀定位，不是古抄本節號。七封書信、91 個閱讀章及序文已全部完成中文初稿。閱讀章 30 第 2 段英文轉錄語句有缺誤，中文明示而不自行補寫。 閱讀章 73 第 2 段的英文方括號未閉合，中文保留標示並註明。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "epistle-of-polycarp",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 14,
+          "paragraphs": 38,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 14,
+          "paragraphs": 38,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依本 App 收錄的 J. B. Lightfoot《波利甲書》公版英文逐段翻譯；英文底本由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿。保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 未經獨立學術審校；不是已出版中文譯本，也不是從古代原文直接翻譯。",
+            "editionNote": "依所收錄 Lightfoot 英文逐段翻譯，保留原章序、序文、段落定位及底本引文。段落號為 App 閱讀定位，不是古抄本節號。第 12 章第 2 段的英文方括號未閉合，中文保留標示並註明。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "martyrdom-of-polycarp",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 22,
+          "paragraphs": 77,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 22,
+          "paragraphs": 77,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的 J. B. Lightfoot《波利甲殉道記》公版英文逐段翻譯；英文由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留 22 章、序文、段落定位、底本方括號異讀及末章不同傳抄題記；蘇格拉底／伊索克拉底等差異照英文保留，不另行統一。第 14 章禱文逐行對應英文。段落號為 App 閱讀定位，不是古抄本節號。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "didache",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 16,
+          "paragraphs": 148,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 16,
+          "paragraphs": 148,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的 J. B. Lightfoot《十二使徒遺訓》公版英文逐段翻譯；英文由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留 16 章及原段落定位，禱文逐行對應。第 1 章第 3 段、第 16 章第 1 段的重複語句照底本保留。第 13 章第 1 段 time prophet 疑為轉錄錯字，中文按上下文譯為真正的先知並明示；英文未更動。第 16 章第 5 段按底本 Curse Himself 譯作那受咒詛者自己。段落號為 App 閱讀定位，不是古抄本節號。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "epistle-of-barnabas",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 21,
+          "paragraphs": 192,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 21,
+          "paragraphs": 192,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的 J. B. Lightfoot《巴拿巴書》公版英文逐段翻譯；英文由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留底本的原章序、段落定位、引文、寓意解釋及異讀。段落號為 App 閱讀定位，不是古抄本節號。 第 9 章第 2 段的 ~y 為轉錄殘留，不當正文翻譯；第 10 章第 1 段 seine 按第 3 段 swine 的上下文譯為豬，中文已明示。底本對動物的古代描述、字母數值寓意及第 21 章第 7 段重複語句均保留，不另行改寫。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shepherd-of-hermas",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 27,
+          "paragraphs": 723,
+          "source": {
+            "credit": "J. B. Lightfoot, The Apostolic Fathers; CCEL transcription, marked Public Domain (print basis: Baker Book House reprint, 1956).",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "保留所列 Lightfoot 底本的完整正文及原章序；段落號為 App 閱讀定位，不是古抄本節號。序文置於第 1 章之前，異讀照底本保留。按五個異象、十二誡命、十個比喻分為 27 個閱讀單元；並非通行的 114 章編排。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 27,
+          "paragraphs": 723,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的 J. B. Lightfoot《黑馬牧人書》公版英文逐段翻譯；英文由 CCEL 轉錄。",
+            "url": "https://ccel.org/ccel/l/lightfoot/fathers/cache/fathers.txt",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled J. B. Lightfoot English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "保留底本的原章序、段落定位、引文、寓意解釋及異讀。段落號為 App 閱讀定位，不是古抄本節號。已完成 27/27 個閱讀章。 全書按五個異象、十二誡命、十個比喻編成 27 個閱讀單元，並非通行的 114 章編排。第 1 章第 8 段 present work 按上下文理解為今世，中文已註明。 第 3 章第 49、51 段德目次序依底本保留，沒有統一改排。第 3 章第 61 段、第 22 章第 21、35 段底本不成對的方括號保留並加註；第 4 章第 20 段 old 按前文 gold 譯作金子，中文已註明。 第 25 章第 21 段的未配對右括號保留並註明；第 26 章第 32 段轉錄的 Land rested] 按上下文讀作 [and rested]。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fragments-of-papias",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 10,
+          "paragraphs": 12,
+          "source": {
+            "credit": "Source. Translated by Alexander Roberts and James Donaldson. From Ante-Nicene Fathers , Vol. 1. Edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. ( Buffalo, NY: Christian Literature Publishing Co., 1885. ) Revised and edited for New Advent by Kevin Knight. <https://www.newadvent.org/fathers/0125.htm>.",
+            "url": "https://www.newadvent.org/fathers/0125.htm",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "採用所列 Ante-Nicene Fathers 歷史英譯，閱讀段號為 App 定位，非原經節號。本作品以殘篇流傳，收錄來源現存全文並不表示原書完整。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 10,
+          "paragraphs": 12,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的 Alexander Roberts、James Donaldson《帕皮亞殘篇》歷史英文逐段翻譯；英文採 Ante-Nicene Fathers 第 1 卷（1885），由 New Advent 提供。",
+            "url": "https://www.newadvent.org/fathers/0125.htm",
+            "rightsNotice": "歷史英文譯本為公版；中文為本 App 新製作的 AI 翻譯初稿，保留英文來源與譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是古代原文直譯。",
+            "editionNote": "按底本完整翻譯所收錄的十則殘篇（12 個閱讀段），不代表原著五卷全書已保存。保留轉述者的敘述、括號、引文和原有主張；經文引句按本底本翻譯，不替換為其他中文版。第 4 則開頭未配對括號及第 9 則不完整句子已註明。段號僅為 App 閱讀定位。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "war-scroll",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 19,
+          "paragraphs": 362,
+          "source": {
+            "credit": "使用者提供的 War Scroll (1QM).html；檔案標示儲存自 Qumran.org，網頁作者 Andreas Itzchak Rehberg。",
+            "url": "https://www.qumran.org/js/qumran/hss/1qm",
+            "rightsNotice": "由使用者提供檔案進行格式整理；不宣稱譯文為公版或取得再散布授權。英文譯文權利仍歸原權利人，並不因 App 的 AGPL 授權而改變。",
+            "editionNote": "收錄所提供 HTML 中的 1QM 第 1–19 欄及原行號。App 的章／節控制對應欄／行，並非原作章節。保留缺文 […]、補入文字 [文字]、不確定讀法及來源拼寫；跳號不補造。兩處來源行號誤植僅修正閱讀定位：第 5 欄第 11 行後所印 17 改定位為 12；第 14 欄第 7 行後所印 9 改定位為 8，原印號保留於 sourceNumber／sourceReference。只正規化 HTML 排版空白，不補譯或新增中文。先前線上頁尾稱譯文可能出自 Wise、Abegg、Cook，所提供檔案未附完整譯者來源，故未確證版本。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 19,
+          "paragraphs": 362,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄的英文逐行翻譯。英文來源：使用者提供的 War Scroll (1QM).html；檔案標示儲存自 Qumran.org，網頁作者 Andreas Itzchak Rehberg。",
+            "url": "https://www.qumran.org/js/qumran/hss/1qm",
+            "rightsNotice": "由使用者提供檔案進行格式整理；不宣稱譯文為公版或取得再散布授權。英文譯文權利仍歸原權利人，並不因 App 的 AGPL 授權而改變。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是希伯來文原卷直譯。",
+            "editionNote": "收錄所提供 HTML 中的 1QM 第 1–19 欄及原行號。App 的章／節控制對應欄／行，並非原作章節。保留缺文 […]、補入文字 [文字]、不確定讀法及來源拼寫；跳號不補造。兩處來源行號誤植僅修正閱讀定位：第 5 欄第 11 行後所印 17 改定位為 12；第 14 欄第 7 行後所印 9 改定位為 8，原印號保留於 sourceNumber／sourceReference。英文僅正規化 HTML 排版空白。先前線上頁尾稱譯文可能出自 Wise、Abegg、Cook，所提供檔案未附完整譯者來源，故未確證版本。 中文保留缺文與補入文字標記；方括號範圍按中文語序對應，跨行文字須連讀，純缺文行加註「底本缺文」，不補寫佚失內容。 已完成 19/19 欄。 共 362 個編號行，包含原卷純缺文行；第 9 欄重複的 Raphael 名字和各欄特殊數字照底本保留。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shuitu-xingji",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 182,
+          "paragraphs": 5343,
+          "source": {
+            "credit": "Levi H. Dowling, The Aquarian Gospel of Jesus the Christ (1908), main text transcribed in ebook 44073.",
+            "url": "https://www.gutenberg.org/ebooks/44073",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "editionNote": "全書正文 182 章，保留原節號；不含現代網站摘要、出版序言及索引。這是近代宗教著作，不是古代彼得福音。 本次只匯入現有英文，不另作翻譯。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 182,
+          "paragraphs": 5343,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 App 收錄英文逐節翻譯。英文來源：Levi H. Dowling, The Aquarian Gospel of Jesus the Christ (1908), main text transcribed in ebook 44073.",
+            "url": "https://www.gutenberg.org/ebooks/44073",
+            "rightsNotice": "歷史英文譯本為公版；保留來源及譯者資料。",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled English. 尚未經獨立學術審校；不是已出版中文譯本，也不是原語文直譯。",
+            "editionNote": "全書正文 182 章，保留原節號；不含現代網站摘要、出版序言及索引。這是近代宗教著作，不是古代彼得福音。 已完成全部 182 章、5343 節；中文為尚待獨立審校的 AI 翻譯初稿。 保留底本敘事、人物及原節號，不以其他福音書改寫。Holy Breath 統一譯為「聖息」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "antiquities-of-the-jews",
+      "editions": [
+        {
+          "language": "en",
+          "chapters": 256,
+          "paragraphs": 1434,
+          "source": {
+            "credit": "Flavius Josephus, Antiquities of the Jews. English translation by William Whiston; transcription by David Reed and David Widger, Project Gutenberg #2848.",
+            "url": "https://www.gutenberg.org/ebooks/2848",
+            "rightsNotice": "William Whiston 歷史英譯本；Project Gutenberg 標示為美國公版。經文／歷史正文不受本應用程式的 AGPL 授權涵蓋。",
+            "rightsUrl": "https://www.gutenberg.org/ebooks/2848",
+            "editionNote": "收錄作者序言及 20 卷全部 256 章正文；不含重複目錄及譯者註腳，原註號保留，可於來源全文查閱。保留底本拼字、轉錄缺誤和括注，不另行改寫。章欄採 1–256 連續閱讀編號；標題保留原卷、章。節欄是 Whiston 版章內段號，不是其他版本的連續節號；八個未印首段號的章以 1 定位。第 2 卷第 6 章底本段號由 8 跳至 10，照錄不補造。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 256,
+          "paragraphs": 1434,
+          "source": {
+            "credit": "正體中文 AI 翻譯初稿，依 Bible+ 收錄的 William Whiston 英譯本逐段翻譯。英文來源：Flavius Josephus, Antiquities of the Jews. English translation by William Whiston; transcription by David Reed and David Widger, Project Gutenberg #2848.",
+            "url": "https://www.gutenberg.org/ebooks/2848",
+            "rightsNotice": "William Whiston 歷史英譯本；Project Gutenberg 標示為美國公版。經文／歷史正文不受本應用程式的 AGPL 授權涵蓋。",
+            "rightsUrl": "https://www.gutenberg.org/ebooks/2848",
+            "translationNote": "AI-generated Traditional Chinese translation draft from the bundled William Whiston English. 尚未經獨立學術審校；不是已出版中文譯本，也不是希臘原文直譯。保留底本敘述、數字、括注及章段定位，不以正典經文改寫；內嵌註號以「〔原註 n〕」標示，註文見英文來源。",
+            "editionNote": "英文底本收錄作者序言及 20 卷全部 256 章正文；不含重複目錄及譯者註腳，原註號保留，可於來源全文查閱。保留底本拼字、轉錄缺誤和括注，不另行改寫。章欄採 1–256 連續閱讀編號；標題保留原卷、章。節欄是 Whiston 版章內段號，不是其他版本的連續節號；八個未印首段號的章以 1 定位。第 2 卷第 6 章底本段號由 8 跳至 10，照錄不補造。 已完成作者序言及第 1–20 卷全部 256 章（256/256 章，含序言共 1434 個閱讀條目）；全書中文 AI 初稿已齊，尚待獨立學術審校。 第 1 卷第 2 章的人名、七十七個兒女及二百三十歲等敘述均依英文底本保留。 第 1 卷第 3、6、18、19 章的轉錄殘留、世系數字不合及殘缺句已在相應段落註明。第 13 章的大衛建殿、第 19 章再服事七年後娶拉結、第 21 章便雅憫名字解釋及第 22 章以撒一百八十五歲等敘述均照底本保留。 第 2–3 卷保留底本特有敘述、歲數、金額、軍隊人數及祭牲數目。第 2 卷第 6 章段號由 8 跳至 10，未補造第 9 段；第 9 章標題原註 16 已譯入中文 section。第 3 卷第 4、13 章反向語句及各處轉錄缺詞已註明；會幕尺寸、入口柱數、胸牌寶石排列、統計人數等底本不一致均未擅自統一。 第 4 卷保留底本傷亡人數異文、戰利品數字及律法規定；殘缺語句的語境解讀已在相應段落註明。第 8 章第 43 段原已併入第 42 段，保留原閱讀條目，不新增節號；祭壇敘事時序不一致亦依底本保留並註明。 第 5 卷保留底本人名、兵力、年數及與正典不同的敘述；第 2 章「二千座城的郊野」、第 5 章三百步兵及第 1 章不明銜接已在相應段落註明。第 1 章原註號由 7 跳至 9，未補造原註 8。 第 6 卷第 1–5 章保留底本的約櫃停留月數、掃羅軍隊人數及亞捫王戰死等敘述，不以正典經文改寫。 第 6 卷第 6–14 章保留歌利亞身高、六百首級聘禮、祭司遇害數字及掃羅死亡敘事；祭司姓名差異、地名異讀、殘缺銜接及年數括注在相應段落說明。 第 7 卷第 1–5 章保留底本人名、兵力、五百一十五年及米甲五子等敘述；押尼珥敘事中的人物和地名不一致已於相應段落註明。 第 7 卷第 6–9 章保留底本戰爭、烏利亞之死及押沙龍家族敘事；援軍列舉缺漏、剪髮頻率與重量及婚姻關係已在相應段落註明。 第 7 卷第 10–15 章及第 8 卷第 1–14 章保留底本年代、兵力、聖殿尺寸和器物數目；人數差額、轉錄疑誤及缺文已在相應段落註明。 第 8 卷第 15 章及第 9–10 卷保留底本王年、世系、戰事與預言敘事；人物稱謂差異、殘缺句及禁令異文已在相應段落註明。 第 11 卷第 1–5 章保留底本歸回人數、建殿敘事和年代；轉錄疑誤已於相應段落註明。第 5 章第 6 段原併入第 5 個閱讀條目，保留條目定位。 第 11 卷第 6–8 章保留底本君王身分、詔令日期、刑罰與亞歷山大敘事；轉錄疑誤及第七年播種語句已在相應段落註明。 第 12 卷及第 13 卷第 1–9 章保留底本書信、器皿形制、金額、王年、祭司任期與戰事數目；希臘字轉錄標記、紀年缺位及人物關係差異已在相應段落註明。 第 13 卷第 10–16 章及第 14 卷第 1–13 章保留底本王年、戰事數目、書信及法令全文；人物關係差異、地名異讀與轉錄疑誤已在相應段落註明。 第 14 卷第 14–16 章、第 15 卷及第 16 卷第 1–6 章保留底本演說、法令、戰事、稅額、建築尺寸與年數；人物稱謂、年齡及建城年數差異和轉錄疑誤已在相應段落註明。 第 16 卷第 7–11 章、第 17 卷及第 18 卷第 1–2 章保留底本控告與辯護、刑訊供詞、書信、遺囑、各派學說及政權更替；金額、親屬稱謂、子女人數差異及轉錄疑誤已在相應段落註明。 第 18 卷第 3–9 章、第 19 卷及第 20 卷第 1–4 章保留底本演說、敕令、政變、災荒、改宗及戰事敘述；沿用章段定位和原註號，婚約人名的轉錄差異已在相應段落註明。 第 20 卷第 5–11 章保留底本政局、暴行、祭司世系、年數及結語；第 10 章政體稱謂及第 11 章末段疑似混入註文、重複紀年與殘缺銜接，已在相應段落註明。"
+          }
+        }
+      ]
+    }
+  ]
+}

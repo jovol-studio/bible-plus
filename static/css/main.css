@@ -588,3 +588,24 @@ dialog { overscroll-behavior: contain; }
   white-space: nowrap;
 }
 
+
+/* About: reading guidance and the complete source register. */
+#about { max-width: 1080px; }
+.about-tabs { display:flex; gap:.5rem; border-bottom:1px solid var(--line); margin:1.25rem 0; }
+.about-tabs [role="tab"] { flex:1; padding:.8rem .6rem; border:1px solid var(--line); border-bottom:0; border-radius:8px 8px 0 0; background:transparent; color:var(--ink); font:inherit; cursor:pointer; }
+.about-tabs [aria-selected="true"] { background:var(--ink); color:var(--paper); font-weight:700; }
+.about-tabs button:focus-visible, .book-audit-scroll:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+#about [role="tabpanel"][hidden] { display:none; }
+#about-panel-guide { max-width:740px; margin-inline:auto; }
+.book-audit-scroll { overflow-x:auto; max-width:100%; }
+.book-audit-table { width:100%; min-width:760px; border-collapse:collapse; font-size:.9rem; line-height:1.65; }
+.book-audit-table caption { text-align:left; padding:.5rem 0; }
+.book-audit-table th, .book-audit-table td { padding:.75rem; border:1px solid var(--line); text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+.book-audit-table thead th { background:var(--paper); }
+.book-audit-table th[scope="row"] { width:22%; font-weight:400; }
+.book-audit-table td:nth-child(2) { width:25%; }
+.book-audit-table td:nth-child(3) { width:21%; }
+.book-audit-table p { margin:0 0 .5rem; white-space:pre-line; }
+.book-audit-table small { display:block; opacity:.75; }
+.book-audit-table summary { cursor:pointer; }
+.book-audit-table a { display:block; margin:.5rem 0; }
