@@ -932,6 +932,20 @@
             "editionNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2673CanonsAscension 新譯，含三十條規章。此處保留來源 Sinodos 第 38–42 章的五個編輯閱讀單元及 72 段；五個單元不是五條規章，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
             "reviewPending": true
           }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 5,
+          "paragraphs": 72,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯：Cory Brent / Aingel Chronicles。Geʽez 底本：Beta maṣāḥǝft，Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg，LIT2673CanonsAscension。",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/",
+            "rightsNotice": "本中文為 Cory Brent / Aingel Chronicles 英文工作譯稿的衍生翻譯；來源明示 share-alike。底本署名 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg）。中文衍生文本採 CC BY-SA 4.0，須保留署名、授權連結及修改說明，並以相同授權分享。修改：英文轉為正體中文，保留章段定位；不是公版或 AGPL 經文。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "translationNote": "AI 中文初稿，依現有英文工作譯稿轉譯，未直接核對 Geʽez。英文與中文均待獨立審校；不是核定的教會譯本。罕見人地名暫譯，保留來源敘述與疑義。",
+            "editionNote": "已翻譯全部 5 個編輯閱讀單元（38–42）、72 段；其中規章一至三十位於單元 39–41。閱讀單元不是原書章數。中文初稿已齊，待人工審校。",
+            "reviewPending": true
+          }
         }
       ]
     },
@@ -984,6 +998,20 @@
             "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
             "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
             "editionNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2677ACABt1 新譯，含八十一條使徒規條。此處保留來源 Sinodos 第 43–49 章的七個編輯閱讀單元及 83 段；七個單元不是七條規條，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 7,
+          "paragraphs": 83,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯：Cory Brent / Aingel Chronicles。Geʽez 底本：Beta maṣāḥǝft，Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg，LIT2677ACABt1。",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/sinodos/",
+            "rightsNotice": "本中文為 Cory Brent / Aingel Chronicles 英文工作譯稿的衍生翻譯；來源明示 share-alike。底本署名 Beta maṣāḥǝft（Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg）。中文衍生文本採 CC BY-SA 4.0，須保留署名、授權連結及修改說明，並以相同授權分享。修改：英文轉為正體中文，保留章段定位；不是公版或 AGPL 經文。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "translationNote": "AI 中文初稿，依現有英文工作譯稿轉譯，未直接核對 Geʽez。英文與中文均待獨立審校；不是核定的教會譯本。罕見人地名暫譯，保留來源敘述與疑義。",
+            "editionNote": "全部 7 個來源閱讀單元（43–49）、83 段已有 AI 中文初稿，包含開首、八十一條法規及結語。第 3 條來源斷文保留；多處英文語意不明，中文暫譯，待對照原語審校。",
             "reviewPending": true
           }
         }
@@ -1091,15 +1119,15 @@
         },
         {
           "language": "zh-Hant",
-          "chapters": 4,
-          "paragraphs": 91,
+          "chapters": 6,
+          "paragraphs": 117,
           "source": {
             "credit": "Bible+ 正體中文 AI 翻譯初稿，依 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯製作。",
             "url": "https://archive.org/details/ethiopicdidascal00platrich",
             "rightsNotice": "中文為 Bible+ 根據 1834 年公版英譯製作的 AI 翻譯初稿；不是現代出版中文譯本。本專案未為此譯稿另訂內容授權，程式碼 AGPL 授權不自動適用於經文。",
             "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
-            "translationNote": "逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。第 III 節的 Ozias 名稱、七歲與第八年的記載，以及「以色列家所想像之物」（imagination）均依底本保留，不按常見聖經譯文改寫。",
-            "editionNote": "中文仍僅有正文導言及 I–III 節，共 91 段待審校 AI 初稿，文字與定位未改動。英文現已匯入本版全部現存 I–XXII 節；IV–XXII 中文後補。原抄本末尾缺損，不補寫缺文。",
+            "translationNote": "逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。第 III 節的 Ozias 名稱、七歲與第八年的記載，以及「以色列家所想像之物」（imagination）均依底本保留，不按常見聖經譯文改寫。 第 IV 節依 Platt 英譯逐片段轉譯，保留跨頁未完句；「因我，全地被毀」等異常引文措辭依底本保留，不與其他譯本調和。 第 V 節保留「使自己像驢」、五十舍客勒、二十俄波勒及 Haphsaba／Benonim 暫譯等底本讀法；第 4 片段「against m」按語意作「懲罰我」，第 6 片段游離符號與第 11 片段末孤立的 I 視為排印／轉錄雜訊，不納入中文，英文未改動。",
+            "editionNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。",
             "reviewPending": true,
             "reviewedChapterIds": [
               "introduction",

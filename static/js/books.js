@@ -716,11 +716,12 @@ const books = [
     "english": "Sirate Tsion / Order of Zion",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2673CanonsAscension 新譯，含三十條規章。此處保留來源 Sinodos 第 38–42 章的五個編輯閱讀單元及 72 段；五個單元不是五條規章，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "catalogNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2673CanonsAscension 新譯，含三十條規章。此處保留來源 Sinodos 第 38–42 章的五個編輯閱讀單元及 72 段；五個單元不是五條規章，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文初稿已齊，待人工審校。",
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "englishReviewPending": true,
-    "availabilityNote": "已收錄英文工作譯稿：5 個閱讀單元（來源第 38–42 章）、72 段，來源稱含 30 條規章。英文待審校；中文後補。"
+    "availabilityNote": "英文工作譯稿已收錄；5 個閱讀單元、72 段已有 AI 中文初稿，含三十條規章。中英文均待獨立審校；中文依來源採 CC BY-SA 4.0。",
+    "chineseDraft": true
   },
   {
     "id": "sinodos-tizaz",
@@ -751,11 +752,12 @@ const books = [
     "english": "Abtilis / Abtelis",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2677ACABt1 新譯，含八十一條使徒規條。此處保留來源 Sinodos 第 43–49 章的七個編輯閱讀單元及 83 段；七個單元不是七條規條，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "catalogNote": "來源稱由 Beta maṣāḥǝft 的 Geʽez 文本 LIT2677ACABt1 新譯，含八十一條使徒規條。此處保留來源 Sinodos 第 43–49 章的七個編輯閱讀單元及 83 段；七個單元不是七條規條，亦不是傳統原書章數。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文初稿已齊，待人工審校。",
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "englishReviewPending": true,
-    "availabilityNote": "已收錄英文工作譯稿：7 個閱讀單元（來源第 43–49 章）、83 段，來源稱含 81 條規條。英文待審校；中文後補。"
+    "availabilityNote": "已收錄 7 個閱讀單元（來源第 43–49 章）、83 段英文及中文 AI 初稿，含開首、81 條法規及結語。第 3 條來源斷文保留；英文與中文均待獨立審校。中文衍生文本採 CC BY-SA 4.0。",
+    "chineseDraft": true
   },
   {
     "id": "ethiopic-covenant-1",
@@ -800,11 +802,12 @@ const books = [
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
     "partial": false,
-    "availabilityNote": "已收錄 Platt 1834 年版全部現存英文：導言及 I–XXII，共 23 個閱讀單元、204 條目。新增 19 節已全部對照掃描完成 AI 輔助校對；英文仍待獨立審校，中文後補。原有 91 段中英對照保留；第 XVI 節及底本末尾缺文。",
-    "catalogNote": "廣義新約增收。不是《十二使徒遺訓》（Didache）。採 Platt 1834 年歷史英譯，已匯入印刷頁 1–131 的現存英文；第 XVI 節頁 120 的星號及末尾省略號均為原版缺文標記。新增 IV–XXII 全部 19 節已完成 AI 輔助掃描校對，仍待獨立學術審校；中文後補。",
+    "availabilityNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。",
+    "catalogNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。 英文已收錄本版全部現存正文，獨立審校仍待完成。",
     "chinesePending": true,
     "englishReviewPending": true,
-    "sourceIncomplete": true
+    "sourceIncomplete": true,
+    "chineseDraft": true
   },
   {
     "id": "ethiopic-didascalia-harden-1920",

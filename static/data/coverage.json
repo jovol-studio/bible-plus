@@ -303,7 +303,7 @@
     {
       "book": "ethiopic-didascalia",
       "englishSections": 23,
-      "chineseSections": 4,
+      "chineseSections": 5,
       "complete": false
     },
     {
@@ -411,8 +411,8 @@
     {
       "book": "sinodos-sirate-tsion",
       "englishSections": 5,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 5,
+      "complete": true
     },
     {
       "book": "sinodos-gitsew",
@@ -423,8 +423,8 @@
     {
       "book": "sinodos-abtilis",
       "englishSections": 7,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 7,
+      "complete": true
     },
     {
       "book": "ethiopic-clement",
