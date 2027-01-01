@@ -309,8 +309,8 @@
     {
       "book": "apocryphon-of-john",
       "englishSections": 21,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 21,
+      "complete": true
     },
     {
       "book": "ethiopic-didascalia-harden-1920",

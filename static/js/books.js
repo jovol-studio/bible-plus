@@ -1037,8 +1037,10 @@ const books = [
     "english": "Apocryphon of John / Secret Book of John",
     "category": "新約次經／偽經",
     "available": true,
-    "chinesePending": true,
-    "catalogNote": "已收錄 Zinner／Mattison 公版英譯的 Codex II 欄（含來源共用 II & IV 段落），21 個編輯單元；中文後補。"
+    "chinesePending": false,
+    "catalogNote": "已收錄 Zinner／Mattison 公版英譯的 Codex II 欄（含來源共用 II & IV 段落），21 個編輯單元；中文初稿已齊。 所選版本的中文 AI 初稿已齊：21/21 單元、279/279 段，待人工審校。保留補文、缺文、來源跳號及抄本頁碼；初稿已齊不表示抄本缺文已補全。",
+    "availabilityNote": "所選版本的中文 AI 初稿已齊：21/21 單元、279/279 段，待人工審校。保留補文、缺文、來源跳號及抄本頁碼；初稿已齊不表示抄本缺文已補全。",
+    "chineseDraft": true
   },
   {
     "id": "1-clement",

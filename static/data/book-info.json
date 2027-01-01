@@ -2000,6 +2000,20 @@
             "rightsUrl": "https://othergospels.com/about/#mission",
             "editionNote": "英文已收錄；中文後補。採下載快照的第一欄：Codex II，部分段落由來源合列為 Codex II & IV；並非四份抄本合成的新文本。保留方括號、圓括號、缺文及 «頁碼»。第 10 單元第 2、3、16–20 號在此欄留空，故略過並保留原跳號；不以其他抄本補寫。第 10 單元第三欄亦被來源標為 codex-ii，視為來源標籤疑點，不併入所選第一欄。來源稱分節仍在修訂；本次鎖定下載雜湊。"
           }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 21,
+          "paragraphs": 279,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯 Samuel Zinner，編輯 Mark M. Mattison，技術編輯 Rachel Bousfield，Other Gospels 公版翻譯計畫。採 Codex II 第一欄及來源合列 II & IV 的段落。",
+            "url": "https://othergospels.com/john/",
+            "rightsNotice": "依專案所存 Other Gospels 公版翻譯計畫英譯自行製作的中文初稿；保留 Zinner、Mattison、Bousfield 及來源署名。未採 Stevan Davies 保留權利的譯本，未翻譯網站介紹或評論；程式碼授權不自動適用於譯文。",
+            "rightsUrl": "https://othergospels.com/about/#mission",
+            "translationNote": "由所存英文轉譯，未直接核對科普特文；中文為 AI 初稿，待人工審校。單一者譯 Monad，永世譯 aeon，完全之人譯 Perfect Man；罕見人名暫譯。保留方括號補文、[...] 缺文及 «頁碼»，部分補文因中文語序分拆括號，不補寫失落文字。第 3 單元 23 段 He [was not] not assigned 的雙重否定依來源保留，屬待核疑點；不以其他抄本調和。 第 4–21 單元新增 225 段，所選第一欄全文完成。Providence 譯眷顧，Reflection 譯反思，Fullness 譯圓滿界，archon 譯執政者；多數罕見專名暫譯附原拼寫，第 13 單元長名錄保留拉丁字母拼寫。第 10 單元原跳號不補；第 11 單元 4 段天使總數與前述乘數不一致、第 13 單元 10 段稱七位卻只列四名，以及 left penis、right leg kidneys 等特殊部位均照底本保留。第 16 單元 4 段來源作 mother or the living，暫直譯為「母親或活著的」，不自行改成 mother of the living；仍待核對。第 17 單元 ‹Y›aldabaoth 的字母補文保留原文。古代身體觀、宗教論述及性暴力敘述均作歷史文獻翻譯，不作當代事實判斷或行為指引。",
+            "editionNote": "所選版本的中文 AI 初稿已齊：21/21 單元、279/279 段，待人工審校。保留補文、缺文、來源跳號及抄本頁碼；初稿已齊不表示抄本缺文已補全。",
+            "reviewPending": true
+          }
         }
       ]
     },

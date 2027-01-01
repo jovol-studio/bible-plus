@@ -1,0 +1,1674 @@
+{
+  "id": "apocryphon-of-john",
+  "title": {
+    "en": "Apocryphon of John / Secret Book of John",
+    "zh-Hant": "約翰密傳"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://othergospels.com/john/",
+    "downloadUrl": "https://othergospels.com/john/zinner.json",
+    "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯 Samuel Zinner，編輯 Mark M. Mattison，技術編輯 Rachel Bousfield，Other Gospels 公版翻譯計畫。採 Codex II 第一欄及來源合列 II & IV 的段落。",
+    "retrieved": "2026-12-25",
+    "translationUpdated": "2027-01-01",
+    "rightsUrl": "https://othergospels.com/about/#mission",
+    "rightsNotice": "依專案所存 Other Gospels 公版翻譯計畫英譯自行製作的中文初稿；保留 Zinner、Mattison、Bousfield 及來源署名。未採 Stevan Davies 保留權利的譯本，未翻譯網站介紹或評論；程式碼授權不自動適用於譯文。",
+    "editionNote": "所選版本的中文 AI 初稿已齊：21/21 單元、279/279 段，待人工審校。保留補文、缺文、來源跳號及抄本頁碼；初稿已齊不表示抄本缺文已補全。",
+    "translationNote": "由所存英文轉譯，未直接核對科普特文；中文為 AI 初稿，待人工審校。單一者譯 Monad，永世譯 aeon，完全之人譯 Perfect Man；罕見人名暫譯。保留方括號補文、[...] 缺文及 «頁碼»，部分補文因中文語序分拆括號，不補寫失落文字。第 3 單元 23 段 He [was not] not assigned 的雙重否定依來源保留，屬待核疑點；不以其他抄本調和。 第 4–21 單元新增 225 段，所選第一欄全文完成。Providence 譯眷顧，Reflection 譯反思，Fullness 譯圓滿界，archon 譯執政者；多數罕見專名暫譯附原拼寫，第 13 單元長名錄保留拉丁字母拼寫。第 10 單元原跳號不補；第 11 單元 4 段天使總數與前述乘數不一致、第 13 單元 10 段稱七位卻只列四名，以及 left penis、right leg kidneys 等特殊部位均照底本保留。第 16 單元 4 段來源作 mother or the living，暫直譯為「母親或活著的」，不自行改成 mother of the living；仍待核對。第 17 單元 ‹Y›aldabaoth 的字母補文保留原文。古代身體觀、宗教論述及性暴力敘述均作歷史文獻翻譯，不作當代事實判斷或行為指引。",
+    "navigationNote": "21 個單元及段號沿用來源網站的編輯編排，不是通行的古抄本章節。移除段號粗體、置中標籤及註腳連結標記，保留其所標示的正文詞語，合併空白；註腳留於原始來源，閱讀檔不收錄。",
+    "reviewPending": true,
+    "translationComplete": true,
+    "translatedChapterIds": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "pendingTranslationChapterIds": [],
+    "englishFileSha256": "c450e59772a5c39318ed4d51aeb276a26e55f4f720d75d90c8b36830fdd7754b"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "閱讀單元 1",
+      "section": "約翰與法利賽人",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "救主[的]教導，以及奧祕[的啟示]，[和那些]隱藏在靜默中的話語，[就是那些]祂教導[自己的]門徒約翰的話。",
+          "englishTextSha256": "8d3cf8a6640bfba1ee953fe03241ba713b0f555d851e9ae4b53142075be404a0"
+        },
+        {
+          "number": "2",
+          "text": "[然而]，事情發生在[某一天]，約翰，就是雅各[的弟弟]——他們是西庇太的兒子——上到聖殿時，有個名叫亞利馬尼奧斯的法利賽人[來到]他面前，[並]對他說：『你從前跟隨[的]老師在[哪裡]？』",
+          "englishTextSha256": "ba209122ce9ffc4df359cec4086241999ca840e24b399af620ac99744cfd7f06"
+        },
+        {
+          "number": "3",
+          "text": "他便[回答]：『祂已回到祂[所來]的[地方]。』",
+          "englishTextSha256": "513b2a3c3a37358aec6b08c7858a3701552c7c727fe20e95da29dbbe3b1b23da"
+        },
+        {
+          "number": "4",
+          "text": "法利賽人[對他說：『這拿撒勒人以詭詐]愚弄了你們所有人，用[謊言塞滿你們的耳朵]，封住[你們的心，使你們]背離[你們祖先的]傳統。』",
+          "englishTextSha256": "889d89083899f080aef0f055f55d2724261675d0b53d203687218bc9c3a6fa9e"
+        },
+        {
+          "number": "5",
+          "text": "[當]我，[約翰]，聽見這些話，[便轉身]離開聖殿，[往一處群山遍布的荒野去]；我哀傷，[心裡極其難過，問道]：",
+          "englishTextSha256": "1b3673bcda65f9faf6bb47c01e8fdc10ce7009b9f7ac03474238006f3b2bb548"
+        },
+        {
+          "number": "6",
+          "text": "『救主[是]怎樣[受委任的]？祂為何由[自己的父]差遣[到世上]？[祂的]父[是誰]，是誰[差遣祂，而我們將前往]怎樣的永世？",
+          "englishTextSha256": "69b110220529ebab91fb5fba8f50be0281a930dfcdeaff997f02f907aa5316df"
+        },
+        {
+          "number": "7",
+          "text": "因為祂[對我們說]：「你們[將前往的那個]永世，是一個[不會毀壞的]永世」，究竟是甚麼意思？",
+          "englishTextSha256": "c936c60cd9315355380ccea580c8d8ba3ac59889fa8d76349eab235857ac9e4a"
+        },
+        {
+          "number": "8",
+          "text": "[然而，祂沒有]告訴我們[那是怎樣的永世]。』",
+          "englishTextSha256": "8e495d57386040dc5e71dad27f5155d523d219704513f9322146dfa4cb5fdce0"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "閱讀單元 2",
+      "section": "救主顯現",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "就在[我思想這些事]時，看哪，[諸天開了]，天底下[整個]受造界發光，[世界]震動。",
+          "englishTextSha256": "be3217b9824c895cb3167ba67bde23128d34359cce38bc0d26b23926b03a8bc6"
+        },
+        {
+          "number": "2",
+          "text": "«2» [我害怕起來；看哪，我]看見[光中有一個孩子站]在我旁邊。",
+          "englishTextSha256": "d0231459f7acc7c743d96a2a8dc94fbaa15b22aac3831956dc7b55c8442b64d8"
+        },
+        {
+          "number": "3",
+          "text": "我注視[著他時，他變得]像一位老人；他又[改變自己的]形貌，變得像一個兒子。",
+          "englishTextSha256": "c05068bd1b79da2469106b5289a852d62924bb529a3b06cc9584d41182eaf89a"
+        },
+        {
+          "number": "4",
+          "text": "在我面前的[並非不同的實體]，而是[光]中一個具有多種形態的[顯像]；[那些形貌]彼此交映而顯現，[而]這[顯像]具有三種形態。",
+          "englishTextSha256": "b461f0da96f34c7a78ba1a89e982e5e1b2b7eb7eac7ab3544f134c665fd9e489"
+        },
+        {
+          "number": "5",
+          "text": "祂問我：『約翰，約翰，你為何驚奇，為何[你]害怕？",
+          "englishTextSha256": "6a8deedcd3920ba92150dc87741dab850aa2e0b56ae0dff13e2a7af83aef1e69"
+        },
+        {
+          "number": "6",
+          "text": "這顯像是你們所有人都不認識的嗎？",
+          "englishTextSha256": "8efb0e396537ca5688d5a6ce3d3e3b3393689efe55e5272c8520608e5e3a1101"
+        },
+        {
+          "number": "7",
+          "text": "我的意思是，不要[存]軟弱的心。",
+          "englishTextSha256": "ad8aed0478df8e7e2fcf7940572b708e3b2cac023c44b65c185a19040b42d63c"
+        },
+        {
+          "number": "8",
+          "text": "我就[是]那常常[與你們所有人同在]的。",
+          "englishTextSha256": "92c923e000bd9ae16e9183364ec3fd0db23483314857948f7423c3f134493a09"
+        },
+        {
+          "number": "9",
+          "text": "我[是父]，我是母，我是子。",
+          "englishTextSha256": "d57acba6766a3eccd0c8e781f5d5d2db9593c0b1ee30993a1c1608a75c2442ff"
+        },
+        {
+          "number": "10",
+          "text": "我是沒有污穢、沒有玷染的那一位。",
+          "englishTextSha256": "ce9dbdc75d7a925e5ad29fca103f3fb9f96938216be7472d4c7ab51e0ca19161"
+        },
+        {
+          "number": "11",
+          "text": "[我如今來，是要告訴你]現今的事、[從前的事]和將要[發生的事]，使[你能明白那些]尚未顯明[和已經顯明的事，也要告訴你]關於[完全之人][不動搖的族類]的事。",
+          "englishTextSha256": "d9ee80440af3ed182ee256d715c0003678f8dca70155712ea10eedb1e341dce8"
+        },
+        {
+          "number": "12",
+          "text": "[所以，抬起]你的[臉，使]你[能領受]我今天[將告訴你]的事，[並]能[傳給你的同伴]，就是完全[之人][不動搖的]族類[中的]靈。』",
+          "englishTextSha256": "868d1d7331c8008c39584a7b79b48766cdb97a1b82f30100ae94e358af97bc51"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "閱讀單元 3",
+      "section": "單一者",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "[我也]求能[明白這事；祂便]對我說：『單一者[是一個統一體，沒有甚麼]高於它。",
+          "englishTextSha256": "132b0eb37c09e089dea44fdbf140d94c141d8466e389d1d740ec79e7cc200dd2"
+        },
+        {
+          "number": "2",
+          "text": "[它存在]為[上帝]和萬有之父，[那不可見的]一位，高於[萬有，以]不朽壞的狀態存在，[如同]純淨的光，任何[眼睛]都不能凝視。",
+          "englishTextSha256": "5fd451416ad7199a2a121b6e6c51806e94917c0d58fa149c8fd8ebf96f26d7fc"
+        },
+        {
+          "number": "3",
+          "text": "祂[是那]不可見的[靈]，不宜[把祂想成]一位神或任何類似的存在，因祂超越神；沒有甚麼高於祂，因沒有誰 «3» 統治祂。",
+          "englishTextSha256": "9a104f24d560b04ae5304a27ef4de1f7c59c3cd63c6c14903867e8fabd829ea3"
+        },
+        {
+          "number": "4",
+          "text": "[這是因為祂]不[存在]於某個從屬[於祂的事物之內，因一切都]存在於祂裡面；祂是自我[確立]的。",
+          "englishTextSha256": "f934e088de33ab1a3ab8fab2e2ea7b5a7f65b468fd25c7d502c4b4df123cc5f0"
+        },
+        {
+          "number": "5",
+          "text": "[祂是永恆的]，因祂[毫無]需要，因[祂]是全然的完美。",
+          "englishTextSha256": "c8176563c7e094997b48c271afd417af8614f9705780098dd69325248cda8a17"
+        },
+        {
+          "number": "6",
+          "text": "[祂並無缺乏]，不需藉[某物]得以完全。",
+          "englishTextSha256": "22ca0e35a3cd0fb432807434f1579387705985b24da0efc8634f5cac6b22d428"
+        },
+        {
+          "number": "7",
+          "text": "[反之]，祂永遠在[光]中全然完美。",
+          "englishTextSha256": "66f07b7d83a892422c8a3808e1e044a37d22ca7dc14bf74cd8ae482f25896444"
+        },
+        {
+          "number": "8",
+          "text": "祂是[無限的]，因沒有誰存在於[祂以前]，能為祂設限。",
+          "englishTextSha256": "a6446f72efeacfc9f90732ecbf3f10e8766dcd5d463679ce653aef8ad9c33604"
+        },
+        {
+          "number": "9",
+          "text": "祂不可測度，[因為在祂以前]，沒有誰存在而能[測度祂]。",
+          "englishTextSha256": "d1499e922d622aad796d4daaff265de361085c495af7f3598932d7e93938e1fa"
+        },
+        {
+          "number": "10",
+          "text": "[祂]超越度量，因沒有誰[在祂以前存在，能度量]祂。",
+          "englishTextSha256": "f607ea972b7b9958ea61898d1be26d6a8b37b9daf08463c32a1ee3d977375251"
+        },
+        {
+          "number": "11",
+          "text": "[祂不可見，因沒有]誰見過[祂]。",
+          "englishTextSha256": "60b753ceb879db2864663582f3ace01dd8d1dd181c3d81724ad7cb3289ec5de9"
+        },
+        {
+          "number": "12",
+          "text": "[祂是永恆的]，因祂永遠[存在]。",
+          "englishTextSha256": "c2a276207a8ac457d0574e71d9b2da407090db8696c1d1fd2980c892e8c4de95"
+        },
+        {
+          "number": "13",
+          "text": "祂是[不可言說的，因為]沒有誰曾存在，能構想祂，從而談論[祂]。",
+          "englishTextSha256": "e70bbb3871e3b1a62e762b7101b482b2fd080c489ad77513d82bd184b7b90c37"
+        },
+        {
+          "number": "14",
+          "text": "祂不可命名，因[沒有誰在祂以前存在]，能為[祂]命名。",
+          "englishTextSha256": "6b88d13382fb9dae5259d2f40e996170fa958d4df99b026d3ac824152228adcf"
+        },
+        {
+          "number": "15",
+          "text": "祂是[不可度量的光]，純淨、神聖、[沒有玷污]。",
+          "englishTextSha256": "64b8553138f259050d651063f3d83134e368fbfc6ab21e8b57e777b9fdb3243a"
+        },
+        {
+          "number": "16",
+          "text": "祂不可言說，[存在於完全的]不朽壞之中。",
+          "englishTextSha256": "32fdc4b07cb1893a081270d1aaeed5ad25b5d961925ed29245eba3d81179a5ae"
+        },
+        {
+          "number": "17",
+          "text": "（祂）[不]（受局限地存在）於完美、福樂或神性之內，卻遠遠超越（這些）。",
+          "englishTextSha256": "43dbb27321bb82ce81f54e74e1a5b7138eab4e61a813b035a197a64bce15df94"
+        },
+        {
+          "number": "18",
+          "text": "祂既非有形體的，[也非]無形體的。",
+          "englishTextSha256": "e098ffe6efe1d4c7f4abac900c4cc5f33578532b53504120920aaddd58299c16"
+        },
+        {
+          "number": "19",
+          "text": "祂既非大，[也非]小。",
+          "englishTextSha256": "7271ee3c482f343b8da3d6f5f210e8e57821ae13b2debaf382999db3e162eb41"
+        },
+        {
+          "number": "20",
+          "text": "[不可能]說祂有數量，或[有性質]，因無人能[理解祂]。",
+          "englishTextSha256": "54eea85d35042b38a25574b392237c252853dfa97ec1e33c9185d14dc321a991"
+        },
+        {
+          "number": "21",
+          "text": "祂不是[眾存在者中的一個存在者，而是]遠遠超越；[並非][彷彿祂比較高]，而是祂自身（就是崇高的）。",
+          "englishTextSha256": "aee2b8c16fdab3102a096e00ec3ae516ccd9d5f3bf8b2c4f089c1ca179ad9d89"
+        },
+        {
+          "number": "22",
+          "text": "祂既不[參與]諸永世，也不參與時間性，因為參與一個先前設立的[永世]者 [...]。",
+          "englishTextSha256": "0d100c7a7cfb9d51afe1a35d1e929c2c5022fd85fe83b31fadf3801ced74e7ee"
+        },
+        {
+          "number": "23",
+          "text": "祂[並非沒有]被賦予時間的度量，[因為]祂不從別處取得任何東西，[否則所取得的]便如借貸；存在於另一位以前的，[不需要]從[另一位]接受甚麼。",
+          "englishTextSha256": "b91f8aaf96ecedf8697521208b171f886ff699e5fcf18d4891b008cc3f071da0"
+        },
+        {
+          "number": "24",
+          "text": "因祂就是那注視自己、在 «4» [自己的]光中等候的，因那 [...] 是榮耀的。",
+          "englishTextSha256": "3d5574fcdf18bbc5ad9974da1c27e088850c24d9dcde7ed9a0b5a003088e402c"
+        },
+        {
+          "number": "25",
+          "text": "不可度量的純潔屬於祂。",
+          "englishTextSha256": "a7e9d9a990079ed80b1a89a4b845b174294ed84e324dbdaa4209c6df8c42cf12"
+        },
+        {
+          "number": "26",
+          "text": "祂是賜予諸永世的永世。",
+          "englishTextSha256": "2b5f2d2a9bb5942645a267d8aa24e295616f63d1224e62421c6881b14dc692e8"
+        },
+        {
+          "number": "27",
+          "text": "祂是賜予生命的[生命]。",
+          "englishTextSha256": "0375e6e1c6d349331a9cb5002dd2280d2cf60c7c82f841c0df29be7fd43dd0b0"
+        },
+        {
+          "number": "28",
+          "text": "祂是賜予福樂的蒙福者。",
+          "englishTextSha256": "0d583fa268f363ca2bd0e58defaea0d498a4eab2e4d2e1f63fa70ddc8f471b65"
+        },
+        {
+          "number": "29",
+          "text": "祂是賜予知識的知識。",
+          "englishTextSha256": "6a8e243e60f093b4ca22e18e14765f3ce25d4e522e8506b3654f9a238007a618"
+        },
+        {
+          "number": "30",
+          "text": "[祂是]賜予良善的良善。",
+          "englishTextSha256": "a057d77739ebf5780766ab037922723a82058fdb3f39ad0f6f38b45b4c618c9d"
+        },
+        {
+          "number": "31",
+          "text": "[祂是]憐憫和救贖，[賜予憐憫]。",
+          "englishTextSha256": "e7ace0f56d769b4375701f39f8229fca27f8b3f96f762033aa003043f88ff2c6"
+        },
+        {
+          "number": "32",
+          "text": "祂是賜予恩典的恩典，",
+          "englishTextSha256": "b1449c963585b7dabfddbea3634164789de9a42b2acabbee27369a4c851f9689"
+        },
+        {
+          "number": "33",
+          "text": "[並非]因這屬於祂，而是因祂賜下超越度量和理解[的光]。",
+          "englishTextSha256": "ac43906edca1f43276257e34b168e45e9f024c13c5555021d27c7b6b9536eb9d"
+        },
+        {
+          "number": "34",
+          "text": "[我怎能向你談論]祂？[因為]祂的[永世]不受毀滅，安歇，住在[靜默中，休憩]，存在於[萬有以前，因祂]是[一切]永世的引領者，[並且]以自己的良善賜它們力量。』",
+          "englishTextSha256": "111693e85b6ed23c50c6c8cba90fafc5367763a646f928697f254f6a29b022a9"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "閱讀單元 4",
+      "section": "巴貝羅",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "這是因為[我們]不[明白不可言說的事，也]不明白[不能度量的事]，惟有那[從]祂而出、就是從[那位]父而來的，才明白；因[只有]祂向我們[解明]了這事。祂在環繞[祂]的光中察看[自己]，就是在活水[的]泉源中；祂供應[每一個永世]，又藉凝視[靈]的泉源，同時向各方[觀看]自己的形像。",
+          "englishTextSha256": "563a9b3b9cecf215d9abc6a6dc594dde3402317e584acbd2bac016f96387c5ea"
+        },
+        {
+          "number": "2",
+          "text": "祂把自己的願望放在[水]光中，[這光住在]環繞祂[的純光]水[之]泉源中；[祂潛在的思想成為]實在，她便走近，[就是]那在祂光[的輝耀]中，已在祂面前[顯現]的。",
+          "englishTextSha256": "97aa21ffe0fc57e491e5d1f6c3c5060f18bbdd444bd3aca108f81872d22feca1"
+        },
+        {
+          "number": "3",
+          "text": "這是最初的[能力，存在]於萬有以前，[從]祂的心智而出。",
+          "englishTextSha256": "06517e9c014a27760fa02c3b3a6541c8a789f74434ca37f4803b0192ab472890"
+        },
+        {
+          "number": "4",
+          "text": "她[是萬有的眷顧]——她的光[照耀，如同祂的]光——是那[完美的]能力，是完美、不可見、童貞之靈[的]形像。",
+          "englishTextSha256": "770bacbf4218004b9e4db33f0680e575b89208db76360365189931de366c63b1"
+        },
+        {
+          "number": "5",
+          "text": "[最初的能力]就是巴貝羅（Barbelo）的榮耀，是諸永世中完美的 «5» 榮耀，是啟示的榮耀。",
+          "englishTextSha256": "4dbdce5c56b0ba0099af56c202aa77251262e502d9b79a0f87c12609a24b230c"
+        },
+        {
+          "number": "6",
+          "text": "她尊崇童貞之靈，讚美祂，因她是由於祂而出。",
+          "englishTextSha256": "f68bc2e9187c631c7d5d357dbc71d14a8199e2af6568ad033cbc80fc3b722073"
+        },
+        {
+          "number": "7",
+          "text": "這就是最初的思想，祂的形像。",
+          "englishTextSha256": "93e3ef1f63a7d3aeadc0215b0f16fdd285c52d2896df455456ac4b252b3cd250"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "閱讀單元 5",
+      "section": "五元體",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "她成為萬有的母胎，因她存在於所有這些以前，是母父、原初之人、聖靈、三重男性者、三重能力者、具有三重名字的雌雄同體者，也是不可見者中的永恆永世，就是最先發出的那一位。",
+          "englishTextSha256": "2e228897a3cfaf55e84e2d5c9b9f271bbee00d0cbf589acf4c89be35f200f587"
+        },
+        {
+          "number": "2",
+          "text": "‹她›——就是巴貝羅——懇求不可見的童貞之靈，賜她預知；靈同意了。",
+          "englishTextSha256": "c8e75c4d3c7d511ab71b8d9ee86fe7f43c6df86c2320268b83fdaba26156d872"
+        },
+        {
+          "number": "3",
+          "text": "祂[同意]以後，預知走近，侍立在眷顧身旁；眷顧出自不可見的童貞之靈的意念。",
+          "englishTextSha256": "89dde5befa2c5658f54c2e00a6095a0a255b26fcf61b2565b771769117c84b7e"
+        },
+        {
+          "number": "4",
+          "text": "她尊崇祂[和]祂完美的能力巴貝羅，因她們是由於巴貝羅而產生。",
+          "englishTextSha256": "59771b3f7b08e791eaf09f97e8d001447e53dcc49ae8f672a4fb5a1b17ebdc8d"
+        },
+        {
+          "number": "5",
+          "text": "她又再次懇求，賜她[不朽壞]；祂同意了。",
+          "englishTextSha256": "85b9e2cfb6703ade767ba29ca0a6dd034283cfc88ffc75c553c8f6e26104826a"
+        },
+        {
+          "number": "6",
+          "text": "祂[同意]以後，不朽壞[走近]，侍立在意念和預知身旁。",
+          "englishTextSha256": "09ca35d12959980562def41203b695e88a57a51f33b0e5448a1fa397399eecb3"
+        },
+        {
+          "number": "7",
+          "text": "她尊崇不可見者和巴貝羅；她們是由於巴貝羅而產生。",
+          "englishTextSha256": "69ec8228f5b5b8d4a2ed08f1ac98150da3adcb7743eb6717693c3493e43e0401"
+        },
+        {
+          "number": "8",
+          "text": "巴貝羅又懇求，賜她永生；不可見的靈同意了。祂同意以後，永生走近。",
+          "englishTextSha256": "eb3f4fdae4c81bbd29401aa9febb4dda808ac907b66d326787037581170a0aee"
+        },
+        {
+          "number": "9",
+          "text": "她們[侍立]，尊崇不可見的[靈]和巴貝羅，因她們是由於巴貝羅而產生。",
+          "englishTextSha256": "a7b36e0814e8876fbdc5aaccbfbc0184f4e630c9bea6caecfd381dec558daef2"
+        },
+        {
+          "number": "10",
+          "text": "她又再次懇求，賜她真理；不可見的靈同意了。",
+          "englishTextSha256": "4f66fa2445f293256054a0f87af93d3841dd3c1cd5797ffa0606071279a8ec2f"
+        },
+        {
+          "number": "11",
+          "text": "真理走近，她們侍立，尊崇不可見、«6» 可敬慕的靈和祂的巴貝羅，因她們是由於巴貝羅而產生。",
+          "englishTextSha256": "03d28c31c3ad39466a67d38cd8359c5b551a1b544790c7fcbc82608ba35da564"
+        },
+        {
+          "number": "12",
+          "text": "這就是父的永世五元體，是原初之人，是不可見之靈的形像。",
+          "englishTextSha256": "96775e0a43006b07fc7fba804e5e4e3b762e44aa40dfcf454a2c0f9fb9f9d25c"
+        },
+        {
+          "number": "13",
+          "text": "這就是眷顧，即巴貝羅，以及意念、預知、不朽壞、永生和真理。",
+          "englishTextSha256": "2c3b035d7e8c5e17db168dd0a09fec3eb09e587e8f27906c37ed2e271a4fa3f9"
+        },
+        {
+          "number": "14",
+          "text": "這就是雌雄同體的永世五元體，也是永世十元體，就是父。",
+          "englishTextSha256": "c671bd6be9619254398f445aea69ef03b904dfcc89f9eccbc456f7438da172fd"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "閱讀單元 6",
+      "section": "基督受膏",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "祂又以環繞不可見之靈的純光和自己的火花，注視巴貝羅；她便由祂受孕。",
+          "englishTextSha256": "a3e6116f2297bc972d90190b6fb64f83f0376fb7bf7ece15d8fe37698f169dee"
+        },
+        {
+          "number": "2",
+          "text": "祂藉一種近似福樂的光，生出一道光的火花；但那光並不等同祂的偉大。",
+          "englishTextSha256": "6c398d687f762387ef88992a2484d35867013e808bdb278b75a8c957225a4bf3"
+        },
+        {
+          "number": "3",
+          "text": "這就是從母父而出的獨生者，是祂唯一的後裔、父的獨生者、純光。",
+          "englishTextSha256": "6f93d68546d8c55c0da959e7432ad56f34f9d91196bafc8c255c9d2ee470825b"
+        },
+        {
+          "number": "4",
+          "text": "不可見的童貞之靈，也因那產生的光而歡喜；那光從祂眷顧的最初能力，就是巴貝羅而出。",
+          "englishTextSha256": "36e778ce0fd16eac4c6683bfc5b56b2740dec4d6a0b4926e081d3af80ff3179e"
+        },
+        {
+          "number": "5",
+          "text": "祂以自己的膏抹膏他，直到他完全，膏抹毫無缺少，因祂用不可見之靈的膏抹膏他。祂傾注在他身上時，他侍立在祂身旁；他一領受靈，就尊崇聖靈和完美的眷顧，因他是由於她而出。",
+          "englishTextSha256": "1f14801a8a8ae29887229cc4b423dc72248566e6d873f24f3825ba2f0bba014b"
+        },
+        {
+          "number": "6",
+          "text": "他又懇求賜他一位同工，就是心智；祂同意了。",
+          "englishTextSha256": "6431b38cdd0a2021d8ed1fcfb609bd05efe0d52842e55056c9f5c3804e280ea5"
+        },
+        {
+          "number": "7",
+          "text": "不可見之靈同意以後，«7» 心智走近，侍立在基督（受膏者）身旁，尊崇他和巴貝羅；這一切都住進靜默中。",
+          "englishTextSha256": "83994d9ba5e674fbc3ca420458229bc18d078964e35dd0ce516fb45a9aef64c0"
+        },
+        {
+          "number": "8",
+          "text": "心智也願藉不可見之靈的道，造出某物；他潛在的意願成為實在，便走近，與心智和光一同尊崇祂。",
+          "englishTextSha256": "d2bad0d861ec91184f0b1f07fedcc4b1cb40a06a4c7e0fe8323a6278ce4e6d7a"
+        },
+        {
+          "number": "9",
+          "text": "道隨從意願，因自生的上帝基督藉道創造了萬有。",
+          "englishTextSha256": "fb9cda9157dd367455b295a97545e5e18de07403622b70b5a200e5587c18ca69"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "閱讀單元 7",
+      "section": "四道光",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "永生也‹與›祂的意願，心智與預知，一同侍立，尊崇不可見之靈和巴貝羅，因他們是由於她而產生。",
+          "englishTextSha256": "beb63f96ad9e39201619413c26bf4efdb3da6f2d01882fca3e1f9d53160d404c"
+        },
+        {
+          "number": "2",
+          "text": "聖靈又與巴貝羅一同成全祂的兒子、自生的上帝，使他侍立於那偉大、不可見的童貞之靈旁；這是自生的上帝基督之靈，基督曾高聲尊崇祂。",
+          "englishTextSha256": "01d43859394550b9ef3dd096d48801371225c3fa500b6f9b15449b8033e8726b"
+        },
+        {
+          "number": "3",
+          "text": "他藉眷顧而出；不可見的童貞之靈，立這位真正自生的上帝管理萬有。",
+          "englishTextSha256": "3216b8aabb1335449b4e69750c7c2f52d5462f9810dbec36a5804c7a73234552"
+        },
+        {
+          "number": "4",
+          "text": "祂又使一切權勢服在他以下，使真理在他裡面，好讓他認識萬有。他蒙賜一個超乎萬名之上的名，因這名將向配得的人說出。",
+          "englishTextSha256": "b8a759c2b1189e98b215e3a5424edcb43202f5efbf918f0004f8e09c9b31fed8"
+        },
+        {
+          "number": "5",
+          "text": "因從光，就是基督，和不朽壞，藉自生上帝所賜的靈 [...]。他等候他們來侍立 «8» 在他身旁，",
+          "englishTextSha256": "a1564c91f0d4b9267e487d8bcc413a0ef4bebf9c3231a5ec1749a75dadb90364"
+        },
+        {
+          "number": "6",
+          "text": "就是三者：意願、意念、生命；",
+          "englishTextSha256": "951a387364d49fffec8454b0e7113399eeb825bd2fb62b281d46bfe53be26c37"
+        },
+        {
+          "number": "7",
+          "text": "也是四種能力：理解、恩典、感知、明辨。",
+          "englishTextSha256": "c29e4e58b25983224306c20c3d409b446c6d1b5b692cee6f072f798fb5e309d0"
+        },
+        {
+          "number": "8",
+          "text": "恩典屬於光的永世阿莫澤爾（Armozel），他是第一位天使；與這永世同在的，還有三個永世：恩典、真理、形態。",
+          "englishTextSha256": "863d4d23b63487ab8aef715d795becf8c0d1039a6e7e649e827cdd3dd6bd9f57"
+        },
+        {
+          "number": "9",
+          "text": "又有第二道光奧里亞爾（Oriael），被立管理第二個永世。",
+          "englishTextSha256": "53ff9ec6586f24c3a69ebffc69c354846a4019146c2d57c04cde32d690b1458c"
+        },
+        {
+          "number": "10",
+          "text": "與他同在的，另有三個永世：反思、感知、記憶。",
+          "englishTextSha256": "4dc7be5284814feec6db72240b355dcce8ef521b231e2f36d105ee11aa1c89a9"
+        },
+        {
+          "number": "11",
+          "text": "第三道光是達韋泰（Daveithai），被立管理第三個永世；與他同在的，另有三個永世：理解、愛、理想形態。",
+          "englishTextSha256": "94e15d9a4fd8252e849f1537fc01e8810c9e8a13cebb5076e794c30672946be7"
+        },
+        {
+          "number": "12",
+          "text": "第四個永世被立管理第四道光埃勒勒特（Eleleth）。",
+          "englishTextSha256": "c3fb067aaace11f2fd8d19994c03a6bb1a50adf8efe67a08b40e9fdbcdcd3067"
+        },
+        {
+          "number": "13",
+          "text": "與他同在的，另有三個永世：完美、和平、索菲亞。",
+          "englishTextSha256": "0ab79d54bcbfd1592202450e4e60ff5aef4aa717752b6ba8eb103d3647827bbb"
+        },
+        {
+          "number": "14",
+          "text": "這就是侍立在自生上帝身旁的四道光。",
+          "englishTextSha256": "e6e72d4d18f5a67a8f206f5dea66f443c83b389910dda365dcc9007ca2db9843"
+        },
+        {
+          "number": "15",
+          "text": "這就是藉不可見之靈的意願和恩賜，侍立在大能者之子、自生的基督身旁的十二永世；這十二永世屬於自生之子。",
+          "englishTextSha256": "6b95b8fbb0a6234e8285ab5b0f7e88e3eab10fb4953b9ea2a1ce6bc420b0b895"
+        },
+        {
+          "number": "16",
+          "text": "一切都是藉聖靈的意願，經由自生者而立定。",
+          "englishTextSha256": "9833bab98a7b711a0252c849abfb6d314f1786e043d784d1801365b7f4a34f57"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "閱讀單元 8",
+      "section": "亞達瑪斯與塞特",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "又從完美心智的預知，藉不可見之靈的意願和自生者意願的啟示，發出‹那位›完全之人，就是最初的啟示，也就是真理。",
+          "englishTextSha256": "c151406a7e3cca51c289405f189705a3bd38f1bed679a7a2af3629726ec9b20a"
+        },
+        {
+          "number": "2",
+          "text": "童貞之靈給他起名為皮格拉－亞達瑪（斯）（Pigera-Adama(s)），又立他在 «9» 第一個永世中，與大能者、自生者基督同在，位於第一道光阿莫澤爾旁，由他的眾能力護送。",
+          "englishTextSha256": "dd704ba51de8b953a1ea67418a62d87ca3f7454d88311b8bfb81cb85981b4f42"
+        },
+        {
+          "number": "3",
+          "text": "不可見者又賜他屬靈、不可侵害的力量。",
+          "englishTextSha256": "5882d5eee844013571e04085f25526e7162a9368e0b92094381302a97c75743c"
+        },
+        {
+          "number": "4",
+          "text": "他開口尊崇、讚美不可見之靈，說：『萬有因你而產生，萬有也必歸向你。",
+          "englishTextSha256": "e689cc0d5b9ea1de83b57383998f83bac1f789d43dd8d8112dde5f9a96838480"
+        },
+        {
+          "number": "5",
+          "text": "我要讚美、尊崇你和自生者，以及三個永世：父、母、子，就是完美的能力。』",
+          "englishTextSha256": "4ef6df913404ad22d6c21c2ba03732ef8a352c747b343b8b2ba5a59d13a09197"
+        },
+        {
+          "number": "6",
+          "text": "他又立自己的兒子塞特管理第二個永世，在第二道光奧羅耶爾（Oroiel）面前；在第三個永世中，塞特的後裔被立管理第三道光達韋泰，聖者的靈魂也被安置在其中。",
+          "englishTextSha256": "60b494d880fd63f8b08727bd42cc3e314f349dc75dbce6f42ea70a1d465def5b"
+        },
+        {
+          "number": "7",
+          "text": "在第四個永世中，安置那些不認識圓滿界、沒有立刻悔改，反而過了一段不悔改的日子、後來才悔改之人的靈魂。",
+          "englishTextSha256": "ca6dcdad30d854bfca2e2737d61b0cdf55866a26faaf8c1f2b2f794397322fa3"
+        },
+        {
+          "number": "8",
+          "text": "這些就是第四道光埃勒勒特。",
+          "englishTextSha256": "77a5556f7715f0d108f428d8cf733ac63e41c139040193e6e61f74fc716b71fe"
+        },
+        {
+          "number": "9",
+          "text": "這些是尊崇不可見之靈的受造者。",
+          "englishTextSha256": "7b5dd12107d36a9cb1685d3391adddd4be23353f9c1d5cd2df9f01ec2731d830"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "閱讀單元 9",
+      "section": "索菲亞的過失",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "反思的索菲亞（Sophia）是一個永世，她憑自己想出一個思想，同時帶著不可見之靈的構想和預知。",
+          "englishTextSha256": "90282ed743b67acb24908dff01b53cb9e52be6fdc00f0af4bd76dc9b51c462c6"
+        },
+        {
+          "number": "2",
+          "text": "她願從自己裡面生出一個形像，卻沒有靈的同意——靈並未接受這事——也沒有她的伴侶和他的商議；她男性一面的面容，也未接受這事。",
+          "englishTextSha256": "fdfad14700c791d16cfa6d60bb939991c24f5bd5a9e979f30371c491a4807dff"
+        },
+        {
+          "number": "3",
+          "text": "她沒有尋得伴侶，又未經靈的同意和伴侶的知悉便自行商議，卻仍生產；«10» 因住在她裡面不可侵害的力量，",
+          "englishTextSha256": "fe6216d2d630e21aa51b9849b1a3f8a50044f1046cbd0e9ab257c827b2b1bb73"
+        },
+        {
+          "number": "4",
+          "text": "她的思想並未徒然無果，而從自己生出一個不完全、與自己形貌不同的存在。她沒有伴侶便造了他，他的形貌與母親不同，具有另一種形態。",
+          "englishTextSha256": "d83b81d4496da56fe50a2c16930a0fac8f9fbcb2cec95700c63756ee6de2795a"
+        },
+        {
+          "number": "5",
+          "text": "她看見自己意願所生的結果時，他變成獅面龍形，",
+          "englishTextSha256": "36f1c7116e78f0c021fbc710d6b985861f8ad1e0190bcdff6c0a8db1d928c648"
+        },
+        {
+          "number": "6",
+          "text": "眼睛像閃動的雷電之火。",
+          "englishTextSha256": "a9002c74b096e82eeabe94f038a4dff791974309133efb20d70fd20dd1f8a258"
+        },
+        {
+          "number": "7",
+          "text": "她把他從自己身旁推開，推到那些地方之外，免得任何不死者看見他，因她在無知中造了他。",
+          "englishTextSha256": "19926c0316e20c31934b17dfaccfb47f49a9979c352a2c1ef368bcdab4c11ac9"
+        },
+        {
+          "number": "8",
+          "text": "她又用發光的雲包圍他，在雲中立起寶座，使任何人都不能看見他，惟有名為眾生之母的聖靈能看見；她給他起名為雅爾達巴奧特（Yaltabaoth）。",
+          "englishTextSha256": "82821086cd208ab24b71f0a596f4296ce8631fa20aa418c7ebfd1de2566ba2fb"
+        },
+        {
+          "number": "9",
+          "text": "這就是從母親取得強大能力的首席執政者。",
+          "englishTextSha256": "6e2c82f66b872c50248d581874c6dfbcc6aa178e7710eb17231f3ee5492a3dc4"
+        },
+        {
+          "number": "10",
+          "text": "他從她那裡掙脫，離開了自己出生的地方。",
+          "englishTextSha256": "14ef0617246bbc578dfe17ebab875d3953bd64900d6adf75fdaa7a3d71cc6d04"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "閱讀單元 10",
+      "section": "雅爾達巴奧特創造執政者",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [
+        "2",
+        "3",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "verses": [
+        {
+          "number": "1",
+          "text": "他抓住一道至今仍存在的明亮火花，為自己再造出諸永世；他因內裡的驕傲而驚嘆，又為自己生出眾權勢。",
+          "englishTextSha256": "1466a40b67cba34c2ff94f3a08210e8951312aa98fae3216c19af640b1487ee6"
+        },
+        {
+          "number": "4",
+          "text": "第一位名叫阿托特（Athoth），各世代稱他為[收割者]。",
+          "englishTextSha256": "e1effde447d6d64f5bd04b8b478209f87009d478e5fd0247741e2bb501fbdfc5"
+        },
+        {
+          "number": "5",
+          "text": "第二位是哈爾馬斯（Harmas），[就是那]邪惡的[眼睛]。",
+          "englishTextSha256": "89125cff758f5eeab46d54debc53be435eddacdbe8f81049e9e65758909c47c9"
+        },
+        {
+          "number": "6",
+          "text": "第三位是卡利拉－翁布里（Kalila-Oumbri）。",
+          "englishTextSha256": "e4e5e9db771e0667c7840363d9f34583ba0bc8240bb22b5cae2d6a474e166e91"
+        },
+        {
+          "number": "7",
+          "text": "第四位是雅貝爾（Yabel）。",
+          "englishTextSha256": "6fa67f11c337885e29e102cc3c41bb9e991534bc058ac3a8879d5fdf73dd8d0b"
+        },
+        {
+          "number": "8",
+          "text": "第五位是阿多奈烏（Adonaiou），稱為薩巴奧特（Sabaoth）。",
+          "englishTextSha256": "3b1bec24bde0bf46642d065d56ac045c93e69100fa40bbe1f244d9ef7162ba4c"
+        },
+        {
+          "number": "9",
+          "text": "第六位是該隱，世世代代的人稱他為太陽。",
+          "englishTextSha256": "c2afb5b6411ed8406f2e4f6c6e1c513bbb599a2cd8121eef883144990fe3728a"
+        },
+        {
+          "number": "10",
+          "text": "第七位是亞伯。",
+          "englishTextSha256": "b2c7bdb215634bfd5f43ea5ffd08119bbfa5378b90a050758fd7d6ca79c553ad"
+        },
+        {
+          "number": "11",
+          "text": "第八位是阿布里塞內（Abrisene）。",
+          "englishTextSha256": "b0b2875a30abcb9f07bda50d48ea1bfef3d8b2531967ac89cc20662f83496e23"
+        },
+        {
+          "number": "12",
+          "text": "第九位是約貝爾（Yobel）。«11»",
+          "englishTextSha256": "76eb7a54fc1c4b37d44e46115347cd2707b5628645794798633e86a1498645ce"
+        },
+        {
+          "number": "13",
+          "text": "第十位是阿爾穆皮耶爾（Armoupieel）。",
+          "englishTextSha256": "57caa3f3f8ae1191b3dd2ab9f1a44ccc11ca8664c6685735195cf450b661c9d4"
+        },
+        {
+          "number": "14",
+          "text": "第十一位是梅爾凱爾－阿多內因（Melcheir-Adonein）。",
+          "englishTextSha256": "e2e5e46153a1541c8a727beec3bd2df80d4062e4787c6ffdf767400566d4153c"
+        },
+        {
+          "number": "15",
+          "text": "第十二位是貝利亞斯（Belias），管理陰間的深處。",
+          "englishTextSha256": "332da19334dda35ce5eccb105287d7dd464b5fe38b582d3ed7dfb09e4c039b51"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "閱讀單元 11",
+      "section": "七位王",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "他又立了七位王，各自對應七重天之上的穹蒼；另立五位管理深淵的深處，使他們統治。",
+          "englishTextSha256": "35eeb09eaeeaf7ce7b04d749e93ec455af6c36170cbf492f171e5dc8593c65a1"
+        },
+        {
+          "number": "2",
+          "text": "他把自己的火分給他們，卻沒有分出從母親取得的光之能力，因他是無知的黑暗。光與黑暗混合時，使黑暗發亮；黑暗與光混合時，使光變暗，結果既非光也非暗，而成了陰沉。",
+          "englishTextSha256": "26068a7998c5546f376f8dfa81cb928e170d6d53f351983132c9fc6b492922db"
+        },
+        {
+          "number": "3",
+          "text": "這軟弱的執政者有三個名字：第一是雅爾達巴奧特，第二是薩克拉斯（Saklas），第三是薩瑪爾（Samael）。他內心驕傲而邪惡，因他說：『我是上帝，除我以外沒有神。』這是因他不知道自己的力量，不知道自己所出的地方。",
+          "englishTextSha256": "983ea79a0de0ac701213e122429f493ab37bc9abff6866ef0c1bb07bc62ac762"
+        },
+        {
+          "number": "4",
+          "text": "眾執政者又為自己造了七種能力，每一種能力各造六位天使，因此共有三百六十五位天使；以下是與那些名字相應的身體：",
+          "englishTextSha256": "10d91abdc37a84af161978f5a6129797bb07cf4d6df9550530ae8d157409fc12"
+        },
+        {
+          "number": "5",
+          "text": "第一位‹是›阿托特，有羊的面孔；第二位是埃洛艾烏（Eloaiou），有驢的面孔；第三位是阿斯塔法約斯（Astaphaios），有[鬣狗]的面孔；第四位是雅奧（Yao），有七頭[龍]的面孔；第五位是薩巴奧特，有龍的面孔；第六位是阿多寧（Adonin），有猴子的面孔；第七位是薩貝德（Sabbede），有發光火焰的面孔。",
+          "englishTextSha256": "8081055baae6241979ccf7ee8993bf9d469c586adbbdb76728b5182e599a448e"
+        },
+        {
+          "number": "6",
+          "text": "這些就是一週的七重面向。",
+          "englishTextSha256": "c9e1106d1b9aafe1efbc05416d400b2faffc72b93ef24a5f01246d768f78c901"
+        },
+        {
+          "number": "7",
+          "text": "雅爾達巴奧特卻有眾多 «12» 面孔，比所有其他的更多；所以在撒拉弗中間時，他能隨自己的意思，在眾人面前換上任何面孔。",
+          "englishTextSha256": "b7133185019511d93a1bab64ca611b174a845aed5af217c6dd69c187f38e9f45"
+        },
+        {
+          "number": "8",
+          "text": "他因把自己的火分給他們，就成了他們的主宰。",
+          "englishTextSha256": "e265413377978888ca343bf81cc9267f9d96f882b80df35bb78725bf27eb4f30"
+        },
+        {
+          "number": "9",
+          "text": "他憑母親的光而具有榮耀的能力，因此自稱上帝，並不順服自己所出的地方。",
+          "englishTextSha256": "17950ff4ee3f690217cae435631044efefb6930472bfa9e26f2151e943a71068"
+        },
+        {
+          "number": "10",
+          "text": "他又在思想中，把七種能力與同在的權勢結合；他一說，就成就。他從最高者開始，給每種能力起名：",
+          "englishTextSha256": "a675611f407f3832faa7ddc6a72f6291142df2d59a290e323a9256da9caa0d85"
+        },
+        {
+          "number": "11",
+          "text": "第一是良善，與第一位權勢阿托特同在；第二是眷顧，與第二位埃洛艾奧（Eloaio）同在；第三是神性，與第三位阿斯特拉法約（Astraphaio）同在；第四是主權，與第四位雅奧同在；第五是國度，與第五位薩巴奧特同在；第六是嫉妒，與第六位阿多內因（Adonein）同在；第七是索菲亞，與第七位薩巴特翁（Sabbateon）同在。",
+          "englishTextSha256": "1a28f289c3fefadbd72d08637c375b3969684cf26a51a2903c19166e098a3b0d"
+        },
+        {
+          "number": "12",
+          "text": "這些也各有穹蒼，對應天上的每個永世。",
+          "englishTextSha256": "0a54eb66bec40bc44eef076d7dccd3a9e7ceb9d39f260cd7734f15e1b450252c"
+        },
+        {
+          "number": "13",
+          "text": "他們獲賜與天上眾存在的榮耀相應的名字，為使那些能力[毀滅]；然而，在創生者[給他們的]名字中，仍有能力居住。可是，那些按照天上眾存在的榮耀所給的名字，對他們將意味著毀滅和軟弱。",
+          "englishTextSha256": "3e63679691e533d7bc4adfb5b3be8a819fe7130cddf322b75b70f30a4d0a997d"
+        },
+        {
+          "number": "14",
+          "text": "如此，他們各有兩個名字。",
+          "englishTextSha256": "cbe4e0dea40f61a1e4e3f71164adcd54c48bf435c85719296bf3e2797a5a29ba"
+        },
+        {
+          "number": "15",
+          "text": "他按照最初產生的諸永世之形貌，安排一切，好能 «13» 仿照不朽壞者造出它們。",
+          "englishTextSha256": "aaf5f3995211ed1d88586ee4c55a1318e4b1221b7a9d5bb048c56c82e661ff38"
+        },
+        {
+          "number": "16",
+          "text": "他並非看見不朽壞的眾存在，而是憑內裡從母親取得的能力，在自己裡面生出世界的樣式。他看見周圍的受造界，以及從自己發出、環繞自己的天使眾軍，就向他們宣告：『我是忌邪的上帝，除我以外沒有上帝。』",
+          "englishTextSha256": "a6bfe857eb76d619270f0a357fdcd37d54027c3e8fcac6bf29e77baa5c565f35"
+        },
+        {
+          "number": "17",
+          "text": "但他這樣宣告，就向侍立的天使暗示，還有另一位上帝；若沒有另一位，他怎能嫉妒另一位呢？",
+          "englishTextSha256": "10bbf037758de2b9b5c7fa1f7623af1723a3a6ba8dc8dfc800d4b6e781fa16df"
+        },
+        {
+          "number": "18",
+          "text": "母親隨即開始『來回移動』；隨著她光的輝耀減弱，她察覺了缺欠。因伴侶未曾與她一同同意，她便變得昏暗。』",
+          "englishTextSha256": "b680411ed9b06154409651397881fba5f18d09057f802c34ab2d0f39c0c3fdbf"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "閱讀單元 12",
+      "section": "母親悔改",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "我卻問：『主啊，「她來回移動」是甚麼意思？』祂微笑說：『不要以為這與摩西所說「在水面上」相同，不是的！",
+          "englishTextSha256": "37ef8a3b599aad2f92e0ee369ae904988778b077279200fba2447db304c48b7f"
+        },
+        {
+          "number": "2",
+          "text": "相反，她目睹所發生的惡事，以及兒子所行的偷竊，就悔改了；在無知的黑暗中，遺忘淹沒了她，她開始感到羞愧。",
+          "englishTextSha256": "4988896d9382f8426e0f0995b15c2f61f76ffebecee332a2e68e350d277584fc"
+        },
+        {
+          "number": "3",
+          "text": "這移動就是「往返」。驕傲者從母親取得能力，因他無知，以為除了母親以外，沒有任何存在。",
+          "englishTextSha256": "3e6198f5674ee3ad4ea5569c928ef533cd300d13b5d91745cfc39ea62c3ed150"
+        },
+        {
+          "number": "4",
+          "text": "他看見自己所造的天使眾軍後，便把自己高舉在他們之上。",
+          "englishTextSha256": "ed06c8c21bcc97d60b66546968f95c26c2bd670ea4c7ddd3915015960018b12a"
+        },
+        {
+          "number": "5",
+          "text": "母親察覺黑暗的衣袍有缺陷時，就明白伴侶沒有與她一同同意。",
+          "englishTextSha256": "69ef79a3be2dcf46d71ed2b1ee23d95a1e57f8e1a1f3eb9f43c5f9cf6f364b0e"
+        },
+        {
+          "number": "6",
+          "text": "她悔改，«14» 大大流淚；整個圓滿界聽見她悔改的禱告，便為她讚美不可見的童貞之靈。",
+          "englishTextSha256": "9dcefc46afefbfd265078c3f763e7486e8b8f61841785d900c3ed82f1bec0c36"
+        },
+        {
+          "number": "7",
+          "text": "聖靈從他們整個圓滿界傾注在她身上；她的伴侶不是獨自走近她，而是藉圓滿界走近，好修復她的缺欠。她被接上去，卻不是到自己的永世，而是到兒子以上，使她住在第九層，直到修復缺欠。",
+          "englishTextSha256": "6edbf127831f43297918b481e0f1be729553dcc8e61c814c93f9d463a4fba000"
+        },
+        {
+          "number": "8",
+          "text": "又有聲音從高處天上的永世發出：『人存在，人子也存在。』首席執政者雅爾達巴奧特聽見，以為聲音出自母親，卻不知道聲音從何而來。",
+          "englishTextSha256": "c93d5f198bfeb498ccf2157ac9531c8bde5fd6021b15b8384686a632bf779e41"
+        },
+        {
+          "number": "9",
+          "text": "祂也教導他們，就是那神聖完美的母父、完美的眷顧、不可見者的形像；不可見者是萬有之父，一切藉祂而有，祂是原初之人，因祂以男性形態顯明自己的樣式。",
+          "englishTextSha256": "cf09dfe6b45c6ce4e84fc36bc48c338b7eb8ecdd46a8f162f46508d9a21950f9"
+        },
+        {
+          "number": "10",
+          "text": "首席執政者的整個永世震動，深淵的根基搖移；這形像顯現時，物質之上的水底也被照亮。所有權勢和首席執政者觀看，看見他們以下的整個區域都被照亮。",
+          "englishTextSha256": "b7b563eac7aed4a6d322466a37995ce684eeaf0c0ea373e8ce85aa012c3bfa90"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "閱讀單元 13",
+      "section": "眾權勢創造亞當",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "他們又藉光看見水中形像的輪廓，«15» 他便對侍立的權勢說：『來，讓我們按上帝的形像，照我們的樣式造一個人，使他的形像成為我們的光。』",
+          "englishTextSha256": "ae18b7af73f207664d5194c62c02d56af5ea9f244d7727f4b2321a6b98c23ffb"
+        },
+        {
+          "number": "2",
+          "text": "他們各憑自己的能力，按照分派的特性創造；每位權勢，都根據他在靈魂層面所見形像的輪廓，提供一種特性。",
+          "englishTextSha256": "734fe88daafc2eb5d7183bf17523d50fc10b30be7903109294f3e627f3ede317"
+        },
+        {
+          "number": "3",
+          "text": "他按完美原初之人的樣式，造了一個存在。他們說：『讓我們稱他為亞當，使他的名字成為我們光的能力。』眾能力於是開始：",
+          "englishTextSha256": "dedb3cd05a693f2189b4d0a240e6f88f50c1d0b74b9500c534a0cd5c9c747b53"
+        },
+        {
+          "number": "4",
+          "text": "第一位良善造了活的骨，第二位眷顧造了活的筋。",
+          "englishTextSha256": "8ea491e7842ade570d718b83f1cd0c83e10171f9ef8e9ecfdd171699225bd451"
+        },
+        {
+          "number": "5",
+          "text": "第三位神性造了活的肉，第四位主權造了活的骨髓。",
+          "englishTextSha256": "4d5ab311ac90768a6624970d0f8e0011e73d7d340cd54696d305f8dc57ba1af6"
+        },
+        {
+          "number": "6",
+          "text": "第五位國度造了活的血。",
+          "englishTextSha256": "abb0a64af58b8e938ba2c2f4c56dcb39ceb6edc7626fe2f7c813c4bd48087693"
+        },
+        {
+          "number": "7",
+          "text": "第六位嫉妒造了活的皮膚。",
+          "englishTextSha256": "34dfeb12c6d169d1bb66304240616a78e06e9ed90c854c5b8b8351111fbf1373"
+        },
+        {
+          "number": "8",
+          "text": "第七位理解造了活的毛髮。",
+          "englishTextSha256": "20c607fae48b8c91191a3c9b3981df92cb9cee4a07ae59d947f324a0f459bcb3"
+        },
+        {
+          "number": "9",
+          "text": "天使眾軍侍立在他身旁，從眾權勢取得生命靈魂的七種質料，好造出肢體和軀幹的尺寸，並使各部分彼此正確運作。",
+          "englishTextSha256": "33edb64bc43cc694263505a074ff63c89804fba5dd2db50afc8a759aeffe692d"
+        },
+        {
+          "number": "10",
+          "text": "第一位開始造頭；Eteraphaope-Abron 造他的頭；Meniggesstroeth 造腦；Asterechmen 造右眼；Thaspomocham 造左眼；Yeronumos 造右耳；Bissoum 造左耳；Akioreim 造鼻；«16» Banen-Ephroum 造嘴唇；Amen 造牙齒；Ibikan 造臼齒；Basiliademe 造扁桃腺；Achcha 造懸雍垂；Adaban 造頸；Chaaman 造椎骨；Dearcho 造喉；Tebar 造 [...]；[...] 左肩；Mniarchon 造 [...]；[...] 左肘；Abilrion 造右腋下；Evanthen 造左腋下；Krys 造右手；Beluai 造左手；Treneu 造右手指；Balbel 造左手指；Kriman 造手指甲；Astrops 造右乳；Barroph 造左乳；Baoum 造右肩關節；Ararim 造左肩關節；Areche 造肚腹；Phthave 造肚臍；Senaphim 造腹部；Arachethopi 造右肋；Zabedo 造左肋；Barias 造 [...]；[...] 左髖；Abenlenarchei 造骨髓；Chnoumeninorin 造骨；Gesole 造胃；Agromauma 造心；Bano 造肺；Sostrapal 造肝；Anesimalar 造脾；Thopithro 造腸；Biblo 造腎；Roeror 造筋；Taphreo 造身體的脊柱；Ipouspoboba 造靜脈；Bineborin 造動脈；Aatoimenpsephei，各肢體的氣息屬他們；Entholleia 造所有肉；Bedouk 造右臀；Arabeei 造左陰莖；Eilo 造睪丸；Sorma 造生殖器；Gorma-Kaiochlabar 造右大腿；Nebrith 造左大腿；Pserem 造右腿的腎；Asaklas 造左腎；Ormaoth 造右腿；Emenun 造左腿；Knyx 造 «17» 右脛骨；Tupelon 造左脛骨；Achiel 造右膝；Phneme 造左膝；Phiouthrom 造右腳；Boabel 造其腳趾；Trachoun 造左腳；Phikna 造其腳趾；Miamai 造腳趾甲；Labernioum 造 [...]。管理這一切的有七位：Athoth、Armas、Kalila、Jabel。在肢體中特別運作的則是：頭，Diolimodraza；頸，Yammeax；右肩，Yakoubib；左肩，Yerton；右手，Oudidi；左手，Arbao；右手指，Lampno；左手指，Leekaphar；右乳，Barbar；左乳，Imae；胸，Pisandraptes；右肩關節，Koade；左肩關節，Odeor；右肋，Asphixix；左肋，Synogchouta；肚腹，Arouph；子宮，Sabalo；右大腿，Charcharb；左大腿，Chthaon；全部生殖器，Bathinoth；右腿，Choux；左腿，Charcha；右脛骨，Aroer；左脛骨，Toechtha；右膝，Aol；左膝，Charaner；右腳，Bastan；其腳趾，Archentechtha；左腳，Marephnounth；其腳趾，Abrana。",
+          "englishTextSha256": "967b2a0d06955619c6761eeb60e2848a1b94f767ae8f540559f5369430d6785a"
+        },
+        {
+          "number": "11",
+          "text": "掌管這一切的有七位，7：Michael、Ouriel、Asmenedas、Saphasatoel、Aarmouriam、Richram、Amiorps。",
+          "englishTextSha256": "b5d31014f812b5daab7c75cb23ec8ccef90f2aed5c095878cafa92cf5d0f76db"
+        },
+        {
+          "number": "12",
+          "text": "掌管感官的是 Archendekta；掌管感知的是 Deitharbathas；掌管想像的是 Oummaa；掌管比例分配的是 «18» Aachiaram；掌管一切衝動的是 Riaramnacho。",
+          "englishTextSha256": "68c0dcd5e8f3f079f599015e9956dff545ab4de0aa6d98343eec94593aaf91e1"
+        },
+        {
+          "number": "13",
+          "text": "住在全身的邪魔，其根源定為四種：熱、冷、濕、乾。",
+          "englishTextSha256": "281b7eaead7a52c1687f73e719d5ff735856feec43c6f8fbd7aecca64f6bd6ac"
+        },
+        {
+          "number": "14",
+          "text": "它們全體的母親是物質；掌管熱的是 Phloxopha，掌管冷的是 Oroorrothos，掌管乾的是 Erimacho，掌管濕的是 Athuro。",
+          "englishTextSha256": "0412574853b0f072e84f0c997226bdc73f3b84b024ed7833a449f87e607d55fe"
+        },
+        {
+          "number": "15",
+          "text": "它們全體的母親 Onorthochras 站在其中，因她沒有界限，與它們全都結合；她確實是物質，因她滋養它們。",
+          "englishTextSha256": "7c48033927b309096e2d7edfad08a7b68f34c226b33cd9bd3c87a0712c77c8b5"
+        },
+        {
+          "number": "16",
+          "text": "四位首要邪魔是：屬於快樂的 Ephememphi，屬於慾望的 Yoko，屬於悲傷的 Nenentophni，屬於恐懼的 Blaomen。",
+          "englishTextSha256": "f1ac6d27f0d20d1cdf12c331f88b10e52de60a08870763202fab64add98f6f62"
+        },
+        {
+          "number": "17",
+          "text": "它們全體的母親是 Esthensis-Ouch-Epi-Ptoe。",
+          "englishTextSha256": "0e405a77d9da5c308c7ddeb964846202ecc10b9e2df48a37bc00d1c55e0d5291"
+        },
+        {
+          "number": "18",
+          "text": "各種激情從四位邪魔而出；從悲傷而出的有羨妒、嫉妒、不幸、困擾、痛苦、殘酷、焦慮、哀哭等等。",
+          "englishTextSha256": "6bb198ecf5c24277e104791ea6ecfe6a5a589bf8fbfbdf202ebcf8e3f67e51a3"
+        },
+        {
+          "number": "19",
+          "text": "從快樂而出的，是眾多邪惡、空虛的傲慢，以及類似的事。",
+          "englishTextSha256": "36df0068a875d02f0c12af2ed9406a9527f32ca8925a939c7492131fa8c044b2"
+        },
+        {
+          "number": "20",
+          "text": "從慾望而出的，有怒氣、狂怒、苦毒、苦澀的激情、永不滿足，以及類似的事。",
+          "englishTextSha256": "1fdca2c4c0d0d3af2fa2db48944e4310933a40a5477feb650afc3964c04c2e16"
+        },
+        {
+          "number": "21",
+          "text": "從恐懼而出的，有驚駭、卑躬屈膝、困苦和羞辱。",
+          "englishTextSha256": "40390f8bc4ad9d01cd7f38d679a189c6cc4ebe2062436e86c2a5434a437b7f7e"
+        },
+        {
+          "number": "22",
+          "text": "這一切既像有德行的事，也像邪惡的事。",
+          "englishTextSha256": "860579a38a81b29ef50764256bf64f24ef1aa58a4ad2607f160b06fc684138f1"
+        },
+        {
+          "number": "23",
+          "text": "洞察它們的實情，卻來自物質靈魂的首領 Anaro，«19» 因這關乎七種感官，關乎 Ouch-Epi-Ptoe。",
+          "englishTextSha256": "75230642e8bc951c6424620520ba2de141f7f06c607f05021a47bbcbc9f732de"
+        },
+        {
+          "number": "24",
+          "text": "天使的數目如下：合共三百六十五位。",
+          "englishTextSha256": "c85b08386962dcd83ca438c77661331766176fd64cbd9dcfa3bf85a6d691a64a"
+        },
+        {
+          "number": "25",
+          "text": "他們全都逐個肢體地工作，直到完成靈魂層面的身體和物質的身體。",
+          "englishTextSha256": "91d9dc45bfaa16a1db88f94e533ab0f30917f776bc3ce58c7b499a4eac36c108"
+        },
+        {
+          "number": "26",
+          "text": "此外，還有其他的，掌管其餘激情。",
+          "englishTextSha256": "f9db7ba1755b38efe9b8cc70c85346a1fac0303424d58bbd7ba2fb40a60416ac"
+        },
+        {
+          "number": "27",
+          "text": "我雖沒有為你列出他們，但你若想知道他們是誰，這一切都寫在《瑣羅亞斯德之書》中。",
+          "englishTextSha256": "d09b8947b9261739ae4c3b24d4ac359693c4fcdf60f29809f77ea72a9004c6e3"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "閱讀單元 14",
+      "section": "靈被吹入亞當",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "所有天使和邪魔一直勞作，直到塑成靈魂層面的身體；但他們所造的，長久全然呆滯，毫無動作。",
+          "englishTextSha256": "e175174f05f32b4a7bf86d6425ee5a3721ebceabac745a805e301aecf6bcb6bd"
+        },
+        {
+          "number": "2",
+          "text": "母親想收回曾賜給首席執政者的能力，就懇求萬有至慈悲的母父。",
+          "englishTextSha256": "218ffb7a951d8e5436daf79cd5698529c41020421292e4b398ec749ec3343c15"
+        },
+        {
+          "number": "3",
+          "text": "祂以神聖的諭令，把五道光差到首席執政者的天使所在之處；他們獻策，要引出母親的能力，便對雅爾達巴奧特說：『把你的靈吹入他的面孔，他的身體就會站起來。』他便把自己的靈，就是母親的能力，吹進他的面孔。",
+          "englishTextSha256": "ecdd925a7d49e7527e838fab848658cd09ebd1dfc639d81b633b1b498adc8cb8"
+        },
+        {
+          "number": "4",
+          "text": "他毫不知情，因他處於無知；母親的能力便從雅爾達巴奧特出去，進入他們照那從起初就有者的形像所塑成、屬靈魂層面的身體。",
+          "englishTextSha256": "1adba8dc0958c8f32961c3b2f6c4cf81eb224036d52ee58ca684eb1e6eae5490"
+        },
+        {
+          "number": "5",
+          "text": "身體動了，得著力量，發出光輝。那時，其餘的 «20» 能力便嫉妒，因他是經他們全體而產生，他們把自己的能力賜給這人；他的智性卻超過造他的眾者和首席執政者。",
+          "englishTextSha256": "1782e3f218296a2a34a927808f5ae93a14abb58fc26a93c61c6dc8385a8e9844"
+        },
+        {
+          "number": "6",
+          "text": "他們看見他發光，比他們更能思考，又不受邪惡拖累，就把他舉起，扔到一切物質最底層的區域。",
+          "englishTextSha256": "50db5c8b9177e9c3397053312ce2df966c04837d234b0206d360344c462cbb64"
+        },
+        {
+          "number": "7",
+          "text": "但那蒙福的母父、良善慈悲者，憐憫從首席統治者引出的母親之能力，因他們可能控制這靈魂與感官的身體。祂藉良善的靈和大憐憫，差一位幫助者給亞當，就是從祂而出、稱為『生命』的光輝反思。",
+          "englishTextSha256": "cd608b099a0aadfa4c10f685b52c19275e130bc9ca143d7364800482db715289"
+        },
+        {
+          "number": "8",
+          "text": "她與他一同工作，幫助整個受造界，使他恢復完美，教導他關於後裔下降的事，又教導他上升之路，就是它下降所經的路。",
+          "englishTextSha256": "8843bf424fa509133825568ce0fe189a715d146eec8b9bf8ed50ea83bd574977"
+        },
+        {
+          "number": "9",
+          "text": "光之反思隱藏在亞當裡面，使執政者不知情，卻使反思修復母親的缺欠。人因裡面的光影而顯明，他的智性超過所有造他的眾者。",
+          "englishTextSha256": "9e2516a9e07e4efa3752345f42d2bcfcabd5a1b68f598261638a22acb9a18a3a"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "閱讀單元 15",
+      "section": "執政者合謀對付亞當",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "他們向下觀看，知道他的智性超過自己，就與執政者群體和所有天使一同聚集商議。",
+          "englishTextSha256": "1f996a8d1910302757591b49421b11fbaa090d1ad5a7e0ed05d41e74f2820f39"
+        },
+        {
+          "number": "2",
+          "text": "他們取火、土 «21» 和水，彼此混合，又加上四股火熱的風，把它們混合加工，發出巨大的喧聲。他們把他帶進死蔭，好再次以土、水、火、風塑造他；這存在的根源是物質，就是黑暗的無知、慾望，以及他們虛假的靈。",
+          "englishTextSha256": "de79552d6fb5c6aa532af0dac391bae2bb0a2dbad8773c4bfaa60f880e3246d8"
+        },
+        {
+          "number": "3",
+          "text": "這是身體形模的墳墓，是強盜用來給人穿上的，也是遺忘的鎖鏈；他便成了必死的人。",
+          "englishTextSha256": "46d887ebe382836aea372d1cad788bf7cd5612a75cef211e9917ee8f3d69c53a"
+        },
+        {
+          "number": "4",
+          "text": "這是最先下降者，也是最初的分裂；但住在他裡面的光之反思，喚醒了他的智性。",
+          "englishTextSha256": "49376706ce49e7135108cab77ad8b91042e25f2e18d7d9bea0c137158454669b"
+        },
+        {
+          "number": "5",
+          "text": "執政者把他帶來，放在樂園，對他說：『吃吧。』意思是『懶惰地吃』；因他們的歡愉確實苦澀，美麗卻敗壞，歡愉是騙術，樹木是不敬神，果實是無藥可治的毒，應許則是必死。",
+          "englishTextSha256": "1f623d4c51263f18c6739f0f53e39245d6bf3bb61086685dca681933722ef643"
+        },
+        {
+          "number": "6",
+          "text": "他們把自己的生命樹放在樂園中央。我要教導你們所有人，他們生命的奧祕，就是他們合謀的計策，也是他們之靈的樣式。",
+          "englishTextSha256": "dcf6bf08f753c28d6ee533e2ceec1b5b1339b7834ad2354d252ca5bd01e0cd6d"
+        },
+        {
+          "number": "7",
+          "text": "它的根苦澀，枝條是必死，蔭影是憎惡；葉中住著詭詐，花是邪惡的膏抹，果實是必死，種子是慾望，並在黑暗中萌芽。",
+          "englishTextSha256": "0f54928b9447e5da0b75d437a69431aa0883b5b8f7636ce1e97d916934bcf877"
+        },
+        {
+          "number": "8",
+          "text": "嘗 «22» 它的人，住處是陰間，安歇之所是黑暗。",
+          "englishTextSha256": "a6ffa9a639824b68501975cef22b79b123541698a63754d680b4785ee0807f4d"
+        },
+        {
+          "number": "9",
+          "text": "為使他不能仰望自己的完美，也不能知道赤裸的羞恥，他們守在那所謂『分別善惡樹』前；那樹就是光之反思。然而，使他們吃的，是我。』",
+          "englishTextSha256": "821ef792edf36336df75582ab8890c52b8f1d8bfdd5e57bee13222898ec5e0ad"
+        },
+        {
+          "number": "10",
+          "text": "我又問救主：『主啊，豈不是蛇教亞當吃的嗎？』",
+          "englishTextSha256": "d6f9ff22fab33865cac8e92d48ec5882a984044a823b55c70bdc507329686cc8"
+        },
+        {
+          "number": "11",
+          "text": "救主微笑說：『蛇教他們吃性慾和毀滅之惡，好利用他。",
+          "englishTextSha256": "7370e24ec57269b272d5419276f8388866515ca5d764b5c940604daca9d4a1c5"
+        },
+        {
+          "number": "12",
+          "text": "他也知道，這人不順服自己，是因住在他裡面的光之反思；她使這人的智性比首席執政者更準確。他想抽回自己曾給他的能力，就使一種「恍惚」籠罩亞當。』",
+          "englishTextSha256": "634366829b6b73570363a8736dcc5c880b179b1bcacf9f4c21781d2c971c7711"
+        },
+        {
+          "number": "13",
+          "text": "我又問救主：『這「恍惚」是甚麼？』",
+          "englishTextSha256": "0b402a3ada695d87120b031b79b0426ed828f2c66dd06024b7e4a7a3bc223906"
+        },
+        {
+          "number": "14",
+          "text": "祂說：『不是摩西所寫的，也不是你所聽見的。摩西在第一卷書中說：「祂使他睡了。」其實是使他的感知睡了；因祂確實藉先知說：「我要使他們的心沉重，使他們不留心，也看不見。」",
+          "englishTextSha256": "f3bb5b20ba54a5add5b2513e8d8c31231795c6130aca8c9516a6bf00ee26f57f"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "閱讀單元 16",
+      "section": "首席執政者創造夏娃",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "光之反思於是藏在他裡面；首席執政者想把她從他的肋旁抽出，光之反思卻無法被抓住。",
+          "englishTextSha256": "6689436ac4548a4d9ff03d2065385e4971514a31a5e629ca4ece6e84f90613cc"
+        },
+        {
+          "number": "2",
+          "text": "黑暗雖追逐她，仍不能捉住；他便從這人抽出部分能力，按曾向他顯現的反思之樣式，另造一個女人形態的形模，把 «23» 從這人的能力抽出的部分，放入女性形模裡，並非摩西所說的『他的肋骨』。這人便看見身旁的女人。",
+          "englishTextSha256": "a5ed9d212f08a61f751daa60bed13be899e901991d145b724c45cf8c6fad87bb"
+        },
+        {
+          "number": "3",
+          "text": "就在那時，光輝反思顯現，揭去遮蓋他心智的帷幕。他從黑暗的醉態恢復清醒，認出與自己形像相應的另一半，說：『這確實是我骨中的骨、肉中的肉。",
+          "englishTextSha256": "b24b1f5d7ca914781743b36c1b5b2245fd109ff3ede1f9d00f08c9a35ce3b996"
+        },
+        {
+          "number": "4",
+          "text": "因此，人要離開父母，與妻子連合，二人成為一體。』因他的伴侶將被差到他身旁，他就會離開父母；這伴侶就是我們的姊妹索菲亞，她無辜地下降，修復自己的缺欠，因此被稱為『生命』，就是『母親或活著的』。這藉天上主權的眷顧而成，他們也藉她嘗到了完美的知識。",
+          "englishTextSha256": "d33e77434c5159af4df480575d60c322053d43b3b9f9620af1616ce157321652"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "閱讀單元 17",
+      "section": "首席執政者玷污夏娃",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "我以鷹的形態，出現在知識樹上；那樹就是純光眷顧的反思。我要教導他們，喚醒他們脫離沉睡，因他們二人都處於墮落的狀態，知道自己赤裸。",
+          "englishTextSha256": "95ad88e9751175bfd1c62e5e4017894483a2cd0044096512cc9987d900f11f39"
+        },
+        {
+          "number": "2",
+          "text": "反思以光的方式向他們顯現，喚醒他們的思考；但 ‹Y›aldabaoth 察覺他們離開了自己，就咒詛他的土地。",
+          "englishTextSha256": "599986321d37faf324a88a5d45fb88c8505ab344073e1f808369775ac5df4226"
+        },
+        {
+          "number": "3",
+          "text": "他遇見那女人時，她正在 «24» 為丈夫預備自己。",
+          "englishTextSha256": "2a07cb598e78e3e304230b7ed149219cf9e87c49558ad3d21219c73d85200398"
+        },
+        {
+          "number": "4",
+          "text": "他是她的主宰，卻不知道藉神聖諭令所成就的奧祕；他們不敢控告他。他向天使顯露內在的無知，把他們逐出樂園，給他們披上幽暗。",
+          "englishTextSha256": "a0b3def407c5ca38ed7565e7e1692cfb358bd96f2c61d88fd7d3a6ff0ed92599"
+        },
+        {
+          "number": "5",
+          "text": "首席執政者又看見站在亞當身旁的童貞女，也看見生命的光輝反思已在她裡面顯現。‹Y›aldabaoth 充滿無知；萬有的眷顧看見這事，就差遣使者，迅速把生命從夏娃裡面帶走。",
+          "englishTextSha256": "ce7763f6bbf96f45374f6270d30817fe235c40cc9897f6b5f4b4e7159f6b8854"
+        },
+        {
+          "number": "6",
+          "text": "首席執政者隨後玷污她，與她生了兩個兒子，第一和第二：埃洛伊姆（Eloim）和雅韋（Yave）。",
+          "englishTextSha256": "a460a3d20ae854cd58a3fc8c5ed63eaef7658d62a33284d8589a96f8a3df5819"
+        },
+        {
+          "number": "7",
+          "text": "埃洛伊姆有熊的面孔，雅韋卻有貓的面孔。",
+          "englishTextSha256": "e2b61bc4258e5e6e0d57f718e83e6a4a776e738acd23b99432f862c49a852004"
+        },
+        {
+          "number": "8",
+          "text": "一個公正，另一個不公正。",
+          "englishTextSha256": "382a73f00360a1e50e44e41a4b8ea747c259e683c7e3cf81dc6feedd7f975fcf"
+        },
+        {
+          "number": "9",
+          "text": "雅韋被立管理火和風，埃洛伊姆管理水和土；但他為了欺騙，給他們起名為該隱和亞伯。",
+          "englishTextSha256": "5abf34571b2c1873dd786cea6fb663205004713f0485b54c9b9b68537ca36b5d"
+        },
+        {
+          "number": "10",
+          "text": "直到今日，性交因首席執政者而延續；他把性慾種在屬於亞當的那女人裡面，藉交合複製身體，又把自己虛假的靈吹入其中。",
+          "englishTextSha256": "aa9a7a7f616f9cc9107ef2d1fdfa62d41b7e13af134051d305bd434f494e305c"
+        },
+        {
+          "number": "11",
+          "text": "他把兩位執政者立在各領域之上，使他們管理墳墓。",
+          "englishTextSha256": "78e831ee12b90df005c29fa0708a8e23f2f6e0dbf64656938f47dc605eaf0054"
+        },
+        {
+          "number": "12",
+          "text": "亞當察覺自己預知的樣式時，就生出人子的樣式 «25»，給他起名為塞特，與諸永世中那族類的方式相合。",
+          "englishTextSha256": "54ba391a3617b2d4ff0b3d408f2b042bc741b0a1a5ca5c45f455882cf51f03d3"
+        },
+        {
+          "number": "13",
+          "text": "同樣，母親也差下照自己樣式的靈，以及住在圓滿界者的摹像，因她將為要下降的諸永世預備居所。",
+          "englishTextSha256": "c73d468546a4d5fb24b4735090da0fefa7cd3c43e7876d17ac7d470ed4df0bc5"
+        },
+        {
+          "number": "14",
+          "text": "他又使他們喝首席執政者所出的遺忘之水，使他們不知道自己的起源之地。",
+          "englishTextSha256": "6ca46b5aceb8012a5da79abf89814c38df52117ed5ad601b30dc7f37cf4f8fcf"
+        },
+        {
+          "number": "15",
+          "text": "後裔就這樣停留了一段時間，施行幫助，使靈從神聖諸永世而出時，能把他扶起，醫治他的缺欠，使整個圓滿界聖潔無瑕。』",
+          "englishTextSha256": "a3a7283334f1dcf210a35d05e63ae22732b8bcd1416646f4fc58dc3cdb819fd7"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "閱讀單元 18",
+      "section": "靈魂的歸宿",
+      "sourceColumn": "codex-ii",
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "我又問救主：『主啊，那麼所有靈魂都會平安地被引入純光嗎？』",
+          "englishTextSha256": "f80e8b42ab69c42b6dcb7d63371a75a4a55e8aa3f22960aa8f7a9a999ec3c78d"
+        },
+        {
+          "number": "2",
+          "text": "祂回答我：『你的心智中生出重大的問題；除了來自不動搖族類的人，很難向別人解明這些事。",
+          "englishTextSha256": "c3aa780ac50f84ebcccf36714f1eb35a8ea592fa194edfb3081ab70c54b69b2d"
+        },
+        {
+          "number": "3",
+          "text": "生命之靈降在誰身上，賦予誰能力，誰就必得救，成為完全，配得那偉大。在那裡，他們必從一切邪惡，以及對邪惡的參與中得潔淨。",
+          "englishTextSha256": "066f65773a8569fbc3ba080a6f3937712dd4a9956f1e56027bb23fcbea3d448d"
+        },
+        {
+          "number": "4",
+          "text": "他們只關心不朽壞，從此專注於此，沒有怒氣、羨妒、嫉妒，也不貪戀任何事物。因此，除了肉身存在的處境外，沒有甚麼能擾亂他們；他們懷著盼望，等候迎接者前來 «26» 接待的時刻，藉此承受這處境。",
+          "englishTextSha256": "ffe8e709c72e6a6fe4bb62da0f8cf0f3b44d2d76b5a2eedeb6ca3409d0b66301"
+        },
+        {
+          "number": "5",
+          "text": "所以，這樣的人配得不朽壞的永生和揀選，因他們抵擋一切，忍受一切，好完成良善，承受永生。』",
+          "englishTextSha256": "9ce430578f027b9e88760fde2274865f179e65d4a075e5a0c916de3cefe52976"
+        },
+        {
+          "number": "6",
+          "text": "我問祂：『主啊，那些沒有行出這些事，卻有能力‹和›生命之靈降在身上的人，他們的靈魂呢？』",
+          "englishTextSha256": "d626e363530d9949ce57814fe1dbe6d94085e7a83ee45fd4287fbe05856a426f"
+        },
+        {
+          "number": "7",
+          "text": "『即使如此，他們仍必得救，並要改變，因能力必降在所有人身上；離了它，沒有人能承受。",
+          "englishTextSha256": "ff66b9700931444e0116824a6ef3c8949702e053a76caafd78882db0315bdd07"
+        },
+        {
+          "number": "8",
+          "text": "出生以後，隨著生命之靈增長，能力來到，堅固那靈魂，就沒有人能用惡行使它走迷。",
+          "englishTextSha256": "3133f91d9d222468e9cd888994c93b0ec208ecb6d51c683874e5452b815abb0e"
+        },
+        {
+          "number": "9",
+          "text": "但虛假的靈降在誰身上，誰就被它拖走，被引入迷途。』",
+          "englishTextSha256": "f194a15c62a9d54426a2dc131f7b55e5b6fd711451746881836ec54cab1f8e46"
+        },
+        {
+          "number": "10",
+          "text": "我又問：『主啊，他們的靈魂離開肉身以後，會往哪裡去？』",
+          "englishTextSha256": "30e318f5ff0e28a2826b0af648009e842e7d2684444092a0fc53aadfcecb82e5"
+        },
+        {
+          "number": "11",
+          "text": "祂微笑對我說：『若能力在靈魂裡勝過卑劣之靈，因靈魂強壯、逃避邪惡，它就必藉不朽壞者的介入而得救，被帶上諸永世的安息。』",
+          "englishTextSha256": "137202c698ce02a23b821719b76ddaf76139f960b9792d98e0d573cf348f5e4a"
+        },
+        {
+          "number": "12",
+          "text": "我又問：『主啊，那些不知道自己屬於誰的人，他們的靈魂會住在哪裡？』",
+          "englishTextSha256": "ce46079f41304f7bad4a45f87ce56f5cbd4c7c5f8efe7c24717af7423196d3ca"
+        },
+        {
+          "number": "13",
+          "text": "祂對我說：『卑劣之靈 «27» 在他們裡面變強時，他們便走迷；它壓住靈魂，把它拖向惡行，把它扔進遺忘。靈魂離開以後，就被交給由執政者而生的權勢；他們用鎖鏈捆綁它，扔進監牢，伴隨它，直到它從遺忘中醒來，得著知識。它若如此得以完全，就必得救。』",
+          "englishTextSha256": "5d2563814e34dab7446bba864f6d69c8ed0c869dfed31b9e68a42b4895aa7075"
+        },
+        {
+          "number": "14",
+          "text": "我又問：『主啊，靈魂怎能變小，回到母親的自然狀態，或回到人裡面呢？』",
+          "englishTextSha256": "b556619265b2e803190f90f44d1aeb4b3ea14543f40d46e03bf31b115d8276db"
+        },
+        {
+          "number": "15",
+          "text": "我問這事，祂便歡喜，對我說：『你真是有福的，因你已明白，這樣的靈魂必被安排接續另一個有生命之靈居住的。",
+          "englishTextSha256": "54b2a2c0cb96e1114c01b3565b12ca943bf0ca4dbffad98b84e9115a1e1abe44"
+        },
+        {
+          "number": "16",
+          "text": "它必藉他得救。",
+          "englishTextSha256": "3b028e4b3b4f67e118c0c00b2314f099e02e3aa7cce4067cf0b1e5584e535c1b"
+        },
+        {
+          "number": "17",
+          "text": "它不會再被扔進另一個肉身。』",
+          "englishTextSha256": "3670b1a085ce2933a19e4706935c9c1144a4cf6ee7f94e339ee6241bc12e957b"
+        },
+        {
+          "number": "18",
+          "text": "我又問：『主啊，那些曾經認識、卻轉離的人，他們的靈魂會往哪裡去？』",
+          "englishTextSha256": "d314817618cead7cf1336f9d935259e263ae9920b53b42fa4433bb41a4d26a9d"
+        },
+        {
+          "number": "19",
+          "text": "祂對我說：『他們必被帶到匱乏天使所去之處，那裡沒有悔改；他們必被拘留，等候褻瀆聖靈者受折磨的日子，受長及一個世代的刑罰。』",
+          "englishTextSha256": "0517274efb85790bd11a31dbf519276727215af4878cd14deb5fed2517e64777"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "閱讀單元 19",
+      "section": "卑劣之靈",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "我又問：『主啊，卑劣之靈從何而來？』",
+          "englishTextSha256": "96671e4b6d3ba1348f5418b60acd209f18df20be7955a0cfc4b87137e2637542"
+        },
+        {
+          "number": "2",
+          "text": "祂對我說：『滿有憐憫的母父，在各種方式中都是聖靈；祂慈悲，«28» 憐憫你們所有人，就是光輝眷顧的反思。祂興起完全族類的後裔及其智性，以及人的永恆之光。",
+          "englishTextSha256": "48c797934438bddd9e1536b9736cdbda7ce75653f8e2b7a41b05f05afd043a29"
+        },
+        {
+          "number": "3",
+          "text": "首席執政者知道他們在高處比自己更高，智性也超過自己，便想掌握他們的目的，卻不知道他們的智性超過自己，也不知道自己無法抓住他們。",
+          "englishTextSha256": "39a18ecc582db08a8aca8cf002622e33e37da83081c6b2c13cdf9c460ea3f706"
+        },
+        {
+          "number": "4",
+          "text": "他與自己的權勢，就是自己的能力，策劃陰謀，一同與索菲亞行淫；他們生出了苦澀的命運，就是最後那不穩定、搖擺不定的枷鎖。它比眾神與之交合的那一位，比天使、邪魔，以及直到今日的一切世代，更持久、更強大；因一切過犯、不義、褻瀆，遺忘和無知的枷鎖，以及伴隨嚴重過犯和巨大恐懼的一切嚴苛命令，都從那命運而出。",
+          "englishTextSha256": "7c2d0195a0a4447e407f561db619515f39f8422aa53f3e70d0c9e6bb1c4036bd"
+        },
+        {
+          "number": "5",
+          "text": "如此，整個受造界也被蒙蔽，不認識在他們全體之上的上帝。他們的罪因遺忘的枷鎖而隱藏，因他們被度量、時間和片刻束縛；命運是普遍的主宰。",
+          "englishTextSha256": "c4b3ce9abe20383b876d2413c46161ad2c9e7c25122bad626bfdb117f193a475"
+        },
+        {
+          "number": "6",
+          "text": "他隨後懊悔一切因自己而發生的事。",
+          "englishTextSha256": "08b84fe5b9ed93d073690372b838c8d6eb4b91fba1157220cf4f6b7c6155d331"
+        },
+        {
+          "number": "7",
+          "text": "這一次，他圖謀使洪水 «29» 臨到人類的產物；但光輝眷顧的偉大通知挪亞，他便向人類子孫的一切後裔宣講；不認識他的人卻不聽從。",
+          "englishTextSha256": "28fa242bb73dbc769da526fa266cd067c3eb1c687b713aacaacaca75249d3a31"
+        },
+        {
+          "number": "8",
+          "text": "事情並非摩西所說『他們藏在方舟裡』，而是他們藏在一處地方；不只有挪亞，還有許多其他來自不動搖族類的人。",
+          "englishTextSha256": "1bd4fb29a99a0e63dfb6c83bd9097b24e3672fdb6856a54ebb43b5b18efcbfca"
+        },
+        {
+          "number": "9",
+          "text": "他們進入一處地方，藏在發光的雲中。他知道他的權柄，屬於光的那一位與他同行。",
+          "englishTextSha256": "6952dfa19de556c139951601acec2de6855b641ade2bdb048f4e012c41ccbf86"
+        },
+        {
+          "number": "10",
+          "text": "她照耀他們，因他使黑暗遮蓋全地，又與自己的眾能力策劃陰謀。",
+          "englishTextSha256": "3b9ec7367bf8b8b1e6323a70a925f05e470376532e6e7ebf5200292929bba895"
+        },
+        {
+          "number": "11",
+          "text": "他差天使到人的女子那裡，取一些歸自己，為自己的歡愉繁衍後裔；起初卻沒有成功。",
+          "englishTextSha256": "daf8855f1b507ba0bcfc0c99fb628158eb3028f3db0db04f4e0dd4d2d13098bd"
+        },
+        {
+          "number": "12",
+          "text": "沒有成功以後，他們再次聚集，共同策劃。",
+          "englishTextSha256": "fdd91bcaae17f1d7b23af9ffb9aad65b3d814113d17ac2652e6e4895dad24052"
+        },
+        {
+          "number": "13",
+          "text": "他們造出一個卑劣之靈，仿似那曾下降的靈，好藉此玷污靈魂；天使改變自己的樣式，變成那些女子伴侶的樣式，使她們充滿黑暗之靈，就是他們為她們摻入邪惡的靈。",
+          "englishTextSha256": "5dd483ea491d5c85ec8d0d38207beec153eedd750f9c32cb62cedc0905d35f6e"
+        },
+        {
+          "number": "14",
+          "text": "他們獻上金銀，甚至銅鐵作禮物，以及各種金屬器物；他們用眾多騙術使人走迷，把跟隨他們的人 «30» 帶進大患難。",
+          "englishTextSha256": "38389a4a6ef2d5fa7cf8aff70d8d2d69d1ed2393e10dad6ffe8590a19a1b2640"
+        },
+        {
+          "number": "15",
+          "text": "那些人未曾享受任何歡樂，就老去了。",
+          "englishTextSha256": "76209fc0977b8c00f5aa564b388b4f9648085271078bfe76b12320f6f1d5ac22"
+        },
+        {
+          "number": "16",
+          "text": "他們沒有發現真理，也不認識真上帝，就死了。如此，整個受造界陷入長久的奴役，從世界奠基直到如今。",
+          "englishTextSha256": "c2835d43c9b05b7096e7630cf8e21901568ba09b62b21eac9e7e55e18155e15d"
+        },
+        {
+          "number": "17",
+          "text": "他們又挑選女子，按自己的靈之樣式，從黑暗生下兒女；他們封閉自己的心，藉卑劣之靈的剛硬，使自己剛硬，直到如今。",
+          "englishTextSha256": "1bef00d19d9d33bad34141d043b9aef13c0a616f81478a26850f5c98a3e9203b"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "label": "閱讀單元 20",
+      "section": "救主進入黑暗領域",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "所以，我這萬有完美的眷顧，變為自己的後裔，因我最先存在，行經所有道路，因我是光的豐富。",
+          "englishTextSha256": "b35cce8fb7378f62c13d016af62f6a4a679c54e0c6c0a6d7c7816fb7f49f8644"
+        },
+        {
+          "number": "2",
+          "text": "我是圓滿界的記憶，卻進入黑暗領域，堅持前行，直到進入監牢中央。混沌的根基震動；我因他們的邪惡，向他們隱藏自己，他們未能認出我。",
+          "englishTextSha256": "565303ccbe404952eed488eeca8a587cc52deed8407899888c24a0034ead8781"
+        },
+        {
+          "number": "3",
+          "text": "我第二次再來，四處行走。",
+          "englishTextSha256": "cde48e35e7be209460cb81c91e7e6775d90e07d7cd83b16b2a021abbef45f682"
+        },
+        {
+          "number": "4",
+          "text": "我從屬光者而出；我就是那光，是眷顧的記憶。",
+          "englishTextSha256": "69cf53d26cfd568ebb1835809a422d354a3c86bcfd6f6159fc2b5775140eaef7"
+        },
+        {
+          "number": "5",
+          "text": "我進入黑暗中央和陰間深處，照管自己的使命；混沌的根基震動，彷彿要倒在混沌居民身上，毀滅他們。我再次急速上升，回到光的根源，免得他們在時候未到以前被毀滅。",
+          "englishTextSha256": "17efaa723ecf9fe0a1c225975694f3a49ce1fb14051bd1f4663c1330aa8ca8c8"
+        },
+        {
+          "number": "6",
+          "text": "我更第三次出發；我是光中之光，是眷顧的記憶，要進入黑暗中央和陰間 «31» 深處。我以他們永世終結的光充滿面容，進入他們監牢中央，就是身體‹的›監牢，說：『聽見的人，要從沉睡中起來。』他便哭泣，眼淚流下。",
+          "englishTextSha256": "bf42090e7c1316934c1d46f892beb16f1075d4b28ab1778f7472d53f46466d93"
+        },
+        {
+          "number": "7",
+          "text": "他擦去苦淚，說：『誰在呼喚我的名字？我還被監牢的枷鎖束縛，這盼望從何臨到我？』",
+          "englishTextSha256": "7a87bedcfa2da9d2400284250985b34a122dd682fd75067f1afcfbbc5cbf6167"
+        },
+        {
+          "number": "8",
+          "text": "我又說：『我是純光的眷顧。",
+          "englishTextSha256": "332bebc8415b54e521090425bfa681b4b70cced488c86f129907210295dfa5f6"
+        },
+        {
+          "number": "9",
+          "text": "我是童貞之靈的思想，要把你帶上值得讚美的地方。",
+          "englishTextSha256": "aaa3df3c501f91b4e4fe99ba71eae7157fd20b42ff83d99f19618121c249296e"
+        },
+        {
+          "number": "10",
+          "text": "起來，記得你是那曾留心聽的人；跟隨你的根源，就是我這慈悲者。要保護自己，遠離匱乏的天使、混沌的邪魔，以及一切設網羅捕捉你的；要提防沉睡，也要提防被囚禁在陰間深處。』",
+          "englishTextSha256": "5aa267a358def01e736281c574c1db115d507dd801ef0676bbeeb9f4492f471f"
+        },
+        {
+          "number": "11",
+          "text": "我又把他扶起，以五印之水的光為他印封，使死亡從此不能制伏他。看哪，我現在要升到完美的永世。",
+          "englishTextSha256": "9855049779f54c2b1887765ea04efafec0071ac4b5266087a09c924047f5bf26"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "閱讀單元 21",
+      "section": "結語",
+      "sourceColumn": [
+        "codex-ii",
+        "codex-iv"
+      ],
+      "sourceOmittedNumbers": [],
+      "verses": [
+        {
+          "number": "1",
+          "text": "我為你的緣故，已在你聽見的時候完成一切；我把一切告訴你，是要你寫下，秘密傳給作你同伴的靈，因這是不動搖族類的奧祕。』",
+          "englishTextSha256": "a9d18ef756bb3f37fe8bccc86e6d5d5be253818b273d3ca1aaeb695f3b03c9dd"
+        },
+        {
+          "number": "2",
+          "text": "救主又把這些話託付給他，要他寫下，鎖藏起來，並對他說：『凡用這些話交換禮物的，無論是食物、飲料、衣服，或其他類似之物，都當受咒詛。』«32»",
+          "englishTextSha256": "bdd2e14f5883579bad3dc86d2e72d7a92b7a656203d7231cde6b3a37b84201c2"
+        },
+        {
+          "number": "3",
+          "text": "這些話也在奧祕中託付給他；祂忽然從他面前消失。他便到同作門徒的伙伴那裡，把救主對他所說的告訴他們。耶穌基督。阿們。據約翰所記的秘密文書。",
+          "englishTextSha256": "2c0c48cc4bd797c1360c4d4167320f230a89c249701190b6bdff0b80794a9997"
+        }
+      ]
+    }
+  ]
+}
