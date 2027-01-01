@@ -321,7 +321,7 @@
     {
       "book": "sinodos-tizaz",
       "englishSections": 75,
-      "chineseSections": 0,
+      "chineseSections": 14,
       "complete": false
     },
     {
@@ -375,8 +375,8 @@
     {
       "book": "2-meqabyan",
       "englishSections": 21,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 21,
+      "complete": true
     },
     {
       "book": "3-meqabyan",

@@ -857,6 +857,20 @@
             "editionNote": "已匯入此 Wikisource 社群譯本全部 21 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。",
             "reviewPending": true
           }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 21,
+          "paragraphs": 421,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯：Wikisource contributors, Translation:2 Meqabyan, revision 16044810。貢獻者歷史：https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&action=history",
+            "url": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810",
+            "rightsNotice": "本中文是 Wikisource contributors《Translation:2 Meqabyan》（修訂 16044810）英文社群譯本的衍生翻譯，採 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）。須保留署名、來源、貢獻者歷史、授權連結及修改說明，並以相同授權分享。修改：由所存英文譯為正體中文，保留章節號及來源省略號，新增逐節英文 SHA-256；不是公版，程式碼 AGPL 授權不適用於本文。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "translationNote": "由專案所存 Wikisource 英文社群譯本轉譯，未直接核對 Geʽez，並非教會核定譯本；英文及中文均待獨立審校。來源曾被指出未附原文掃描，詳見英文版本說明。人地名暫譯；Re`ay 和 Ra`ay 同譯雷阿伊，保留原拼寫供核查。第 1 章的地理敘述及腎臟意象、第 2 章 1 節未曾懷疑的刑罰、第 3 章 9 節七代與萬代、第 3 章 19–20 節 bedding、Nine Laws、mosques 分別暫譯鋪蓋、九條律法、清真寺，依英文保留，不以通行經文或歷史推測改寫；仍須原語審校。歷史暴力敘述按底本文獻翻譯。來源另有 16:9、21:9 跳號，待後續翻譯保留，不補寫。 第 4–21 章新增 368 節，全書 21 章、421 節現存英譯均有中文初稿。保留 16:9、21:9 跳號與來源省略號，不判定跳號原因。Tseerutsaydan 暫譯策魯察伊丹，Thilimyakos 暫譯提利米亞科斯。第 8 章地理敘述及兩萬人、第 10 章 6 節 pessimism (divinations)、第 11 章亞薩與可拉敘述、第 13 章 Resurrection of the Council、第 14 章七重肉身與鼓聲、第 19 章 violin、第 21 章 4 節 misty urine 及庇護城規定，均依英譯保留特殊讀法，仍須原語審校。第 14 章等宗教群體論戰與歷史暴力敘述屬底本文獻，並非本專案對群體的事實判斷或當代行為指引。",
+            "editionNote": "本版現存中文 AI 初稿已齊：21/21 章、421/421 節，待人工審校。保留來源 16:9、21:9 跳號及特殊讀法，未補寫缺文；英文仍待獨立審校。",
+            "reviewPending": true
+          }
         }
       ]
     },
@@ -975,6 +989,19 @@
             "url": "https://archive.org/details/statutesapostle00unkngoog",
             "rightsNotice": "George Horner 1904 年歷史英譯；譯者於 1930 年逝世。採公版原書正文，不含現代網站轉寫或評論；原始 OCR 與校對稿保存在專案來源目錄。",
             "editionNote": "Horner 1904 埃塞俄比亞文本英譯正文已齊：開首問候、第 1–72 條（兩處第 40 條以 40a、40b 區分）及末尾 13 篇禱文，印刷頁 127–232；中文後補。未混入同冊阿拉伯或撒希迪文本英譯。原版缺文、省略及傳本問題照錄，完成僅指本版英文正文範圍，不代表所有埃塞俄比亞傳本。已逐頁核對掃描，未經獨立學術審校。"
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 14,
+          "paragraphs": 15,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；底本 George Horner, The Statutes of the Apostles (1904), Translation of the Ethiopic Text。",
+            "url": "https://archive.org/details/statutesapostle00unkngoog",
+            "rightsNotice": "依 George Horner 1904 年公版英譯自行製作的正體中文 AI 初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
+            "translationNote": "依專案已掃描校對的 Horner 埃塞俄比亞文本英譯轉譯，未直接核對 Geʽez，不混入同冊其他語文版本或其他 Sinodos 書卷。中文待人工審校，英文待獨立學術審校。開首人名採通行中文名並附來源拼寫，彼得與磯法仍依原文分列，不合併。第 2 條代詞、第 6 條怒氣與情慾、第 7 條姦淫及第 12 條伸手收取的語意依底本暫譯，仍待原語審校；歷史規範按文獻翻譯。",
+            "editionNote": "中文已有開首問候及第 1–13 條，共 14/75 個閱讀單元、15/227 段 AI 初稿，待人工審校；餘下 61 個單元、212 段中文後補。",
+            "reviewPending": true
           }
         }
       ]

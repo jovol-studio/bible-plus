@@ -1,0 +1,2287 @@
+{
+  "id": "2-meqabyan",
+  "title": {
+    "en": "2 Meqabyan",
+    "zh-Hant": "埃塞俄比亞馬加比二書"
+  },
+  "language": "zh-Hant",
+  "source": {
+    "url": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&oldid=16044810",
+    "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯：Wikisource contributors, Translation:2 Meqabyan, revision 16044810。貢獻者歷史：https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&action=history",
+    "contributorsUrl": "https://en.wikisource.org/w/index.php?title=Translation:2_Meqabyan&action=history",
+    "revisionId": "16044810",
+    "retrieved": "2026-12-28",
+    "translationUpdated": "2027-01-01",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsNotice": "本中文是 Wikisource contributors《Translation:2 Meqabyan》（修訂 16044810）英文社群譯本的衍生翻譯，採 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）。須保留署名、來源、貢獻者歷史、授權連結及修改說明，並以相同授權分享。修改：由所存英文譯為正體中文，保留章節號及來源省略號，新增逐節英文 SHA-256；不是公版，程式碼 AGPL 授權不適用於本文。",
+    "editionCheckUrl": "https://en.wikisource.org/wiki/Wikisource:Proposed_deletions#Post-2013_Bible_translations_with_no_scan_on_the_appropriate_language_Wikisource",
+    "editionNote": "本版現存中文 AI 初稿已齊：21/21 章、421/421 節，待人工審校。保留來源 16:9、21:9 跳號及特殊讀法，未補寫缺文；英文仍待獨立審校。",
+    "translationNote": "由專案所存 Wikisource 英文社群譯本轉譯，未直接核對 Geʽez，並非教會核定譯本；英文及中文均待獨立審校。來源曾被指出未附原文掃描，詳見英文版本說明。人地名暫譯；Re`ay 和 Ra`ay 同譯雷阿伊，保留原拼寫供核查。第 1 章的地理敘述及腎臟意象、第 2 章 1 節未曾懷疑的刑罰、第 3 章 9 節七代與萬代、第 3 章 19–20 節 bedding、Nine Laws、mosques 分別暫譯鋪蓋、九條律法、清真寺，依英文保留，不以通行經文或歷史推測改寫；仍須原語審校。歷史暴力敘述按底本文獻翻譯。來源另有 16:9、21:9 跳號，待後續翻譯保留，不補寫。 第 4–21 章新增 368 節，全書 21 章、421 節現存英譯均有中文初稿。保留 16:9、21:9 跳號與來源省略號，不判定跳號原因。Tseerutsaydan 暫譯策魯察伊丹，Thilimyakos 暫譯提利米亞科斯。第 8 章地理敘述及兩萬人、第 10 章 6 節 pessimism (divinations)、第 11 章亞薩與可拉敘述、第 13 章 Resurrection of the Council、第 14 章七重肉身與鼓聲、第 19 章 violin、第 21 章 4 節 misty urine 及庇護城規定，均依英譯保留特殊讀法，仍須原語審校。第 14 章等宗教群體論戰與歷史暴力敘述屬底本文獻，並非本專案對群體的事實判斷或當代行為指引。",
+    "navigationNote": "章節號沿用所選來源版本，不宣稱所有埃塞俄比亞版本編號相同。保留缺文標記及跳號。",
+    "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json",
+    "reviewPending": true,
+    "translationComplete": true,
+    "translatedChapterIds": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "pendingTranslationChapterIds": [],
+    "englishFileSha256": "6c64858e96f44b0f8a6ef8144c031f47a0d30d3d2eba3f765f524b5d8f095c63",
+    "omittedVerses": [
+      "16:9",
+      "21:9"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "label": "第 1 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "本書敘述梅卡比斯（Meqabees）怎樣在屬於敘利亞的美索不達米亞找到以色列人，從雅博直到耶路撒冷廣場，在那區域殺害他們；也敘述他怎樣毀滅那地。",
+          "englishTextSha256": "48747f629156628b8eb819252822f49edc83f9f4113e1300e9c8d48d3bb3fd88"
+        },
+        {
+          "number": "2",
+          "text": "敘利亞人、以東人和亞瑪力人，與毀滅耶路撒冷地的摩押人梅卡比斯聯合；他們從撒馬利亞直到耶路撒冷廣場，以及全境各處安營，在戰爭中殺戮，除少數逃走的人外，無人倖免。",
+          "englishTextSha256": "0479b2f851dd05d4457b28229825780c8b70716c9a63d427913a94c63b761360"
+        },
+        {
+          "number": "3",
+          "text": "以色列子民作惡時，主興起摩押人梅卡比斯攻擊他們，他就用刀殺害他們。",
+          "englishTextSha256": "c3e07613b06c96f2a4023852f07d63fa42f7a1b81d9858137376db7ed65ca9a6"
+        },
+        {
+          "number": "4",
+          "text": "因此，主的仇敵和列國，向祂尊貴之地誇耀，又以自己的罪行起誓。",
+          "englishTextSha256": "8f35c12e748d5ff60ec66bf50d2ac01cb6af44c2d1c4aa2537123d3a9d163a6b"
+        },
+        {
+          "number": "5",
+          "text": "非利士人和以東人在那裡安營；主差遣他們，因百姓對祂的話虛偽不誠。他們便開始報復，毀壞主的土地。",
+          "englishTextSha256": "32f2f2b5fbe0e888f6dda5f8dc3f49de2b36b6189080b79d1c261091bf11ec54"
+        },
+        {
+          "number": "6",
+          "text": "梅卡比斯的故鄉是摩押境內的里耶瑪特（Riemat）；他帶著勢力從本國起來，同伴也一同起誓。",
+          "englishTextSha256": "067d16e998bb4472bd548b8ed5e833f48fdcd0df5e56e735b1b6211a04922cf7"
+        },
+        {
+          "number": "7",
+          "text": "他們在基列地區安營，那是美索不達米亞直到敘利亞的地段，要毀壞主的土地。他在那裡求亞瑪力人和非利士人幫助，給他們許多金銀、戰車和馬匹，使他們與自己同犯罪。",
+          "englishTextSha256": "b5ebd3ccd9a887555a6437e8a774ebc3d63ce110d2d5e883291bd386bd41e29b"
+        },
+        {
+          "number": "8",
+          "text": "他們聚集，攻破堡壘；其中居民的血流出如水。",
+          "englishTextSha256": "eb0d76eaed8b59d9c7048959f910952887b5d084714962294e6506d5ceda9071"
+        },
+        {
+          "number": "9",
+          "text": "他們使耶路撒冷如葡萄園中的棚屋（一處臨時遮蔽所）。他在其中發出聲音，行主所恨惡的一切罪事；他們又玷污主那曾充滿讚美和尊榮的土地。",
+          "englishTextSha256": "1e32973fa9e27408c96a0f909754964d93ea76b88d1ae361edb0ae3cefda3ccc"
+        },
+        {
+          "number": "10",
+          "text": "他們把你朋友的肉和你僕人的屍體，給曠野走獸和天空飛鳥作食物。",
+          "englishTextSha256": "4956ee65cc733ccce0c1312db3ca96212a442cf2edd87c6d2585f83dd855fc83"
+        },
+        {
+          "number": "11",
+          "text": "他們搶奪孤兒寡婦，不敬畏主，照撒但所教導的行事；他們甚至剖開孕婦的腹部，扯出胎兒，直到那察驗腎臟和心思的主被激怒。",
+          "englishTextSha256": "85fd3794bbaeca9a22e5e7cb6e8f27bf6e8df567725833c7bccbdffdd616256d"
+        },
+        {
+          "number": "12",
+          "text": "他們因向主的百姓作惡而歡喜，帶著從尊貴之地掠奪的財物，返回本國。",
+          "englishTextSha256": "3ac5ec840c3886c36d6dfa0ea701975b1c9daf8a49bc57871b392fc01db7a04a"
+        },
+        {
+          "number": "13",
+          "text": "回到家中以後，他們舉行慶典，歌唱拍掌。",
+          "englishTextSha256": "55fe6f75184a5faf96bcc8a5a8e2090e5c1c6bbdcdb19dd17b94b8f5f6985814"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "第 2 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "名叫雷阿伊（Re`ay）的先知對他說：『今日，你可以在慶典中歡喜片刻；但以色列所榮耀的主，必施報應，在你不曾懷疑的刑罰中毀滅你。』",
+          "englishTextSha256": "a9ab1bbe1e17d357702f87492dd2ccde643abde88671ffa8322f216bd77f7f88"
+        },
+        {
+          "number": "2",
+          "text": "你會說：『我的馬跑得快，所以我能奔逃脫身』嗎？",
+          "englishTextSha256": "d80da8712add7f860d2724c50d44f4507b646778f07121927743f8edaab7de78"
+        },
+        {
+          "number": "3",
+          "text": "我告訴你，追趕你的人比禿鷲更快。你不能逃脫主的審判，也不能逃脫將臨到的毀滅。",
+          "englishTextSha256": "9efe5d0e36a8f1c1a8a03b4fb18952d9f0ce31b8857e0cbb141a8d391b3bd710"
+        },
+        {
+          "number": "4",
+          "text": "你會說：『我穿鐵衣，矛和弓不能傷我』嗎？尊榮以色列的主說：『我不是用矛報復、毀滅你。』祂告訴他：『我要使心病、瘙癢和風濕臨到你，這些疾病比投矛或弓箭的刺傷更嚴重、更頑固；即使用這些，我的報復仍未完結。』",
+          "englishTextSha256": "19e4c07479aa3cabfa95790f1fe8a796036cfbf173b67d02dc6bb76a1203a94f"
+        },
+        {
+          "number": "5",
+          "text": "『你激起我的怒氣。我要使心病臨到你，無人幫助你；在我從世上消除你名字的記憶以前，你不能逃脫我的權柄。』",
+          "englishTextSha256": "6cebb1256f9d7b708e18e5398e32d497ef07cf767cf6eb54d76776594b5cfa00"
+        },
+        {
+          "number": "6",
+          "text": "『你心思剛硬，把自己高舉在我的國土之上；我眨眼間迅速成就這事時，你就知道我是你的創造主。你在我面前，如風前被火吞噬的草，也如被風從地上吹散的塵土。』",
+          "englishTextSha256": "b0bedf3d1e5c432d5ded3a5340ca6e6c0884bd62b96304f91fed95fbb4871780"
+        },
+        {
+          "number": "7",
+          "text": "你激起我的怒氣，不承認創造你的主；我要棄置你所有親族，也不饒過任何靠近你堡壘的人。",
+          "englishTextSha256": "5773ae5a338722b0dbb69ed860056e3a9cace32ce43cdda84217265afc01dd4a"
+        },
+        {
+          "number": "8",
+          "text": "他對他說：『現在，要離開所犯的一切罪。你若離罪，在主面前哀慟憂傷，尋求和平，以純潔的心思懇求祂，主必赦免你在祂面前所犯的一切罪。』",
+          "englishTextSha256": "a16f6cd5b54a19b9b425bb717769e390830c45c4fa29bac6b2705bfde0333512"
+        },
+        {
+          "number": "9",
+          "text": "那時，梅卡比斯因自己的罪披上塵土，在主面前哀慟，因主向他發怒。",
+          "englishTextSha256": "5410ddc4fc524e378074938ed7e4d8cc06bcf9381a4ed787ba32774886459a5c"
+        },
+        {
+          "number": "10",
+          "text": "祂的眼睛敞露，並不收回；祂的耳朵開啟，並不忽略。祂不使自己所說的話落空，必迅速成就；主知道，祂不會收回藉先知所宣告的刑罰。",
+          "englishTextSha256": "3d4423d5462221ca8623fc5d825da3da2102997677423f8ee5b37128bdb44c2a"
+        },
+        {
+          "number": "11",
+          "text": "他脫下衣服，穿上麻衣，把塵土撒在頭上，因所犯的罪，在創造他的主面前呼喊哭泣。",
+          "englishTextSha256": "29ad5f5f273bbb53ca99d19af50c3f6ca0b509c1280ac12f8d876967cf889bb1"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "第 3 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "先知從里耶瑪特來，對他說話；里耶瑪特屬摩押，靠近敘利亞。",
+          "englishTextSha256": "25c91c56f265822f9a9f2f46f5ea2dce4508fdce166f058d2d699fb048f29f7f"
+        },
+        {
+          "number": "2",
+          "text": "他（梅卡比斯）挖了一個坑，進到其中，直到頸項，痛哭流淚；因在主面前所犯的罪，他進入悔改。",
+          "englishTextSha256": "b52a0e2c359dbedd318ced64996f23632a65bfc198068effc0fafae191a299c0"
+        },
+        {
+          "number": "3",
+          "text": "主對先知說：『從猶大地回到里耶瑪特，到摩押官員梅卡比斯那裡。告訴他：主如此對你說。告訴他：我，創造你的主，按自己的旨意差你毀滅我的國土。不可說「我憑自己的力量和眾多軍隊，毀滅了尊貴的城耶路撒冷」，因這事不是你作成的。』",
+          "englishTextSha256": "f7e650ce1fa1ad4986bae46eb2770e36d7a6447d782dae3436444016906dfb9a"
+        },
+        {
+          "number": "4",
+          "text": "『那城以一切貪婪、背叛和淫慾，使我憂傷。』",
+          "englishTextSha256": "2b9114faff2d1f456bdcc868c171cd84dac139e12bfe4982899e54ffa5964d47"
+        },
+        {
+          "number": "5",
+          "text": "『我藉你的手棄置、丟棄她。如今，主因你所生的兒女，赦免了你的罪；不是因你，因你心思剛硬，說：我憑自己的權柄和力量包圍耶路撒冷。』",
+          "englishTextSha256": "4ac24ed21122d5e8c002f06c728f7ec0369e304cbf719b01109d3464f8539f19"
+        },
+        {
+          "number": "6",
+          "text": "『疑惑的人缺少足夠的管教，不能進入悔改；所以不要疑惑，現在就讓整個心思受管教，進入悔改。』",
+          "englishTextSha256": "7a99bec12e26846d374e9b36b6b2893461c31aa9faaee08c0327fe73a707e13b"
+        },
+        {
+          "number": "7",
+          "text": "全心悔改，不再回到舊日慾望和罪惡的人，在一切悔改者中受讚賞。",
+          "englishTextSha256": "e2e4a09554638910a6152f0e0e209f2ac377c125b1d05d8580c7bc1222b1ea0a"
+        },
+        {
+          "number": "8",
+          "text": "那些受管教，以哀慟、憂傷、俯伏和多方懇求，歸向創造他們的主的人，必受讚賞。祂曾告訴他們：『你們曾迷惑別人，那些人也悔改了；如今你們進入悔改，就是我的財富。』",
+          "englishTextSha256": "8a1975a7bcbcaa7f9dbb0f59c7df1eb0b1299fc6c3c145df13838edc507ff922"
+        },
+        {
+          "number": "9",
+          "text": "驕傲的梅卡比斯受迷惑以後，悔改歸向主；祂對他說：『我因你的敬畏驚惶，赦免你的罪；因我是創造你的主。兒女若繼續父親的罪，我必因父親的罪，使兒女受苦，直到七代；但愛我、守我律法的人，我必向他們施憐憫，直到萬代。』",
+          "englishTextSha256": "06ec87bbf052d3257c01a30f80336b6c60418d0626f922f3e61521bed8b173a1"
+        },
+        {
+          "number": "10",
+          "text": "『如今，我要因你所生的這些兒女，與你立定我的誓約。』掌管萬有、尊榮以色列的主說：『我要接納你為所犯罪所作的悔改。』",
+          "englishTextSha256": "15cca0404b1dede3ba704cd1bde4e3aeac6a9c9030bbab8d3530dfc79ade9334"
+        },
+        {
+          "number": "11",
+          "text": "那時，他從坑裡出來，向先知下拜，起誓說：『我既使主憂傷，願我照你的心意行；我若離開你，願主如此待我。我們沒有律法，所以我像先祖一樣，沒有堅定遵行祂的命令。你知道，我們的先祖教我們敬拜偶像。』",
+          "englishTextSha256": "6c9ef99f54f50a77b2ebb25bb51d8c84f566f33d1cfbe1cb132df84825b006fb"
+        },
+        {
+          "number": "12",
+          "text": "『我是罪人，在心思剛硬、思想驕傲中，固守自己的罪，因而使主的命令憂傷。但直到如今，我都沒有聽過主的僕人、眾先知的話，也沒有照祂賜我的律法和命令生活。』",
+          "englishTextSha256": "0de306f92a1fd67d798c8cfd20b90d58577c121336c625a141994b05ff4bfef0"
+        },
+        {
+          "number": "13",
+          "text": "先知告訴他：『你以前的親族中，沒有誰承認自己的罪；我知道，主今日已接納你的悔改。』",
+          "englishTextSha256": "7f405ba8a77847b771aea00ef518eb1a3e62c03c4420dfd6cfcb8f50cf66d2b0"
+        },
+        {
+          "number": "14",
+          "text": "他告訴他：『如今，離開偶像崇拜，回到對主的認識，使你的悔改真實。』他俯伏在先知腳前下拜；先知扶他起來，教導他一切當行的善事。",
+          "englishTextSha256": "db86872bb52ff83dd21378a232544d4894d526201c7a1a11c73f0a2c81b93e7c"
+        },
+        {
+          "number": "15",
+          "text": "他回到家，完全照主的吩咐而行。",
+          "englishTextSha256": "ed00db6cb087fb30ab12d14357e87d299b999008abd05354eb9fbb27b5a168ae"
+        },
+        {
+          "number": "16",
+          "text": "梅卡比斯使自己的身體轉向敬拜主，從家中除去偶像、邪術、拜偶像的人、占卜者和術士。",
+          "englishTextSha256": "7d17d0c6f5cdd2b9328f1c0c6c7bfe6a83ce07aa17227fe37893bd9b13c4a988"
+        },
+        {
+          "number": "17",
+          "text": "早晚，他都像先祖一樣，按主一切命令、規例和律法，查問那些從耶路撒冷擄來的孩子。",
+          "englishTextSha256": "7e7565c519093cc61cce4e433379d96899a16ec4dab4dff3bdb9e8dd02b9a7b6"
+        },
+        {
+          "number": "18",
+          "text": "他從被擄的孩子中，選立有知識的管理自己的家。",
+          "englishTextSha256": "b04aa7d3f6f8873f8c4071a7870cdc546faaa548334d4a9cbaebb69f4dc07f83"
+        },
+        {
+          "number": "19",
+          "text": "他又選立有知識的孩子，教導較小的孩子，向他們指出鋪蓋所在，使他們能在那裡學習以色列子民所遵行的主的律法。他從被擄的以色列孩子聽取規例、律法和九條律法，明白摩押人的規例，以及他們所建的清真寺，都是虛妄。",
+          "englishTextSha256": "77e5e1983fc64860809e52ffff83b20d8fba01c76121ba2bcbb9f4fcdb6d6f21"
+        },
+        {
+          "number": "20",
+          "text": "他毀壞那些清真寺、偶像和邪術，也廢除早晚向偶像獻上的山羊和肥羊祭。",
+          "englishTextSha256": "911d02b375cf98a58e140d30ba8048d9906b11881c234d338590baff90bafeae"
+        },
+        {
+          "number": "21",
+          "text": "他毀壞從前敬拜、信靠的偶像；那時，他隨從祭司和偶像的心意，在中午和午後向它們獻祭。",
+          "englishTextSha256": "2cd6cb19a68f9e5cde4602445337c38b7495e78d8ada72808b439c08c85ab00b"
+        },
+        {
+          "number": "22",
+          "text": "從前，他以為它們在凡事上救他，對它們所說的任何話都不輕視。",
+          "englishTextSha256": "3cf7dff4c6611cfd59e8512e0c76e8a6f9fc7624dddca4f881bb0d94cc3e652c"
+        },
+        {
+          "number": "23",
+          "text": "但梅卡比斯停止了那些行為。",
+          "englishTextSha256": "619e106032cb662affa8c71c94669de0fb357ebeb5040bf235e03625a195fe60"
+        },
+        {
+          "number": "24",
+          "text": "他聽見雷阿伊（Ra`ay）先知的話後，在悔改中完成自己的工作。以色列子民曾使主憂傷，主用患難懲罰時，他們才向祂呼求；而在那段時期，梅卡比斯全體百姓所行的，比以色列子民更好。",
+          "englishTextSha256": "ee6e8304bdce47e03b48c030c7b9f9d54045148404344a02f5972d4dc09b7f74"
+        },
+        {
+          "number": "25",
+          "text": "主聽見他們被帶來患難的列國擒拿、虐待，又聽見他們呼求祂，就記念與先祖所立的誓約，因以撒、亞伯拉罕和雅各而赦免他們。",
+          "englishTextSha256": "66b663dfe727e1d3032eb125980dcdd3d6b4d055374666777761af41bab1deed"
+        },
+        {
+          "number": "26",
+          "text": "但祂拯救他們以後，他們就忘記那救他們脫離患難的主，回去敬拜偶像。",
+          "englishTextSha256": "bb941e0e808351b112aaf556ba8380a0a815fc5e7de93c1625788e113aa032b4"
+        },
+        {
+          "number": "27",
+          "text": "祂便興起列國攻擊他們，使患難臨到。他們因此憂傷，就向主呼求；祂愛他們，因他們是自己所造的，就施恩赦免。",
+          "englishTextSha256": "fbf61ce302dc2dcdd44cca8fde12ffad90236d515197efa81fbf557f222ae523"
+        },
+        {
+          "number": "28",
+          "text": "但祂一保護他們，他們又回到罪中，以雙手所作的使祂憂傷，在自己的議會中敬拜偶像。",
+          "englishTextSha256": "9606be08b4c2c9a6912965de0d3fba5a6024c2ccfe061c1a2e974cf86885a19e"
+        },
+        {
+          "number": "29",
+          "text": "所以，祂興起摩押人、非利士人、敘利亞人、米甸人和埃及人攻擊他們。仇敵勝過他們時，他們就呼喊哭泣；他們被徵稅、受統治時，主便在自己所選的時候，為他們興起首領，拯救他們。",
+          "englishTextSha256": "855e47d0f817a8bbafde38d6b7ee57da1123bb6df7b698aeaf596544d84383bc"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "第 4 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "約書亞的時代，曾有主拯救他們的日子。",
+          "englishTextSha256": "cedf0114b7574696a7d91a042b90941b1c599806f35f28710537be239193bc1c"
+        },
+        {
+          "number": "2",
+          "text": "基甸的時代，也曾有祂拯救他們的日子。",
+          "englishTextSha256": "4b0bc030a5f8ba9e8bdf12bc3ea0de9785bebf7c1bdcd362c9139d8e172ba0ed"
+        },
+        {
+          "number": "3",
+          "text": "參孫，以及底波拉、巴拉、友弟德的時代，也有祂拯救他們的日子。無論兒子或女兒，祂都會為他們興起首領，使他們脫離帶來患難的仇敵之手。",
+          "englishTextSha256": "7cf95f327a642c3bb4ebf58ce13ff19b6bcbcec97a8a2fbdc698f6919208e88b"
+        },
+        {
+          "number": "4",
+          "text": "上帝愛他們，所以拯救他們脫離那些使他們受難的人。",
+          "englishTextSha256": "84c8e8559668afc6462f43ad1a13867d598813d401ac08d9ec89fa07bb2f4d8d"
+        },
+        {
+          "number": "5",
+          "text": "祂為他們成就的一切事，都使他們全然平安；他們在本地、在後裔，以及曠野羊群和牲畜的繁衍上，都有平安。",
+          "englishTextSha256": "5feb6e8fcc33ac80eb14529d76f4d246c04fb773f592d55289013a6116288ce3"
+        },
+        {
+          "number": "6",
+          "text": "祂賜福他們的作物和牲畜，以憐憫的眼看顧他們，不使牲畜減少；因他們是良善之人的子孫，祂全心愛他們。",
+          "englishTextSha256": "ef8f4838a337ce0b59fddb6993d5a8f1130d844f4a5f187bb513acb663126125"
+        },
+        {
+          "number": "7",
+          "text": "但他們行惡時，祂就把他們交在仇敵手中。",
+          "englishTextSha256": "8fb4cb6b018619687ebcba0ae2c3828050b6b47c7c8cb6f0c500e60faa70971f"
+        },
+        {
+          "number": "8",
+          "text": "祂毀滅他們時，他們就以敬拜尋求祂，離罪回轉，在悔改中走向上帝。",
+          "englishTextSha256": "4fc09c96bbba860bd33e47bb07cffe63d3ee976a922668e7b281c6a1f0eda0d1"
+        },
+        {
+          "number": "9",
+          "text": "他們全心回轉時，祂便為他們贖罪，不再記念從前的罪來責備他們；因祂知道他們是血肉之軀，有今世迷惑人的思想，也有邪魔在裡面。",
+          "englishTextSha256": "e5de2fe12c4ce6869fb9945fe3a44b1cbf3d12b6c4868597c04774c5114ac9d7"
+        },
+        {
+          "number": "10",
+          "text": "梅卡比斯聽見主在敬拜之處、聖殿中所行的這規例，就受感動悔改。",
+          "englishTextSha256": "1ee4eef7d6884bccce7894d747c824e73b2b9ec68c09e844f750bcbb8328a7be"
+        },
+        {
+          "number": "11",
+          "text": "他看見、聽見這事後，不輕視行善，也不輕視以色列子民蒙主赦免時所行的一切善事。他們違犯律法後，主管教他們，他們便哭泣呼喊；祂再赦免，他們就守祂的律法。",
+          "englishTextSha256": "d74636df7ac9b1b540e5f4b0253b020e7088b45f62d32fa65a5c72d454106547"
+        },
+        {
+          "number": "12",
+          "text": "梅卡比斯也同樣端正行為，遵守律法，堅定遵行以色列創造主的命令。",
+          "englishTextSha256": "9b696e2068e22af22efbeb94dc70d6e67c419b86b2b5a06847c3e3fc602d378f"
+        },
+        {
+          "number": "13",
+          "text": "那時，他聽見以色列子民引以為榮的一切作為，便像他們一樣，以遵守主的律法為榮。",
+          "englishTextSha256": "0d92fc19bb6d8b2db9a6874a2688b1c8a1a9735f24c428c2b7b20dcb34e636c1"
+        },
+        {
+          "number": "14",
+          "text": "他勸勉親族和兒女，堅定遵行主的命令和全部律法。",
+          "englishTextSha256": "9cccdef7a0add3a08f36fca9bf6f5db77829a1d5f96d172e5998b2cedf2c0619"
+        },
+        {
+          "number": "15",
+          "text": "以色列所禁止的，他也禁止；以色列所守的律法，他也聽從遵守。他雖出自摩押族，仍禁戒以色列所禁戒的食物。",
+          "englishTextSha256": "cfc116ae0104bd0065511a1248727b54e0d3299f090071393d6940e415e88163"
+        },
+        {
+          "number": "16",
+          "text": "他送上十分之一，把所有牛、羊、驢中頭生的獻上；他面向耶路撒冷，獻以色列所獻的祭。",
+          "englishTextSha256": "c5ae9bfe2b54158b1004cdce0f26d73250cce9e73c957d3a2df726a5ea45adf2"
+        },
+        {
+          "number": "17",
+          "text": "他獻贖罪祭、許願祭，就是帶來福祉的祭，又獻平安祭和常獻的祭。",
+          "englishTextSha256": "32f6543040153b7d7eff39a13f94c73dc97477e93ce74cc507d213dc9d8eaf16"
+        },
+        {
+          "number": "18",
+          "text": "他獻初熟的作物，像以色列一樣壓榨葡萄、澆奠，把這些交給自己所立的祭司。他照以色列所作的一切而行，也獻馨香的香。",
+          "englishTextSha256": "2661d288c34d1e95174add8c81af47a058fb814aac60226aff46dd9081b89b9b"
+        },
+        {
+          "number": "19",
+          "text": "他造了燈臺、碗、座位、帳幕，以及四組環扣連結；他供應至聖所燈所用的純油，也預備以色列服事主時在至聖所製作的幔子。",
+          "englishTextSha256": "432205e0bdcbc2ef23f42be8f6484d15038f2add2d21632fcf55bec6630fe91b"
+        },
+        {
+          "number": "20",
+          "text": "他們堅守主的規例律法時行善，主便不離棄，也不交在仇敵手中；梅卡比斯同樣照他們的樣子行善。",
+          "englishTextSha256": "25cd349cfee67498f5aa2df4ff3dae2b1a1576afe4a70725fd1f89b091b7aef9"
+        },
+        {
+          "number": "21",
+          "text": "他時常向以色列的創造主禱告，求祂作自己的教師，不把自己與蒙祂揀選、遵守祂約的以色列子民分開。",
+          "englishTextSha256": "e4f97633f8dd38158876f765de6171bcbb423f001e9b56bbd1b2ca04c9da7927"
+        },
+        {
+          "number": "22",
+          "text": "他又禱告，求祂在錫安給兒女一席之地，在耶路撒冷給他們房屋，就是在錫安賜屬天的德行後裔，在耶路撒冷賜靈魂屬天的家；又求祂救自己脫離先知口中所說的毀滅，接納他在主面前的悔改和哀哭。",
+          "englishTextSha256": "6bb99c916190dd5236d3f0b12ee2bc0980346a576d91dc3b6223f46f94ecd35a"
+        },
+        {
+          "number": "23",
+          "text": "他求主不在這世界毀滅自己的兒女，保守自己的出入。",
+          "englishTextSha256": "7f46d1cf5c76c2bcfb05ba2f9db78a6a8227d2c1aef33b4e5b7bc4d3192850e8"
+        },
+        {
+          "number": "24",
+          "text": "梅卡比斯治下的摩押親族樂意相信，因首領堅定行正直的事。他們遵從他的判斷，履行他的約，捨棄本國的語言和律例，明白梅卡比斯的作為更優越、公義。",
+          "englishTextSha256": "e4065f334c95a5c335aec1a98c567c4558f73e156047aa1abf13fa42228c6ed3"
+        },
+        {
+          "number": "25",
+          "text": "他們常來聽梅卡比斯慈善的作為和真實的判決。",
+          "englishTextSha256": "a2b3579f646c9937dadfae1b74877c395b1da90dc553c85e5fc9b4fb10e3a4b9"
+        },
+        {
+          "number": "26",
+          "text": "他財富甚多，有男女奴僕、駱駝和驢，有五百匹披胸甲的馬。他徹底擊敗亞瑪力人、非利士人和敘利亞人；從前拜偶像時，卻是他們擊敗他。",
+          "englishTextSha256": "d9c545297495ba6b1cc8ecf0caf5987e74d8a11c4c10c57478fe3cc85166a43e"
+        },
+        {
+          "number": "27",
+          "text": "自從開始敬拜主，他便得勝；出戰時，無人能擊敗他。",
+          "englishTextSha256": "1d15ab33c6899c11b9734bc4091a7f9eba23e7c1f7ad4757e940c7cc120909a4"
+        },
+        {
+          "number": "28",
+          "text": "仇敵憑偶像的力量來與他作戰，呼求偶像之名，咒詛他；但無人勝過他，因他信靠創造自己的主。",
+          "englishTextSha256": "40f7ff79f0f4f7c56ab47283328fc7e965dee51435c7a751a0d0b5a5fa44fb6c"
+        },
+        {
+          "number": "29",
+          "text": "他如此擊敗仇敵，統治自己權下的百姓。",
+          "englishTextSha256": "d8f9ace90485fb35066285e231fdd0dd93787a461099ba69aa5f5f7f9d0cc792"
+        },
+        {
+          "number": "30",
+          "text": "他為受冤者報仇，毀滅他們的仇敵，為父母雙亡的孩子按真理審判。",
+          "englishTextSha256": "5ebc921423dfba651772435e1ce3765b832ffc0417f90a492d7034919107d120"
+        },
+        {
+          "number": "31",
+          "text": "他在寡婦困苦時接納她們，以自己的食物使飢餓者飽足，以自己的衣服給赤身者穿。",
+          "englishTextSha256": "fb76ad066a7e3c99a20cec0314e8a981af8969ac62385dc1dbeb28dafa7c2cfd"
+        },
+        {
+          "number": "32",
+          "text": "他以雙手的工作為喜樂，給錢不吝惜，把十分之一獻給聖殿。梅卡比斯行這些事，一生正直，然後死了。",
+          "englishTextSha256": "9dc9decac5d110bfb3a40f82a99cd1f576c14d82552611824b9b2b3dcc665e07"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "第 5 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "他死時留下年幼兒女；他們照父親的教導長大，遵守家中的規例，照顧所有親族，不使窮人、寡婦或孤兒哭泣。",
+          "englishTextSha256": "a649f1066545d87091b39aed3f0afa804dccff5cd66d56977c8fc37a8e1f1964"
+        },
+        {
+          "number": "2",
+          "text": "他們敬畏主，賙濟窮人，守住父親所交託的一切。在孤兒寡婦患難時，他們像父母一樣安慰，從欺壓者手中救出他們，使他們脫離所遭遇的擾亂和憂傷，得以安定。",
+          "englishTextSha256": "ca0986da0335ef03812c0f506a7a9867d2b354c0d9262ce6ad4572f02a880677"
+        },
+        {
+          "number": "3",
+          "text": "他們這樣生活了五年。",
+          "englishTextSha256": "db493e42b57be79fd05baa152b42f07beb2c5d0662d58d4f3ebb9e4c954d9d9f"
+        },
+        {
+          "number": "4",
+          "text": "此後，迦勒底王策魯察伊丹（Tseerutsaydan）來到，毀壞他們全國，擄走梅卡比斯的兒女，毀滅所有村莊。",
+          "englishTextSha256": "1c850ed93de7f8a50e893e7e7c0888157a6f2a05aa3ff94624a8c44f80857a32"
+        },
+        {
+          "number": "5",
+          "text": "他掠奪全部錢財。入侵者固守一切惡行罪惡，行姦淫、辱罵、貪婪，不思想創造主。這些不遵行上帝律法命令、拜偶像的人，擒拿他們，帶往本國。",
+          "englishTextSha256": "a706e7a0459fb087055f2fdebdbeffeeecec1ffcf2416cbf4901200289f12e20"
+        },
+        {
+          "number": "6",
+          "text": "他們吃野獸咬過的、血和屍體，就是食腐動物殺死丟棄的一切，都是主不喜愛的。他們沒有遵循律法（Torah／Oreet）所記真實誡命的規例。",
+          "englishTextSha256": "d74ac3d8dd06a0b886852e335fee8b826d9834defed9b1dd1a25b5dcdf94fab6"
+        },
+        {
+          "number": "7",
+          "text": "他們不認識創造自己的主；祂使他們從母腹而出，按所需餵養他們，也是醫治他們的良藥。",
+          "englishTextSha256": "2d32d69a791f6fa2aca3218a3150247db3add7691a89b65d7a5d45cc7f0a2b20"
+        },
+        {
+          "number": "8",
+          "text": "他們娶姑姨和父親的妻子（繼母），轉向搶奪、邪惡、犯罪和姦淫；審判時，他們毫無規例。他們行各樣惡事，娶姑姨和姊妹，沒有律法。",
+          "englishTextSha256": "1f52739b73c9b9740144398def7c42b70a337aba125b9e84d7e9639b3644f4ac"
+        },
+        {
+          "number": "9",
+          "text": "他們的道路全然黑暗濕滑，所作的是犯罪和姦淫。",
+          "englishTextSha256": "3453b1f429affe721451c4de8e2e823cea7bad2f87fa88e491f41b7ce2d5af56"
+        },
+        {
+          "number": "10",
+          "text": "梅卡比斯的兒女卻遵守自己的規例，不吃食腐動物殺死的，也不吃自死之物，不行迦勒底子民所行的。他們許多惡行未記在本書，是罪人、疑惑者、犯罪者和背叛者所作，像異教徒的子孫一樣，充滿搶奪和罪惡。",
+          "englishTextSha256": "78f552d81399a31c0838c098f04b0d4a33bb04484705dc2ff48ff99564c813da"
+        },
+        {
+          "number": "11",
+          "text": "主上帝所喜愛的一切作為，在他們中間都找不到。",
+          "englishTextSha256": "f54c93c36f79b28d550947ed618da489bc2ffe12ea52622d20323e60e8ae584d"
+        },
+        {
+          "number": "12",
+          "text": "他們又敬拜一個名叫巴力毗珥的偶像，信靠它，彷彿它就是創造他們的主，雖然它又聾又啞。它是人手所造，是金銀匠的作品，沒有氣息知識，也沒有能看能聽的能力。",
+          "englishTextSha256": "bee64a818013e90bae1790121cc5e4d0672192f13448165cee1c3ce16ac6d80d"
+        },
+        {
+          "number": "13",
+          "text": "它不吃，也不喝。",
+          "englishTextSha256": "6d7673bc004f224333e13b1bd89cfaa46001c717f20f5538d90f0001e1757dbb"
+        },
+        {
+          "number": "14",
+          "text": "它不殺，也不救。",
+          "englishTextSha256": "1cd6219393cc1818875f7ce3f38e93511ed3e5322a34f3c8e36166575bd41340"
+        },
+        {
+          "number": "15",
+          "text": "它不栽種，也不拔除。",
+          "englishTextSha256": "e36ea6e252d75989b624df059f9cc8fc5de276a32883d8428303b8f4333a84cb"
+        },
+        {
+          "number": "16",
+          "text": "它不傷害仇敵，也不使朋友得益。",
+          "englishTextSha256": "8c12d422fd9c3b78b9a957f3ddf9bc5499849266d6abd638775f70001bab08d0"
+        },
+        {
+          "number": "17",
+          "text": "它不使人貧窮，也不賜尊榮。",
+          "englishTextSha256": "4ace87f51116c237748256193b7cbd18cb42ecbfca52a3ce9f5152e6b9d98123"
+        },
+        {
+          "number": "18",
+          "text": "它是迷惑懶惰迦勒底人的障礙，卻既不管教，也不赦免。",
+          "englishTextSha256": "d87be34af8679d594a751a27e368f6619c5281294987abe8e724ae966d862428"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "第 6 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "上帝的仇敵、驕傲的策魯察伊丹，為偶像立虛假空妄的祭司。",
+          "englishTextSha256": "2e1f0890b9f1cc3c1769b59ed87006c7b44356e801de87e253eef12f9e891bde"
+        },
+        {
+          "number": "2",
+          "text": "他向偶像獻祭，為它們澆奠酒（葡萄）。",
+          "englishTextSha256": "3e1f2e42193543d231811b2e5c8b0f31e749f8238f32c140dd6eea69e9f4d1b4"
+        },
+        {
+          "number": "3",
+          "text": "他以為偶像真的在吃喝。",
+          "englishTextSha256": "066ba9ea61094b2033fc3d7f1b90b4b375ba0bd4f5e5ae1140875ff11396c0b5"
+        },
+        {
+          "number": "4",
+          "text": "天亮時，他把牛、驢和母牛犢獻給它們；早晚獻祭，自己也吃那些污穢的祭物。",
+          "englishTextSha256": "c508e77cfe8da459bbcfd427f8944706113d34e0c8cb1ff639c498fe648a264d"
+        },
+        {
+          "number": "5",
+          "text": "他更騷擾、強迫別人向偶像獻祭，不只是自己和隨從如此。",
+          "englishTextSha256": "ff868da67e1e1c815c7cd3c1b200f55f764bbc4d4bedd0b16bc7b98d80071290"
+        },
+        {
+          "number": "6",
+          "text": "偶像祭司看見梅卡比斯的兒女俊美，又敬拜創造他們的主，就想迷惑他們獻祭，吃那些可憎的祭物；但這些尊貴的兒女拒絕了。",
+          "englishTextSha256": "593a9ed2a7ef4ca5b81fef4f8b4137d061cc3594c1ffaa95af8e1747de382ffa"
+        },
+        {
+          "number": "7",
+          "text": "他們守父親的命令，堅定行善，全心敬畏主，所以不肯同意。",
+          "englishTextSha256": "763072e54f7c3478c0eee6cc44ea2ac03d45663de0392d7739300e986a9891be"
+        },
+        {
+          "number": "8",
+          "text": "祭司便捆綁、辱罵、搶奪他們。",
+          "englishTextSha256": "196f19cfdced68e79c109ff5570fba79b8114c8bc1b5f4e0f287f31b4832230b"
+        },
+        {
+          "number": "9",
+          "text": "他們告訴策魯察伊丹王，這些孩子拒絕向王的偶像獻祭下拜。",
+          "englishTextSha256": "1df3d786e6a4eec57b20dcfc4da354ed37740f51463b57f49658e2bd84fb1859"
+        },
+        {
+          "number": "10",
+          "text": "王因此發怒憂惱，下令帶他們來。站在王面前時，王就自己的偶像對他們說：『向我的偶像獻祭。』",
+          "englishTextSha256": "8878ab9e4118c8c4038409b525dc032274ba803d4f302abd0f68bb5682bfae54"
+        },
+        {
+          "number": "11",
+          "text": "他們回答：『在這事上，我們不回答你，也不向你污穢的偶像獻祭。』",
+          "englishTextSha256": "bfc827a04e8355231ba94d3a43a61a6fdd3b58324f6e5c4e39d98fbf625250da"
+        },
+        {
+          "number": "12",
+          "text": "他多方威嚇，仍不能制伏他們，因他們藉信靠主，使心思受管教。",
+          "englishTextSha256": "959671c2e80177a052191ed5805ca23d87ad3e6f3f4401a5dbbb900b8bf1b740"
+        },
+        {
+          "number": "13",
+          "text": "他點火，把他們扔進去；他們為主捨棄身體。",
+          "englishTextSha256": "b98c18b205b40f2d60f480567aa3dfe0ca2636a4c165268ed890d304f2741cc8"
+        },
+        {
+          "number": "14",
+          "text": "死後，他們復起，夜間向他顯現；他斜倚王座時，他們拔出刀劍，使他極其恐懼。",
+          "englishTextSha256": "5ad6559212efebef365266fb1224dbf86b8a23890d725b276809aaf0eebce523"
+        },
+        {
+          "number": "15",
+          "text": "他說：『我主們，請如實告訴我，我該為你們作甚麼？不要取我的性命，使我死亡；凡你們吩咐的，我都會作。』",
+          "englishTextSha256": "6efd1a88f317a3e86c5db3afd32566524ef2e12f19a9e2c0757c0e50ea289076"
+        },
+        {
+          "number": "16",
+          "text": "他們把當作的一切告訴他：『要記得，主是你的創造者。你在這國度驕傲，主必把你從其中除去，將你與父親魔鬼一同扔進火的革罕納。我們無罪地敬拜創造自己的主，沒有得罪你，因敬畏祂的神性而下拜；你卻把我們燒在火裡，你也必在同樣的火中終結。』",
+          "englishTextSha256": "706e504f0d9a371d39269670b7c1bcfa0409acbd18607a3c75cf4e9e8febc3c0"
+        },
+        {
+          "number": "17",
+          "text": "祂創造萬物：地、天、海和其中的一切。",
+          "englishTextSha256": "9281b55b97a5e371c3b2b75f5a50c9c71e51083ceae8bdf99008896d91f0b413"
+        },
+        {
+          "number": "18",
+          "text": "祂創造月亮、太陽和星辰；主是一切受造之物的創始者。",
+          "englishTextSha256": "cf784fdab2db665a0cab4db915446530b9eddb18d1f6865dac2bd549dbc67597"
+        },
+        {
+          "number": "19",
+          "text": "他們對他說：『天上地下，除祂以外沒有創造者；祂凡事都能，沒有甚麼不可能。祂使人死，也拯救，以患難擊打，也赦免。我們因敬畏主而向祂下拜，你卻用火燒我們，因此你也必以同樣方式受苦至終。』",
+          "englishTextSha256": "dc76177d0fbffb34b3fb1242381a9d91d1407759ffea910c90c4ca6a0623a5ad"
+        },
+        {
+          "number": "20",
+          "text": "『祂掌管天地，無人能逃脫祂的權柄。",
+          "englishTextSha256": "2740bdd7512fb81d910ee6c50f72d30c05a19059a1c7588b6a893f6a47619118"
+        },
+        {
+          "number": "21",
+          "text": "祂所造的一切，沒有離開祂命令的，惟有你這犯罪者，以及像你的人；你們的心思被父親撒但蒙蔽。你、你的祭司和偶像，必一同下到革罕納，永遠不能離開。",
+          "englishTextSha256": "1a25dea2d77c8640a85c2b960ba8568a84681f881685f823516084ce22e53fe6"
+        },
+        {
+          "number": "22",
+          "text": "你的教師是撒但，教你這惡行，向我們作惡；但不只你如此行，你們都必一同下到革罕納。",
+          "englishTextSha256": "67421c65fb2c8a63459d4e1150f29e959b6f51327be85fe8c03596e24d0d13b1"
+        },
+        {
+          "number": "23",
+          "text": "你把自己看得像創造你的主，卻不認識創造你的主。",
+          "englishTextSha256": "918d43376691a4e7b5fd69e2dd5835070f036491a9d23e8d2e30233c101480ea"
+        },
+        {
+          "number": "24",
+          "text": "你因偶像和自己雙手的作品而驕傲，直到主使你困苦。祂必證明你在世上一切罪和罪孽。』",
+          "englishTextSha256": "f0b76ce2fd748ff83118730d9b556d0641ecc3b4b3bc9faf74229f4d530230ef"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "第 7 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "不認識創造你的主，你有禍了！像你的偶像也有禍了，你們全都有禍了。你們被陰間的困苦抓住時，必徒然懊悔。不守祂話語和律法的，你們有禍了。",
+          "englishTextSha256": "1f15d91984705d7f7e237063e137b2c3f605c30cb69d56dbe3b35d8cec61836e"
+        },
+        {
+          "number": "2",
+          "text": "你和那些把偶像當作創造主而獻祭的祭司，永遠不能離開那裡。偶像沒有氣息靈魂，不報仇毀滅惡待它們的人，也不善待向它們行善的人。",
+          "englishTextSha256": "f758b6af65b067807ef879b9a7d0fb5cff165c58432761dc81cc563e3f9c9fa4"
+        },
+        {
+          "number": "3",
+          "text": "向它們獻祭的，你們有禍了；它們是人手的作品，撒但住在其中，迷惑像你們這樣懶惰者的心思，要把你們降到火的革罕納，也把那些服事奉派給你們和偶像之邪魔的祭司一同降下。",
+          "englishTextSha256": "3c2a4d67ff0651493794c5b25af66c08ab728c7a6abbcc1255b3e1cc1aa8aec9"
+        },
+        {
+          "number": "4",
+          "text": "你們不知道這些毫無益處，所以作惡走迷。",
+          "englishTextSha256": "0eae8d617f833b8b36e72f7e50f894956dfdee9532c1eb8fdc7a4edb93dd9baa"
+        },
+        {
+          "number": "5",
+          "text": "主造來作你們食物的動物，甚至狗和野獸，都比你們更好；牠們除了一次死亡外，不再受定罪。",
+          "englishTextSha256": "25b2754aafb78f7ab0995b30231c1102de9642b3779bcae6a82b5e8fcc2f7f7e"
+        },
+        {
+          "number": "6",
+          "text": "你們卻要死，並在永無出口的革罕納之火中受苦，所以動物的境況比你們更好。』",
+          "englishTextSha256": "56d6a4138cd98d935259ae39753f45a706798221d2c8591187ac29d282969466"
+        },
+        {
+          "number": "7",
+          "text": "他們說完，就離開，從他面前隱去。",
+          "englishTextSha256": "8e3ea36f41fbd12da49d7fac778d33376cb2dc26a0d41474304cdca460feb16e"
+        },
+        {
+          "number": "8",
+          "text": "策魯察伊丹仍留在原處，戰兢，被極深的恐懼抓住；直到天亮，驚恐都沒有離開他。",
+          "englishTextSha256": "5d596eb9f115f2cba3de2e6b8cce4cf6040196f38f4384b9b53920eda3793233"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "第 8 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "他仍固守心中的惡意和驕傲。",
+          "englishTextSha256": "84b1fa1ab00405c965e1bb0554f03070d4fcf015b9a88e8cc8077e2c931f0791"
+        },
+        {
+          "number": "2",
+          "text": "正如鐵被稱為堅硬，但以理曾在關於他國度的異象中見到，他轉而攻擊境內各族各國。",
+          "englishTextSha256": "fa0322ea9a1870126311a3037c27cb1b5113aafa6681ebff9438e82cfef37d03"
+        },
+        {
+          "number": "3",
+          "text": "他固守邪惡、懶惰，騷擾百姓。",
+          "englishTextSha256": "9c5761793d32b23791a7e9ab1adaf9900bea0e2348a829d781bb61cfb85294be"
+        },
+        {
+          "number": "4",
+          "text": "他徹底毀壞先前所提的一切，吞耗別人的財富。",
+          "englishTextSha256": "bc0116d6aacaaf9916d1022c03a02e39f812847c292883c212d38d493ef88b1f"
+        },
+        {
+          "number": "5",
+          "text": "他勤於作惡，像父親魔鬼一樣；魔鬼強化他的決心（心思的頸圈），他便率軍毀壞剩下的一切。",
+          "englishTextSha256": "8b40617edeefeafcf6fa431311d4d93e7810f3657d0f2a520301d8286dca4d28"
+        },
+        {
+          "number": "6",
+          "text": "他說：『我的時代已像太陽的時代。』他卻不知道主是自己的創造者。",
+          "englishTextSha256": "82d7ef13cb0b13c1d39ab58939a7f9145de326d6ebb50e0a12483fdaccbbf290"
+        },
+        {
+          "number": "7",
+          "text": "他心裡以為太陽源自自己。",
+          "englishTextSha256": "dddbae910b5ff0273502f8e06ecf30634d3886217b15ca0a202633c984ceb1e7"
+        },
+        {
+          "number": "8",
+          "text": "他帶著勢力起來，在西布倫支派的地段安營，在馬其頓開始部署軍隊；他從撒馬利亞取得糧食，人們也從撒馬利亞送禮給他。",
+          "englishTextSha256": "88ba28e7e2f3290f0504e5d64703c0782e14f4e13663f024a975b6979a09db55"
+        },
+        {
+          "number": "9",
+          "text": "他在遊牧者的地區安營，遠至西頓，向亞該亞徵稅，把驕傲（心思的頸圈）高舉，直到流動的海。他回去，又差使者遠至印度海。",
+          "englishTextSha256": "94fc7199883905368e4a7f9f388aa573476afcf2aafe10e8d446cec119e8fe8a"
+        },
+        {
+          "number": "10",
+          "text": "他也如此把驕傲高舉，直到天上。",
+          "englishTextSha256": "279f0f3467877f2e5bf94ece082a87123edcdcb6f4cb369bc42e3a26a2e94cd7"
+        },
+        {
+          "number": "11",
+          "text": "他固守驕傲邪惡，不肯謙卑。",
+          "englishTextSha256": "970e28e20f807932a836caa321afebc3016746ee7132c1f43be276d62d023c22"
+        },
+        {
+          "number": "12",
+          "text": "他的路通向黑暗、濕滑、罪行和驕傲，通向流血和患難。",
+          "englishTextSha256": "03d232b9377150190f178df5bfde9a907871990bad0c1877527959d6ed03ac98"
+        },
+        {
+          "number": "13",
+          "text": "一切行為都是主所恨惡的；他照教師魔鬼所教的搶奪犯罪，使孤兒哭泣，不恩待窮人。",
+          "englishTextSha256": "332f1ff2fec5b1e5e5158c0f1807f44113db6e5f76b051cf72a5bf0696a0b9fe"
+        },
+        {
+          "number": "14",
+          "text": "他憑權柄擊敗、毀滅列族的王。",
+          "englishTextSha256": "4c926e93f94ab9d066018ee7ec2cd2a348ded9e031f2c107aa14e437e54318f8"
+        },
+        {
+          "number": "15",
+          "text": "他統治仇敵的首領和許多民族，任意向他們徵稅。",
+          "englishTextSha256": "30b8075deb61d0636c76e887046bf9a77a2668b3fa02826d95304676562c930a"
+        },
+        {
+          "number": "16",
+          "text": "即使毀滅，也不停手；從他施海到耶利哥海，沒有誰的財富不被他奪取。",
+          "englishTextSha256": "4c9c5b7c0561a1bf0b756a4b8d99afaf716ce8b9941fec325f90e9d954cc7d62"
+        },
+        {
+          "number": "17",
+          "text": "他向偶像下拜，吃自死之物、血，以及用刀宰割獻給偶像的東西。他一切行為都不公正，因他沒有公正；他恐嚇治下的百姓，完全隨自己的意思徵稅。",
+          "englishTextSha256": "d1956ac8b92b842652514235742b9a1848303291c078292d571f1aa535bb9640"
+        },
+        {
+          "number": "18",
+          "text": "他任意行事，眼前沒有對主的敬畏，在創造自己的主面前惡意生活。",
+          "englishTextSha256": "5c56213e153574c7c51c2feca8adc699076b2bd4feeccb13ac063865c577b5af"
+        },
+        {
+          "number": "19",
+          "text": "他不像創造主那樣行事；他怎樣發怒擒拿同伴、向同伴作惡，主也必怎樣以苦難報應他。",
+          "englishTextSha256": "739a7c3e680384896dfbe64763f2fb1d2bf8dce7c5e5c971ffc0edd7d878148c"
+        },
+        {
+          "number": "20",
+          "text": "主曾說：『不遵行我命令的罪人，我必報復毀滅，使世上不再提起他們的名。』主怎樣毀滅他以前的列族，也必在毀滅的時候來到時，報復毀滅他。",
+          "englishTextSha256": "c3f51243e56822e60927f6d421ca5b9eeb9b677bc6928bc10967cd35367ed933"
+        },
+        {
+          "number": "21",
+          "text": "惡人怎樣作惡，也必怎樣受苦。",
+          "englishTextSha256": "532fea73e6f40bc86e79849c1aec705011a040c18eb56574b69aedc1c4846e5c"
+        },
+        {
+          "number": "22",
+          "text": "但照主的命令，善行必隨著行善的人。",
+          "englishTextSha256": "ed98e77172d131e70169249baea6cd9329dc27a80fd39e90f09ce92fce0bbdaf"
+        },
+        {
+          "number": "23",
+          "text": "正如約書亞一日內在洞中毀滅五位迦南王，禱告使太陽停在基遍，好毀滅軍隊；太陽停在天中，直到他毀滅希未、迦南、比利洗、赫和耶布斯人的軍隊。他曾一次殺死兩萬人，捆綁他們，把腳踏在頸上，在洞中用矛殺死，用石封住...",
+          "englishTextSha256": "e5e820d23292aa2382460e80d1e55f80ee94ccb4ae80e5b02b3d02cfc8672ac5"
+        },
+        {
+          "number": "24",
+          "text": "凡以惡行使主憂傷的人，都必遭遇這樣的患難。",
+          "englishTextSha256": "ed6437c77078a1f84f10a65e9e3da413e717d3b32003d21415238df91fdb1229"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "第 9 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "你這軟弱的人，又不是上帝，為何驕傲？今日看來是人，明日便是地上的灰燼，在墳墓裡只剩蟲。",
+          "englishTextSha256": "3002c3dfd9107bb61823b3bffa4b27558eb35db8f8702eda3d037a772ff6848d"
+        },
+        {
+          "number": "2",
+          "text": "你的教師是魔鬼；他迷惑我們的父亞當，使罪的苦難歸回自己。陰間必臨到你，也臨到所有犯你這些罪的人。",
+          "englishTextSha256": "a03ce50e98020133326af390bfeea4d43be975c8c9ec7b392cf03afbe6f787a9"
+        },
+        {
+          "number": "3",
+          "text": "他加強自己的驕傲，自高自大，拒絕向創造主所造的亞當下拜。",
+          "englishTextSha256": "8cf44437079d275fc1a12c6e4806d75d8346cb957debd18f43fe7bb1e41a4a37"
+        },
+        {
+          "number": "4",
+          "text": "你也像教師魔鬼一樣，拒絕向創造你的主下拜。",
+          "englishTextSha256": "d0160de7886cc1590f0ad5f24067621934b1121a10a85697b075cbf062c0a82e"
+        },
+        {
+          "number": "5",
+          "text": "你以前的先祖不以敬拜認識創造主，走向革罕納；你也要像他們一樣，走向革罕納。",
+          "englishTextSha256": "b3aa972442ccbbbb0a9d95fed4289070175892808c727fd7dcd998cb87c5fb27"
+        },
+        {
+          "number": "6",
+          "text": "祂因他們在世上的惡行，報復毀滅他們，他們便下到革罕納…",
+          "englishTextSha256": "0fe0524df68e7c97423ec9e2ab421e43f3b4a58bf979481f37eac80e9de2bc62"
+        },
+        {
+          "number": "7",
+          "text": "你也必像他們一樣，下到革罕納。",
+          "englishTextSha256": "4f121e6a74ab757377876d93488484a90b5001173ded5b448a530ec676f1a344"
+        },
+        {
+          "number": "8",
+          "text": "主給你權柄管理五國，你卻激怒祂，不敬拜祂；難道以為能逃脫主的權柄嗎？",
+          "englishTextSha256": "6e6707a60d7a7e906ec0a85859a24ab81354126fa68b81139bcee8febc33ac5b"
+        },
+        {
+          "number": "9",
+          "text": "你不照祂旨意行，祂就察驗你。你若在世行善，主必為你成就一切工作，完成並賜福你著手的一切，使古時和現今的仇敵服在你以下。",
+          "englishTextSha256": "a09f903cde5af39020e89adcda14a764e6b6f7b22cac6bab18a6bdbb8b75439c"
+        },
+        {
+          "number": "10",
+          "text": "你出入、親生兒女、羊群、財富，以及手所作和心所想的一切，都必平安。權柄既由主賜下，你所作、栽種或拆毀的一切，都必為你奉命而行。",
+          "englishTextSha256": "232c85d28334d400529c0e6b6a582490f9ca04a46a6a7fa2a4f2eb248f2ed84c"
+        },
+        {
+          "number": "11",
+          "text": "但你若不聽主的話，不堅守祂的律法，像先前那些不按本分敬拜主、不信祂公義律法的犯罪者，就無法逃脫主的權柄，因祂的審判是真理。",
+          "englishTextSha256": "95fad038383b654655486e175251f488eb20494ae1c3849e14de8fa0c105b4c6"
+        },
+        {
+          "number": "12",
+          "text": "一切在祂面前全然顯露，沒有甚麼向祂的眼睛隱藏。",
+          "englishTextSha256": "0f8cbab1f6240311beea7b473e818f0ac058292ea9b37ce768ba295348445c9d"
+        },
+        {
+          "number": "13",
+          "text": "祂奪去君王的權柄，推翻強者的寶座。",
+          "englishTextSha256": "8b6c8cef4481406cc61f33bff989b6063d346bd2bd69e1fe348d358998d24ee5"
+        },
+        {
+          "number": "14",
+          "text": "祂高舉降卑者，扶起跌倒者。",
+          "englishTextSha256": "d1121cf53b65e59831901ac2209dfa125c4d6a72ec5d89e60865281ffa5e9da9"
+        },
+        {
+          "number": "15",
+          "text": "祂釋放被捆綁者，使死人復起。赦免的甘露在祂那裡；祂必在選定的時候，使肉身毀壞腐爛、化成塵土的人復起。",
+          "englishTextSha256": "aa06bea8e0092e0a2166d0b565fd4b96a807138adfc38521d77095914bed5d6f"
+        },
+        {
+          "number": "16",
+          "text": "祂使作惡者復起，審判他們，帶往革罕納，因他們使祂憂傷。",
+          "englishTextSha256": "4d2e2e8de79239756e813a4b7696b20d2f7b6ecb9f1aa79a286d6c5e62b3c5b1"
+        },
+        {
+          "number": "17",
+          "text": "他們破壞主的規例律法，祂必從世上毀滅他們的兒女。",
+          "englishTextSha256": "a1593a3d4e2ea9ce0464dcbf3e550926119a79218c76a15544550b4c44764aaa"
+        },
+        {
+          "number": "18",
+          "text": "良善者的工作比罪人的工作更難，所以罪人不愛按義人的勸告生活。",
+          "englishTextSha256": "0d657a6add9be5cebd6e4237a28e7ea92f0273ea793d127303e81937fb9a021a"
+        },
+        {
+          "number": "19",
+          "text": "天離地多遠，義人的行為與惡人的行為也相距多遠。",
+          "englishTextSha256": "dc08d74d3bb1c87d80f1a7ec84dfe978544a6ecfd4e64e04abbf0a601cd286ee"
+        },
+        {
+          "number": "20",
+          "text": "罪人的行為是搶奪、犯罪、姦淫、罪孽、貪婪和背叛，是沉醉於罪孽，偷別人的錢財。",
+          "englishTextSha256": "e16c1bbce57e94e3a7be08b6469080d50d104c24b6c6f18f074647aaca17d4a4"
+        },
+        {
+          "number": "21",
+          "text": "是急於流血、無益地毀滅，使孤兒哭泣；是吃血、自死動物、駱駝和野豬的肉；是親近經血未淨或正在生產的婦女。",
+          "englishTextSha256": "6e0d009fa394fcb59b39788a8d4728ff94f5e22742dbfd34ac0cfb2eb0f8092b"
+        },
+        {
+          "number": "22",
+          "text": "這都是罪人的行為，是撒但的網羅，是預備好的寬路，通向永恆的革罕納和陰間。",
+          "englishTextSha256": "860fd448932ffa42eb8ec14217ee18963af51a09d98a860a7797c3c262702de2"
+        },
+        {
+          "number": "23",
+          "text": "義人的道路卻十分狹窄，通向福祉、無辜、謙卑、合一和愛，包括禱告、禁食、肉身潔淨，遠離無益之事，不吃勒死或自死之物，不與別人的妻子姦淫。",
+          "englishTextSha256": "05af0555f6fe8f5bdec9dc01f59fe3a69a8b9011b5c7034eddfcced60b134351"
+        },
+        {
+          "number": "24",
+          "text": "他們遠離律法未吩咐的，不吃可憎食物，避開主不喜愛的一切可恨行為，因罪人作這一切。",
+          "englishTextSha256": "f4c8c5ef75b4aca89c4359031dcc02ab19927d550f61984860cd3f1913890209"
+        },
+        {
+          "number": "25",
+          "text": "義人卻遠離主不喜愛的一切行為。",
+          "englishTextSha256": "3fa32648e0e01be431048e589ecec5157b51f40fc6e8f94082fa0d124b28acac"
+        },
+        {
+          "number": "26",
+          "text": "祂愛他們，保守他們脫離一切患難，像保管珍貴的託管金錢一樣保護他們。",
+          "englishTextSha256": "3009205dc01904fc92fe0e57a48b73444bd50136ea3476302fc2611690bbd8b8"
+        },
+        {
+          "number": "27",
+          "text": "他們守祂的規例律法和祂喜愛的一切；罪人卻由撒但統治。",
+          "englishTextSha256": "f8a1d67973b2bd3fd68771f769e236d0d031deeb9da3fe08ce6c0117b1d725b3"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "第 10 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "要敬畏創造你、保守你直到今日的主；貴族和君王啊，不要走撒但的道路。",
+          "englishTextSha256": "09798074219ea58c7aa04f5965d000904ce20d61e6dc4af279f53a5f225ae71f"
+        },
+        {
+          "number": "2",
+          "text": "要按掌管萬有之主的律法命令生活，不要走撒但的道路。",
+          "englishTextSha256": "127520411b85ab75314f6ebedfea8b89e914a91391e2c851d206b31c2dbbcd21"
+        },
+        {
+          "number": "3",
+          "text": "正如以色列子民來到亞瑪力，要承受赫、迦南和比利洗人的土地時，西撥的兒子巴勒和巴蘭...",
+          "englishTextSha256": "dfa3dceacd0e6b0473c319abdf17ff553142aa7f84290ac75cb7091df275ac96"
+        },
+        {
+          "number": "4",
+          "text": "『你咒詛誰，誰就受咒詛；你祝福誰，誰就蒙福。』不要走撒但的路；因他說：『我要給你許多金銀，尊榮你，使你為我咒詛他們，咒詛後，再為我毀滅他們。』",
+          "englishTextSha256": "f5f342197b25d4c5a07f6bc5a4fce9b7b3eaf4466c2873bd3d2a8f7b4a8cc9b2"
+        },
+        {
+          "number": "5",
+          "text": "巴蘭因行邪術的酬勞而來，西撥的兒子巴勒便向他指出以色列子民安營之處。",
+          "englishTextSha256": "1703e7171e14dbf5b2f029722ccb926c1edae1e5456712291ad89c85ebd4daf2"
+        },
+        {
+          "number": "6",
+          "text": "他施行自己的悲觀之術（占卜），獻祭，宰肥牛肥羊，想咒詛、毀滅以色列子民。",
+          "englishTextSha256": "5360caccec1ddec2d70bf0a1dfbc04dbe3266b6d6eadc3b6c5819db6a45bf3b3"
+        },
+        {
+          "number": "7",
+          "text": "但咒詛變為祝福；主不願他用祂的話咒詛他們，所以不要走撒但的道路。",
+          "englishTextSha256": "0caca39ebf4ba272aacaf6bb21752c138166db996a2ca6ccbbb7a227178ad9e6"
+        },
+        {
+          "number": "8",
+          "text": "他說：『你們是主揀選的百姓，是主將從天降下的居所；願咒詛你們的受咒詛，祝福你們的蒙福。』",
+          "englishTextSha256": "0c8a3b79a49433f7bd9d6453fc6bec084bd7c26c8e1f7eebadd61382235dc011"
+        },
+        {
+          "number": "9",
+          "text": "他祝福他們時，西撥的兒子巴勒憂惱發怒，再次命令他咒詛。",
+          "englishTextSha256": "990350c80038139042f5614482f802c2de6b185c921b67cd2243809198703371"
+        },
+        {
+          "number": "10",
+          "text": "主所祝福的百姓來到這地，巴蘭便說：『主已祝福以色列，我不會咒詛他們。』",
+          "englishTextSha256": "e60a56461be7e2fd346516d7f06d045cc134eab7c7aa264b418a01e7c9188ec1"
+        },
+        {
+          "number": "11",
+          "text": "巴勒對巴蘭說：『我想你替我咒詛他們，你卻當著我的面祝福。你若咒詛，再向我索取，我會給你滿屋金銀；你卻全然祝福他們，沒有為我作好事，我也不為你作好事。』",
+          "englishTextSha256": "e1f12068396fe33d860cb3afa8efd18747a365057d6bb11262b7322ee52fdcd1"
+        },
+        {
+          "number": "12",
+          "text": "巴蘭說：『主吩咐我的舌頭說甚麼，我就說甚麼；我不敢忽略主的事。",
+          "englishTextSha256": "3c6b3e6098963ca3e7c8db747d83bcb1339671f81457a6f0ccb2ec21d294beb2"
+        },
+        {
+          "number": "13",
+          "text": "我不咒詛蒙福的百姓；若愛錢，主必向我發怒。我不愛錢過於自己的靈魂。",
+          "englishTextSha256": "5c7b35ba8e2c8bfe2e6a5349112e4ce2bf78c0a8653695be3dbea96116faec28"
+        },
+        {
+          "number": "14",
+          "text": "主曾對他們的父雅各說：「願祝福你的蒙福，咒詛你的受咒詛。」我不咒詛蒙福的雅各，也不愛錢過於靈魂。』又如主告訴他：『祝福你的，必蒙福...』",
+          "englishTextSha256": "adb96239fb04460e8c4df25f2553f48ee47f8893c48ee85b8e2ce1c238f7c657"
+        },
+        {
+          "number": "15",
+          "text": "『...不義地咒詛你的，必受咒詛。』要使道路和工作完全，使主愛你。",
+          "englishTextSha256": "dab071d45ce35740bfeded9b0e8a7cecea518a53439dc9e967ab0334207bdea8"
+        },
+        {
+          "number": "16",
+          "text": "不要像古人，在罪中使主憂傷，被祂離棄；其中有些被祂毀滅在毀滅之水（洪水）中。",
+          "englishTextSha256": "2ee524551e3cfff43c026ff2d685ae8dc3aeefa82020c4ace11b38fe3027bd74"
+        },
+        {
+          "number": "17",
+          "text": "有些被祂藉仇敵和恨他們者的手毀滅；那些惡人使他們受難，擄去首領、祭司和先知。",
+          "englishTextSha256": "8ab13f914a994b732baf26881504ab91f6d8e4f61605e5cf0e0d88d8f5cc1dfc"
+        },
+        {
+          "number": "18",
+          "text": "敵人把他們交到不認識的異國，擒拿他們，掠奪牲畜，毀壞土地。",
+          "englishTextSha256": "2723a5cd3ec4e6963fdf80f5834d259c550faaaf11d40156b0e57d67053cceb7"
+        },
+        {
+          "number": "19",
+          "text": "敵人拆毀尊貴之城耶路撒冷的城牆堡壘，使耶路撒冷如犁過的田。",
+          "englishTextSha256": "c117f47bd8711c5295722593d8a446f2d7bf0e0a4eb7ff2faf4ff82e9c23e160"
+        },
+        {
+          "number": "20",
+          "text": "祭司被擄，律法被破壞，勇士在戰場倒下。",
+          "englishTextSha256": "19035cfd97efcf9b5125e9e540d809011db3b637249273b0a0af575ae7505595"
+        },
+        {
+          "number": "21",
+          "text": "寡婦被擄，帶走時為自己哭泣，卻不為死去的丈夫哭泣。",
+          "englishTextSha256": "ef5e4c3d3a314d290e8606a8f437080b136dc72c7721277b5bc8b8a72f206cfc"
+        },
+        {
+          "number": "22",
+          "text": "孩子哭泣，長者蒙羞；敵人不憐憫白髮者和老年人。",
+          "englishTextSha256": "ca68cb9dd385faff047b244ce53acdf6e8bc42260bd5d5e8fec956a5f787e59f"
+        },
+        {
+          "number": "23",
+          "text": "他們毀滅境內所見的一切，不憐憫美貌者，也不憐憫守律法者。主向百姓發怒，預先容許自己的居所聖殿被毀；他們被擄，帶到陌生國家民族中。",
+          "englishTextSha256": "2ca0dd7dc5a0dc252de43e69962ce360b0fc69f4f0fd93ae6149088e952e035f"
+        },
+        {
+          "number": "24",
+          "text": "以色列子民不斷使創造主憂傷，主就離棄他們，容許耶路撒冷像田地被犁。",
+          "englishTextSha256": "1b91e68ce8f9583bd26931ca9edddc302085bedc29d2fb1056add12ce6e7e717"
+        },
+        {
+          "number": "25",
+          "text": "祂因先祖而恩待他們，沒有一下子全毀滅。祂愛他們的先祖以撒、亞伯拉罕、雅各；先祖真實掌權，在創造主面前堅守正直的律法。祂赦免他們，是因先祖的良善，不是他們自己的。",
+          "englishTextSha256": "d95358a53546daea9df6692f063ca2e535bf371154a05a7e627823cd3d09a404"
+        },
+        {
+          "number": "26",
+          "text": "祂賜他們雙重尊榮，使他們得著地上和天上兩個國度。",
+          "englishTextSha256": "fb057d62ecc07529c00729b6a1336335d72d56d49279d1e4580cb6c1eb46871b"
+        },
+        {
+          "number": "27",
+          "text": "住在這短暫世界的君王貴族啊，要思想那些先你們而去、堅定作當作之事的先祖；他們承受天國，名字在子子孫孫中美好。",
+          "englishTextSha256": "534b6b55224c4c9d327c3aac20c963d3bc691aab5c0d2a36d5dfd1ae6d80181b"
+        },
+        {
+          "number": "28",
+          "text": "你們要端正行為，使祂為你們端正國度，使名字被美好地記念，如先前那些以美好生活服事主的公義君王。",
+          "englishTextSha256": "1b1547bb112a113f3d0dbe4625bc7c147a49a6fc2cc4565f968034c63d9d831c"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "第 11 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "要思想主的僕人摩西；他以謙卑和禱告守護這百姓，不發怒，使無一人被毀滅。他的姊姊和哥哥說話攻擊他，主想毀滅他們，他卻純真地向主禱告：『主啊，他們得罪了你，求你赦免，不要離棄你的百姓。』他為他們贖罪，因主記念不動怒的摩西。",
+          "englishTextSha256": "fd95462a4d0065dcf05ae6b0ce38e337a7a85f4d06bfbea5be71a6cc616d03dc"
+        },
+        {
+          "number": "2",
+          "text": "『我得罪了你；求你赦免我這犯罪的僕人，因你有憐憫，肯赦免；求你赦免他們的罪。』",
+          "englishTextSha256": "271810c1d2552b5c8b52f9f1b540fa37f1d78aa610e900b8f78c8cf0893d4c15"
+        },
+        {
+          "number": "3",
+          "text": "摩西如此為說話攻擊自己的姊姊和哥哥贖罪。",
+          "englishTextSha256": "8a2ae1ab84c2ae2acefe145867608d397da132477916b2213fa79a869fb7c2e7"
+        },
+        {
+          "number": "4",
+          "text": "因此，他被稱為無辜的人。",
+          "englishTextSha256": "834b1c8d32b1b320e84085cd5d37bbc371a2fe73c1e5503b238b107ff06731fa"
+        },
+        {
+          "number": "5",
+          "text": "主愛他，勝過所有作他弟兄的祭司；祂設立祭司，卻使摩西在他們中間如同自己。",
+          "englishTextSha256": "80e923888fb2904863f877be8b54737abf4b0df259915e428c90d6beebd4a9d6"
+        },
+        {
+          "number": "6",
+          "text": "主也使挑戰摩西的可拉子孫陷入地下；他們說『我們在這裡，有肉身和靈魂』時，祂把他們連同牲畜帳幕降入陰間。主愛摩西，他也不離棄祂的命令，所以摩西所說的每句話，都如主的話一樣成就。",
+          "englishTextSha256": "247a29e3e487c589dddb770a0bf42ffb5995d7edf69c4271585c4dbd55652d53"
+        },
+        {
+          "number": "7",
+          "text": "你若不破壞主的命令，主也必成全你的願望，喜愛你的事務，為你保守國度。",
+          "englishTextSha256": "e77412d9f54c79f8145e2edd0ff273c332f8325be4e0c6f1018c8520d7127403"
+        },
+        {
+          "number": "8",
+          "text": "亞薩和可拉子孫離棄摩西的命令，向他發怨言，因他吩咐：『端正思想，讓主治理。』",
+          "englishTextSha256": "487d43ec95a7ebf4e681304f94df504cacbd065a040d4e96027ed077c973b0cf"
+        },
+        {
+          "number": "9",
+          "text": "他們抱怨說：『我們不也是利未的子孫，在特別的帳幕中執行祭司職務嗎？』",
+          "englishTextSha256": "8b8366dbeae7c13e10f0b711cb1f38db7f8b43bfd7b94c0cae786cffa338d143"
+        },
+        {
+          "number": "10",
+          "text": "他們帶香爐去燒香，主卻不接受懇求。他們被香爐的火燒毀，如蠟在火中熔化，沒有一人留下。如所說，他們的身體被燒，香爐因此得尊榮；惟有香爐奉主命進入祂的居所，他們的衣服和骨頭卻都沒有留下。",
+          "englishTextSha256": "f6027e1cf72a000d383a5d51a64f34a24f90efa7d483b18a0f0154ced09f7af8"
+        },
+        {
+          "number": "11",
+          "text": "所以主對亞倫和摩西說：『把那些香爐收進帳幕，作我居所的器具；我已為這居所從外到內預備一切。』",
+          "englishTextSha256": "095f74b6fd95eec1232df4a537856296e41383be4c27a3a12040bb3d802971b6"
+        },
+        {
+          "number": "12",
+          "text": "他預備帳幕尊貴的器具，預備環、連接件，以及帶有基路伯形像的海盆。",
+          "englishTextSha256": "1c083c898ed26edfd4f2b6f6fe9479c297d46daac9e06d74771cecb7ee37e220"
+        },
+        {
+          "number": "13",
+          "text": "他製作杯、幔子、供移動之帳幕的底座、祭壇，以及特別帳幕中獻祭用的壺。",
+          "englishTextSha256": "f7f8b53d7cc9c2b4737cfc2c2d5a6cfb28a366b3911eccc1313645813d2da97e"
+        },
+        {
+          "number": "14",
+          "text": "他們按所約定獻上福祉祭、贖罪祭、許願祭和早晚的祭。",
+          "englishTextSha256": "ff90be5c5e61543ee11b788e1ea2aa1ea3d96941c7a9276289849504e1ca7f93"
+        },
+        {
+          "number": "15",
+          "text": "主吩咐摩西的一切，他都吩咐他們在特別的帳幕中遵行。",
+          "englishTextSha256": "edb97b665d690c78292694ccf60d186c11c0775fa86ad70b8defe626857fa9c9"
+        },
+        {
+          "number": "16",
+          "text": "他們不輕視讓創造主治理，使祂的名在主律法的帳幕中，藉他們得讚美。主曾應許賜他們先祖的產業，就是流奶與蜜之地，是祂向亞伯拉罕起誓的。",
+          "englishTextSha256": "7beb9062a0bf5ee803d13985244ecdfdcfffbec0535802db4137420c39c9b832"
+        },
+        {
+          "number": "17",
+          "text": "他們不輕視讓創造主管理；祂曾向以撒起誓，為雅各建立對祂的敬拜...",
+          "englishTextSha256": "fe0bdfc4fc9d41dcb57fc16f3f04459d248e421bb835317d681560da95c43326"
+        },
+        {
+          "number": "18",
+          "text": "...又為亞倫和摩西建立帳幕，在其中持守對祂的敬拜...",
+          "englishTextSha256": "a9aa974fdd395b641aaec12236d4eed2922e43fc85afc04ca9956dde7b350c9a"
+        },
+        {
+          "number": "19",
+          "text": "...又在所羅門所建的聖殿和帳幕中，為以利亞和撒母耳建立對祂的敬拜，直到那裡成為主在耶路撒冷的居所，是使以色列得尊榮的地方。",
+          "englishTextSha256": "25f2938664ac37192b0bc540c7f46a874757affa7a54e02e08e74c81b9badb99"
+        },
+        {
+          "number": "20",
+          "text": "聖殿是純真生活的人和祭司懇求、贖罪的地方。",
+          "englishTextSha256": "f6e03691360589da8b8644137e25b01ee64892f1ea4a3396b32489dbdc2b1ebd"
+        },
+        {
+          "number": "21",
+          "text": "是遵行祂旨意者所在之處，祂在那裡垂聽他們的懇求...",
+          "englishTextSha256": "028289dbf4a0406fa12a6af384d8da9576bfef3345685918fa39c8aaecd4c379"
+        },
+        {
+          "number": "22",
+          "text": "...也是那使以色列得尊榮之主的律法所建造的。",
+          "englishTextSha256": "bdd2fffd165b5be59aa849cefae00c19ab11d374a663de7227b0e52589c43771"
+        },
+        {
+          "number": "23",
+          "text": "人們在那裡獻祭燒香，使尊榮以色列的主處於馨香之中。",
+          "englishTextSha256": "ba1809d65553171a9c5a108a178356087bb6e0d4bf99f828b344b0665bf09d20"
+        },
+        {
+          "number": "24",
+          "text": "祂從特別帳幕中施赦免的施恩座（連接處）說話；主的光向蒙揀選的雅各子孫，以及堅守祂律法命令的朋友顯明。",
+          "englishTextSha256": "8cdf7b4a1012792a83e2a4d25600d2ab70ef27d033a3304429ea56de7d43dede"
+        },
+        {
+          "number": "25",
+          "text": "但忽略主律法的人，必像被地吞下的可拉子孫；罪人也必進入永無出口的革罕納。",
+          "englishTextSha256": "4bdd4c6a47198722e2ec965f2d21eef3d46e5fa6d831fd29fc43c5b4a065d230"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "第 12 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "不守祂在帳幕中吩咐之律法的人，有禍了！以色列的貴族，不行祂旨意，卻隨自己心意，驕傲、自高、貪婪、姦淫、飲酒、醉酒、起假誓的人，有禍了！",
+          "englishTextSha256": "dd296fdd3f0ddbbdd3ca386f804a9561063bcf722f01e179f2d4bbfc038ecafe"
+        },
+        {
+          "number": "2",
+          "text": "因此，我的怒氣燃起。糠秕怎樣在火前燒盡，火怎樣燒山，旋風怎樣把地上壓碎的糠秕吹散到天上，直到原處無跡可尋，我的怒氣也必怎樣毀滅你們。",
+          "englishTextSha256": "8d184c4aab484af21cb544d4df551132ba218880d3a196cf3252762c43c1b189"
+        },
+        {
+          "number": "3",
+          "text": "尊榮以色列的主說：『我也必如此毀滅一切犯罪的人。』要思想那掌管萬有、無所不能的主。",
+          "englishTextSha256": "94b6b8e07d5e4769dd94cd6c60a2a059a44910c3bf240d5dd1f99ad232df3d76"
+        },
+        {
+          "number": "4",
+          "text": "祂愛愛祂的人；堅守祂命令的人，祂必為他們的罪孽和罪贖罪。不要因不信而心思遲鈍、心胸吝嗇。",
+          "englishTextSha256": "2299267d26e1d48d6426ff019f65c1c2aff3a4cd0957ec0092bd1ead8144f4b9"
+        },
+        {
+          "number": "5",
+          "text": "要端正心思，讓主治理，信靠祂，使身體剛強；在患難之日，我必救你們脫離仇敵的手。",
+          "englishTextSha256": "17aa873e4588cd333d5fcbbc96eb94544c2ba52440e1a676210700ac21093716"
+        },
+        {
+          "number": "6",
+          "text": "禱告時，我告訴你們：看哪，我在那裡扶持你們，必救你們脫離仇敵之手。因你們信我，遵行命令，不離棄律法，愛我所愛的，掌管萬有的主說：『患難之日，我不離棄你們。』",
+          "englishTextSha256": "1cf38615290f2c872e1ba2a5fc2d832a00722093f5d21a1dd57290e54d7ff16f"
+        },
+        {
+          "number": "7",
+          "text": "祂愛愛祂的人，因祂赦免、恩慈，像保管珍貴託付一樣，保守守祂律法的人。",
+          "englishTextSha256": "972681dd578af17227fcebe378f6939e134a721322ff482c41c89e146edbf965"
+        },
+        {
+          "number": "8",
+          "text": "祂多次止住怒氣；祂知道他們是血肉之軀，又肯赦免，所以管教時沒有全毀滅。他們的靈魂與肉身分離，便歸回塵土的本性。",
+          "englishTextSha256": "8f2930309b9861fef24e7e437c5ed42ab3f2677a1aed6f54a5bba00a3861c3ab"
+        },
+        {
+          "number": "9",
+          "text": "祂造他們，使他們由無而有、進入生命；他們不知自己所居之處，直到主選定再次使他們由無而有、進入生命。祂又使靈魂與肉身分離，屬土的本性便歸回塵土。",
+          "englishTextSha256": "971fb37da676e8336b031a44486c2aec240df6704437353fb9b4a4bc96d75a0e"
+        },
+        {
+          "number": "10",
+          "text": "祂的旨意又必使他們由無而有，進入生命。』",
+          "englishTextSha256": "3d4508e8cba7856fbccc4ed785f1bbaf10c6483fc3ce1b341f975e14ddc3577a"
+        },
+        {
+          "number": "11",
+          "text": "否認主的策魯察伊丹，卻在主面前更驕傲，自高自大，直到死去離世。",
+          "englishTextSha256": "6b72492be9664b78832b128d7fd004d388f867dd1f74f954b8365fb84bd8acf0"
+        },
+        {
+          "number": "12",
+          "text": "他說：『我的時代已像天的時代；是我使太陽出去，我永遠不會死。』",
+          "englishTextSha256": "5e7e3cbfea1e6acd048c5087dd749ee8fb7486aed05e226dbd4295ba888433cf"
+        },
+        {
+          "number": "13",
+          "text": "話未說完，名叫提利米亞科斯（Thilimyakos）的死亡天使降下，擊打他的心，他當時就死了。他不讚美創造主，因此與美好生活分離，因極大的驕傲和惡行而滅亡。",
+          "englishTextSha256": "c100b3c4919992386f4791128c4d928e422dcc630090dbe473d0a220292f5b54"
+        },
+        {
+          "number": "14",
+          "text": "迦勒底王的軍隊在城內和鄉間廣場安營，想與他作戰，卻發現他已死，就毀壞他的國土，掠奪所有牲畜，連靠近城牆的長者也不放過。",
+          "englishTextSha256": "fc1f3e4a37d4e53fd4aeb0eef98cb11099446974b7ac3abdb26ef561c0b887ce"
+        },
+        {
+          "number": "15",
+          "text": "他們掠奪全部財富，連零星小錢也拿走，用火焚燒他的國土，然後返回本國。",
+          "englishTextSha256": "ef33d8b267875eb2f3dee8ed4e804f56384e013740344e7784da2051a44e50e4"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "第 13 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "梅卡比斯這五個相信的兒女，卻拒吃獻給偶像的祭物，把身體交付死亡。",
+          "englishTextSha256": "8a1f281c81c21650a8a555af197e8525475add0072dac508ada3f1acb668702b"
+        },
+        {
+          "number": "2",
+          "text": "他們知道，在上帝面前正直，勝過在人面前正直；上帝的怒氣大過君王的怒氣。",
+          "englishTextSha256": "e27586c6bc12c9de82483cc42957d51947f01af4d835c3e59c7c1fc5517fdd49"
+        },
+        {
+          "number": "3",
+          "text": "他們知道世界全然要過去，享樂不會永存，便把身體交給火，好從天上的火得救。",
+          "englishTextSha256": "efff43b1264b51c3d29348dd3723597aaa5ab906137f5a298a08cff88edbffb7"
+        },
+        {
+          "number": "4",
+          "text": "他們知道，在園子（樂園）中作義人一日，勝過在世上活許多時代；主啊，得你赦免一小時，勝過許多時代，所以把身體交給火。",
+          "englishTextSha256": "8e8a1ec1ba978c5f13642c31a91494e0d7cffed010e5b94b244b8e3fbf41386b"
+        },
+        {
+          "number": "5",
+          "text": "我們的時日算甚麼？如影子，又如火邊熔化消失的蠟，豈不如此嗎？",
+          "englishTextSha256": "1c58c09f79c2fb80bf5c3095e4430c994c7038d6d56e854a744e7bc4084d744d"
+        },
+        {
+          "number": "6",
+          "text": "主啊，你卻永遠長存，時代永不終結，你的名必被後世記念。",
+          "englishTextSha256": "ac52aa76c3f0118c38a5f39e62a14b06838633ffdf9c623ce4f6dfaafb436770"
+        },
+        {
+          "number": "7",
+          "text": "梅卡比斯的兒女思想這一切，拒絕吃可憎的祭物，選擇信靠主。",
+          "englishTextSha256": "43fc63d468441068840d30cef3c0bfbab700a70a3e53b5b5109e8cc0915b151d"
+        },
+        {
+          "number": "8",
+          "text": "他們知道必與死人一同復起，為主行事，也知道會眾復活以後，必施行審判；因此，把身體交付殉道。",
+          "englishTextSha256": "b6b925266155c18d4fd9e6aed7fbade48e8037ece2a830868695489dadd89407"
+        },
+        {
+          "number": "9",
+          "text": "不明白、不相信死人復起的人啊，要知道，後來所得的生命，勝過這短暫的地上生命。梅卡比斯這五個兒女一同把身體交付死亡，容貌俊美，後來便認識了復活。",
+          "englishTextSha256": "81266c98472923dd0fdcbca8150b508cce41ba4363b3800ba94890e3bf88a8b4"
+        },
+        {
+          "number": "10",
+          "text": "他們信靠祂，知道一切將過去，不向偶像下拜，不吃毫無扶助的可憎祭物，便把身體交付死亡，好從主得稱謝。",
+          "englishTextSha256": "641839c2d7d66d626e7cee83a41a225812673b50099070a5ac56c87152953939"
+        },
+        {
+          "number": "11",
+          "text": "他們知道，祂必在後來的時代，使他們的肉身靈魂稱義，所以不把今世滋味或死亡苦難看得嚴重，即使有妻兒的也是如此。他們知道降臨之日，肉身靈魂必復起，便把身體交付死亡。",
+          "englishTextSha256": "6c9d8d644c96df1cedf18339f282b847be154409d96203e37090d86092d95a2f"
+        },
+        {
+          "number": "12",
+          "text": "他們又知道，那些守主律法的人，連同信主的話、行良善的貴族君王，",
+          "englishTextSha256": "9a678980142d0cae45516241eff7d7b5ed01c90f6d19ef9bf011d37c3a513dd7"
+        },
+        {
+          "number": "13",
+          "text": "必在天國世世代代掌權，歷經許多時代，那裡沒有憂傷、患難和死亡。他們心裡知道後來的事，知道世界會像火中的蠟熔化，因此把身體交付死亡。",
+          "englishTextSha256": "816b72c01f2cac946a2e570221fd2ceffe63e324b8817d95fd67e361e02613ca"
+        },
+        {
+          "number": "14",
+          "text": "他們相信，面容必比太陽明亮七倍；眾人肉身靈魂復起時，他們必在祂的愛中歡喜，因此把身體交付死亡。",
+          "englishTextSha256": "e7e1864a8a55366ceb0d295e0bdf5cb81f5d9c0b90b401c9f7d460ad3a831383"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "第 14 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "撒馬利亞人和猶太人的信念，就是不信死人復起的撒都該人，以及法利賽人的信念，使我極其憂傷，擾亂我的心思。猶太人說：『明天我們就死了。讓我們吃喝，因明天要死；墳墓裡沒有我們能見到的平安。』",
+          "englishTextSha256": "1b0323d9366c53331c6305b82ae7a33b4461c6a95408d4f354f2ce15533e08d4"
+        },
+        {
+          "number": "2",
+          "text": "撒馬利亞人說：『肉身要成塵土，不會復起。』",
+          "englishTextSha256": "40df20b7d34e337d16548e9df09c85715bf825362d060a58e87175e8000ac795"
+        },
+        {
+          "number": "3",
+          "text": "靈魂像風或遠處的聲音一樣不可見，看哪，它就在這裡；他們因它被稱為不可見，就說肉身死後，靈魂不會復起。他們說：『復活發生了，我們才相信靈魂在復起。』",
+          "englishTextSha256": "bbcecc6a7afb4d6a20fb28019b8289383e2578a07dfcbad42d00f8da2546ff0a"
+        },
+        {
+          "number": "4",
+          "text": "野獸和蟲要吃墳墓裡的肉身；我們的肉身人人可見，卻會成為塵土灰燼。",
+          "englishTextSha256": "5883e360803b5c9d8088ea8771b1cf0e092015a330620224cdf7fc6bde09a6a7"
+        },
+        {
+          "number": "5",
+          "text": "『吃肉身的野獸也要成塵土，因牠們如草，成塵土如同未曾受造，蹤跡無尋；所以我們的肉身不會復起。』",
+          "englishTextSha256": "e0105f3352c34e6a35f32453dd13c67d966fe3b1252b76494e1b85e443770902"
+        },
+        {
+          "number": "6",
+          "text": "法利賽人說：『我們相信死人復起；但祂會把靈魂帶來，與天上另一個肉身結合，不是地上的肉身。已毀壞腐爛的肉身，到哪裡找呢？』",
+          "englishTextSha256": "8e77a069599105e2a264d7284cea506792de2863dbe2502930d04055e34ecf2e"
+        },
+        {
+          "number": "7",
+          "text": "撒都該人卻說：『靈魂離開肉身後，我們不會與死人一同復起；肉身和靈魂死後，都不再復起。』",
+          "englishTextSha256": "538996d1dbb61967863c60b0b503d25c5b0c68b4630c67f45716a59b7f612ddd"
+        },
+        {
+          "number": "8",
+          "text": "因此，他們全然錯謬；他們辱罵主的神性，信念使我憂傷。",
+          "englishTextSha256": "7abdf396c7f5b4ee80d1704194d4ba456ee49d5e16683a480f8f04fdd21fe376"
+        },
+        {
+          "number": "9",
+          "text": "他們不信尊榮自己的主，便沒有得救的盼望，沒有死後復起、得救的盼望。",
+          "englishTextSha256": "f0c1b18e3e3ed02ae8d5e2552b3c53776688bd23b1662c1d46bf098bf069262b"
+        },
+        {
+          "number": "10",
+          "text": "心思瞎眼的猶太人啊，你從無到有、被造而得生命時，即使像唾沫一樣受輕視，豈能說那使你成為人的主無知？祂按自己的形像樣式造你，豈會不能喚起、結合你的肉身靈魂？",
+          "englishTextSha256": "8d97c85691454888cfed3f8a4152cdac8c89ba82c4914167f0d2d662f3fb49fa"
+        },
+        {
+          "number": "11",
+          "text": "你不能逃脫主的權柄，不要這樣想。無論願意與否，你都必復起；死時你被拘在陰間，將在那裡受苦，無論願意與否，都必受審。",
+          "englishTextSha256": "af7241fffb14686e280001e784af8a051ee26b0e2e6eb8cb0c819e66552ced90"
+        },
+        {
+          "number": "12",
+          "text": "邪魔裡面的罪，被放進你的心思；你從母腹出生後，它就在你裡面運作，長大時更大量運作。",
+          "englishTextSha256": "64423f4c4a39b9269a7a32926f3bc00a52f081510b2d24076ae2d67220334cff"
+        },
+        {
+          "number": "13",
+          "text": "你死時，他們把罪放在你的身體裡；他們行這事，也必因此受苦。",
+          "englishTextSha256": "2ef752d63b9ab5250f426ab44b26f65626b6ec323be5e6886d9439a8bd581766"
+        },
+        {
+          "number": "14",
+          "text": "他們心裡有罪，也有人被罪抓住而犯罪；這類人必被交給邪魔。",
+          "englishTextSha256": "c35fe84efd6d8a0a03bb180cb425b038e9c2e14af0de757e03a524d51ac42dcf"
+        },
+        {
+          "number": "15",
+          "text": "所有罪人的靈魂必從所在的天邊而來；你的罪也必把你引進革罕納，從靈魂所在之處拖帶它來。",
+          "englishTextSha256": "7be7eae706cfa171f036db2b7911194f4f305d6cde845a1db61e93fd2a2408b6"
+        },
+        {
+          "number": "16",
+          "text": "肉身與靈魂分開一段日子後，主慈愛的甘露必喚起你，使你成為七重，如我們父亞當的肉身。",
+          "englishTextSha256": "46dfd80c677d880d1d20a19bca13c3989ba18dc5756b9efccb921ef1d989f73b"
+        },
+        {
+          "number": "17",
+          "text": "住在墳墓中的人啊，你也在自己的錯謬中走迷；不要以為只迷惑了別人。你說死人復活不是真的，使他們離棄主的命令，陷入錯謬。",
+          "englishTextSha256": "c1ac25e8b8e41f1cb32cb5f289cb3fe460d04058bca9628e2c4fde9970175453"
+        },
+        {
+          "number": "18",
+          "text": "祂必喚起你，按所行報以苦難；誰會容許你一直作塵土？",
+          "englishTextSha256": "4491556ad63ad530267cca0dc7dd1534619a7ec8afb6f4a2c428642f7440bce5"
+        },
+        {
+          "number": "19",
+          "text": "那時，你的本性無論是風中的風、水中的水、土中的土，或火中的火，都必前來。",
+          "englishTextSha256": "37833e1f4106c749dc019bf71cce38bba0c1e95b635c510865042c63209e6e4a"
+        },
+        {
+          "number": "20",
+          "text": "住過你裡面的靈魂，若住在陰間，也必前來。",
+          "englishTextSha256": "194d828c20ff0a9a93b8ac2539d56e222e2b4db20060c2285a44e35e677b76ed"
+        },
+        {
+          "number": "21",
+          "text": "在園中榮耀裡生活的義人靈魂，也必前來。",
+          "englishTextSha256": "501804725ccb2e6047ee01c3b94ea6a2ce46cfd557f97ee18707406017526907"
+        },
+        {
+          "number": "22",
+          "text": "但你，猶太人、撒馬利亞人、法利賽人、撒都該人，必住在陰間，直到受審。",
+          "englishTextSha256": "199486517b89b960fb9d8d2b83acf757d9c6ad36093ca91fcc27a922b187a8c0"
+        },
+        {
+          "number": "23",
+          "text": "那時，你會看見，主因你迷惑眾人，按你的罪報以苦難。",
+          "englishTextSha256": "a95ef897705a8c76c820ec6c1f972c5065cd7cddf6385c2acc29d813eb5ac178"
+        },
+        {
+          "number": "24",
+          "text": "你說死人不會復起，既然要死，就吃喝吧；你又坐在摩西的位上，用言語迷惑別人，必看見祂報給你苦難。",
+          "englishTextSha256": "7691904d0e1e148164a114139e074a1af118b980bee943631350a39873f7cade"
+        },
+        {
+          "number": "25",
+          "text": "你不明白律法（妥拉），卻教導經書的話，因此走迷。與其迷惑人，倒不如未曾學習。",
+          "englishTextSha256": "19c698c8f110e2f92048e33ba4cfb89aa277e13fd432670afbf09589f3301254"
+        },
+        {
+          "number": "26",
+          "text": "你用邪惡教訓和無用的話，引主的百姓走迷，倒不如從未認識經書的話。",
+          "englishTextSha256": "24dc98e80dc33a343eba8ed10cec92149c11f292339934f03002f0de09fb22d4"
+        },
+        {
+          "number": "27",
+          "text": "主不偏待人；祂必把為朋友、就是教導善行者預備的恩典榮耀賜給他們，你卻必按行為和言語受報。",
+          "englishTextSha256": "ab75a0fc8af09c79088f98cb3c499800be67c4b5e5e8dda95d3a0e5b98a0d3ca"
+        },
+        {
+          "number": "28",
+          "text": "你無法逃脫那將審判你的主的權柄；祂必按行為施報，你和受你教導的人一同受判。",
+          "englishTextSha256": "ed4b87f6a1482274425b2ee4ec8a984be63d4969eb1411323df72a279d98f80c"
+        },
+        {
+          "number": "29",
+          "text": "要知道死人必復起，守祂律法的人也必復起。雨降時，地怎樣長草，祂的命令也必使他們從墳墓出來，不可能一直毀壞腐爛。",
+          "englishTextSha256": "4e455ccde03207a879a13cd62a283ae5f86380faa8fced6edc60ec38c7f43ffd"
+        },
+        {
+          "number": "30",
+          "text": "祂以雨使地飽足時，濕潤的樹木喝露水、長葉，麥子結果、穀物發芽；主若願意，果實就不可能被阻止...",
+          "englishTextSha256": "d301c437bbafb8270f25a8fa51577798b007cfc7cb8bcc0301919b5c003e3803"
+        },
+        {
+          "number": "31",
+          "text": "...又如孕婦陣痛臨到時，不能封住、阻止自己的子宮，不能逃避生產...",
+          "englishTextSha256": "889401144ea5263b06d47a63bc43dbddd9b9c788f78940e0fb92b8c1f10543b3"
+        },
+        {
+          "number": "32",
+          "text": "...主命令甘露降在地上，地便一同生出他們。墳墓聽見主的話，也同樣不能阻止其中聚集的人復起。",
+          "englishTextSha256": "5aed86c3d5f845940269db6cc737816e06e20e79b724bbe118bf53f8a6b503f3"
+        },
+        {
+          "number": "33",
+          "text": "肉身必在屍體倒下之處聚集，靈魂居所必打開，靈魂回到從前分離的肉身。",
+          "englishTextSha256": "ad2016e45db20441f959786f31a5211de027bd1ae700b130cbdac3373838228b"
+        },
+        {
+          "number": "34",
+          "text": "鼓聲響起，死人便眨眼間迅速復起；起來後站在主面前，祂按雙手所作的賜報償。",
+          "englishTextSha256": "7a4ae3fd9b25d088cffcebbbf5417861369db931a8b3fe0541f5f8afe4e710e1"
+        },
+        {
+          "number": "35",
+          "text": "那時，你看見自己與死人一同復起，會驚訝於在世所作的一切；看見全部罪行寫在面前，就徒然懊悔。",
+          "englishTextSha256": "36fc5246378fac49a88dd61c56f60f1e06d986380134cea764d8db101f883584"
+        },
+        {
+          "number": "36",
+          "text": "你知道自己必與死人一同復起，按所行受苦。",
+          "englishTextSha256": "0eaa0aef9f6a3c930de47f3100dc6ab28284d564d27f8e89aea3850b9e308aef"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "第 15 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "因善行得報償的人，那時必歡喜。忽視真理、說死人不會復起的人，看見死人真的復起，連同自己無益的惡行，就必憂傷。",
+          "englishTextSha256": "4ecd5f7611e647e1e3e2fdca3b1fcd21ebe6100093f0c39cfda83bac5b22c3e3"
+        },
+        {
+          "number": "2",
+          "text": "他們所作的必定他們的罪，不用任何人與他們爭辯，他們自己就知道被定罪。",
+          "englishTextSha256": "447fd4d397293122e6ef40ec0c372c4a77d84498278bfb42ecf1e82b43c4061d"
+        },
+        {
+          "number": "3",
+          "text": "施行審判和哀慟之日，主來到、最後審判宣告之日，忘記主律法的人必站在自己的位置。",
+          "englishTextSha256": "ca52f9402e47c9c9bb5cecaaa4530a22d096aad7353a404934382636262d8308"
+        },
+        {
+          "number": "4",
+          "text": "全然黑暗、濃霧密布之日，看見閃光、聽見閃電之日...",
+          "englishTextSha256": "2de26beae6bac6afbf2dfc3b9e5db8f22d8aabba8cab68e934d33805e152b9d4"
+        },
+        {
+          "number": "5",
+          "text": "...地震、恐懼、熱浪、嚴霜之日...",
+          "englishTextSha256": "148159d5fdfdc53a8d80f56eac978da37a341746c78b38a2ef6627dd4d7acdad"
+        },
+        {
+          "number": "6",
+          "text": "...作惡的惡人受苦、行潔淨之事的潔淨者得報償、忘記主律法者受罪人當受之苦的日子，所有人都必站在指定的位置。",
+          "englishTextSha256": "f1a5e377a5306162d62e1e9d263b735c6c442bc2ba885c8ad84162e255c91171"
+        },
+        {
+          "number": "7",
+          "text": "那日，主人不比奴僕更尊貴，主母不比婢女更尊貴...",
+          "englishTextSha256": "4b9ceaf45ff4079005309d20d348c5a5ba644665a350df4596f63067c5b72784"
+        },
+        {
+          "number": "8",
+          "text": "...君王不比窮人更尊貴，老人不比嬰孩更尊貴，父親不比兒女更尊貴，母親也不比兒女更尊貴...",
+          "englishTextSha256": "677b3fcf15ef2258c54ca69ef8ea1aea973732788e018b5dd9fbdf501b27e075"
+        },
+        {
+          "number": "9",
+          "text": "...富人不比窮人更尊貴，驕傲者不比謙卑者更尊貴，大的不比小的更尊貴。那是施行審判、領受判決和苦難的日子，人人按自己的罪受苦。",
+          "englishTextSha256": "bb9e5ea3864cfe2bd9f0f00bd4bb5f1d6bd5f4ea72a63aba203443bec1c9ade5"
+        },
+        {
+          "number": "10",
+          "text": "那是行善者得報償、犯罪者受苦的日子。",
+          "englishTextSha256": "28f0498e4923b905fbe7e50e83922a88acd66429575203c6620bf81f7b41920f"
+        },
+        {
+          "number": "11",
+          "text": "得賞者歡喜之日，忘記主律法的人必站在自己的位置。說謊、曲解經書、說死人不會復起的人，必親眼看見復活。",
+          "englishTextSha256": "76ee061fdf131373fb8532e7161401d68c981f65baa667dc9ce82f96b47f6605"
+        },
+        {
+          "number": "12",
+          "text": "那時，世上沒有行善的罪人，必為所犯罪哭泣，因憂傷臨到，毫無安慰。",
+          "englishTextSha256": "84be1bf7be64aacfc3d5b81d93e999e25eec09092f469506039745190a1c96b5"
+        },
+        {
+          "number": "13",
+          "text": "同樣，行善義人的喜樂永不終止，因他們在世時行了善。",
+          "englishTextSha256": "09d01e7a0244a4607aab18fb22c8e88d84429753b05a9cce36fae37f54f10467"
+        },
+        {
+          "number": "14",
+          "text": "他們知道死後必復起，沒有離棄創造主的律法。",
+          "englishTextSha256": "47b13a33d3fa29f9a2f379a6203ed4421ace48ee25d4e188d074bb53c78b5c35"
+        },
+        {
+          "number": "15",
+          "text": "他們不離棄律法，就必承受雙重福分：祂在世上增多他們的後裔，尊榮他們的兒女。",
+          "englishTextSha256": "8e029c5cd11c8489a8ea107b06954dd9ffe2f1b8192b89fbe90bfc00a6946863"
+        },
+        {
+          "number": "16",
+          "text": "祂把天國賜給他們作產業；死人復起、富人成為窮人的時刻，必在那裡得著祂向先祖起誓所應許的福祉。",
+          "englishTextSha256": "aed548e85f1428b162198c45a37d375801c2cfff256b0cfe93099ccc54d67353"
+        },
+        {
+          "number": "17",
+          "text": "犯罪、不信死人復起、不守主律法、不思想復起之日的人，都必哭泣。",
+          "englishTextSha256": "0126019e3a5b6d80b64527258e1ad24fc18d2529ed619b1ca78e6ca61e50ef2a"
+        },
+        {
+          "number": "18",
+          "text": "他們那時會看見無盡的患難臨到，沒有安慰福祉，心中只有永不止息的憂傷。",
+          "englishTextSha256": "653d0126b40e2ca9369b1a5ac1ce1489527993b7a5cb1dee527a1a5821827676"
+        },
+        {
+          "number": "19",
+          "text": "不滅的火和不眠的蟲必臨到他們。",
+          "englishTextSha256": "ce3438a45670a9b51a912e2ccc6c9d4117ac5abf29835fe1be28d9a92097a10f"
+        },
+        {
+          "number": "20",
+          "text": "在肉身所在之處，火、硫磺、旋風、寒霜、冰雹和雨雪，必如雨降在他們身上。",
+          "englishTextSha256": "17ef62e5c92f0a2499ca6e5be5961c48d2cf5d06f7ee9228089bb8708cd728a2"
+        },
+        {
+          "number": "21",
+          "text": "不信死人復起的人，必有革罕納的火臨到。",
+          "englishTextSha256": "5434eed79d19b6d3ae95ce445583ff0a0c26697b56db9aa28175718b39a43618"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "第 16 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "請察看自己的身體：腳趾甲、手指甲和頭髮，剪去後怎樣很快再長。你有思考、信仰和知識，要藉此認識復活。",
+          "englishTextSha256": "d52dbc11985aa5d021f6b932dcd79b5f1270e5249b02eb64586e7ca8d086f6bb"
+        },
+        {
+          "number": "2",
+          "text": "你會問指甲和頭髮從何而來嗎？豈不是主預備它們生長？要認識將發生在自己肉身、不是別人肉身上的復起，好知道死後你必復起。",
+          "englishTextSha256": "779b913f7867aeab848b436aab5af1b6d0da1565823bb97d541f6668c4f5ffb1"
+        },
+        {
+          "number": "3",
+          "text": "你說沒有死人復活，迷惑了人；死人復起時，你必按罪和罪孽受苦。",
+          "englishTextSha256": "53b42a5a530fcad68cd8b6dcf8424f734494e50a3318331e0ce798a7a10c051e"
+        },
+        {
+          "number": "4",
+          "text": "你現在種下的種子，無論小麥大麥，都不會拒絕生長；苦難臨到時，你必看見這真理。",
+          "englishTextSha256": "0841ec21bb2fc0cb0859b28b0b73b5c033527b410c5d15d4c172fbb9c159f2d0"
+        },
+        {
+          "number": "5",
+          "text": "你所種的植物不會說我不生長。無花果樹或葡萄樹，其果實葉子都不改變本性。",
+          "englishTextSha256": "9f061dfae132d00633102e2f5fa1ec73bdd2422fced964278e58c3700a37b078"
+        },
+        {
+          "number": "6",
+          "text": "種葡萄不會變無花果，種無花果不會變葡萄，種小麥不會變大麥。",
+          "englishTextSha256": "403bc302f302f62fc7cfc3213bbc2d23c712dd3f182726d4b16d7f3496e0dc28"
+        },
+        {
+          "number": "7",
+          "text": "每種種子、果實、木本、葉子和根，都按其種類，領受主赦免甘露的祝福而結果。你種大麥，它不會變小麥。",
+          "englishTextSha256": "81d75d17188d4e1d3ca0dd3fe97c5c55e3caae5d7613d4cb8d6d2a296a832db1"
+        },
+        {
+          "number": "8",
+          "text": "墳墓也同樣生出肉身靈魂，必照主種在其中的樣子生出人來。主所種的肉身靈魂，必結合復起；行善的，不變成作惡的；作惡的，不變成行善的。",
+          "englishTextSha256": "e6b03018f02df5194172c6263b5a6e86dc4e5fea4a96844e95dbb92972bf7a76"
+        },
+        {
+          "number": "10",
+          "text": "鼓聲響起時，死人必藉主所出的赦免甘露復起。行善者復起得生命，其賞賜是主為義人預備的喜樂之園，沒有患難疾病，是潔淨者的居所，他們永不再死。",
+          "englishTextSha256": "9599ee455f0bd7434060e4170b6d19ca65dfbbaafbc27d814b34143a1c5a775d"
+        },
+        {
+          "number": "11",
+          "text": "行惡者卻復起受最後審判，與迷惑他們的魔鬼同受...",
+          "englishTextSha256": "10038b90a6ac959d430a7d555ec280e746c86ccb28af07aea8f163580a7d1633"
+        },
+        {
+          "number": "12",
+          "text": "...也與魔鬼的軍隊同受；那些邪魔不願亞當任何一個子孫得救。",
+          "englishTextSha256": "205eac475b25e6de7621e9de1d23e4a24555cc07f3551cdd2464c3262c5bd2e0"
+        },
+        {
+          "number": "13",
+          "text": "他們必下到革罕納黑暗的邊緣，在那裡切齒哀慟，沒有憐憫赦免，永無出口，永遠在陰間以下；因他們在世、有肉身時，沒有行善。",
+          "englishTextSha256": "735bb74e3ed1f19c7d219f6cfb128e6e4cc6d8ebb54a09f87d3e955df8d32504"
+        },
+        {
+          "number": "14",
+          "text": "因此，肉身靈魂結合復起時，他們必受審。",
+          "englishTextSha256": "467a4347053b89f7e45cdd328bbfa2907d46575b6f551a84ccb0af9a7000ed10"
+        },
+        {
+          "number": "15",
+          "text": "不信肉身靈魂復起的人有禍了；主藉此顯出豐富神蹟。人人必按行為和雙手的勞作受報。",
+          "englishTextSha256": "20a64f3974edec84727e5308ea408549daee813eb7de3837c481b5f1d3e2a109"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "第 17 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "一粒麥子若不先分解（毀壞），就不生長結果；分解以後，就向地下扎根，長葉、發芽、結果。",
+          "englishTextSha256": "f480c25498902d0a5cfe19ec9c6f710486f8015e3f562af4708776d8e254dab0"
+        },
+        {
+          "number": "2",
+          "text": "你知道一粒麥子會成為許多麥粒。",
+          "englishTextSha256": "60858814ed0d73f610eec689a44579c43255c200544a1b0aa01f9719138806f7"
+        },
+        {
+          "number": "3",
+          "text": "同樣，這麥粒從水、風和地上的露水中萌長。麥子沒有太陽就不能結果，太陽代替火的作用。",
+          "englishTextSha256": "a871812c9a08830867801d418f85c916c98960e92c92c506572a523b51291f2e"
+        },
+        {
+          "number": "4",
+          "text": "風代替靈魂的作用，因麥子沒有風不能結果；水則給大地喝，使它飽足。",
+          "englishTextSha256": "a3a054bfe380120f371f6abeab9675eb2d726eaa0a400d6dfce38721be18e156"
+        },
+        {
+          "number": "5",
+          "text": "屬灰土的大地喝水以後，生出根，梢頭長高，照主所賜的福結果。",
+          "englishTextSha256": "67b19236706b6cbf85552fc4aeb6d77ee934693c129170d1deb44802316da623"
+        },
+        {
+          "number": "6",
+          "text": "麥粒是亞當的比方，主所造的活靈魂住在他裡面；葡萄樹也同樣喝水、扎根。",
+          "englishTextSha256": "262424f365a63343f42c4603a4c30f2093f575c271db6b711cce3fc8552d80fd"
+        },
+        {
+          "number": "7",
+          "text": "主的赦免甘露滋潤葡萄藤長長的梢頭，把水向上送到葉子；它因太陽的熱發芽，按主旨意結果。",
+          "englishTextSha256": "55dc0f15ac83f53f677f4a189c6a706b41a27ab52b976692568144148a8ebba8"
+        },
+        {
+          "number": "8",
+          "text": "它發出使心思歡喜的香氣；吃下使人滿足，如水解渴、穀物充飢。壓榨時，就成為葡萄串的血。",
+          "englishTextSha256": "c643104593a77fa88c2d1029ff18a3492d4355e87de48eb587ad997fe9c47d4c"
+        },
+        {
+          "number": "9",
+          "text": "正如詩篇說：『酒使人心歡喜。』人喝下，就心裡歡喜；張口飲用，便得滿足，血流向心臟。",
+          "englishTextSha256": "aa703266449d640b76df50b141c7c25b37611d11d79188cf29731e19b62293d9"
+        },
+        {
+          "number": "10",
+          "text": "葡萄所致的醉意能迷惑人，奪去心智，使坑洞峭壁看來如寬闊草場；他便不察覺阻礙手腳的障礙和荊棘。",
+          "englishTextSha256": "4840890add429633349bf2b8ecdfaf0af6e72f078b4f2b451e68e16e85095ca8"
+        },
+        {
+          "number": "11",
+          "text": "主對果實和葡萄樹如此行，使那些相信死人復起、遵行祂旨意的人讚美祂的名。",
+          "englishTextSha256": "ce088c9c241c954a4af9717602f10f53efc989ca25f08c8a98ba6d34a3da3422"
+        },
+        {
+          "number": "12",
+          "text": "祂必在天國，使相信復活的人歡喜。",
+          "englishTextSha256": "b0c3a3f2748ddfd2c368a3ffcba8943e58d82c8a781c2c5784c48601ae439ca6"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "第 18 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "不信死人復起的人啊，你們的錯謬何等大！被帶到不認識的地方時，必徒然懊悔；因你們不信死人靈魂肉身結合的復起，被扔進革罕納時...",
+          "englishTextSha256": "6672a0a496291c82b9a82cd4e858587bcc725b2f182610c5649fffb5a110cdc4"
+        },
+        {
+          "number": "2",
+          "text": "無論行善作惡，都必按行為受報。你們說：『我們知道，那成為塵土灰燼的死人，不會復起。』藉此迷惑同伴的心思。",
+          "englishTextSha256": "423dda1ee8750ca1f121c6f05eb4fffa5c9380a9fb7d41ffb358577318172eb9"
+        },
+        {
+          "number": "3",
+          "text": "他們的死亡沒有出口，無力抵抗將臨的管教，在患難中也不堅定，因此迷惑同伴。他們都必站在主的廣場上。",
+          "englishTextSha256": "1f86102c8434396e4f9a5916fb08233c53cb9eca60d2b629b513a186205f4a14"
+        },
+        {
+          "number": "4",
+          "text": "祂忿怒發作時，他們必極其恐懼；他們不承認自己從無到有、被造得生命，不明白卻談論主的律法，便都因作惡受審。",
+          "englishTextSha256": "7e7f10f514782ccbc8c977353943dee68dbae970cddf7325100f7b7c4879cd5f"
+        },
+        {
+          "number": "5",
+          "text": "他們不知道將去的革罕納；他們憤怒、行為彎曲，照自己乾渴的心思教導同伴，是教導歪理的惡人，說：『沒有死人復活。』",
+          "englishTextSha256": "dc0230eb285c6d06347b724f2ba3a7381d3c58f596e130cade8a992618d370e2"
+        },
+        {
+          "number": "6",
+          "text": "那時，他們必知道死人會復起，也知道自己因不信亞當所有子孫的復活而受審。",
+          "englishTextSha256": "68eea57ee7068e8fb02b59bda7c1b098249267e95813376d02df2c892190e94a"
+        },
+        {
+          "number": "7",
+          "text": "我們都是亞當的子孫，因亞當而死；因父親亞當的過失，死亡的判決從主臨到我們全體。",
+          "englishTextSha256": "5fccd5c258f1afe8f82dfc99ca9220045ea6126aee661c65b6190de49510d299"
+        },
+        {
+          "number": "8",
+          "text": "我們還要在那裡與父親亞當一同復起，按所行受苦；因亞當的無知，世界受死亡統治。",
+          "englishTextSha256": "de0480bdeb0a0e9822ec8f234ee9bc13661a14609a6c7e221ea33728d36e5060"
+        },
+        {
+          "number": "9",
+          "text": "亞當違犯主的命令，使我們受苦。肉身在墳墓如蠟熔化，身體朽壞。",
+          "englishTextSha256": "2b2b9606655dc2200cdf030c63be6a722dfe59b993e390b17d998645e83afc4c"
+        },
+        {
+          "number": "10",
+          "text": "大地喝了我們的骨髓，我們消逝，美貌也在墳墓消逝。肉身被埋，美好的言語也埋在土裡。",
+          "englishTextSha256": "a2f908d84fb2368ec8a9148d4c7a44e6606747aea9c543f7257e92163b947568"
+        },
+        {
+          "number": "11",
+          "text": "蟲從明亮的眼睛而出，形貌在墳墓消逝，化為塵土。",
+          "englishTextSha256": "b8b5ee792278d49b1bd4a0cb63e39bd02f7274f2387c4bafac4e1d60bcaab9ea"
+        },
+        {
+          "number": "12",
+          "text": "那些容貌動人、姿態俊美、言語得力的年輕人，美麗在哪裡？勇士的力量在哪裡？",
+          "englishTextSha256": "c07b8752f8b7bf3eee8ff3a54ece4e59cd6e25ab7e22d5ab19f43d1c4bbc744d"
+        },
+        {
+          "number": "13",
+          "text": "君王的軍隊、貴族的權勢在哪裡？馬匹的裝飾、金銀、閃亮兵器在哪裡？豈不全都消逝了嗎？",
+          "englishTextSha256": "313df5d79313f79faf121ad8ed8026c01747c636e46ffb8f911611e1d118aa76"
+        },
+        {
+          "number": "14",
+          "text": "葡萄的甜酒、美食的滋味在哪裡？",
+          "englishTextSha256": "37193bd3fa7786731ae15e6f2fc7ff95bae31d4436a97dd5bc504a6d46763ec1"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "第 19 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "大地啊，你聚集貴族、君王、富人、長者、動人的女子和美貌者；禍患從你而起。",
+          "englishTextSha256": "8f2491570ee232e7fc295e6e34cb8508383342aaac85a0817303833e5288b108"
+        },
+        {
+          "number": "2",
+          "text": "大地啊，你聚集勇士、俊美者、肢體健美者、有思考和知識者，以及言語優美如低鳴的豎琴、里拉琴或小提琴節拍的人...",
+          "englishTextSha256": "df97a6df4fff526c97c29dc28619f811e95bee4a066c995ce03043605f83d18e"
+        },
+        {
+          "number": "3",
+          "text": "...又聚集歌調如酒使人歡喜、眼睛如晨星發亮的人...",
+          "englishTextSha256": "105beb3f1b1a0130ae2659082b6bb5b784f56d20fdb33c34fe241c2d98785a8a"
+        },
+        {
+          "number": "4",
+          "text": "...以及右手穩健作畫、舉起所給或所扣留之物、雙腳美觀、奔跑如疾行車輪的人；禍患從你而起。",
+          "englishTextSha256": "24d501e00574085b632df7dabd35361627b63f854ace4b58be974231911d4393"
+        },
+        {
+          "number": "5",
+          "text": "死亡啊，你使美貌者的靈魂與肉身分離；你雖奉主旨意而來，禍患仍從你而起。",
+          "englishTextSha256": "813d49544f40c27b6a357cbffb25f59cafbae3012578feeac58d2c5df4c58c91"
+        },
+        {
+          "number": "6",
+          "text": "大地啊，主使許多人從你而出，又歸回你，你聚集他們，禍患從你而起。我們從你而來，奉主旨意歸回你，也曾奉主旨意在你上面歡喜。",
+          "englishTextSha256": "a90cd4c6978271be8df0aaf993a91c79e7d81b9e57b5f0bb26476221a9252eb9"
+        },
+        {
+          "number": "7",
+          "text": "你成為屍體的地毯；我們走在你上面，埋在你裡面。我們吃你的果實，你吃我們的肉。",
+          "englishTextSha256": "01198ac99668149ac785dd1c7741d50641d8aa9f22517688fe4a6fe6e0a14580"
+        },
+        {
+          "number": "8",
+          "text": "我們喝你泉中的水，你喝我們湧流的血。我們吃你土地的出產，你吃我們身體的肉。",
+          "englishTextSha256": "38c0463e152125c83b535d93faf496296102c951a330be9b5c5ef7aff94482b9"
+        },
+        {
+          "number": "9",
+          "text": "主吩咐你作我們的食物，我們吃你那承受美好甘露的土地所產的穀物；你也照主吩咐，接受我們美好的肉身，使它成塵土，作你的食物。",
+          "englishTextSha256": "2a29043300e06843ce7e9ebce6c9d7b26413516bc0585081c0061e68d19f4bb4"
+        },
+        {
+          "number": "10",
+          "text": "死亡啊，你聚集強大的貴族和君王，禍患從你而起。你不怕他們的名聲威勢，照創造他們的主所命而行。死亡啊，禍患從你而起，你也不放過受苦者。",
+          "englishTextSha256": "614bb5c0f1d0705ddb26bf36891cb7337df49c12fb017105897bee0ae01960e2"
+        },
+        {
+          "number": "11",
+          "text": "你不憐憫形貌美好者，不放過強者勇士，不放過貧富、善惡、老幼、兒子女兒。",
+          "englishTextSha256": "c9dc6b0e270880f4725f7f2ab70de910b03725432b80fc7178e141aa0c8f0b19"
+        },
+        {
+          "number": "12",
+          "text": "思想善事、不離棄律法的人，你不放過；行為如動物、思想邪惡，卻形貌、生活和言語美好的人，你也不放過。死亡啊，禍患從你而起。",
+          "englishTextSha256": "6a6447831f8ac3fcf1b33e7dddc7a7cbb579c4884585ca9d63065d24ce9bfaec"
+        },
+        {
+          "number": "13",
+          "text": "言語憤怒、滿口咒罵的人，你不放過。你聚集住在黑暗和光明中的人，他們的靈魂在你的地方。死亡啊，禍患從你而起。",
+          "englishTextSha256": "1fc4bd07d3a7895156b2fe1bce1f86a6a70ceed11c7cf3c5a6b504bab5bdabf3"
+        },
+        {
+          "number": "14",
+          "text": "大地聚集所有活過之人的肉身，無論在洞穴或地裡，直到鼓聲響起、死人復起。",
+          "englishTextSha256": "4d101efd40cd79e9e822a5dbd6a4ab23bdafe712aa71fb81c4e9b3e0b52813ff"
+        },
+        {
+          "number": "15",
+          "text": "鼓聲響起時，死人必奉主命，眨眼間迅速復起；行惡者按罪的分量受苦，行善者則歡喜。",
+          "englishTextSha256": "a5985492a94286ebcee7db6fe687b6ea75caeae6a2d26ef13b12295f5f82d2a0"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "label": "第 20 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "要信我：我們存敬畏戰兢站在祂面前時，在世所作的一切都不會隱藏。",
+          "englishTextSha256": "186645fde29bb2e96d86fe28cbeacdaac2b502c05b009b1898d00c1bbdf04bbd"
+        },
+        {
+          "number": "2",
+          "text": "那時，我們旅途沒有乾糧，身體沒有衣服...",
+          "englishTextSha256": "1cfffb8ea58de2cfe9afd1beb275668d69a39a46e3aec7b558023799154b7e8f"
+        },
+        {
+          "number": "3",
+          "text": "...手中沒有杖，腳上沒有鞋...",
+          "englishTextSha256": "080856a52e0a094a7fe65c1e96548bdb21ba9287c64c998688e04d5d89104440"
+        },
+        {
+          "number": "4",
+          "text": "...也不知道邪魔帶我們走的路，究竟濕滑或平坦、黑暗、滿有荊棘蕁麻，或是深水坑洞。要信我：在世所作的，都不會隱藏。",
+          "englishTextSha256": "4ea4ace5a5812dc38aa53c6c71430b0134a4ec6f5a6de2824d277eab545ca1a9"
+        },
+        {
+          "number": "5",
+          "text": "我們不認識帶走我們的邪魔，也聽不見他們的話。",
+          "englishTextSha256": "823fa54460f3a35c0cdb71aee25bafe4859a57edfeb93d31c2aa7d4e3103e3d0"
+        },
+        {
+          "number": "6",
+          "text": "他們漆黑，把我們帶向黑暗，我們看不見他們的面孔。",
+          "englishTextSha256": "e58d44f75d0a1d6125c8775296b658dbbc50781b360df773e7b434a832fbcf10"
+        },
+        {
+          "number": "7",
+          "text": "正如先知說：『靈魂與肉身分離時，主啊，我的主，你知道我的路。他們在我所走的路藏了網羅；我望向右邊想回去，卻沒有認識我的人，也沒有甚麼可使我逃脫。』他們帶我們走向黑暗，我們看不見他們的面孔。",
+          "englishTextSha256": "2c221dffc518d5f20cf46a0804ec039f27ad54dff59fdb8b6a0f172c2df69d47"
+        },
+        {
+          "number": "8",
+          "text": "他知道邪魔嘲弄自己，要帶他走不認識的路，所以如此說。無論向左向右，都沒有認識他的人。",
+          "englishTextSha256": "51e4106354968cc41788f02bd63462e1e2f9bab7d34b3d8610801725f7219942"
+        },
+        {
+          "number": "9",
+          "text": "他獨自在邪魔中間，無人認識。",
+          "englishTextSha256": "6111423c29dc4fd43031c3372ba583d39530dcaf3eba6255ad8f997dee42e67c"
+        },
+        {
+          "number": "10",
+          "text": "精微的光明天使奉差到義人那裡，接收靈魂，帶往光明之處，就是有福祉的園子。",
+          "englishTextSha256": "a7dbbacd32d993caec2e3807aa2b347f762b03e18bc83558b304602955045e26"
+        },
+        {
+          "number": "11",
+          "text": "邪魔和黑暗天使奉差接收罪人，帶往為他們預備的革罕納，使他們因罪受苦。",
+          "englishTextSha256": "f100cab37ed8dabe579c5c9f189b0df1d7798b14ee6ab3c86fbc0e506add02ea"
+        },
+        {
+          "number": "12",
+          "text": "被帶往毀滅的罪人靈魂有禍了；他們沒有福祉安息，不能逃脫臨到的患難，永遠不能離開革罕納。",
+          "englishTextSha256": "eb3e2b872193e1721db01c0493102d65411b3b701bf76bb3be92418ebde1d312"
+        },
+        {
+          "number": "13",
+          "text": "罪人有禍了；他們固守該隱的行為，因巴蘭不義的價銀而滅亡，沒有計策。他們藉口收取利息禮物，在過犯中奪取不屬自己的外人錢財。",
+          "englishTextSha256": "03153b63f6ec02dea2e3bb75f499d62e56d38c972670032cd3330fc67036134a"
+        },
+        {
+          "number": "14",
+          "text": "他們必在革罕納，因所犯的罪受苦。",
+          "englishTextSha256": "a18114ec7b49da14a4abf83c868520f21082b604b06fb3952f878ab2415da030"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "第 21 章",
+      "verses": [
+        {
+          "number": "1",
+          "text": "那些聚斂外人錢財的人在哪裡？那不是自己雙手勞作所得，也不是自己的錢。",
+          "englishTextSha256": "2480279874a62c95540682f5498ae9e99fddb4b6b294aae5a123020de26365a7"
+        },
+        {
+          "number": "2",
+          "text": "他們無故拿取別人的錢財，不知道死亡之日何時來到，就必被收聚，把錢留給陌生人。",
+          "englishTextSha256": "592c4147e49faf797902a68fceb19dc1f77f115d6f4515df88164735b756ca21"
+        },
+        {
+          "number": "3",
+          "text": "他們像先祖，是罪人的族類，以偷竊或搶奪，騷擾、擒拿其他罪人；兒女也不會因父輩的錢財歡喜。",
+          "englishTextSha256": "9f002a31e03173ce9d95bbbbfc47b8cdbb409807f5d3c015bbe653d550fd84b5"
+        },
+        {
+          "number": "4",
+          "text": "錢財因犯罪而聚，就像霧狀的尿液，像被風吹散的煙，像枯草，像火前熔蠟。罪人的榮耀如此消逝，父輩的錢財無益於任何人。正如大衛說：『我見一個罪人...",
+          "englishTextSha256": "714511b7dfc3c5a25771f7e59bd7263c2008e30e107b4ca181733b2caf083ccd"
+        },
+        {
+          "number": "5",
+          "text": "...受尊榮、聲名顯赫，如破布木或柏樹；但我回來時，他已不在。我尋找，找不到他的所在。』父輩的錢財，不能使任何人得利受益。",
+          "englishTextSha256": "34eaa9381d2e31cbd54b3d69eee812fabf4ab262abd4d3385ee7ca42c265ada2"
+        },
+        {
+          "number": "6",
+          "text": "他們犯罪聚財，就以為不會死。正如欺壓同伴的人不能誇耀，罪人的毀滅突然來到。",
+          "englishTextSha256": "bb0df95a7b727b571836c5551aec5afa4e21fb30cc03b49f36b75358c9065dbc"
+        },
+        {
+          "number": "7",
+          "text": "懶惰者啊，要思想：你會滅亡，錢財也與你同亡。金銀雖多，也必生鏽。",
+          "englishTextSha256": "d5e9b322392f2eeb09723e1e9cf3705bc786bc73c88c628486bf67d54d1e4861"
+        },
+        {
+          "number": "8",
+          "text": "你若生許多兒女，他們就歸許多墳墓；若造許多房屋，也必拆毀。",
+          "englishTextSha256": "9e6a2b6350df814efb46ea989f0b3534c424d04ef2d2230f88b41d8d20b16900"
+        },
+        {
+          "number": "10",
+          "text": "無論在房屋或森林、曠野或牧場、葡萄園或禾場，都找不到它。",
+          "englishTextSha256": "7ba009d7df9258c05e3e648c975a357b2b769bd3a8d0c3b80cebcb5b8293341d"
+        },
+        {
+          "number": "11",
+          "text": "你不守主的命令，祂就不救你和家人脫離患難；所有仇敵都會使你憂傷，你也不能因親生兒女歡喜。",
+          "englishTextSha256": "f8d02d8852b62ca65f7ca3bb76e75e65318fe81e6f81b0b6644a859692da5e91"
+        },
+        {
+          "number": "12",
+          "text": "但憑祂的豐盛，祂不使守規例律法的人受困苦；祂賜給所有求祂的人，賜福他們的兒女和土地出產。",
+          "englishTextSha256": "976795f280c5b6acab19bcceef29b39c3c7504549d831eed304c6ed99999caf4"
+        },
+        {
+          "number": "13",
+          "text": "祂使他們統治當地民族，管理人而不受人管理，在牧場賜下豐盛。",
+          "englishTextSha256": "607c722ad1d17c15a0458567cbb7ef1d1520d10562cfdb812a91f60b9f3945c9"
+        },
+        {
+          "number": "14",
+          "text": "祂賜福他們手中所有的，田間果實和牲畜，使他們因兒女歡喜。",
+          "englishTextSha256": "4af8c1cb87a2d2d5a7f93b9dca93a1a2c8e8bef0e3b824690f91c4c03950a0fa"
+        },
+        {
+          "number": "15",
+          "text": "祂不使牲畜減少，救他們脫離一切患難、疲乏、疾病、毀滅，以及認識和不認識的仇敵。",
+          "englishTextSha256": "e512c8cd1d1536a32efe450b810db16e3ea83b08769e0c31b2985b70b564e671"
+        },
+        {
+          "number": "16",
+          "text": "審判時，祂必為他們申辯，救他們脫離邪惡患難。早先的時代，若有祭司執行帳幕職務、守律法、按主旨意生活，百姓就給他十分之一，以及人和牲畜中頭生的；主便救他們脫離一切患難。",
+          "englishTextSha256": "36987e44b800ebfe8f0c4086aa81df7880382b9dc4abf4f1d1939f30a7be462d"
+        },
+        {
+          "number": "17",
+          "text": "摩西曾吩咐嫩的兒子約書亞，全地要有庇護城，供意外或故意殺人者暫居，直到判決確定...",
+          "englishTextSha256": "2a6c8ac9f898a29f3942b0b248827652caf379d0efbfe1415526918f1460b5d9"
+        },
+        {
+          "number": "18",
+          "text": "人若殺了一條性命，就在那裡接受衡量，好能得救。",
+          "englishTextSha256": "f752d87f7637c2d98a13de5fb2680badc1d5908dc3b400335e8099e8666ed07c"
+        },
+        {
+          "number": "19",
+          "text": "他吩咐：『要查明先前是否有爭執。若斧頭、石頭或木頭無意間從手中落下，他說那人意外死亡，就要查驗，救他；若非故意，就讓他得救。",
+          "englishTextSha256": "e4834eacde90977b02835da3bea23c5bb43183748a98b7bc40dc047747e3269d"
+        },
+        {
+          "number": "20",
+          "text": "但若明知而作，他必因罪受苦，無人赦免。若非故意，要查驗並救他，免得他死。』",
+          "englishTextSha256": "7216ced07afcd4d9cdcc8a42283874fa872e300a7e8d5278b0c4c13b290b5ca3"
+        },
+        {
+          "number": "21",
+          "text": "他為他們如此行，使他們遠離罪；摩西如此待以色列子民，使他們不離棄主的律法。",
+          "englishTextSha256": "e3ea2889689d8edc6d4251e3a34d17784ab816ec3899575c79d314a0713657dd"
+        },
+        {
+          "number": "22",
+          "text": "他吩咐亞當子孫堅守主的命令，禁戒拜偶像，不吃自死、勒死或用刀宰割之物；要遠離一切惡行，遠離所有不合宜的事。",
+          "englishTextSha256": "9d1a92499900e022c9dda104d31994d19de11af6d59b2e4916713523c4bc14b5"
+        },
+        {
+          "number": "23",
+          "text": "他吩咐他們，不可離棄祂按天上帳幕樣式所立的命令，好保全身體，與先祖同得居所。",
+          "englishTextSha256": "71cfa8b9bb1935782582bd6a3b0adb57c6d314619c044f318df6460e901f368c"
+        },
+        {
+          "number": "24",
+          "text": "他們出自遵行主旨意的塞特和亞當；相信主的話、遵行命令的人，必稱為義人的兒女。",
+          "englishTextSha256": "b1883b90ae7744f280aa7b3d0687efe7c8b13ba37218965d60af1c4823b74417"
+        },
+        {
+          "number": "25",
+          "text": "我們是亞當的子孫，祂按自己的形像樣式造我們，使我們行祂喜悅的善事，因此祂不棄絕我們。",
+          "englishTextSha256": "1b1377dfa279c32a56f6c56df14e74b9073401873b2967124a3c277adcbb66ad"
+        },
+        {
+          "number": "26",
+          "text": "祂不離棄自己的朋友；我們若行善，就必承受天國，在那裡與行善者同享福祉。",
+          "englishTextSha256": "40ed67f5c240d1dd5ce1e80686aa17ea1e2f6b467c7616544b40d5bee5d9fb3c"
+        },
+        {
+          "number": "27",
+          "text": "祂愛以清潔的心懇求祂的人，垂聽禱告，接受受管教者的悔改；祂賜力量權能給守規例、律法和命令的人。",
+          "englishTextSha256": "856e22f7a887342a3fc68a93ef889b21ab19cbdf0db9e18ab7a32048031814c1"
+        },
+        {
+          "number": "28",
+          "text": "遵行祂旨意的人，必永遠在祂的國中與祂同樂；無論先我們而去或後來的，都要從今日直到永遠向祂獻上讚美。",
+          "englishTextSha256": "2ae8363e86e5ad42d16b8f20cf2fb16df27847436f14cc8a1536f5b99f741e2b"
+        }
+      ]
+    }
+  ]
+}

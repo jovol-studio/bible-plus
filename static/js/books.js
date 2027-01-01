@@ -667,12 +667,13 @@ const books = [
     "english": "2 Meqabyan",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "與希臘傳統《馬加比書》不同。已匯入此 Wikisource 社群譯本全部 21 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。",
-    "chinesePending": true,
+    "catalogNote": "與希臘傳統《馬加比書》不同。已匯入此 Wikisource 社群譯本全部 21 章；英文待審校。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。 本版現存中文 AI 初稿已齊：21/21 章、421/421 節，待人工審校。保留來源 16:9、21:9 跳號及特殊讀法，未補寫缺文；英文仍待獨立審校。",
+    "chinesePending": false,
     "partial": false,
     "englishReviewPending": true,
-    "availabilityNote": "已匯入此 Wikisource 社群譯本全部 21 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 來源跳過 16:9、21:9；保留跳號，尚不能確定是缺文還是編號問題。",
-    "sourceNumberingGaps": true
+    "availabilityNote": "本版現存中文 AI 初稿已齊：21/21 章、421/421 節，待人工審校。保留來源 16:9、21:9 跳號及特殊讀法，未補寫缺文；英文仍待獨立審校。",
+    "sourceNumberingGaps": true,
+    "chineseDraft": true
   },
   {
     "id": "3-meqabyan",
@@ -732,8 +733,9 @@ const books = [
     "available": true,
     "partial": false,
     "chinesePending": true,
-    "availabilityNote": "Horner 1904 年版英文已齊：開首、全部編號規條及末尾 13 篇禱文；中文後補。 English edition complete; Chinese pending.",
-    "catalogNote": "教會規章文集（Sinodos）四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。"
+    "availabilityNote": "中文已有開首問候及第 1–13 條，共 14/75 個閱讀單元、15/227 段 AI 初稿，待人工審校；餘下 61 個單元、212 段中文後補。",
+    "catalogNote": "教會規章文集（Sinodos）四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。 中文已有開首問候及第 1–13 條，共 14/75 個閱讀單元、15/227 段 AI 初稿，待人工審校；餘下 61 個單元、212 段中文後補。",
+    "chineseDraft": true
   },
   {
     "id": "sinodos-gitsew",
