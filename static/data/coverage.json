@@ -303,8 +303,8 @@
     {
       "book": "ethiopic-didascalia",
       "englishSections": 23,
-      "chineseSections": 6,
-      "complete": false
+      "chineseSections": 23,
+      "complete": true
     },
     {
       "book": "apocryphon-of-john",
@@ -315,8 +315,8 @@
     {
       "book": "ethiopic-didascalia-harden-1920",
       "englishSections": 43,
-      "chineseSections": 5,
-      "complete": false
+      "chineseSections": 43,
+      "complete": true
     },
     {
       "book": "sinodos-tizaz",
@@ -381,8 +381,8 @@
     {
       "book": "3-meqabyan",
       "englishSections": 10,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 10,
+      "complete": true
     },
     {
       "book": "4-baruch",

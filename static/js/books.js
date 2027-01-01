@@ -680,11 +680,12 @@ const books = [
     "english": "3 Meqabyan",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "與希臘傳統《馬加比書》不同。已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
-    "chinesePending": true,
+    "catalogNote": "與希臘傳統《馬加比書》不同。已匯入此 Wikisource 社群譯本全部 10 章；英文待審校。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 本版中文 AI 初稿已齊：10/10 章、208/208 節，待人工審校。保留來源特殊讀法及省略標記；英文仍待獨立審校。",
+    "chinesePending": false,
     "partial": false,
     "englishReviewPending": true,
-    "availabilityNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。"
+    "availabilityNote": "本版中文 AI 初稿已齊：10/10 章、208/208 節，待人工審校。保留來源特殊讀法及省略標記；英文仍待獨立審校。",
+    "chineseDraft": true
   },
   {
     "id": "4-baruch",
@@ -802,9 +803,9 @@ const books = [
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
     "partial": false,
-    "availabilityNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。",
-    "catalogNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。 英文已收錄本版全部現存正文，獨立審校仍待完成。",
-    "chinesePending": true,
+    "availabilityNote": "本版現存正文的中文 AI 初稿已齊：正文導言及第 I–XXII 節，共 23 個閱讀單元、204 個閱讀片段，待人工審校。原版第 XVI 節及末尾缺文保留；初稿已齊不代表失落原文已補全。",
+    "catalogNote": "本版現存正文的中文 AI 初稿已齊：正文導言及第 I–XXII 節，共 23 個閱讀單元、204 個閱讀片段，待人工審校。原版第 XVI 節及末尾缺文保留；初稿已齊不代表失落原文已補全。 英文已收錄本版全部現存正文，獨立審校仍待完成。",
+    "chinesePending": false,
     "englishReviewPending": true,
     "sourceIncomplete": true,
     "chineseDraft": true
@@ -815,10 +816,10 @@ const books = [
     "english": "Ethiopic Didascalia — Harden 1920",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "chinesePending": true,
+    "chinesePending": false,
     "partial": false,
-    "availabilityNote": "英文正文 43 章、870 段已有掃描校對稿；中文 XXXIX–XLIII 共 5 章、43 段已有 AI 初稿待審校，I–XXXVIII 共 38 章、827 段中文後補。英文仍待獨立學術審校。",
-    "catalogNote": "已收錄 Harden 1920 年版正文全 43 章，共 870 個閱讀段落，均已有 AI 輔助逐頁掃描校對稿（印刷頁 1–188）。保留原版缺文、疑讀及校勘標記；完整掃描校對不代表底本無缺文或已完成獨立學術審校。序言、腳註、附加註釋及頁 188 獨立抄寫跋語不計入正文章節。英文待獨立審校。英文正文 43 章、870 段已有掃描校對稿；中文 XXXIX–XLIII 共 5 章、43 段已有 AI 初稿待審校，I–XXXVIII 共 38 章、827 段中文後補。英文仍待獨立學術審校。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
+    "availabilityNote": "本版現存正文的中文 AI 初稿已齊：43/43 章、870/870 段，待人工審校。保留原版缺文、疑讀及校勘標記；初稿完成不代表失落原文已補全。",
+    "catalogNote": "已收錄 Harden 1920 年版正文全 43 章，共 870 個閱讀段落，均已有 AI 輔助逐頁掃描校對稿（印刷頁 1–188）。保留原版缺文、疑讀及校勘標記；完整掃描校對不代表底本無缺文或已完成獨立學術審校。序言、腳註、附加註釋及頁 188 獨立抄寫跋語不計入正文章節。英文待獨立審校。英文正文 43 章、870 段已有掃描校對稿；本版現存正文的中文 AI 初稿已齊：43/43 章、870/870 段，待人工審校。保留原版缺文、疑讀及校勘標記；初稿完成不代表失落原文已補全。英文仍待獨立學術審校。與 Platt 1834 年版分開，不直接套用其中文或章節編排。",
     "englishReviewPending": true,
     "chineseDraft": true
   },

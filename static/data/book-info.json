@@ -875,6 +875,20 @@
             "editionNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
             "reviewPending": true
           }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 10,
+          "paragraphs": 208,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯：Wikisource contributors, Translation:3 Meqabyan, revision 16044811。貢獻者歷史：https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&action=history",
+            "url": "https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811",
+            "rightsNotice": "本中文是 Wikisource contributors《Translation:3 Meqabyan》（修訂 16044811）英文社群譯本的衍生翻譯，採 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）。須保留署名、來源、貢獻者歷史、授權連結及修改說明，並以相同授權分享。修改：由所存英文譯為正體中文，保留章節號及來源省略號，新增逐節英文 SHA-256；不是公版，程式碼 AGPL 授權不適用於本文。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "translationNote": "由專案所存 Wikisource 英文社群譯本轉譯，未直接核對 Geʽez，並非教會核定譯本；英文及中文均待獨立審校。來源曾被指出未附原文掃描，詳見英文版本說明。第 2 章 14–15 節及第 3 章 6 節的無花果樹、第 2 章 18 節夏娃先被造、第 3 章 7 節與園子的爭執等特殊讀法依英文保留，不以通行經文改寫。第 2、3 章來源省略號及跨節引文保留；語意不明處為暫譯。 第 4–10 章新增 150 節，完成全書 10 章、208 節初稿。第 4 章 18 節「我所羅門已受造」、第 4 章 21 節「妾的懷抱」、第 5 章 10 節財富敘述、第 9 章 28 節「腎臟」、第 10 章 1、5 節血與靈魂的表述依英文保留；語意不明處仍須對照原語審校，未用通行經文改寫。",
+            "editionNote": "本版中文 AI 初稿已齊：10/10 章、208/208 節，待人工審校。保留來源特殊讀法及省略標記；英文仍待獨立審校。",
+            "reviewPending": true
+          }
         }
       ]
     },
@@ -1119,15 +1133,15 @@
         },
         {
           "language": "zh-Hant",
-          "chapters": 6,
-          "paragraphs": 117,
+          "chapters": 23,
+          "paragraphs": 204,
           "source": {
             "credit": "Bible+ 正體中文 AI 翻譯初稿，依 Thomas Pell Platt 1834 年埃塞俄比亞文本英譯製作。",
             "url": "https://archive.org/details/ethiopicdidascal00platrich",
             "rightsNotice": "中文為 Bible+ 根據 1834 年公版英譯製作的 AI 翻譯初稿；不是現代出版中文譯本。本專案未為此譯稿另訂內容授權，程式碼 AGPL 授權不自動適用於經文。",
             "rightsUrl": "https://commons.wikimedia.org/wiki/File:The_Ethiopic_Didascalia;_or,_the_Ethiopic_version_of_the_Apostolical_constitutions,_received_in_the_church_of_Abyssinia_(IA_ethiopicdidascal00platrich).pdf",
-            "translationNote": "逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。第 III 節的 Ozias 名稱、七歲與第八年的記載，以及「以色列家所想像之物」（imagination）均依底本保留，不按常見聖經譯文改寫。 第 IV 節依 Platt 英譯逐片段轉譯，保留跨頁未完句；「因我，全地被毀」等異常引文措辭依底本保留，不與其他譯本調和。 第 V 節保留「使自己像驢」、五十舍客勒、二十俄波勒及 Haphsaba／Benonim 暫譯等底本讀法；第 4 片段「against m」按語意作「懲罰我」，第 6 片段游離符號與第 11 片段末孤立的 I 視為排印／轉錄雜訊，不納入中文，英文未改動。",
-            "editionNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。",
+            "translationNote": "逐段依所收錄英文翻譯，尚未經獨立學術審校；不是已出版中文譯本，也不是吉茲文直譯。原書引經措辭照底本譯出，不以現代聖經譯文替換。導言第 17 段英文原印「hair o thy head」缺字，中文按上下文譯為「頭髮」。第 II 節原有「知識會欺人」「她嘴唇所結的果子」「她的丈夫……受稱讚」等不同於常見箴言譯文的措辭，均保留。第 III 節的 Ozias 名稱、七歲與第八年的記載，以及「以色列家所想像之物」（imagination）均依底本保留，不按常見聖經譯文改寫。 第 IV 節依 Platt 英譯逐片段轉譯，保留跨頁未完句；「因我，全地被毀」等異常引文措辭依底本保留，不與其他譯本調和。 第 V 節保留「使自己像驢」、五十舍客勒、二十俄波勒及 Haphsaba／Benonim 暫譯等底本讀法；第 4 片段「against m」按語意作「懲罰我」，第 6 片段游離符號與第 11 片段末孤立的 I 視為排印／轉錄雜訊，不納入中文，英文未改動。 第 VI 節保留 Iota 及其數目象徵的含混措辭、主教被稱為「在地上的上帝」等底本文句；第 3 片段引語轉為第一人稱「我」、第 7 片段 he 的指代含混均未另行調和。 第 VII 節保留原版關於主教權柄、財務問責及審判權的歷史規定與引文措辭；「Holy Word」作「聖言」，未改寫為現代聖經譯句。 第 VIII–XII 節保留跨頁分段及原引文異讀：VIII:6「為甚麼殺了那罪人？」、VIII:12 死刑判決、X:5 十五位先知、X:10 詩篇第六十二及第一百四十篇、XII:2 七歲入殿並持守童貞五十七年，均依所收錄英文而未與通行聖經調和。X:5「by two」暫作「兩人」，仍待原語審校。原版對其他宗教群體、婦女及再婚的論述按歷史文本轉譯，不代表本專案的事實判斷或立場；XII:3 再婚禁令與後文許可並存，未消除其張力。 第 XIII–XXII 節保留第 XVI:3 的六個星號缺文標記及第 XXII:2 末尾中斷省略號，不重建缺文。第 XVIII:1 的 atisfy 按上下文作「使……飽足」；第 XXI:2 的游離撇號不納入中文，英文未改動。第 XX 節亞多尼雅、以利亞、哈薛及「摩西、以利亞和撒母耳」等姓名，依英文本保留而不按通行聖經改寫。歷史文本對婦女職分、體罰及僕人服從的規定按底本轉譯，不作當代行為指引。",
+            "editionNote": "本版現存正文的中文 AI 初稿已齊：正文導言及第 I–XXII 節，共 23 個閱讀單元、204 個閱讀片段，待人工審校。原版第 XVI 節及末尾缺文保留；初稿已齊不代表失落原文已補全。",
             "reviewPending": true,
             "reviewedChapterIds": [
               "introduction",
@@ -1224,14 +1238,14 @@
         },
         {
           "language": "zh-Hant",
-          "chapters": 5,
-          "paragraphs": 43,
+          "chapters": 43,
+          "paragraphs": 870,
           "source": {
             "credit": "Bible+ 正體中文 AI 翻譯初稿，依 J. M. Harden 1920 年公版英譯的本專案掃描校對稿翻譯。",
             "url": "https://archive.org/details/cu31924096083336",
             "rightsNotice": "依 1920 年公版英譯自行製作的 AI 中文初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
-            "translationNote": "由英文轉譯，未直接核對吉茲文；並非教會核定譯本。罕見人名採暫譯；原版疑讀、缺文、校勘及對照標記保留。",
-            "editionNote": "部分中文：第 XXXIX–XLIII 章共 43 段 AI 初稿，待人工審校；第 I–XXXVIII 章 827 段中文後補。",
+            "translationNote": "由英文轉譯，未直接核對吉茲文；並非教會核定譯本。罕見人名採暫譯；原版疑讀、缺文、校勘及對照標記保留。 第 I–III 章依 Harden 版獨立轉譯，未套用 Platt 版。保留 I:2 的 . . . 及方括號 AC 對照標記；II:5 由婦人從窗戶觀看、III:3「嘴唇所結的果子」「丈夫……受讚美」等異讀依底本保留。歷史性別與服飾規定按原文轉譯，不作當代行為指引。 本批按英文詞數由短至長選取 20 章，新增 194 段，保留原章序。方括號 AC 對照、†、(?) 及省略號依原版保留；XXXIV:4 方括號缺句與 XXXVI:9 兩處斷文不補寫。XVIII:3「敘利亞人」、XXI:9「摩西和撒母耳」、XXI:11「以利沙」、XXXIV:9「坐在」、XXXVII:1「六翼基路伯」及 XXXVIII:12「伯利恆」等依 Harden 底本，不套用 Platt 版或通行經文。歷史體罰、宗教論戰、婦女職分和僕人服從的規定按原文轉譯，不作當代行為指引。 續譯 VI–IX、XIV、XVII、XXIX–XXXII 共 10 章，新增 287 段；此批尚未完成原先待補的全部 15 章。保留 VI:4 省略號、XXIX:5 缺文、XXXI:6 中斷及 XXXII 的疑讀和校勘記號。VI:2「年數」、VII:10 五十舍客勒、XIV:5 七年婚姻與五十七年童貞、XXX:5 日期不一致、XXXI:3 五千個兒子等按 Harden 讀法保留，不與 Platt 或通行經文調和。歷史反猶論戰及其他群體描述屬底本文獻，不代表本專案的事實判斷或立場。罕見人地名仍為暫譯，待獨立審校。 第 IV 章新增 28 段；所羅門十二歲、約阿施七歲及第八年等數字依 Harden 英譯保留，Joash、their、when、Achan 四處 † 校勘標記保留，未以 Platt 版替換。 第 X 章新增 57 段；保留 AC 對照編號和段落分界，第 13 段 [slain] 譯作 [殺了] 並接續第 14 段，第 52 段方括號補文保留；berries、King、Christian Sabbath 等依 Harden 英譯，未以其他版本替換。 第 XII 章新增 58 段；保留章題末尾省略號、AC 對照、四組成對 † 記號（其中一組跨第 23–24 段）、原版詩篇第六十二及第一百四十篇編號，以及歷史文本的特殊讀法；未以其他版本替換。 第 XXV、XXXIII 章新增 179 段，完成全 43 章現存正文初稿。保留 AC 對照、†、(?)、⟨⟩ 和方括號補文及跨段句子。XXV:53–55 鳳凰敘述、XXXIII:53 [Uzziah] 與 [Joel]、XXXIII:66 [not]、XXXIII:72 再來讀法及 XXXIII:75 怒氣讀法均依 Harden 英文轉譯，未與其他版本調和。原文的宗教論戰、群體描述及刑罰規定屬歷史文本，不作當代事實判斷或行為指引；譯文仍待人工及獨立學術審校。",
+            "editionNote": "本版現存正文的中文 AI 初稿已齊：43/43 章、870/870 段，待人工審校。保留原版缺文、疑讀及校勘標記；初稿完成不代表失落原文已補全。",
             "reviewPending": true
           }
         }

@@ -549,10 +549,10 @@
       "book": "3-meqabyan",
       "name": "埃塞俄比亞馬加比三書",
       "english": "bundled; review pending",
-      "chinese": "not translated",
+      "chinese": "AI translation draft",
       "catalogOnly": false,
       "canonScope": "狹義舊約",
-      "catalogNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
+      "catalogNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。 本版中文 AI 初稿已齊：10/10 章、208/208 節，待人工審校。保留來源特殊讀法及省略標記；英文仍待獨立審校。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
@@ -564,7 +564,24 @@
       "englishNote": "已匯入此 Wikisource 社群譯本全部 10 章；英文待審校，中文後補。2026-12-28 核查：刪除提議指出未附適當語言 Wikisource 的原文掃描；不能據此聲稱譯文已核定。尚未逐節對照 Geʽez 底本；保留來源省略及編號，不用其他譯本補寫。",
       "englishUrl": "https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811",
       "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json"
+      "snapshotManifest": "sources/pending-english/meqabyan-import-sources.json",
+      "chineseNote": "本版中文 AI 初稿已齊：10/10 章、208/208 節，待人工審校。保留來源特殊讀法及省略標記；英文仍待獨立審校。",
+      "chineseUrl": "https://en.wikisource.org/w/index.php?title=Translation:3_Meqabyan&oldid=16044811",
+      "chineseReviewPending": true,
+      "translationUpdated": "2027-01-01",
+      "translatedChapterIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "pendingTranslationChapterIds": []
     },
     {
       "book": "4-baruch",
@@ -810,10 +827,10 @@
       "book": "ethiopic-didascalia",
       "name": "教誨書（埃塞俄比亞傳統）",
       "english": "all extant edition sections bundled; IV–XXII OCR review pending",
-      "chinese": "partial AI translation draft",
+      "chinese": "AI translation draft",
       "catalogOnly": false,
       "canonScope": "廣義新約增收",
-      "catalogNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。",
+      "catalogNote": "本版現存正文的中文 AI 初稿已齊：正文導言及第 I–XXII 節，共 23 個閱讀單元、204 個閱讀片段，待人工審校。原版第 XVI 節及末尾缺文保留；初稿已齊不代表失落原文已補全。",
       "canonReferences": [
         "https://www.ethiopianorthodox.org/english/canonical/books.html",
         "https://www.islamic-awareness.org/bible/text/canon/ethiopican",
@@ -824,7 +841,7 @@
       "englishUrl": "https://archive.org/details/ethiopicdidascal00platrich",
       "englishNote": "已匯入本版全部現存英文：正文導言及第 I–XXII 節。導言及 I–III 的 91 段沿用原有校對稿；IV–XXII 為從同一掃描擷取的英文 OCR，已核對節分界及標題、排除 Geʽez OCR 與頁碼，正文已完成 AI 輔助逐頁掃描校對，仍待獨立審校。本版第 XVI 節頁 120 及末尾均有缺文；保留六個星號及最後一句中斷的省略號；全版匯入不等於作品原文完整。英文待審校；第 IV–XXII 節中文後補。 本次續校：新增 IV–XXII 共 19 節（113 個閱讀片段）已全部對照掃描完成 AI 輔助校對，校對記錄共 235 項修正；連同原有導言及 I–III 校對稿，本版現存英文均已有校對稿，仍未經獨立學術審校。全部新增節的中文後補。第 XVI 節頁 120 的六個星號及末尾省略號為原版缺文標記，沒有補寫失落文字。",
       "chineseUrl": "https://archive.org/details/ethiopicdidascal00platrich",
-      "chineseNote": "中文已有正文導言及第 I–V 節，共 117 個閱讀片段，均為待人工審校 AI 初稿；第 VI–XXII 節共 87 個閱讀片段中文後補。保留原版缺文，不補寫失落內容。",
+      "chineseNote": "本版現存正文的中文 AI 初稿已齊：正文導言及第 I–XXII 節，共 23 個閱讀單元、204 個閱讀片段，待人工審校。原版第 XVI 節及末尾缺文保留；初稿已齊不代表失落原文已補全。",
       "translationUpdated": "2026-12-25",
       "sourcePages": [
         1,
@@ -874,9 +891,7 @@
         "2",
         "3",
         "4",
-        "5"
-      ],
-      "pendingTranslationChapterIds": [
+        "5",
         "6",
         "7",
         "8",
@@ -894,7 +909,8 @@
         "20",
         "21",
         "22"
-      ]
+      ],
+      "pendingTranslationChapterIds": []
     },
     {
       "book": "apocryphon-of-john",
@@ -915,7 +931,7 @@
       "name": "教誨書（Harden 1920 年版）",
       "workId": "ethiopic-didascalia",
       "english": "bundled source edition; independent review pending",
-      "chinese": "not translated",
+      "chinese": "AI translation draft",
       "catalogOnly": false,
       "importComplete": true,
       "englishUrl": "https://archive.org/details/cu31924096083336",
@@ -1000,15 +1016,8 @@
       ],
       "pendingReviewChapterIds": [],
       "transcriptionUrl": "https://ucbf-aether.github.io/aingel-chronicles-/standard/did/",
-      "chineseNote": "英文正文 43 章、870 段已有掃描校對稿；中文 XXXIX–XLIII 共 5 章、43 段已有 AI 初稿待審校，I–XXXVIII 共 38 章、827 段中文後補。英文仍待獨立學術審校。",
+      "chineseNote": "本版現存正文的中文 AI 初稿已齊：43/43 章、870/870 段，待人工審校。保留原版缺文、疑讀及校勘標記；初稿完成不代表失落原文已補全。",
       "translatedChapterIds": [
-        "39",
-        "40",
-        "41",
-        "42",
-        "43"
-      ],
-      "pendingTranslationChapterIds": [
         "1",
         "2",
         "3",
@@ -1046,9 +1055,16 @@
         "35",
         "36",
         "37",
-        "38"
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43"
       ],
-      "chineseReviewPending": true
+      "pendingTranslationChapterIds": [],
+      "chineseReviewPending": true,
+      "translationUpdated": "2027-01-01"
     },
     {
       "book": "4-baruch-armenian-issaverdens-1901",
