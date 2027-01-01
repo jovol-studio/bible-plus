@@ -321,8 +321,8 @@
     {
       "book": "sinodos-tizaz",
       "englishSections": 75,
-      "chineseSections": 14,
-      "complete": false
+      "chineseSections": 75,
+      "complete": true
     },
     {
       "book": "4-baruch-armenian-issaverdens-1901",
@@ -369,8 +369,8 @@
     {
       "book": "1-meqabyan",
       "englishSections": 36,
-      "chineseSections": 0,
-      "complete": false
+      "chineseSections": 36,
+      "complete": true
     },
     {
       "book": "2-meqabyan",
@@ -429,7 +429,7 @@
     {
       "book": "ethiopic-clement",
       "englishSections": 94,
-      "chineseSections": 0,
+      "chineseSections": 6,
       "complete": false
     }
   ],

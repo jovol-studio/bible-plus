@@ -839,6 +839,21 @@
             "reviewPending": true,
             "sourceIncomplete": true
           }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 36,
+          "paragraphs": 756,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯來源：The Biblical Record, 1 Meqabyan，依 Beta maṣāḥǝft Geʽez 文本製作的 AI 輔助英文工作譯稿；CC BY-SA 4.0。",
+            "url": "https://www.biblicalrecord.com/bsb/1-meqabyan/",
+            "rightsNotice": "本中文是 The Biblical Record《1 Meqabyan》英文工作譯稿的衍生翻譯，採 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）。須保留來源署名、來源網址及授權連結，並以相同授權分享。修改：將專案所存英文轉譯為正體中文，保留章節號和缺文標記，新增逐節英文 SHA-256；不是公版，程式碼 AGPL 授權不適用於本文。",
+            "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "translationNote": "依專案所存 The Biblical Record AI 輔助英文工作譯稿轉譯，未直接核對 Geʽez；英文及中文均待獨立人工與原語審校，不是教會核定譯本。保留 2:2、2:27、3:28、3:31 的缺文提示，不重建失落文字。Tsirutsaydan 沿用策魯察伊丹；Maqabyos、Abya、Sila、Fantos 暫譯並在初次出現附原拼寫。第 1 章數量、第 2 章代詞指涉及第 3 章敘事時序依英文保留；3:35 的 aflatis 暫作音譯並保留原詞，物料身分待核。歷史暴力及宗教論戰依底本文獻轉譯。 第 4–23 章新增 421 節，保留 4:5、4:8、4:26、8:24 的缺文提示。第 5 章寧錄鐵床、基甸與非利士人，第 6 章以西結與寶石名稱 talma／warawra，第 9 章 Cyprus／Dimaso，第 13 章死亡消滅最後仇敵及人稱轉換，第 14 章酒沸騰的聲音，第 16 章 Ameneser 及地名，第 18–19 章天使、該隱女兒與亞伯妻子的敘事，第 21 章 17–19 節代詞指涉，均依所存英文保留或暫譯，不以通行聖經敘事改寫。罕見名稱初見附英文拼寫，語意及原語身分仍待審校。 第 24–36 章新增 241 節，全書現存英譯均有中文初稿；保留 25:18、28:34、30:11 缺文提示，全書共 11 處。第 25 章北方炎熱及月份計算、第 26 章人的頭與公義果實、第 28 章亞當子女數目、士師敘事次序、房屋角上及亞達薛西段落的代詞／一萬第納里、第 31 章 Raaytawi、第 36 章埃及與瑪代摩押地理、摩西與亞伯拉罕指涉、異教神名，以及海沙與天星的解釋，均依底本暫譯，未以通行聖經改寫，待原語審校。保留 36:21–22 跨節引文；歷史群體論戰依文獻轉譯。",
+            "editionNote": "本版現存中文 AI 初稿已齊：36/36 章、756/756 節，待人工審校。保留底本 11 處節末缺文提示，未補寫失落文字；英文仍待獨立審校。",
+            "reviewPending": true,
+            "sourceIncomplete": true
+          }
         }
       ]
     },
@@ -993,14 +1008,14 @@
         },
         {
           "language": "zh-Hant",
-          "chapters": 14,
-          "paragraphs": 15,
+          "chapters": 75,
+          "paragraphs": 227,
           "source": {
             "credit": "Bible+ 正體中文 AI 轉譯初稿；底本 George Horner, The Statutes of the Apostles (1904), Translation of the Ethiopic Text。",
             "url": "https://archive.org/details/statutesapostle00unkngoog",
             "rightsNotice": "依 George Horner 1904 年公版英譯自行製作的正體中文 AI 初稿，未轉載現代中文譯本；程式碼授權不自動適用於譯文。",
-            "translationNote": "依專案已掃描校對的 Horner 埃塞俄比亞文本英譯轉譯，未直接核對 Geʽez，不混入同冊其他語文版本或其他 Sinodos 書卷。中文待人工審校，英文待獨立學術審校。開首人名採通行中文名並附來源拼寫，彼得與磯法仍依原文分列，不合併。第 2 條代詞、第 6 條怒氣與情慾、第 7 條姦淫及第 12 條伸手收取的語意依底本暫譯，仍待原語審校；歷史規範按文獻翻譯。",
-            "editionNote": "中文已有開首問候及第 1–13 條，共 14/75 個閱讀單元、15/227 段 AI 初稿，待人工審校；餘下 61 個單元、212 段中文後補。",
+            "translationNote": "依專案已掃描校對的 Horner 埃塞俄比亞文本英譯轉譯，未直接核對 Geʽez，不混入同冊其他語文版本或其他 Sinodos 書卷。中文待人工審校，英文待獨立學術審校。開首人名採通行中文名並附來源拼寫，彼得與磯法仍依原文分列，不合併。第 2 條代詞、第 6 條怒氣與情慾、第 7 條姦淫及第 12 條伸手收取的語意依底本暫譯，仍待原語審校；歷史規範按文獻翻譯。 第 14–72 條及末尾禱文依同一英譯續譯，保留兩處第 40 條、方括號及第 72 條省略；原版 etc. 譯為「……等語」，不補造禱文。第 47 條墓葬語意、第 49 條施放疾病及人名異寫、第 50 條否定句、第 52 條席位指示、第 58 條與第 72 條按立權限差異、第 69 條同住奴僕，以及末尾禱文疑讀，均保留底本並待原語及人工審校。末尾 Papas 保留原稱，不將其自動等同羅馬教宗。",
+            "editionNote": "現存中文 AI 初稿已齊：75/75 個閱讀單元、227/227 段，包含開首問候、第 1–72 條（兩處第 40 條）及末尾 13 篇禱文；中文待人工審校，英文待獨立學術審校。保留原版缺文、省略及傳本差異。",
             "reviewPending": true
           }
         }
@@ -1110,6 +1125,20 @@
             "rightsUrl": "https://ucbf-aether.github.io/aingel-chronicles-/",
             "translationNote": "來源網站稱使用 Muse AI 建立此項目；本批為英文工作譯稿，並非已核定的教會譯本。",
             "editionNote": "來源以 94 個編輯章收錄所稱七卷，共 1150 個編號條目（包括末尾三段抄寫跋語）。第 1–43 章採 Verses Across 從 Grébaut 法文製作的 AI 英譯（第一、二卷及第三卷前十章）；第 44–94 章是 Aingel 從 BnF Éthiopien d’Abbadie 78 ff. 104v–206v 所作新譯，僅用一個抄本，未校合第二抄本，也未參照 Bausi 1992 年譯本。正文保留 1028 處 [?] 疑讀；不能視為已核定完整譯本。不是《革利免前書》或《革利免後書》。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+            "reviewPending": true
+          }
+        },
+        {
+          "language": "zh-Hant",
+          "chapters": 6,
+          "paragraphs": 40,
+          "source": {
+            "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯來源：Verses Across，Skylar Knapp / Michael Knapp，依 Sylvain Grébaut 法文版（1911–1928）製作的 AI 英譯；閱讀編排沿用 Aingel Chronicles Standard Edition。",
+            "url": "https://ucbf-aether.github.io/aingel-chronicles-/standard/qal/",
+            "rightsNotice": "目前僅翻譯第 1–6 章，屬原來源第 1–43 章的 Verses Across CC0 1.0 英譯範圍，保留 Verses Across、Skylar Knapp / Michael Knapp 及 Grébaut 底本署名。此授權不延伸至 Aingel 第 44–94 章新譯；未翻譯該部分。中文為 Bible+ 自製 AI 初稿，程式碼 AGPL 授權不自動適用於譯文。",
+            "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "translationNote": "依專案所存第 1–3 章英文逐段轉譯，未直接核對法文或 Geʽez；英文及中文均待獨立人工與原語審校。不是《革利免前書》或《革利免後書》。章段號沿用來源編輯編排；一般圓括號補充融入中文句法，未補寫缺文。人名與天界名稱初見附英文；第 2 章天使品秩及九族列舉、第 3 章三時、十五肘、各各他及左右手位置按底本暫譯，不以其他創世敘事調和。第 1 章對猶太人的迫害指控屬底本文獻的宗教論戰，並非本專案對群體的事實判斷。 第 4–6 章新增 16 段，保留 4:1 一處、4:4 三處空白缺文標記 []，不重建缺字。第 4 章時辰與皮衣解釋、第 5 章 didrachms 暫譯雙德拉克馬並保留其數量、第 6 章雙胞胎婚配、露德人物關係及亞當 950 歲等依底本保留，未以通行創世記調和；人名暫譯附拼寫。第 4 章關於女性的概括屬文獻原有觀點。",
+            "editionNote": "中文已有第 1–6 章，共 6/94 個編輯章、40/1150 段 AI 初稿，待人工審校；餘下 88 章、1110 段中文後補。第 1–43 章英譯為 CC0；第 44–94 章的中文改作授權仍待釐清。",
             "reviewPending": true
           }
         }

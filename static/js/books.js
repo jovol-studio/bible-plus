@@ -654,12 +654,13 @@ const books = [
     "english": "1 Meqabyan",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "與希臘傳統《馬加比書》不同。已匯入此工作譯稿全部 36 章；英文待審校，中文後補。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。",
-    "chinesePending": true,
+    "catalogNote": "與希臘傳統《馬加比書》不同。已匯入此工作譯稿全部 36 章；英文待審校，中文 AI 初稿已齊。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。 本版現存中文 AI 初稿已齊：36/36 章、756/756 節，待人工審校。保留底本 11 處節末缺文提示，未補寫失落文字；英文仍待獨立審校。",
+    "chinesePending": false,
     "partial": false,
     "englishReviewPending": true,
-    "availabilityNote": "已匯入此工作譯稿全部 36 章；英文待審校，中文後補。數碼 Geʽez 底本有 11 處節末缺文，保留英文缺文提示；全章匯入不代表原文完整或譯文已核定。",
-    "sourceIncomplete": true
+    "availabilityNote": "本版現存中文 AI 初稿已齊：36/36 章、756/756 節，待人工審校。保留底本 11 處節末缺文提示，未補寫失落文字；英文仍待獨立審校。",
+    "sourceIncomplete": true,
+    "chineseDraft": true
   },
   {
     "id": "2-meqabyan",
@@ -732,9 +733,9 @@ const books = [
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
     "partial": false,
-    "chinesePending": true,
-    "availabilityNote": "中文已有開首問候及第 1–13 條，共 14/75 個閱讀單元、15/227 段 AI 初稿，待人工審校；餘下 61 個單元、212 段中文後補。",
-    "catalogNote": "教會規章文集（Sinodos）四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。 中文已有開首問候及第 1–13 條，共 14/75 個閱讀單元、15/227 段 AI 初稿，待人工審校；餘下 61 個單元、212 段中文後補。",
+    "chinesePending": false,
+    "availabilityNote": "現存中文 AI 初稿已齊：75/75 個閱讀單元、227/227 段，包含開首問候、第 1–72 條（兩處第 40 條）及末尾 13 篇禱文；中文待人工審校，英文待獨立學術審校。保留原版缺文、省略及傳本差異。",
+    "catalogNote": "教會規章文集（Sinodos）四部分之一。採 Horner 埃塞俄比亞文本英譯，保留其規條定位；不混用同冊其他語言版本。 現存中文 AI 初稿已齊：75/75 個閱讀單元、227/227 段，包含開首問候、第 1–72 條（兩處第 40 條）及末尾 13 篇禱文；中文待人工審校，英文待獨立學術審校。保留原版缺文、省略及傳本差異。",
     "chineseDraft": true
   },
   {
@@ -792,11 +793,12 @@ const books = [
     "english": "Ethiopic Clement / Qälëmentos",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "來源以 94 個編輯章收錄所稱七卷，共 1150 個編號條目（包括末尾三段抄寫跋語）。第 1–43 章採 Verses Across 從 Grébaut 法文製作的 AI 英譯（第一、二卷及第三卷前十章）；第 44–94 章是 Aingel 從 BnF Éthiopien d’Abbadie 78 ff. 104v–206v 所作新譯，僅用一個抄本，未校合第二抄本，也未參照 Bausi 1992 年譯本。正文保留 1028 處 [?] 疑讀；不能視為已核定完整譯本。不是《革利免前書》或《革利免後書》。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "catalogNote": "來源以 94 個編輯章收錄所稱七卷，共 1150 個編號條目（包括末尾三段抄寫跋語）。第 1–43 章採 Verses Across 從 Grébaut 法文製作的 AI 英譯（第一、二卷及第三卷前十章）；第 44–94 章是 Aingel 從 BnF Éthiopien d’Abbadie 78 ff. 104v–206v 所作新譯，僅用一個抄本，未校合第二抄本，也未參照 Bausi 1992 年譯本。正文保留 1028 處 [?] 疑讀；不能視為已核定完整譯本。不是《革利免前書》或《革利免後書》。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文部分已譯。 中文已有第 1–6 章，共 6/94 個編輯章、40/1150 段 AI 初稿，待人工審校；餘下 88 章、1110 段中文後補。第 1–43 章英譯為 CC0；第 44–94 章的中文改作授權仍待釐清。",
     "partial": false,
     "chinesePending": true,
     "englishReviewPending": true,
-    "availabilityNote": "已收錄來源英文工作譯稿：94 個編輯章、1150 條目（含末尾三段抄寫跋語）；保留正文 1028 處 [?] 疑讀。七卷的對應及譯文尚待獨立核查。英文待審校；中文後補。"
+    "availabilityNote": "中文已有第 1–6 章，共 6/94 個編輯章、40/1150 段 AI 初稿，待人工審校；餘下 88 章、1110 段中文後補。第 1–43 章英譯為 CC0；第 44–94 章的中文改作授權仍待釐清。",
+    "chineseDraft": true
   },
   {
     "id": "ethiopic-didascalia",
