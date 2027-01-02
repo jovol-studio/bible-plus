@@ -744,11 +744,12 @@ const books = [
     "english": "Gitsew / Gessew",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "來源稱由 W. Fell《Canones apostolorum Aethiopice》（1871）的 Geʽez 文本新譯，含 56 條及結語（第 57 單元），共 165 段。這不是 Schodde 1885 年歷史英譯；來源只稱以 Schodde 核對編號。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校；中文後補。",
+    "catalogNote": "來源稱由 W. Fell《Canones apostolorum Aethiopice》（1871）的 Geʽez 文本新譯，含 56 條及結語（第 57 單元），共 165 段。這不是 Schodde 1885 年歷史英譯；來源只稱以 Schodde 核對編號。 原文對應與英文翻譯未經本專案獨立學術核查。英文待審校。第 1–45 條及開首已有中文 AI 初稿：45/57 個閱讀單元、112/165 段，待人工審校；餘下 12 單元、53 段中文後補。中文採 Verses Across 的 CC BY-SA 4.0 英譯，與現有 Aingel 英文版本不同；未核定兩者全書傳本對應。",
     "partial": false,
     "chinesePending": true,
     "englishReviewPending": true,
-    "availabilityNote": "已收錄英文工作譯稿：57 個閱讀單元、165 段（56 條及結語）。英文待審校；中文後補。"
+    "availabilityNote": "第 1–45 條及開首已有中文 AI 初稿：45/57 個閱讀單元、112/165 段，待人工審校；餘下 12 單元、53 段中文後補。中文採 Verses Across 的 CC BY-SA 4.0 英譯，與現有 Aingel 英文版本不同；未核定兩者全書傳本對應。",
+    "chineseDraft": true
   },
   {
     "id": "sinodos-abtilis",
@@ -781,11 +782,11 @@ const books = [
     "english": "Ethiopic Book of the Covenant II",
     "category": "埃塞俄比亞正教會增收書卷",
     "available": true,
-    "catalogNote": "按來源的 62 章編排收錄：第 1–11 章是從 Guerrier／Grébaut 1913 年法文《加利利遺訓》新譯；第 12–62 章採 M. R. James 1924 年《使徒書信》英譯。後者涉及科普特及埃塞俄比亞傳本，不能說成全書直接由 Geʽez 翻譯。此來源編排與埃塞俄比亞《盟約書》下卷的完整對應尚待獨立核對。共 212 個來源段號，保留括注及版本差異。 英文待審校。中文已有第 1–3、12–62 章，共 54/62 個閱讀章、178/212 段 AI 初稿，待人工審校；餘下第 4–11 章共 8 章、34 段中文後補，可依法譯續譯。第 1–3 章直接依 Guerrier 1913 年公版法譯；第 12–62 章依 James 1924 年公版英譯。現有第 1–11 章 Aingel 英譯的中文改作授權仍待確認。",
+    "catalogNote": "按來源的 62 章編排收錄：第 1–11 章是從 Guerrier／Grébaut 1913 年法文《加利利遺訓》新譯；第 12–62 章採 M. R. James 1924 年《使徒書信》英譯。後者涉及科普特及埃塞俄比亞傳本，不能說成全書直接由 Geʽez 翻譯。此來源編排與埃塞俄比亞《盟約書》下卷的完整對應尚待獨立核對。共 212 個來源段號，保留括注及版本差異。 英文待審校。所選來源編排的中文 AI 初稿已齊：62/62 個閱讀章、212/212 段，待人工審校。第 1–11 章直接依 Guerrier 1913 年公版法譯；第 12–62 章依 James 1924 年公版英譯。現有第 1–11 章 Aingel 英譯的中文改作授權仍待確認，本中文未以該英譯為底本。初稿已齊不代表傳本對應或缺文已核定。",
     "partial": false,
-    "chinesePending": true,
+    "chinesePending": false,
     "englishReviewPending": true,
-    "availabilityNote": "中文已有第 1–3、12–62 章，共 54/62 個閱讀章、178/212 段 AI 初稿，待人工審校；餘下第 4–11 章共 8 章、34 段中文後補，可依法譯續譯。第 1–3 章直接依 Guerrier 1913 年公版法譯；第 12–62 章依 James 1924 年公版英譯。現有第 1–11 章 Aingel 英譯的中文改作授權仍待確認。",
+    "availabilityNote": "所選來源編排的中文 AI 初稿已齊：62/62 個閱讀章、212/212 段，待人工審校。第 1–11 章直接依 Guerrier 1913 年公版法譯；第 12–62 章依 James 1924 年公版英譯。現有第 1–11 章 Aingel 英譯的中文改作授權仍待確認，本中文未以該英譯為底本。初稿已齊不代表傳本對應或缺文已核定。",
     "chineseDraft": true
   },
   {

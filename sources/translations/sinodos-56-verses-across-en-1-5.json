@@ -1,0 +1,98 @@
+{
+  "title": "Sinodos: the 56 Apostolic Canons — Verses Across, opening and canons 1–5",
+  "language": "en",
+  "url": "https://versesacross.com/read/sinodos/sin-56/1",
+  "retrieved": "2027-01-03",
+  "credit": "Verses Across, AI translation (Claude); Geʽez text: Beta maṣāḥǝft, Universität Hamburg, LIT2670AC56.",
+  "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "rightsEvidence": "The downloaded page labels both AI English and Geʽez CC BY-SA 4.0; local verses-across-LICENSES.md lines 270–273 names LIT2670AC56 and this licence.",
+  "reuseUrl": "https://versesacross.com/reuse/ai-sin",
+  "underlyingSourceUrl": "https://github.com/BetaMasaheft/Works",
+  "htmlSha256": "f4eba676aad2b862a9b4d44d638983d95b189e8ce1576b8d91c297036dda780d",
+  "opening": "In the name of the Father and the Son and the Holy Spirit, one God. The Sinodos of the Church, which the apostles gave by the hand of Clement, whom they had sent before",
+  "note": "Opening and canons 1–5 only. Canon prefixes moved to chapter labels; remaining wording split at sentence/clause boundaries to align with existing app numbering, without omission. Different translation from the bundled Aingel English.",
+  "chapters": [
+    {
+      "id": "1",
+      "rawText": "Canon 1. Concerning the number of bishops who should be present at the ordination of a bishop. Let a bishop be ordained by two or three bishops. A presbyter and a deacon and the rest of the ordained are to be ordained with the permission of one bishop.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning the number of bishops who should be present at the ordination of a bishop."
+        },
+        {
+          "number": "2",
+          "text": "Let a bishop be ordained by two or three bishops. A presbyter and a deacon and the rest of the ordained are to be ordained with the permission of one bishop."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "rawText": "Canon 2. Concerning what it is proper to bring to the altar. If a bishop or a presbyter brings anything else to the altar of the Lord besides what we have commanded them to bring and offer as an offering, or brings honey or milk, or [anything] of birds or of other animals besides what our Lord commanded, let him be cut off. And it is not fitting to bring anything to the altar except new ears of grain and grapes in their season, and pure lamp oil, and incense at the time of the pure offering. The other fruits are to be sent to the house and be for the bishop and the presbyters, but they shall not bring them to the altar. And the bishops and presbyters shall share them, and [give] to the rest of the ordained.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning what it is proper to bring to the altar."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop or a presbyter brings anything else to the altar of the Lord besides what we have commanded them to bring and offer as an offering, or brings honey or milk, or [anything] of birds or of other animals besides what our Lord commanded, let him be cut off."
+        },
+        {
+          "number": "3",
+          "text": "And it is not fitting to bring anything to the altar except new ears of grain and grapes in their season, and pure lamp oil, and incense at the time of the pure offering."
+        },
+        {
+          "number": "4",
+          "text": "The other fruits are to be sent to the house and be for the bishop and the presbyters, but they shall not bring them to the altar."
+        },
+        {
+          "number": "5",
+          "text": "And the bishops and presbyters shall share them, and [give] to the rest of the ordained."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "rawText": "Canon 3. And let not a bishop, a presbyter or a deacon put away his wife on the pretext of the service of the Lord. If they put [her] away, let them be suspended. And if they do not take her back and do not bring her in again, let them be cut off.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And let not a bishop, a presbyter or a deacon put away his wife on the pretext of the service of the Lord."
+        },
+        {
+          "number": "2",
+          "text": "If they put [her] away, let them be suspended. And if they do not take her back and do not bring her in again, let them be cut off."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "rawText": "Canon 4. Concerning the day on which they should keep the Pascha. If a bishop or a presbyter or a deacon keeps the holy Pascha with the Jews before night and day become equal, let them be cut off.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning the day on which they should keep the Pascha."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop or a presbyter or a deacon keeps the holy Pascha with the Jews before night and day become equal, let them be cut off."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "rawText": "Canon 5. And let not a bishop, a presbyter or a deacon take part in the affairs of this world; and if they take part, let them be suspended.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And let not a bishop, a presbyter or a deacon take part in the affairs of this world;"
+        },
+        {
+          "number": "2",
+          "text": "and if they take part, let them be suspended."
+        }
+      ]
+    }
+  ]
+}

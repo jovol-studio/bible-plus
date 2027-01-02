@@ -1,0 +1,199 @@
+{
+  "title": "Sinodos: the 56 Apostolic Canons — Verses Across, canons 16–25",
+  "language": "en",
+  "url": "https://versesacross.com/read/sinodos/sin-56/1",
+  "retrieved": "2027-01-03",
+  "credit": "Verses Across, AI translation (Claude); Geʽez text: Beta maṣāḥǝft, Universität Hamburg, LIT2670AC56.",
+  "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "rightsEvidence": "The downloaded page labels both AI English and Geʽez CC BY-SA 4.0; local verses-across-LICENSES.md lines 270–273 names LIT2670AC56 and this licence.",
+  "reuseUrl": "https://versesacross.com/reuse/ai-sin",
+  "underlyingSourceUrl": "https://github.com/BetaMasaheft/Works",
+  "htmlSha256": "f4eba676aad2b862a9b4d44d638983d95b189e8ce1576b8d91c297036dda780d",
+  "note": "Canons 16–25 only. Canon prefixes moved to chapter labels. Sentences/clauses split or joined to align with existing app numbering, without omission. This English differs from the bundled Aingel English.",
+  "chapters": [
+    {
+      "id": "16",
+      "rawText": "Canon 16. Concerning one who has committed fornication or sworn falsely or stolen. A bishop or a presbyter or a deacon who is found in fornication or in false swearing or in theft, let him be deposed but not excommunicated, for the Lord says: He shall not take vengeance twice for one sin.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning one who has committed fornication or sworn falsely or stolen."
+        },
+        {
+          "number": "2",
+          "text": "A bishop or a presbyter or a deacon who is found in fornication or in false swearing or in theft, let him be deposed but not excommunicated, for the Lord says: He shall not take vengeance twice for one sin."
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "rawText": "Canon 17. And again, the rest of the ordained, that is, the readers and the singers: when they enter the clergy and wish to marry, let them marry. And we command them only while they are readers to marry, but it is not allowed for them after they have been ordained.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And again, the rest of the ordained,"
+        },
+        {
+          "number": "2",
+          "text": "that is, the readers and the singers: when they enter the clergy and wish to marry, let them marry."
+        },
+        {
+          "number": "3",
+          "text": "And we command them only while they are readers to marry,"
+        },
+        {
+          "number": "4",
+          "text": "but it is not allowed for them after they have been ordained."
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "rawText": "Canon 18. Concerning a priest who strikes. Every bishop or presbyter who strikes a Christian or an unbeliever when he does wrong, and wants by this act, as it were, to make people afraid, we command that they be deposed, for our Lord did not command us to do this, not in a single place; for when they struck him, he did not strike back, and when they insulted him, he did not insult, and when they made him suffer, he was not angry.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning a priest who strikes."
+        },
+        {
+          "number": "2",
+          "text": "Every bishop or presbyter who strikes a Christian or an unbeliever when he does wrong, and wants by this act, as it were, to make people afraid, we command that they be deposed, for our Lord did not command us to do this,"
+        },
+        {
+          "number": "3",
+          "text": "not in a single place; for when they struck him, he did not strike back,"
+        },
+        {
+          "number": "4",
+          "text": "and when they insulted him, he did not insult,"
+        },
+        {
+          "number": "5",
+          "text": "and when they made him suffer, he was not angry."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "rawText": "Canon 19. Concerning one of the priests who has been justly deposed. If a bishop or a presbyter or a deacon who has been justly deposed for a known sin dares to come forward to take up his former ministry, as in the days of [his] authority, let this one be put far from the church altogether.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning one of the priests who has been justly deposed."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop or a presbyter or a deacon who has been justly deposed for a known sin dares to come forward to take up his former ministry, as in the days of [his] authority, let this one be put far from the church altogether."
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "rawText": "Canon 20. Concerning one who is ordained by bribes. If a bishop or a presbyter or a deacon obtains the rank of ordination by bribes, let him be deposed. And let the one who ordained him also be deposed, and let him be cut off forever from the order of the priesthood, and let them have no fellowship with him in anything, as I, Peter, did to Simon the sorcerer, [cutting him off] from me.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning one who is ordained by bribes."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop or a presbyter or a deacon obtains the rank of ordination by bribes, let him be deposed."
+        },
+        {
+          "number": "3",
+          "text": "And let the one who ordained him also be deposed, and let him be cut off forever from the order of the priesthood, and let them have no fellowship with him in anything, as I, Peter, did to Simon the sorcerer, [cutting him off] from me."
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "rawText": "Canon 21. Concerning one who gets help in order to take hold of a church. If a bishop gets help for [his] authority through the rulers of this world and takes control of a church through them, let him be cut off and excommunicated, he and all who followed him.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning one who gets help in order to take hold of a church."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop gets help for [his] authority through the rulers of this world and takes control of a church through them, let him be cut off and excommunicated, he and all who followed him."
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "rawText": "Canon 22. Concerning a presbyter who despises the bishop. And if a presbyter despises the bishop and separates and makes an altar for himself, while no fault is found in the bishop in judgment concerning the work of the Lord, since he acts rightly, let him be deposed as a lover of office, he and all the priests who followed him, for he is a rebel. And the laymen who followed him are to be excommunicated. And this shall be when the bishop has asked them once and twice and three times.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning a presbyter who despises the bishop."
+        },
+        {
+          "number": "2",
+          "text": "And if a presbyter despises the bishop and separates and makes an altar for himself, while no fault is found in the bishop in judgment concerning the work of the Lord, since he acts rightly, let him be deposed as a lover of office, he and all the priests who followed him, for he is a rebel."
+        },
+        {
+          "number": "3",
+          "text": "And the laymen who followed him are to be excommunicated."
+        },
+        {
+          "number": "4",
+          "text": "And this shall be when the bishop has asked them once and twice and three times."
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "rawText": "Canon 23. Concerning a presbyter or a deacon whom he has excommunicated. If a bishop excommunicates a presbyter or a deacon, another bishop shall not let him come in, unless the one who excommunicated him permits it, or if he has died.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning a presbyter or a deacon whom he has excommunicated."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop excommunicates a presbyter or a deacon, another bishop shall not let him come in, unless the one who excommunicated him permits it, or if he has died."
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "rawText": "Canon 24. Let a bishop not receive a presbyter or a deacon who is a stranger, but let them receive [communion] as minor clergy, unless they have permission to be appointed and joined. And if they are heralds of the truth, let them come in; and if not, let them give them what they need, but let them not be joined, for there are many such, like something defiled.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Let a bishop not receive a presbyter or a deacon who is a stranger, but let them receive [communion] as minor clergy, unless they have permission to be appointed and joined."
+        },
+        {
+          "number": "2",
+          "text": "And if they are heralds of the truth, let them come in; and if not, let them give them what they need, but let them not be joined, for there are many such, like something defiled."
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "rawText": "Canon 25. The archbishop should know the bishops of every country. And they should know who is first among them and call him head. And let them do no great matter without the counsel of the one who is greater, and let each one do the work that befits his ordination and the people who are in his jurisdiction. But let the one who is appointed head over them do nothing without the counsel of all the bishops. And so there will be one fellowship, and the Lord will be glorified in Christ Jesus and the Holy Spirit. Let a bishop not dare to ordain outside his jurisdiction, in districts that are not his. And if it is found that he did this without the counsel of the head of that place and of the districts and cities, let him be deposed, both he and those whom he ordained.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "The archbishop should know the bishops of every country."
+        },
+        {
+          "number": "2",
+          "text": "And they should know who is first among them and call him head. And let them do no great matter without the counsel of the one who is greater, and let each one do the work that befits his ordination and the people who are in his jurisdiction."
+        },
+        {
+          "number": "3",
+          "text": "But let the one who is appointed head over them do nothing without the counsel of all the bishops. And so there will be one fellowship, and the Lord will be glorified in Christ Jesus and the Holy Spirit."
+        },
+        {
+          "number": "4",
+          "text": "Let a bishop not dare to ordain outside his jurisdiction, in districts that are not his."
+        },
+        {
+          "number": "5",
+          "text": "And if it is found that he did this without the counsel of the head of that place and of the districts and cities, let him be deposed, both he and those whom he ordained."
+        }
+      ]
+    }
+  ]
+}

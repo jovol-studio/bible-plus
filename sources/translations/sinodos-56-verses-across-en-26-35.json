@@ -1,0 +1,179 @@
+{
+  "title": "Sinodos: the 56 Apostolic Canons — Verses Across, canons 26–35",
+  "language": "en",
+  "url": "https://versesacross.com/read/sinodos/sin-56/1",
+  "retrieved": "2027-01-03",
+  "credit": "Verses Across, AI translation (Claude); Geʽez text: Beta maṣāḥǝft, Universität Hamburg, LIT2670AC56.",
+  "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "rightsEvidence": "The downloaded page labels both AI English and Geʽez CC BY-SA 4.0; local verses-across-LICENSES.md lines 270–273 names LIT2670AC56 and this licence.",
+  "reuseUrl": "https://versesacross.com/reuse/ai-sin",
+  "underlyingSourceUrl": "https://github.com/BetaMasaheft/Works",
+  "htmlSha256": "f4eba676aad2b862a9b4d44d638983d95b189e8ce1576b8d91c297036dda780d",
+  "note": "Canons 26–35 only. Canon prefixes moved to chapter labels. Sentences/clauses split or joined to align with existing app numbering, without omission. This English differs from the bundled Aingel English.",
+  "chapters": [
+    {
+      "id": "26",
+      "rawText": "Canon 26. And if a bishop is ordained and does not admonish and does not care for the people that was given to him, let him be suspended until he admonishes; and likewise a presbyter and a deacon. And if he goes and is not allowed to come in, and it is not by his own will but by the will of the people, let him himself remain, since he is a bishop; but let the priests of the city be suspended, because they did not teach the people thus.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And if a bishop is ordained and does not admonish and does not care for the people that was given to him, let him be suspended until he admonishes;"
+        },
+        {
+          "number": "2",
+          "text": "and likewise a presbyter and a deacon."
+        },
+        {
+          "number": "3",
+          "text": "And if he goes and is not allowed to come in, and it is not by his own will but by the will of the people, let him himself remain, since he is a bishop; but let the priests of the city be suspended, because they did not teach the people thus."
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "rawText": "Canon 27. And let there be a council of the bishops twice a year, and let them inquire about the order of the service of the Lord and resolve the errors and stumblings that happen in the church. And let the first council be in the middle of Pentecost and the second council on the twelfth of Teqemt.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And let there be a council of the bishops twice a year, and let them inquire about the order of the service of the Lord and resolve the errors and stumblings that happen in the church."
+        },
+        {
+          "number": "2",
+          "text": "And let the first council be in the middle of Pentecost and the second council on the twelfth of Teqemt."
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "rawText": "Canon 28. And let the bishop take care of the church and order them as though the Lord were watching over him. And it is not fitting for him to take profit from them for himself alone, nor to give the Lord's property to the children of his kin, even if they are poor; and it is not fitting for him to trade with the church's property on their account.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And let the bishop take care of the church and order them as though the Lord were watching over him."
+        },
+        {
+          "number": "2",
+          "text": "And it is not fitting for him to take profit from them for himself alone,"
+        },
+        {
+          "number": "3",
+          "text": "nor to give the Lord's property to the children of his kin, even if they are poor;"
+        },
+        {
+          "number": "4",
+          "text": "and it is not fitting for him to trade with the church's property on their account."
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "rawText": "Canon 29. Concerning consulting the bishop. Let none of the presbyters and deacons do anything at all without the counsel of the bishop, for he is the one who has been entrusted with the people of the Lord, and he again is the one who will answer for their souls.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning consulting the bishop."
+        },
+        {
+          "number": "2",
+          "text": "Let none of the presbyters and deacons do anything at all without the counsel of the bishop, for he is the one who has been entrusted with the people of the Lord, and he again is the one who will answer for their souls."
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "rawText": "Canon 30. And let them know the bishop's own property, if he has property, and let them know the Lord's property, so that when the bishop dies his property may be taken charge of and given to whom he wished, so that the bishop's property is not lost on the pretext of the church's property, or if the bishop has a wife and children and relatives or slaves. For it is not right that the church's property be lost because they did not know the bishop's property, nor that the property of the bishop and of his relatives be lost on account of the church's property, and they fall into trouble and curse [him] over his death.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And let them know the bishop's own property, if he has property, and let them know the Lord's property, so that when the bishop dies his property may be taken charge of and given to whom he wished, so that the bishop's property is not lost on the pretext of the church's property, or if the bishop has a wife and children and relatives or slaves. For it is not right that the church's property be lost because they did not know the bishop's property, nor that the property of the bishop and of his relatives be lost on account of the church's property, and they fall into trouble and curse [him] over his death."
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "rawText": "Canon 31. Concerning the bishop being entrusted with the property of the church. We command, then, that the bishop be the one who has charge of the property of the church, for he is the one who has been entrusted with the precious souls of people. How much more, then, all the property that was given to him, that he may direct it by his will and feed the poor from it by the hand of the presbyters and deacons, in the fear of the Lord and with trembling, and himself also take from it for his needs, if he is in need, and for what the brothers, strangers who visit him, need from him, so that he does not deprive them of anything they need from him. For the law of the Lord commands that those who serve the altar be fed from the altar, for the king's soldiers do not fight against his enemies at their own expense.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning the bishop being entrusted with the property of the church."
+        },
+        {
+          "number": "2",
+          "text": "We command, then, that the bishop be the one who has charge of the property of the church, for he is the one who has been entrusted with the precious souls of people. How much more, then, all the property that was given to him, that he may direct it by his will and feed the poor from it by the hand of the presbyters and deacons, in the fear of the Lord and with trembling,"
+        },
+        {
+          "number": "3",
+          "text": "and himself also take from it for his needs, if he is in need, and for what the brothers, strangers who visit him, need from him, so that he does not deprive them of anything they need from him. For the law of the Lord commands that those who serve the altar be fed from the altar, for the king's soldiers do not fight against his enemies at their own expense."
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "rawText": "Canon 32. Concerning those who go to the shows. A bishop or a presbyter or a deacon who goes to the shows and goes around [there] and drinks to great drunkenness, let him stop, or else let him be excommunicated. A subdeacon and a reader and singers, if they do this deed, let them stop, or else let them be excommunicated; and likewise laymen. A bishop and a presbyter and a deacon who knows [of it] and lets it go, let him forbid it properly, or else let him be cut off.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning those who go to the shows."
+        },
+        {
+          "number": "2",
+          "text": "A bishop or a presbyter or a deacon who goes to the shows and goes around [there] and drinks to great drunkenness, let him stop, or else let him be excommunicated."
+        },
+        {
+          "number": "3",
+          "text": "A subdeacon and a reader and singers, if they do this deed, let them stop, or else let them be excommunicated;"
+        },
+        {
+          "number": "4",
+          "text": "and likewise laymen. A bishop and a presbyter and a deacon who knows [of it] and lets it go, let him forbid it properly, or else let him be cut off."
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "rawText": "Canon 33. A bishop or a presbyter or a deacon who goes to the baptism of heretics or to their offering, we command that they be cut off. For what agreement does Christ have with Satan, and what part do the believers have with the unbeliever?",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A bishop or a presbyter or a deacon who goes to the baptism of heretics or to their offering, we command that they be cut off."
+        },
+        {
+          "number": "2",
+          "text": "For what agreement does Christ have with Satan, and what part do the believers have with the unbeliever?"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "rawText": "Canon 34. Concerning the deposing of one who regards marriage as unclean. If a bishop or a presbyter or a deacon or one of the ordained priests refuses marriage, and eating meat, and drinking wine, not for the sake of discipline but as unclean things, though Scripture has declared them all good and the Lord made people male and female, and so he blasphemes, let him stop, or else let him be cut off and go out of the church; and likewise a layman.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning the deposing of one who regards marriage as unclean."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop or a presbyter or a deacon or one of the ordained priests refuses marriage, and eating meat, and drinking wine, not for the sake of discipline but as unclean things, though Scripture has declared them all good and the Lord made people male and female, and so he blasphemes, let him stop, or else let him be cut off and go out of the church;"
+        },
+        {
+          "number": "3",
+          "text": "and likewise a layman."
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "rawText": "Canon 35. Concerning cutting off one who does not receive those who repent. If a bishop or a presbyter or a deacon is not willing to receive one who repents of his sin, let him be cut off, for he has grieved the heart of the Lord, who said: There will be joy in heaven over one sinner who repents.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning cutting off one who does not receive those who repent."
+        },
+        {
+          "number": "2",
+          "text": "If a bishop or a presbyter or a deacon is not willing to receive one who repents of his sin, let him be cut off, for he has grieved the heart of the Lord, who said: There will be joy in heaven over one sinner who repents."
+        }
+      ]
+    }
+  ]
+}

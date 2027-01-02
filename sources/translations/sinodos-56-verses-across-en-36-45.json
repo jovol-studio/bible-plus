@@ -1,0 +1,155 @@
+{
+  "title": "Sinodos: the 56 Apostolic Canons — Verses Across, canons 36–45",
+  "language": "en",
+  "url": "https://versesacross.com/read/sinodos/sin-56/1",
+  "retrieved": "2027-01-03",
+  "credit": "Verses Across, AI translation (Claude); Geʽez text: Beta maṣāḥǝft, Universität Hamburg, LIT2670AC56.",
+  "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "rightsEvidence": "The downloaded page labels both AI English and Geʽez CC BY-SA 4.0; local verses-across-LICENSES.md lines 270–273 names LIT2670AC56 and this licence.",
+  "reuseUrl": "https://versesacross.com/reuse/ai-sin",
+  "underlyingSourceUrl": "https://github.com/BetaMasaheft/Works",
+  "htmlSha256": "f4eba676aad2b862a9b4d44d638983d95b189e8ce1576b8d91c297036dda780d",
+  "note": "Canons 36–45 only. Canon prefixes moved to chapter labels. Sentences/clauses split or joined to align with existing app numbering, without omission. This English differs from the bundled Aingel English.",
+  "chapters": [
+    {
+      "id": "36",
+      "rawText": "Canon 36. If a bishop or a presbyter or a deacon does not eat a little meat and drink a little wine on feast days, and secretly despises them, and has become a cause of stumbling for the people, let him be cut off.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a bishop or a presbyter or a deacon does not eat a little meat and drink a little wine on feast days, and secretly despises them, and has become a cause of stumbling for the people, let him be cut off."
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "rawText": "Canon 37. If one of the priests is found eating and drinking in the taverns, let him be suspended, unless it is at an inn because of need on the road and for lodging. And if one of the ordained insults the bishop, let him be cut off, for it says: You shall not speak evil of the ruler of your people. And if one of the minor clergy insults a presbyter or a deacon, let him be excommunicated. If one of the priests mocks a deaf man, or a lame man, or a blind man, or one whose legs are crippled, let him be excommunicated; and likewise a layman, if he does this.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If one of the priests is found eating and drinking in the taverns, let him be suspended, unless it is at an inn because of need on the road and for lodging."
+        },
+        {
+          "number": "2",
+          "text": "And if one of the ordained insults the bishop, let him be cut off, for it says: You shall not speak evil of the ruler of your people."
+        },
+        {
+          "number": "3",
+          "text": "And if one of the minor clergy insults a presbyter or a deacon, let him be excommunicated."
+        },
+        {
+          "number": "4",
+          "text": "If one of the priests mocks a deaf man, or a lame man, or a blind man, or one whose legs are crippled, let him be excommunicated;"
+        },
+        {
+          "number": "5",
+          "text": "and likewise a layman, if he does this."
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "rawText": "Canon 38. Concerning a bishop or a presbyter who does not teach the people to serve the Lord. A bishop or a presbyter who neglects the priests and the people and does not teach them the service of the Lord, let him be excommunicated; and if he continues in neglect, let him be deposed.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning a bishop or a presbyter who does not teach the people to serve the Lord."
+        },
+        {
+          "number": "2",
+          "text": "A bishop or a presbyter who neglects the priests and the people and does not teach them the service of the Lord, let him be excommunicated; and if he continues in neglect, let him be deposed."
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "rawText": "Canon 39. If a bishop or a presbyter neglects one of the priests who is in want and does not see to it that he is given what he needs, let him be excommunicated. And if he continues in neglect, let him be deposed, as one who has killed his brother.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a bishop or a presbyter neglects one of the priests who is in want and does not see to it that he is given what he needs, let him be excommunicated."
+        },
+        {
+          "number": "2",
+          "text": "And if he continues in neglect, let him be deposed, as one who has killed his brother."
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "rawText": "Canon 40. If anyone shows books that heretics have falsely written and brings them into the church as though they were holy Scriptures, to ensnare the people and the priests, let him be deposed.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If anyone shows books that heretics have falsely written and brings them into the church as though they were holy Scriptures, to ensnare the people and the priests, let him be deposed."
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "rawText": "Canon 41. Concerning a priest who is reproached for fornication or something else. If he has become an offense among the believers through fornication, or through [unlawful] marriage, or through another deed that is not fitting, and if they reprove him [for it], let him not be among the priests.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning a priest who is reproached for fornication or something else."
+        },
+        {
+          "number": "2",
+          "text": "If he has become an offense among the believers through fornication, or through [unlawful] marriage, or through another deed that is not fitting, and if they reprove him [for it], let him not be among the priests."
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "rawText": "Canon 42. Concerning denying Christ and denying the priesthood. If one of the ordained denies out of fear of men, whether of the Jews or of the pagans and heretics: if it is the name of Christ that he denied, let him be excommunicated; and if it is the name of the priesthood, let him be deposed. And if he repents, let them receive him, and let him come in as a layman.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning denying Christ and denying the priesthood."
+        },
+        {
+          "number": "2",
+          "text": "If one of the ordained denies out of fear of men, whether of the Jews or of the pagans and heretics: if it is the name of Christ that he denied, let him be excommunicated; and if it is the name of the priesthood, let him be deposed."
+        },
+        {
+          "number": "3",
+          "text": "And if he repents, let them receive him, and let him come in as a layman."
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "rawText": "Canon 43. If a bishop or a presbyter or a deacon or one of the ordained priests eats meat that has its life-blood in it, not slaughtered, or what a wild beast has bitten, or carrion, let him be deposed, as the law commanded about it; and if he is a layman, let him be excommunicated.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a bishop or a presbyter or a deacon or one of the ordained priests eats meat that has its life-blood in it, not slaughtered, or what a wild beast has bitten, or carrion, let him be deposed, as the law commanded about it;"
+        },
+        {
+          "number": "2",
+          "text": "and if he is a layman, let him be excommunicated."
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "rawText": "Canon 44. If one of the priests is found fasting on Sunday or on the Sabbath, except only the great Sabbath of Easter, let him be deposed.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If one of the priests is found fasting on Sunday or on the Sabbath, except only the great Sabbath of Easter, let him be deposed."
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "rawText": "Canon 45. If one of the priests or a layman enters a synagogue of the Jews or a place of heretics to pray, let the priests be deposed and the layman excommunicated. Concerning one who strikes a man so that he dies, and one who forces a virgin. If a priest quarrels with another and strikes him and he dies, let him be deposed because of the hardness of his heart. And if he is a layman, let him be excommunicated. And if a layman forces a virgin before she is betrothed and is with her, let him be excommunicated. And let him not marry another, but let him live with the one he forced, even if she is poor and ugly.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If one of the priests or a layman enters a synagogue of the Jews or a place of heretics to pray, let the priests be deposed and the layman excommunicated. Concerning one who strikes a man so that he dies, and one who forces a virgin. If a priest quarrels with another and strikes him and he dies, let him be deposed because of the hardness of his heart. And if he is a layman, let him be excommunicated. And if a layman forces a virgin before she is betrothed and is with her, let him be excommunicated. And let him not marry another, but let him live with the one he forced, even if she is poor and ugly."
+        }
+      ]
+    }
+  ]
+}

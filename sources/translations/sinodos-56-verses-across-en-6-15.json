@@ -1,0 +1,163 @@
+{
+  "title": "Sinodos: the 56 Apostolic Canons — Verses Across, canons 6–15",
+  "language": "en",
+  "url": "https://versesacross.com/read/sinodos/sin-56/1",
+  "retrieved": "2027-01-03",
+  "credit": "Verses Across, AI translation (Claude); Geʽez text: Beta maṣāḥǝft, Universität Hamburg, LIT2670AC56.",
+  "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "rightsEvidence": "The downloaded page labels both AI English and Geʽez CC BY-SA 4.0; local verses-across-LICENSES.md lines 270–273 names LIT2670AC56 and this licence.",
+  "reuseUrl": "https://versesacross.com/reuse/ai-sin",
+  "underlyingSourceUrl": "https://github.com/BetaMasaheft/Works",
+  "htmlSha256": "f4eba676aad2b862a9b4d44d638983d95b189e8ce1576b8d91c297036dda780d",
+  "note": "Canons 6–15 only. Canon prefixes moved to chapter labels. Sentences/clauses split or joined to align with existing app numbering, without omission. This English differs from the bundled Aingel English.",
+  "chapters": [
+    {
+      "id": "6",
+      "rawText": "Canon 6. If a bishop or one of the priests does not receive the offering at the time of the liturgy without stating his reason for this: if it is that he is not worthy, let them forgive him; but if he does not state his reason, let him be excommunicated, for he has become a cause of sin for the people and has made them stumble over the one who offered the offering, as if he had not offered it purely.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a bishop or one of the priests does not receive the offering at the time of the liturgy without stating his reason for this: if it is that he is not worthy, let them forgive him;"
+        },
+        {
+          "number": "2",
+          "text": "but if he does not state his reason, let him be excommunicated, for he has become a cause of sin for the people and has made them stumble over the one who offered the offering, as if he had not offered it purely."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "rawText": "Canon 7. Every believer who enters the church and hears the Scriptures, and does not stay until they say the prayer, and does not receive the holy offering, and they do not pray over him: it is right that he be excommunicated, for he has caused disorder and disturbance to the church.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Every believer who enters the church and hears the Scriptures, and does not stay until they say the prayer, and does not receive the holy offering, and they do not pray over him: it is right that he be excommunicated, for he has caused disorder and disturbance to the church."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "rawText": "Canon 8. And if anyone prays with one who does not share in the mysteries, even in a house, let him be excommunicated.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And if anyone prays with one who does not share in the mysteries, even in a house, let him be excommunicated."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "rawText": "Canon 9. And let them not pray with one who has been excommunicated. If one of the priests prays with a priest who has been excommunicated, let him also be excommunicated.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And let them not pray with one who has been excommunicated."
+        },
+        {
+          "number": "2",
+          "text": "If one of the priests prays with a priest who has been excommunicated, let him also be excommunicated."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "rawText": "Canon 10. And if one of the priests or a layman who has been excommunicated goes to a city as though he were not excommunicated, and enters that city without permission and is ordained, let him be excommunicated, and also the one who ordained him. And if he is [already] outside, let him be excommunicated outside for a long time, because he lied to the church of the Lord.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "And if one of the priests or a layman who has been excommunicated goes to a city as though he were not excommunicated, and enters that city without permission and is ordained, let him be excommunicated, and also the one who ordained him."
+        },
+        {
+          "number": "2",
+          "text": "And if he is [already] outside, let him be excommunicated outside for a long time, because he lied to the church of the Lord."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "rawText": "Canon 11. It is not proper for a bishop to leave his see and be appointed in another, even if the people press him, except for a reason of benefit, when they press him to do so because he can benefit those who are there by the word of righteousness. And even this let him not do by himself, but by the judgment of many bishops and with very great entreaty.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "It is not proper for a bishop to leave his see and be appointed in another,"
+        },
+        {
+          "number": "2",
+          "text": "even if the people press him, except for a reason of benefit, when they press him to do so because he can benefit those who are there by the word of righteousness."
+        },
+        {
+          "number": "3",
+          "text": "And even this let him not do by himself, but by the judgment of many bishops and with very great entreaty."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "rawText": "Canon 12. If a bishop or a presbyter or a deacon or one of the ranks of the priests leaves his seat and goes to another seat and stays in that place for a long time, having moved without the permission of the bishop, we command that he never minister again; and especially if the bishop sent to him to return to his place and he did not listen to him, let him be expelled from his ordination and let him communicate in the place where he is as a layman. And if the bishop with whom he is receives him as one of the priests and treats this sentence that we have decreed as vain, let that bishop also be excommunicated as a teacher of transgression of the law.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "If a bishop or a presbyter or a deacon or one of the ranks of the priests leaves his seat and goes to another seat and stays in that place for a long time, having moved without the permission of the bishop, we command that he never minister again; and especially if the bishop sent to him to return to his place and he did not listen to him, let him be expelled from his ordination and let him communicate in the place where he is as a layman."
+        },
+        {
+          "number": "2",
+          "text": "And if the bishop with whom he is receives him as one of the priests and treats this sentence that we have decreed as vain, let that bishop also be excommunicated as a teacher of transgression of the law."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "rawText": "Canon 13. Concerning one who has married twice or [married] a widow. One who has married twice, or [taken] a concubine, after baptism may not be ordained bishop or presbyter or deacon, and it is not fitting that he be counted among the ordained priests at all. One who has married a widow, or a woman who has been suspected, or a woman who has been disgraced, or a harlot, or a slave woman, or a woman who goes to the shows, may not be ordained bishop or presbyter or deacon, and he is not to be counted among the ordained priests at all. Or one who has lived with two sisters or with his brother's daughter may not be a priest.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning one who has married twice or [married] a widow."
+        },
+        {
+          "number": "2",
+          "text": "One who has married twice, or [taken] a concubine, after baptism may not be ordained bishop or presbyter or deacon, and it is not fitting that he be counted among the ordained priests at all."
+        },
+        {
+          "number": "3",
+          "text": "One who has married a widow, or a woman who has been suspected, or a woman who has been disgraced, or a harlot, or a slave woman, or a woman who goes to the shows, may not be ordained bishop or presbyter or deacon, and he is not to be counted among the ordained priests at all. Or one who has lived with two sisters or with his brother's daughter may not be a priest."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "rawText": "Canon 14. A priest who stands surety for a man, let him be cut off.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "A priest who stands surety for a man, let him be cut off."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "rawText": "Canon 15. Concerning eunuchs. If he was castrated by men by force, or if they cut off his private parts in war, or he was born so, if he is worthy, let him be ordained bishop. But if he castrated himself, let him not be among the ordained, for he has become a murderer of himself and an enemy of the Lord's creation. If one of the ordained cuts off his nature, let him be deposed, for he is a murderer of himself. A layman who castrates himself, let him be excommunicated for three years, for he has become an enemy of his own life.",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Concerning eunuchs."
+        },
+        {
+          "number": "2",
+          "text": "If he was castrated by men by force, or if they cut off his private parts in war, or he was born so, if he is worthy, let him be ordained bishop."
+        },
+        {
+          "number": "3",
+          "text": "But if he castrated himself, let him not be among the ordained, for he has become a murderer of himself and an enemy of the Lord's creation."
+        },
+        {
+          "number": "4",
+          "text": "If one of the ordained cuts off his nature, let him be deposed, for he is a murderer of himself."
+        },
+        {
+          "number": "5",
+          "text": "A layman who castrates himself, let him be excommunicated for three years, for he has become an enemy of his own life."
+        }
+      ]
+    }
+  ]
+}

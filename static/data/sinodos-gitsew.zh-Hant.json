@@ -1,0 +1,1363 @@
+{
+  "id": "sinodos-gitsew",
+  "title": {
+    "en": "Gitsew / Gessew",
+    "zh-Hant": "教會規章文集（Sinodos）：規章釋義（Gitsew，暫譯）"
+  },
+  "language": "zh-Hant",
+  "chapters": [
+    {
+      "id": "1",
+      "label": "第 1 條",
+      "section": "奉父、子、聖靈，獨一上帝之名。這是教會的規章文集（Sinodos），由使徒藉革利免之手交付；革利免是他們先前差遣的。",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於按立主教時應在場的主教人數。",
+          "alignedEnglishTextSha256": "d4ed3ff750b2ebb7d3deb2cf16e959bb9281090fbdfc5f2b7c9c4f5dae061de1",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "0bb40fa684db76d89583df2d83425c4d7b63c3c29be2bed834e658d424263614"
+        },
+        {
+          "number": "2",
+          "text": "主教應由兩位或三位主教按立。司祭、執事及其餘受按立者，應經一位主教許可而受按立。",
+          "alignedEnglishTextSha256": "9477e7e9f07bea7ae0a42d9e63bddfe2321df5441860616a1b45af010e1f8380",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "fde598b1755e9e31adb3e83272694c121d99eeab6ed44b404795529043fdc332"
+        }
+      ],
+      "sourceOpeningEnglishSha256": "13f71903c0cfe244c72ef6d78cd77f40580cd04dc2e140185733400c249ab731"
+    },
+    {
+      "id": "2",
+      "label": "第 2 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於可帶到祭壇上的物品。",
+          "alignedEnglishTextSha256": "53fe071db602a2cf59f2381f039b340c197614baf91c41d16c2535c6466a17c2",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "6d368b95ef48f3c4854a8171c46aed2da12f321197ce86826fd8bc3324e2772d"
+        },
+        {
+          "number": "2",
+          "text": "主教或司祭若把我們所吩咐帶來奉獻的以外之物，帶到主的祭壇上，或帶來蜜、奶、鳥類或其他動物的[任何東西]，不合我們的主所命令的，就應被革除。",
+          "alignedEnglishTextSha256": "b648883abc21b1e309a20122d893638a428b9bca1d3651ad03b66192ae6c23f9",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "9f660b5e5ebccaa125d0ff1d00aa14f1993f9247b69112e67af85fd2de5fc85c"
+        },
+        {
+          "number": "3",
+          "text": "除了當季的新麥穗和葡萄、純淨的燈油，以及獻純潔供物時所用的香，不宜把別的東西帶到祭壇上。",
+          "alignedEnglishTextSha256": "f274866ed1cc010d891ed46e98f79663ad244f5c46a25133765e6cfb5e5724f4",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "326d5a36e15f783e5f213e7a35c4ea1e571cb8d384b0cd29feac91fa01b5e0fe"
+        },
+        {
+          "number": "4",
+          "text": "其他果實應送到家中，供主教和司祭使用，不可帶到祭壇上。",
+          "alignedEnglishTextSha256": "d042f49677d50ad7d3a8860edd4f4f06fb453137cb696ae9a6ea9f9b2885a127",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "53b491e65e5cb01bcb79a3b6ad93ec73634c92a657946bd95e52a3bd1eb2ea54"
+        },
+        {
+          "number": "5",
+          "text": "主教和司祭應當分用，也要[分給]其餘受按立的人。",
+          "alignedEnglishTextSha256": "ae9a41b3d203fca245631de180dae0f602e46548b50770a424742f9ab168bd80",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "671a8fccd63d224017ca034d8943c49de69cd9077735ec4e2bbe705737b742d9"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "第 3 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教、司祭或執事，不可藉服事主之名休棄妻子。",
+          "alignedEnglishTextSha256": "5a2c4c3f4ed926ee318a6d331ab2d239d8d903ea56bc0b20b993cc1e243ac3c9",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "2c2bf0f1c3e76f55e8a6b7953c565ff401b236887d0afcba661ba9ade63b88bd"
+        },
+        {
+          "number": "2",
+          "text": "他們若休棄[她]，就應被停職；若不接回她，不再把她帶回來，就應被革除。",
+          "alignedEnglishTextSha256": "7d1349d74cdb090b4e4e0ac581b80c4b85aa05e49fc16de2f82169956b1a5d68",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "571557c10b7b669d532dc4bf0ae6935d389de51eee876247e9df057c550f9179"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "第 4 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於應在哪一天守逾越節。",
+          "alignedEnglishTextSha256": "7dc606b4e2dcb6fc44c28d1c5c33b9b4462b3eba7d8ae2c941958b694f37c880",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "eebd8a45a83096b6cf4164a56f0d9c5b912081907a7e1892f6467f7ef7e05ec2"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭或執事若在晝夜等長以前，與猶太人一同守聖逾越節，就應被革除。",
+          "alignedEnglishTextSha256": "fde0d50a672c31635f5bc2f834318abeb25980774f242ec762a8232d4fe24888",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "a2638a18b2882d6c0e7810ee35ebaa1466283691af303240bcab6f64606b5e03"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "第 5 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教、司祭或執事，不可參與這世界的事務；",
+          "alignedEnglishTextSha256": "95c4e82585d73f239220ed0daf33f99c81b20f367209c3339ea9cbc5931bc7f2",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "c0943e82daa6247de55e6bc68512b03a5d0b7cf105edf5012b559914b408fa61"
+        },
+        {
+          "number": "2",
+          "text": "若他們參與，就應被停職。",
+          "alignedEnglishTextSha256": "ef7c84b9e223b6d6540f9266fb7835d35d7402a2baf0fceb929ea40f201f87d5",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "aa65b2992aa2ddb97b0d5b3147935f80586c8201511dbd755a1f6b2f97d571b0"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "第 6 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教或某位司祭若在禮儀中沒有領受供物，又沒有說明緣由：若是因自己不配，就應當寬恕他；",
+          "alignedEnglishTextSha256": "7d27ced3943199eef43c9f8bad6a459aca838d8c3443ba9177fc1b2031375bae",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "a74e9aa61803a9066658bc798117d0fa4d132116ea40bb1216ce0f5549c1b5f3"
+        },
+        {
+          "number": "2",
+          "text": "但他若不說明緣由，就應受絕罰，因為他成為人民犯罪的原因，使他們因那奉獻供物的人而跌倒，彷彿那人不是純潔地奉獻。",
+          "alignedEnglishTextSha256": "cd314200eb208e895a9cd8e06ee461e6fe60831ce24a198b3ebe753d3707c0cc",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "949d0b1f2b321f9bf805b86d6a7fbbd589c100efc96b0b4c48f7c7aa91b3d16c"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "第 7 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "凡信徒進入教會，聽了聖經，卻不留下直到眾人禱告，也不領受聖潔的供物，眾人又沒有為他禱告，這樣的人理當受絕罰，因為他使教會陷入混亂和騷動。",
+          "alignedEnglishTextSha256": "4e7f341b3ef6f3540da90645ed14ef456b818d52194d38cf4928738d38708d10",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "10cede6ae91df6cb69329453db41fb7eb1291d7e9a14323f29d1a9d4d32db28c"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "第 8 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "若有人與不能分享聖奧祕的人一同禱告，即使在家中，也應受絕罰。",
+          "alignedEnglishTextSha256": "d26a507e8bc307253b06935c98e6d57b1ffdbd93265c8cddc89170cdf9237241",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "eecef1013785402ecdbbe886d419c865f6ac2d4d94da865ef7f24033769383f9"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "第 9 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "不可與受了絕罰的人一同禱告。",
+          "alignedEnglishTextSha256": "e15da4044729ed325ba86c7b43d4411c9a2054bad2e0fd65d635eb8d73a62304",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "aba8529a44de535f9014b5eb322897a0057423011d191a34f1aff5d07872ad00"
+        },
+        {
+          "number": "2",
+          "text": "若某位司祭與受了絕罰的司祭一同禱告，他也應受絕罰。",
+          "alignedEnglishTextSha256": "3414072362ce47516dee803d1f3a7fe48a8f1df6f260262074fc50b87aa04290",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "871987fa1c5c24111892edb84f83cb88e50e9a940c8b713dee1d59b8e528a68f"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "第 10 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "若某位司祭或平信徒已受絕罰，卻到一座城去，裝作沒有受過絕罰，未經許可便進入那城，並接受按立，他和按立他的人都應受絕罰。",
+          "alignedEnglishTextSha256": "39b610f2fc36347844eef78ee06d8b869f779b47a29e5dfcd9483c16b2c27adf",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "31ddbd81198807c33d97d8f611794fea4737e74b407d6390aca32371761ac4ab"
+        },
+        {
+          "number": "2",
+          "text": "他若[已經]在教會以外，就要讓他長期留在外面，受絕罰，因為他欺騙了主的教會。",
+          "alignedEnglishTextSha256": "95779e3076150db6b94d4ff383ce29f1b02ae3280aba293854781210e8a77555",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "28796fc4adac979188275bf7e235c0942e573d97963973045e1b25c8d927d6f0"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "第 11 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教不宜離開自己的教座，到另一教座任職，",
+          "alignedEnglishTextSha256": "537e337b7b5cd5b83e014d94e48cd82f2335219393c9c82cf16d2d3881e79613",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "83c0e220c1cd737c27acbad7e58f708e0f17b0ddb06a82f065b7a9b91f4b6110"
+        },
+        {
+          "number": "2",
+          "text": "即使人民催促他也不可以，除非是為了帶來益處，人因他能藉公義的道造就在那裡的人，才催促他這樣做。",
+          "alignedEnglishTextSha256": "fd51f2f5ecfcadc2505abde13bfe8cb7a1657765c26bbe6c42bfd52eeaa000a5",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "a1fd3b802fc6bc962b6a96e0d5580d630b2fefa8d540862c6c40d7f4d4759ef7"
+        },
+        {
+          "number": "3",
+          "text": "即使如此，他也不可自行決定，必須經過許多主教的判斷，並有極其懇切的請求。",
+          "alignedEnglishTextSha256": "63e58a8f713871794162e3c7c38537a0f1763cedca9252cd9677b2a1a67398c5",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5a39ea6750abea2119bd7022ca8503f31d9f9e86a42c206fd1db36e3d8dbc354"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "第 12 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "若主教、司祭、執事，或司祭品秩中的任何人，未經主教許可，離開自己的職位，前往別處並長期居住，我們命令他不得再供職。尤其是主教已派人叫他回到本位，他卻不聽從，就應革除他的聖職，讓他在所在之處以平信徒身分參與共融。",
+          "alignedEnglishTextSha256": "2386fc251606c1e016a939c93a094e26532b61cc625eec4f1905bbb43cb4c185",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "6db4876ba6c47fc248e4b671216dfb74fc4b5bffd40eee67196e27efb0208ef8"
+        },
+        {
+          "number": "2",
+          "text": "若接待他的主教仍把他當作司祭，視我們所定的判決為無效，那主教也應受絕罰，因為他教導人違犯律法。",
+          "alignedEnglishTextSha256": "decc75805a28424c12ad27952b767caacfb90cbed9f573509790a183577f9e31",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "eb617b194bea90dc95356395cdf2a372f871a1713dc782f18c9430d57ccc1f5c"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "第 13 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於結過兩次婚或[娶了]寡婦的人。",
+          "alignedEnglishTextSha256": "ec007221d77fcacdd926d38c36665d39afe191c152e4986eab9088a7d7b8f079",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "d9d70d88d942f34e3dd028ee3955e05a0ca64965b46eb6814ed427ef0da151e7"
+        },
+        {
+          "number": "2",
+          "text": "受洗以後結過兩次婚，或[納了]妾的人，不可被按立為主教、司祭或執事，也完全不宜列在受按立的司祭之中。",
+          "alignedEnglishTextSha256": "93b3ea3781e2f3f230eed76716c9ef401c5e5c1d80d86df11cca4bdd7ee48114",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "05de3c037db6c60187f817b8725937189dd951f87661758c4e6667008338d7dc"
+        },
+        {
+          "number": "3",
+          "text": "娶了寡婦、受懷疑的女人、蒙羞的女人、妓女、女奴，或觀看演出的女人，都不可被按立為主教、司祭或執事，也完全不可列在受按立的司祭之中。與兩姊妹或自己兄弟的女兒同居的人，也不可作司祭。",
+          "alignedEnglishTextSha256": "222562b92562bb3db7a37d51af9dba17e79c4e7a8458d1d5befb8d86ca0c456a",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "177362dfce72c2e1363cf87e961c0710e6744ac90d6cefbdebaa5788cdbe86c1"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "第 14 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "司祭若替人作保，就應被革除。",
+          "alignedEnglishTextSha256": "00c4e0ae2e5f67588d8dbb8c19c81bdc16a2267f68d03e739683dd2521bdba78",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "0577694f978ea5dc0b3344d91bb5e5ab07a2da9ba76491d1b869b4338a620680"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "第 15 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於閹人。",
+          "alignedEnglishTextSha256": "920a51d19e43239d17082d446cf28658a0c49dfed26727dbc4c1de30d6bec6bf",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5f4f052e09113d229b7675e241cc5df80e3b67941d0796345a5406664108ba47"
+        },
+        {
+          "number": "2",
+          "text": "若他被人強行閹割，或在戰爭中被割去私處，或生來如此，只要配得，就可以被按立為主教。",
+          "alignedEnglishTextSha256": "52d25220010861f986a487f8b7c9c89e1996f8cc6d5e7e95aa8ea089c298d3b0",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "77f95a391af3887578a026d2fed29f8274ef6d02cc08b7dd3024c6df858a4f4e"
+        },
+        {
+          "number": "3",
+          "text": "但若他自行閹割，就不可列在受按立者之中，因為他成了殺害自己的人，與主的創造為敵。",
+          "alignedEnglishTextSha256": "613d11663e2db88a59414e4bd15d85ee7258991263f510514e9ecb5c0cbc77ec",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "b34c50d6d573134e2c0749087192dd0d7cda94d1f444f351a1050076dc44bf5d"
+        },
+        {
+          "number": "4",
+          "text": "受按立者若割去自己的生殖器，就應被免職，因為他是殺害自己的人。",
+          "alignedEnglishTextSha256": "93e879f0162664f4266ed5e531640d74f2714f7756910688eace7b668a89d9f5",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "f6a58fab652aa5a3411c0cc19422188712650a3d9f971228d79d37227fe209a9"
+        },
+        {
+          "number": "5",
+          "text": "平信徒若自行閹割，就應受絕罰三年，因為他與自己的生命為敵。",
+          "alignedEnglishTextSha256": "7fcf7ca1e4465a5b90d1e85bd0de61695e384a28d587bbb90ef36d52753ec3a1",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-6-15.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "137595bfd70463ed16fc6b89b5b6877629b5f5848b2df94fa78ab07640ab4327"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "第 16 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於犯淫亂、起假誓或偷竊的人。",
+          "alignedEnglishTextSha256": "2d976163a87ce11dec9f1a4014e3578de13238f8d5b3606d4c04f2b1bea9a97e",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "b20cfae5a252fcf6ab2222f33e63124f86cb2687aca00d79c9a84364a45f578d"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭或執事若被發現犯淫亂、起假誓或偷竊，就應被免職，但不受絕罰，因為主說：他不會為同一項罪施行兩次報應。",
+          "alignedEnglishTextSha256": "609bbb3d0c13968b14be513909da691f46f9f812fe2d67bd4b32865dcf8ba571",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5429358d4ebc124169edca42cd8d28bc44d1c30e561e7378f715c8af84e07479"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "第 17 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "此外，其餘受按立的人，",
+          "alignedEnglishTextSha256": "8afca14c6885771d479db03858ca76a9749bc8f35a4df398d7356f842e6d2ed7",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "abdeea04a87c7ee9ad6e57a236b368ab8bbfe2a17af731e509e92e885255cc70"
+        },
+        {
+          "number": "2",
+          "text": "就是讀經員和歌詠者，進入聖職行列時若想結婚，就讓他們結婚。",
+          "alignedEnglishTextSha256": "0af5ab5d952c15b4110e4521bb67792149afd22a336916bfdf75b93490ba503a",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "cfa4987259a3a43f3b07f482ef4fc50e427bfbf4d97d799a51c8bc62cfb6b05b"
+        },
+        {
+          "number": "3",
+          "text": "我們只吩咐他們在仍作讀經員時結婚，",
+          "alignedEnglishTextSha256": "fe61606f473129f17f080a6bf58a44fc678aa21e7aa7c0aa3bacb44c4eb86275",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "4a8bac9ae37e7d257bf7c0c0c3f0fa1c7386ea0425a44a3d0a4cfd5c149c065a"
+        },
+        {
+          "number": "4",
+          "text": "但受按立以後，就不准他們結婚。",
+          "alignedEnglishTextSha256": "88a362ac99ef6c6841c5f0a58c149e1b969eb157abb82edb03e231f897d6796f",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "1f06ca55399234173ff2bbd3087246bb9d4381556fb2a5d2c09a3f727a236e78"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "第 18 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於打人的司祭。",
+          "alignedEnglishTextSha256": "0e4bc0540aee5d6e72a8a3cb40f1f86494c7dd01b5c095f407925cec90f33526",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "8a18dc85ab41215bec615918e765c6d0b3862564fde9ae8c108d7ce33975f1d4"
+        },
+        {
+          "number": "2",
+          "text": "凡主教或司祭，因基督徒或不信的人做錯事而打他，想藉此使人害怕，我們命令這些人應被免職，因為我們的主沒有吩咐我們這樣做，",
+          "alignedEnglishTextSha256": "4d7e8cdcde2c91a8fb0c4e4282954199010575cf822ddae47b2f107ae40bafa6",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "847f04834841a2cb75c752737653c6151e70a17ac3d792900bef5acddbf54549"
+        },
+        {
+          "number": "3",
+          "text": "任何一處都沒有；因為人打他，他沒有還手；",
+          "alignedEnglishTextSha256": "e75ff3495a032b37708512b093df2414ab08e2577c351f33085917a4d87b8794",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "2bcca51bf94d6124a0b8dbbbf6b891576a2224e2e1e8782fe0ec2598e831c692"
+        },
+        {
+          "number": "4",
+          "text": "人侮辱他，他沒有回罵；",
+          "alignedEnglishTextSha256": "639282e189675ad3f9600b190f8d99645eaba0fbabb03d229cf44d8cf40ecd74",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "d3bdeac20a3cf800e9b4ccf27f6b09fa3bd3713e188931ad79b12236134fed58"
+        },
+        {
+          "number": "5",
+          "text": "人使他受苦，他沒有發怒。",
+          "alignedEnglishTextSha256": "90a2e4610589baa96f6b3c954b4aae63b4836bd6336766b552f4a6c9b7278776",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "7e537177451b5d0e373cd32dca611458de76734479c14b732b5091a0a76acc36"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "第 19 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於被公正免職的司祭。",
+          "alignedEnglishTextSha256": "6e617578551a2f4da838924a8d7c16e26eb8168ff9bfe7267ea3a47b5223d421",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "adf0246e89d2a71dee58ae414264ec8c08346484f231468330696b898de6cc07"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭或執事因已知的罪被公正免職以後，若竟敢上前，重新擔任從前的職事，像[他]仍有權柄的日子一樣，就應把這人完全逐離教會。",
+          "alignedEnglishTextSha256": "559a5afb3e6f22b341bb320bb96bd59c47217bdf494c457313bf94055c843931",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "1970ebdc084857042474b7a7cc38e6988e5d29022669c374b0df1b639aae436d"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "label": "第 20 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於藉賄賂受按立的人。",
+          "alignedEnglishTextSha256": "24dbd5750f763805f5c9dd28ad7f2d115b7c198f48668a34551b1bc7dac4ddc2",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "8cd5312574190bd31f1274140f0445e01c8a51f68d5e13299d66a2aaa015b2fb"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭或執事若藉賄賂取得聖職品秩，就應被免職。",
+          "alignedEnglishTextSha256": "11f950e70174158d860d9021da3ffd30b0b7830dc926530dedd2033d8a4a64e7",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5a09261fce5ad7bc883a03f29fa16a3aa7ddcf04e69a79987992c759bfffa732"
+        },
+        {
+          "number": "3",
+          "text": "按立他的人也應被免職，永遠從司祭行列中革除，不可在任何事上與他交往，正如我彼得對行法術的西門所做的，把他[革除]，使他離開我。",
+          "alignedEnglishTextSha256": "9cec8d3a0670c053a940bc0e070874d06b1a8a142ced21203d070457479620a1",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5bb10d63889ac6d44fd4ef70db70f17f806e68323b2b47d588ffc996faa379de"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "第 21 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於藉外援奪取教會的人。",
+          "alignedEnglishTextSha256": "f3606b6f976decd4ecdb77b1e97abe7dbae4cbb2483d8d1fd4fda7c4c021a768",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "0c759fec21f44cef4a74f2819e876dde9494001739667ada2fdd407d822b7699"
+        },
+        {
+          "number": "2",
+          "text": "主教若透過這世界的掌權者，為[自己的]權柄取得支持，又藉他們控制教會，就應被革除、受絕罰；他和所有跟隨他的人都要如此。",
+          "alignedEnglishTextSha256": "cdf11fd7eebc33b05fd2f280aa98f5fb9f152a53f1249a4819022f0bf7caea1a",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "3f7db0aaf9ed71c523976f80162d5f9ab292d5d9e44ec61e0a0cf8d91148e464"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "label": "第 22 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於藐視主教的司祭。",
+          "alignedEnglishTextSha256": "b2750de5dbd5eb5b4aefa82836b3ffb3ff1476a14caca95f7ed5043652613d48",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5835b0e340405cf45ecba1ae6ef00c39128d510deef62ed4e9657bb634118f05"
+        },
+        {
+          "number": "2",
+          "text": "司祭若藐視主教，另行分立，為自己設立祭壇，而在有關主的工作的審斷中，主教並無過錯，行事正直，那司祭就應因貪愛職位而被免職；他和所有跟隨他的司祭都要如此，因為他是叛逆者。",
+          "alignedEnglishTextSha256": "5f36785f586df7a840ba71adbc1c5588b86fbb3c56a8c2ca44cecf6f9602f127",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "e601fd80f69f5f46b8ba5ad86f15270527982f8d923d534ae73c18093df771dc"
+        },
+        {
+          "number": "3",
+          "text": "跟隨他的平信徒，也應受絕罰。",
+          "alignedEnglishTextSha256": "5c126ee90c6517b14034eaad3fac3ddd8d5949a495b9889aa73d46e8fc645dc3",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "fdafbc9666fde9c71ef1736d686ca5997ff0953333c18286e8d5240f9e3644d7"
+        },
+        {
+          "number": "4",
+          "text": "這處分應在主教向他們提出一次、兩次、三次要求以後施行。",
+          "alignedEnglishTextSha256": "bf0078717dbe229d4ee7f40619ca2f6ba48391be1f62326a5e790f3a5841e45b",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "6ce730ecd5f207d7a685150260886925130b0fc60f8ebf82db36b811f1521afb"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "label": "第 23 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於被他施以絕罰的司祭或執事。",
+          "alignedEnglishTextSha256": "26f18caeeb1ae2db3f9c7712c82b885916fffaa7dc5bf1bfd443c77c87c714ef",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "762f30161e586443185e88c3c3e3667e05ba4dda251a6fb8ffedcdf7fee4e5fc"
+        },
+        {
+          "number": "2",
+          "text": "主教若對司祭或執事施以絕罰，另一位主教不可接納那人，除非施行絕罰的主教准許，或那主教已經去世。",
+          "alignedEnglishTextSha256": "8fd5b960b54b128437b3e6d4ace2e586b97124a9c8145791d887dabb834d44f1",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "b370f47503454a2813d1021089b6dcd34daef5dd1a27b448c9bc78656fc431cf"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "label": "第 24 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教不可接納外來的司祭或執事，卻要讓他們以低階聖職人員的身分領受[共融]，除非他們獲准任職並加入。",
+          "alignedEnglishTextSha256": "0451150a9e90fef16d89acd632a9a0c79131086a66b9f455e37984b943dda5c6",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "4bdd36125fe9260597d4b379c254f60b0ce6f20950acc7d07ff075705593079a"
+        },
+        {
+          "number": "2",
+          "text": "他們若是真理的宣講者，就讓他們進來；若不是，仍要供給他們所需，卻不可讓他們加入，因為有許多這樣的人，如同污穢之物。",
+          "alignedEnglishTextSha256": "b3f395b48ffc9c9e04764a792635eaca99faab066df85d7cce5aebf28a162994",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "ce0cfd671ed958cce9a5612538d9c0f709a342bff7986c5646bcde5b6894ace4"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "label": "第 25 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "總主教應當認識各地的主教。",
+          "alignedEnglishTextSha256": "f632377d533182086a1503811e4f3596f5d00f2d4d211b6a7585a64fd6495f68",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "2198e26dc2a6529255bf6e39f605f1c246674dca95be54e7c7e0536a4f07afbb"
+        },
+        {
+          "number": "2",
+          "text": "他們也應當知道誰在他們中間居首，稱他為首領。未經那位居上者商議，不可辦理重大事務；各人要辦理合乎自己聖職和轄下人民的工作。",
+          "alignedEnglishTextSha256": "9c1607300429f959cfbb37a7695674e606b0588a91c310fd68a3d27be8c9b9e3",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "0dbd58f47050529abb4dcaeb840ac857af9c60d8059468262ee981c780940299"
+        },
+        {
+          "number": "3",
+          "text": "但被立為他們首領的人，未經全體主教商議，也不可行事。這樣就能同有一個共融，主也要在基督耶穌和聖靈裡得榮耀。",
+          "alignedEnglishTextSha256": "6351b6a14a878c8e0a3208fc9f5c48ad88d50c5d8c128e608b7bad3395016b2a",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "8c311997cb508256d19fc2f2f3e6e80647fd66febffecbae157a06c1c033a7a0"
+        },
+        {
+          "number": "4",
+          "text": "主教不可擅自在自己轄區以外、不屬於自己的地區按立人。",
+          "alignedEnglishTextSha256": "03daf88417c2292f89c76a9931d9bb55236a28d2b4a574a5476ef3a068d75f15",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "e6be5a6283a79445b4adffd7358de7f19392b537c47fafb399899c8284ae0e92"
+        },
+        {
+          "number": "5",
+          "text": "若發現他未經當地及其所屬地區、城市之首領商議，就這樣做，他和他所按立的人都應被免職。",
+          "alignedEnglishTextSha256": "0f2adeb114b2b07f09e6f7fda7ebed230039834c1d224c94eed7e641bc69fe89",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-16-25.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "c6400926f7257a8a60195c1c1f0cf9324b89f4adb9007fa931e38bc6220f8d1b"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "label": "第 26 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教受按立以後，若不勸戒、不照顧交託給他的人民，就應被停職，直到他履行勸戒的責任；",
+          "alignedEnglishTextSha256": "6962b39e23aad0a92cd06a100beef57bb9f8923d7483d94be1a9461962038169",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "4c7c13e39519d43462f3eb0541c5dbbb7d6684827f17c38175fb85adaefa7617"
+        },
+        {
+          "number": "2",
+          "text": "司祭和執事也同樣。",
+          "alignedEnglishTextSha256": "e925fc6ba3b205cca32d9082dadd8178868e5d1bdade0df9b849e61dccb042e9",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "6ec7ebb6bd2262605f0eb1760b5a5aea43b1574f8397670841cd15449426a503"
+        },
+        {
+          "number": "3",
+          "text": "他若前往任所卻不獲接納，這不是出於自己的意願，而是人民的意思，就讓他繼續保有主教身分；但城中的司祭應被停職，因為他們沒有如此教導人民。",
+          "alignedEnglishTextSha256": "94d9300f97273746b2345bdeecae578594ee5bed0a6e1a9862647fbf2abb5140",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "12329c31813979f0c8da33f06342f09171c6167b5572703c0db01d210428ea15"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "label": "第 27 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教應每年召開兩次會議，查考服事主的規範，解決教會中發生的錯誤和使人跌倒的事。",
+          "alignedEnglishTextSha256": "d7a5295adeee5818c479b3fa0f9d8e38e4a80599875547cca23c508c9fd14907",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "8ad0acde38ca058141cd64a28b2cde758af0df5baa3a8ac65c91d6a31fca2b01"
+        },
+        {
+          "number": "2",
+          "text": "第一次會議應在五旬期的中間，第二次會議應在提肯特月（Teqemt）十二日。",
+          "alignedEnglishTextSha256": "a1407b1a76655a90aea805a9e655b5425c94d0e292d2b6ef2c834af32a1b27c3",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "2498c347fe756d07fdaa5f3277e6b7a6a6a4b52f4f2d9cb67933c623eb26df9b"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "label": "第 28 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教應照顧教會，管理其中的事，彷彿主正看顧著他。",
+          "alignedEnglishTextSha256": "6bef9cda78e07a221134b3612d61ca76388de1757f90321bfaa7dbd32e46ec21",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "c0421fd01b19748f249b5e96a4ae3688f8d110fa14060f149db1f09c2adb1332"
+        },
+        {
+          "number": "2",
+          "text": "他不宜只為自己從中取利，",
+          "alignedEnglishTextSha256": "84424324561e5e87c3008e0743a58ef46462b629c45638d287809b0dd15f1f7b",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "9d5d04fbf05dd5a654299445483b2cc472f80d08d982200618e19157b23e6e06"
+        },
+        {
+          "number": "3",
+          "text": "也不可把主的財產給自己的親族子女，即使他們貧窮也不可以；",
+          "alignedEnglishTextSha256": "54216a58e12d074bd5a1488f4d794d91a9d07d5d57bc22adb6082d6fc6344a82",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "61a241ec87f6383801abef73acbd6197afe02b0bd307b2ef72d1286a03a07bf6"
+        },
+        {
+          "number": "4",
+          "text": "他也不宜為他們的緣故，用教會的財產作交易。",
+          "alignedEnglishTextSha256": "fe3c59aa0b1afe4dcdc8d5db1d1e1e8207fdf503ba90b3233c90c8d46a94fdfd",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5f3190856a8832b032a0ca6469e6adb1fc6d7a7cdd9b7143da6d9b41197459e0"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "label": "第 29 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於向主教請示。",
+          "alignedEnglishTextSha256": "656291074774fe72eab319d63395f2fd8772fb8f2ffc84ebef471b9e36b6d68c",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "24782e16f7cc67a58c130c8d05413a4d69dcc20dc66b7d0491fe953fd028c7df"
+        },
+        {
+          "number": "2",
+          "text": "司祭和執事，未經主教商議，甚麼也不可做；因為主的人民已交託給他，他也要為他們的靈魂交帳。",
+          "alignedEnglishTextSha256": "6ea901b0f809078fc9c40a6effc524c53a80272f8ec4a22139407983b303c0ad",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "b983436b17a8ba2c11680be4e72efb52a09465b087defd7a1b00136a6bf346b1"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "label": "第 30 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教若有私人財產，就要讓人清楚知道哪些是他的，也要清楚知道哪些是主的財產；這樣，主教去世時，他的財產就可以得到管理，交給他所希望給予的人，免得有人以教會財產為藉口，使主教的財產失去，或在主教有妻子、兒女、親屬或奴僕時發生這種事。因為不宜因不清楚主教的財產，而使教會財產失去；也不宜因教會財產的緣故，使主教和親屬的財產失去，讓他們陷入困苦，在他死後咒罵[他]。",
+          "alignedEnglishTextSha256": "ff5677ecfbdb7603a00daf0705d6f00456e4751d17bfc7804b20120478d1e0e1",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "cc3eb7b8165940f61d0e159c30c90457586c383ff33b388c40c38ca246d2dade"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "label": "第 31 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於將教會財產交託主教管理。",
+          "alignedEnglishTextSha256": "1c3678feb4037047fa2f1b177021f98beae836d588abab68683f7003822dd804",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "208780478be782dca8220c289b95a8c40d8b5323d3c1effc01efd7b67e89f457"
+        },
+        {
+          "number": "2",
+          "text": "所以，我們命令由主教掌管教會的財產，因為人寶貴的靈魂已交託給他。何況交給他的全部財產，更應由他按自己的意思管理，敬畏主，存戰兢的心，藉司祭和執事的手，用它供養窮人，",
+          "alignedEnglishTextSha256": "5cd023b0bb450bd9fddc1e8c93fb89fe8104fa79caebfb0f1879f410640c9f7c",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "c7ff57462446f18811f79703da2ae36ed49cd8499151a79a2e7e6bd3bec07af2"
+        },
+        {
+          "number": "3",
+          "text": "他自己若有需要，也可以從中取用，供應自己的所需，以及來訪的外地弟兄向他所求的需要，免得他不供給他們任何所需。因為主的律法命令，服事祭壇的人應從祭壇得供養；君王的士兵不會自備費用，與王的仇敵作戰。",
+          "alignedEnglishTextSha256": "181c4ec3fec96566d2a9bb431a671e885b36593f41ba83f2c1876e8f713c7bb2",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "a38346999185404b09e3a57f9eaede7fa3a270b7e857a61a46e0a988a5c02dac"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "label": "第 32 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於前往觀看演出的人。",
+          "alignedEnglishTextSha256": "b8616f36dbce9ea7e5a665b973ea09e39a015c96a81d82b868c97a055eefdc42",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "e7e0b759676badce29d30f0fa627999613134949224649e634eabf01b5025557"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭或執事若去觀看演出，在[那裡]遊蕩，又喝得酩酊大醉，就要停止，否則應受絕罰。",
+          "alignedEnglishTextSha256": "d49bd278397b52eeb4ceedf49780d4d728e5d4ab32c6399bb661b5cca46d891f",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "b8c2e4225d40dce6bf213f0874cb0613f248c004b49bfa8b8cd1673e455179ab"
+        },
+        {
+          "number": "3",
+          "text": "副執事、讀經員和歌詠者若做這事，也要停止，否則應受絕罰；",
+          "alignedEnglishTextSha256": "c803c51b8beaf53c9b4444d48c3d38a703db68ed6e0b5842eb9004532c10bc76",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "92cf8fe4bc523919f625cfc64c9a2dbb36e41b184510914216d3ebca96d07362"
+        },
+        {
+          "number": "4",
+          "text": "平信徒也同樣。主教、司祭或執事若知道[這事]卻放任，就要適當禁止，否則應被革除。",
+          "alignedEnglishTextSha256": "ff023cb49a42e03b2881aceb870ac5ae8ef44a976170075ce44ab59d9ff230b2",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "cd2b1fdb12b01c709f12389877b4896fa96b6cf357c01474b1de5ed645c0aae2"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "label": "第 33 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教、司祭或執事若參與異端者的洗禮或奉獻，我們命令將他們革除。",
+          "alignedEnglishTextSha256": "6c82be92b3c06214f5130a9898df49dc615052740a4452a1a5bda1721658cc64",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "e5250cf48bb1e1fadf1ad351e2d2348fabdb7fac7a9e6bfb222e081e2fe3df59"
+        },
+        {
+          "number": "2",
+          "text": "因為基督與撒但有甚麼相合？信徒與不信者有甚麼共同的分呢？",
+          "alignedEnglishTextSha256": "9d2edacdeed42154ee93c5c475d2a323e8097adce4bc08ef5c1c0db7740701c2",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "052f03d3ecbf69c7519c332b7d9f9428fb2b177ef3d29062dfd37122cf1bcfff"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "label": "第 34 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於免去視婚姻為不潔之人的職位。",
+          "alignedEnglishTextSha256": "35185933f33b2f416ec68cba386e9c71a5cb2f5d49d727aea8c8a1769bf4fd87",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "fb4add73389510acafdec591fb485922f2878d379ef963a79ce172dd0615b59c"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭、執事，或受按立的司祭，若拒絕婚姻、吃肉和飲酒，不是為了自律，而是把它們看作不潔之物，儘管聖經已宣告這些都是好的，主也把人造成男和女，他這樣就是褻瀆。他應當停止，否則應被革除，離開教會；",
+          "alignedEnglishTextSha256": "81ad3bb7b35c90533c1a023c147008576d06888594dd1782d984fc7c198efe7d",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "a6e37fb7890ad9df18dd78776d414f2145e6181f5214b1402a20ff036855cdc8"
+        },
+        {
+          "number": "3",
+          "text": "平信徒也同樣。",
+          "alignedEnglishTextSha256": "d564181169b194126719cd72b46cbca1139902f22a662fce2a31bc9ad5a9e284",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "d2e2f80325085fd4df0f048755bce001ae9c4f061b27659e73d16c476f5b8a2d"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "label": "第 35 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於革除不接納悔改者的人。",
+          "alignedEnglishTextSha256": "2960b4d541c655fa10723c3bb8d9b2ea89b5b9b77bc1c46378562cd4c7fd0711",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "3352510ce6405e29c2025690faf1050d0809bdff0e777efbaaf5b2669186f3df"
+        },
+        {
+          "number": "2",
+          "text": "主教、司祭或執事若不肯接納為自己的罪悔改的人，就應被革除，因為他使主的心憂傷；主曾說：天上要因一個罪人悔改而歡喜。",
+          "alignedEnglishTextSha256": "8255c2147e80a961b65928365e9fa6dc1af4f8c74802a5bbe7a3f8ad65689ca4",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-26-35.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "794d7b161004b768f3737b7d614db4d47f18cb2d686a07ddf937e23604fc5520"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "label": "第 36 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教、司祭或執事若在節日不吃一點肉、不喝一點酒，暗中鄙棄這些，又成為人民跌倒的原因，就應被革除。",
+          "alignedEnglishTextSha256": "91d92384f1fa1acfbf347208f1bb750b147b0dd41b5658be71f2c3da9593c53a",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "6730ee7c1a8764243716d91cecbf6c3dda152dca88b4373163d53084cbe66752"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "label": "第 37 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "若發現某位司祭在酒館吃喝，就應將他停職；但若因旅途需要而在客店投宿，則不在此限。",
+          "alignedEnglishTextSha256": "f33bc7a3ad70f942cb2fb3dec5c71217e00b54469cf5c7e59f717a9dc8e6eec5",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "088cf193c350ac609f2030b7f1412ba61cd48563c09687348b7c16aa26744fbc"
+        },
+        {
+          "number": "2",
+          "text": "受按立者若侮辱主教，就應被革除，因為經上說：不可說你百姓首領的壞話。",
+          "alignedEnglishTextSha256": "3521461f4837ada77680051bb608fb920cf076054c3ff28afc3996186281c07d",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "ddceb3f5887b526fbde6d1549eaaa93dded3f5552062313498db6c0641071c8a"
+        },
+        {
+          "number": "3",
+          "text": "低階聖職人員若侮辱司祭或執事，就應受絕罰。",
+          "alignedEnglishTextSha256": "dc48fbee993a2d2c6e83d58efa1d15a8bcdda523680db7f2d3a990487eef1692",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "e4973564465721e24a875bcc0b8e05aa25d5fd76db8f43eabaa7d5707ab32c57"
+        },
+        {
+          "number": "4",
+          "text": "司祭若嘲弄失聰者、跛行者、失明者，或雙腿殘疾的人，就應受絕罰；",
+          "alignedEnglishTextSha256": "a22ec4d86929f11d5fde562001a6e63f78d15f0d1aee8eddfdeae4086a630138",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "2230717189e8e4f0be66182569deaff924a0736265a2077d784f2cf48afcde8d"
+        },
+        {
+          "number": "5",
+          "text": "平信徒若做這事，也同樣。",
+          "alignedEnglishTextSha256": "26e4ee4d81a9e7f6fc510e6d1a119427a81c0a30013ab7026f62a313d0685207",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "8b71d0044189d50c764cc53f750493c27ce5cecfa56b6a853b99c8a8d9fa7b4a"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "label": "第 38 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於不教導人民服事主的主教或司祭。",
+          "alignedEnglishTextSha256": "1a08ea6449ed777fe910cfd519ce752e7277a8bb1bce9035f603979af678a5a6",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "bab598c82145ceea15ca53cd488c2db56ffadf42f4dc7b8980e0df8ed1099456"
+        },
+        {
+          "number": "2",
+          "text": "主教或司祭若疏忽司祭和人民，不教導他們服事主，就應受絕罰；若仍持續疏忽，就應被免職。",
+          "alignedEnglishTextSha256": "6082a019df3e09834a67710df7918dfd51ccf8d1b1cb5b6ae5ae2b572cd49976",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "44a3e589f51f4cc6644e23fdf6a927f475da08b0a9d3aceb26874f9d9ea240bc"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "label": "第 39 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教或司祭若疏忽某位有缺乏的司祭，沒有照料，使他得到所需，就應受絕罰。",
+          "alignedEnglishTextSha256": "cfa17aee73719468f5c29fe5e4213cab7029ed1c90bfe9635017cd76c54a05cd",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "d8aac78d59bea3db7dc1efebc93cb4dfceb388b09bc4a8709387659ad10111e4"
+        },
+        {
+          "number": "2",
+          "text": "他若持續疏忽，就應被免職，如同殺害自己弟兄的人。",
+          "alignedEnglishTextSha256": "bd8200a9ae0c49317a1c4da5a407c44f879ab24a00dca530a3b5e764ceba9552",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "eda8532f994e743b4b1bcd6ced693730790f57a410365359c080c8c1a77cfc03"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "label": "第 40 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "若有人展示異端者以虛假寫成的書，帶進教會，當作神聖的經書，以陷害人民和司祭，就應被免職。",
+          "alignedEnglishTextSha256": "1162ecad065be47965800414b69aeb372108c79713f312dea74a100fe78e899a",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "0b4deee0d41fe6b5df825a82aef6e376b3c627d773e66dd90232078be08db6d7"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "label": "第 41 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於因淫亂或其他事情受責備的司祭。",
+          "alignedEnglishTextSha256": "fd604f7a05fca02db58c5109ed48e845e26d0eef58d6ae8246f91f2b1e4bb95e",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "42191f40aae7d4f152de520ae8d248dce6aff40cfecc5da554bd57c6bd36546c"
+        },
+        {
+          "number": "2",
+          "text": "他若因淫亂、[不合法的]婚姻，或其他不合宜的行為，在信徒中成為使人跌倒的原因，而眾人[為此]責備他，就不可讓他列在司祭之中。",
+          "alignedEnglishTextSha256": "0dfeb244e35b2a029674c94fa1f21c1337678808ef99bdc78ad24baa7e62b2db",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "aa07628bbb0347502c30cfec28ae9f60ba9cec6fe7d72472513ba5170ccd3d1e"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "label": "第 42 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "關於否認基督和否認司祭職分。",
+          "alignedEnglishTextSha256": "99f39bdc20f625bebf006503f27eb7a5c508d03d22f342290aa41fdf97a6655e",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "99be6a319e2424bc070440c74f696ac14b598c4aec5541f56217b1259fa357ea"
+        },
+        {
+          "number": "2",
+          "text": "受按立者若因懼怕人，無論猶太人、異教徒或異端者，而作出否認：若他否認的是基督的名，就應受絕罰；若否認的是司祭職分之名，就應被免職。",
+          "alignedEnglishTextSha256": "4c9f98b8adbdee56e542f4a4c20ca7241797b6b75abbd0dd3eef61500ada4bcd",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "38c2cf1a800a6147752db43fbf54995f3965995425a9524cc44356f7b3444360"
+        },
+        {
+          "number": "3",
+          "text": "他若悔改，就應接納他，讓他以平信徒身分進來。",
+          "alignedEnglishTextSha256": "636fe19613ea7820cbb649076e0885c40d4be95726b0a6a3a94b36502b6dd598",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "64f8b330f46c42900a0e9a67205fd9cd8d7e614b2d777df6ce51afea95d679d6"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "label": "第 43 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "主教、司祭、執事，或任何受按立的司祭，若吃了仍含生命之血、未經宰殺的肉，或野獸咬過的肉，或死畜的肉，就應按律法對此的命令，被免去職位；",
+          "alignedEnglishTextSha256": "0a37ab47e99a31d62fa57b5fb1d2e1c0b94777d9a6260e0c5fc2175018ec6a2b",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "f67c89f617baab0a413d0dd27aca02eb146d18bc3a20b2b749d31d87408a9a5f"
+        },
+        {
+          "number": "2",
+          "text": "若是平信徒，就應受絕罰。",
+          "alignedEnglishTextSha256": "6c0f81cc6a7e67bb806e32277cf6638438b9653940e77def3d5696cf85b124ee",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "9c1478ed92f2d038b568f70924dd79113cc148e16e7ee76f8d573f02ce577502"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "label": "第 44 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "若發現某位司祭在星期日或安息日禁食，就應將他免職；只有復活節的大安息日例外。",
+          "alignedEnglishTextSha256": "5a340892bcd0034545bf2c96f397fcd81079feba8199a1eb1afeddee3d0301bc",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "25d102a979342a97505e60bb46811c4e5179ab7f501e6993252f855b4e5078ca"
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "label": "第 45 條",
+      "section": "",
+      "verses": [
+        {
+          "number": "1",
+          "text": "司祭或平信徒若進入猶太會堂或異端者的聚集處禱告，司祭應被免職，平信徒應受絕罰。關於毆打人致死，以及強暴童女的人：司祭若與人爭吵，打了那人，使他死亡，就應因心地剛硬而被免職；若是平信徒，就應受絕罰。平信徒若在童女訂婚以前強暴她，與她發生關係，就應受絕罰。他不可另娶別人，卻要與他強暴的那人同住，即使她貧窮、容貌醜陋也如此。",
+          "alignedEnglishTextSha256": "41c979b35f316d04ef1507c310e99b6ef3e40496b3e31af32c5412088c58659c",
+          "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-36-45.json",
+          "translationSourceLanguage": "en",
+          "sourceEnglishTextSha256": "5fd638cec801ba52ab6a3df4d3754223ce06f7e2c10f5e718040a45a06e1a2a4"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "url": "https://versesacross.com/read/sinodos/sin-56/1",
+    "credit": "Bible+ 正體中文 AI 轉譯初稿；英譯：Verses Across（Claude AI translation）；Geʽez 底本：Beta maṣāḥǝft，Universität Hamburg，LIT2670AC56。",
+    "retrieved": "2027-01-03",
+    "translationUpdated": "2027-01-03",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rightsNotice": "底本數碼文本、Verses Across 英譯及本中文衍生翻譯均採 CC BY-SA 4.0。須保留 Verses Across 與 Beta maṣāḥǝft（Universität Hamburg）署名、授權連結及修改說明，並以相同授權分享。修改：英文轉為正體中文；按 App 既有條號及閱讀段號分段，Canon 條號移至章標籤。這不代表 Aingel 英譯已授權中文改作。",
+    "editionNote": "第 1–45 條及開首已有中文 AI 初稿：45/57 個閱讀單元、112/165 段，待人工審校；餘下 12 單元、53 段中文後補。中文採 Verses Across 的 CC BY-SA 4.0 英譯，與現有 Aingel 英文版本不同；未核定兩者全書傳本對應。",
+    "translationNote": "依另存的 Verses Across《五十六條使徒規章》英譯開首及第 1–45 條逐段轉譯；非直接從 Geʽez 翻譯，未作原語獨立審校。保留補字方括號，正文按既有 App 段號對齊，不把 Aingel 的 Topic 標記當成本底本文字。第 1 條 with the permission of 一位主教的許可、第 2 條 cut off 革除及第 3、5 條 suspended 停職依本版措辭，與現有 Aingel 英譯不同，不調和。第 4 條 Pascha 暫譯逾越節；晝夜等長前的節期規定為歷史文本內容。第 1 條開首 whom 所指革利免按此英譯保留。sourceEnglishTextSha256 為實際翻譯底本雜湊，alignedEnglishTextSha256 僅為 App 英文對照定位，並非翻譯來源。全書其他條文與傳本差異尚未核對。 第 6–15 條新增 22 段，來源完整英文另存 sinodos-56-verses-across-en-6-15.json。第 6 條不領受供物的原因、第 7 條眾人沒有為他禱告的句法、第 11 條跨段例外條件、第 12 條列入主教、第 13 條兩次婚姻／寡婦／妾／觀看演出等詞句，按本底本處理，不調和現有 Aingel 英文。第 13 條女子身分限制及第 15 條身體條件規定屬歷史文獻內容，不代表現行指引；尚待原語審校。excommunicated 暫譯受絕罰，cut off 革除，deposed 免職，保留此英譯措辭差異。 第 16–25 條新增 31 段，另存完整英文底本。第 17 條本英譯禁止受按立後結婚，與 App 現有英文末段不准其後受按立的讀法不同；第 24 條外來聖職接納及共融、第 25 條總主教與首領稱呼亦按此底本，不調和。第 17、18 條為對齊閱讀段號而分開的句子須連讀；第 19–21、24 條補字方括號保留。第 23 條標題保留原文未明指的他，正文所指主教按句法譯出。 第 26–35 條新增 26 段，另存完整授權英譯。第 27 條 Pentecost 按此節期語境暫譯五旬期，Teqemt 保留音譯及原拼寫，不換算公曆。第 28 條管理對象代詞含混，依本英譯暫譯其中的事；第 30 條本版長段完整譯出，App 現有 Aingel 英文同段較短，不能視為逐字對譯。第 31 條供養主教與來訪弟兄、第 32 條補字、第 34 條婚姻與飲食規定按底本保留；跨段句子須連讀。 第 36–45 條新增 20 段，另存完整授權英譯。第 41 條本版 [unlawful] marriage 譯為 [不合法的] 婚姻，與現有 Aingel 的 luxurious life 不同；第 43 條未經宰殺與生命之血的句法按本英譯保留；第 44 條 Easter 譯為復活節。第 45 條所選底本另含毆打致死及強暴童女的規定，現有 Aingel 同號條文沒有這部分；中文完整保留在同一閱讀段，不宣稱兩版本逐字對應，也未據此改排後續條號。該條強制同住及對其他宗教的限制屬歷史文獻規定，不代表本專案認同或現行指引。",
+    "reviewPending": true,
+    "translationComplete": false,
+    "translatedChapterIds": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "pendingTranslationChapterIds": [
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57"
+    ],
+    "englishTranslationRightsPendingChapterIds": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57"
+    ],
+    "englishFileSha256": "6ab3827e8c8bfa036cd0059566e7f247484c28a46858945235035937ae8e25b8",
+    "translationSourceFile": "sources/translations/sinodos-56-verses-across-en-1-5.json",
+    "translationSourceFiles": [
+      "sources/translations/sinodos-56-verses-across-en-1-5.json",
+      "sources/translations/sinodos-56-verses-across-en-6-15.json",
+      "sources/translations/sinodos-56-verses-across-en-16-25.json",
+      "sources/translations/sinodos-56-verses-across-en-26-35.json",
+      "sources/translations/sinodos-56-verses-across-en-36-45.json"
+    ]
+  }
+}
