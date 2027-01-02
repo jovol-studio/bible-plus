@@ -1,0 +1,68 @@
+{
+  "title": "Le Testament en Galilée de Notre-Seigneur Jésus-Christ",
+  "credit": "L. Guerrier, avec le concours de S. Grébaut, Patrologia Orientalis IX, 3, 1913; French transcription hosted by Verses Across.",
+  "language": "fr",
+  "rights": "Public domain historical French translation; not the modern Aingel English translation.",
+  "retrieved": "2027-01-02",
+  "scanUrl": "https://archive.org/details/patrologiaorient09pariuoft",
+  "bibliographicUrl": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp88445",
+  "pages": [
+    {
+      "chapter": "1",
+      "url": "https://versesacross.com/read/galilee/gal/1",
+      "htmlSha256": "34b94a8f164b45f3523da831818f830a426bdc6f9bcdf9c4256df2ad63689a47"
+    },
+    {
+      "chapter": "2",
+      "url": "https://versesacross.com/read/galilee/gal/2",
+      "htmlSha256": "3cbf0d4100fbfac6c37859eefd69c7134cf3da91d92da69190075a67f83cd998"
+    },
+    {
+      "chapter": "3",
+      "url": "https://versesacross.com/read/galilee/gal/3",
+      "htmlSha256": "ea8e1e06d2fe81763d39dfcdfb3c05e5bf360a862d0c055effc689aa473aa8fd"
+    }
+  ],
+  "note": "Only the French text column was extracted. Chapter 2 is split at French sentence boundaries to align with existing app paragraphs; no words omitted. Website transcription not yet independently collated against printed page images.",
+  "chapters": [
+    {
+      "id": "1",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Pour moi, j'ai vu, du dehors au dedans, l'apparence et la réalité doublement inouïes et merveilleuses : la justice (rendue à chacun) selon ses œuvres."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Exposé que fit Notre-Seigneur Jésus à ses onze disciples en Galilée, après qu'il fut ressuscité des morts, en disant : Écoutez, fils de lumière, faites attention à la parole de votre Père. Je vous révélerai ce qui arrivera dans le monde, afin qu'en l'apprenant, ceux qui croiront en moi, craignent."
+        },
+        {
+          "number": "2",
+          "text": "Quant aux pécheurs qui ne croiront pas en moi, ils ne connaîtront pas mes propres signes, mais mes amis (les connaîtront). Les (pécheurs) seront chassés à la flamme du supplice, et seront livrés au feu (qui) châtiera leur intelligence. En effet la géhenne a ouvert sa bouche, et a voulu que son sein fût plein."
+        },
+        {
+          "number": "3",
+          "text": "En effet, ses racines seront extirpées, ses fruits (seront cueillis), ce sont la perdition des enfants des hommes ; car leur impiété (les a menés) à la perdition. Leur faute est cachée dans les jours (de la vie), mais au dernier (jour) elle sera dévoilée, car leur parole (impie) sera entendue et elle-même les réprimandera,"
+        },
+        {
+          "number": "4",
+          "text": "le monde sera pesant (pour eux, par suite) du petit nombre des jours, (et) moi-même je ne (leur) donnerai pas d'aide."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "verses": [
+        {
+          "number": "1",
+          "text": "Le royaume d'Orient sera détruit et sera revêtu de deuil, et l'Occident se préparera lui-même (à la ruine), le Midi sera épouvanté et le Nord se tiendra aux écoutes, et sera désagrégé. Les autres (pays) qui resteront, seront (détruits) lorsque sera approché le jugement, lorsque les Écritures s'accompliront et lorsque les jours approcheront."
+        }
+      ]
+    }
+  ]
+}
